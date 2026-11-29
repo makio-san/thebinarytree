@@ -425,12 +425,12 @@ offline browser all end the same way: the panel shows the dataset's own text.
 
 ## Dataset
 
-`computerHistory` is twenty lineages and over a thousand nodes, and agents keep
+`computerHistory` is twenty-one lineages and over a thousand nodes, and agents keep
 adding to it (see `agents/README.md`): mechanical calculation and
 theory, early computers, components and processors, peripherals, personal
 computers, operating systems, programming languages, tools and standards, open
 source and the cloud, data and databases, networks, telecommunications, the web
-platform, cryptography and security, blockchain, games and consoles, media and
+platform, accessibility technology, cryptography and security, blockchain, games and consoles, media and
 compression, mobile, robotics, and supercomputing with AI.
 
 Adding to it: a branch is one file in `src/data/branches/`, written with the

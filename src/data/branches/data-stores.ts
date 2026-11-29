@@ -350,6 +350,18 @@ export const dataStores: ComputerDatum = {
           origin: 'USA',
           summary:
             'Google’s file system for very large files spread over clusters of cheap machines, with every chunk kept on three of them by default. Sanjay Ghemawat, Howard Gobioff and Shun-Tak Leung described it in 2003; Colossus replaced it inside Google in 2010.',
+          children: [
+            {
+              id: 'ceph',
+              name: 'Ceph',
+              year: 2006,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'Object, block and file storage on one cluster of commodity machines, with no single point of failure. It began as Sage Weil’s doctoral work at UC Santa Cruz, was first presented at OSDI in November 2006, and its client was merged into Linux 2.6.34 in 2010.',
+            },
+          ],
         },
         {
           id: 'mapreduce',
@@ -540,6 +552,16 @@ export const dataStores: ComputerDatum = {
           origin: 'Netherlands',
           summary:
             'A distributed search index built on Lucene. Full text search became something you could add to anything.',
+        },
+        {
+          id: 'neo4j',
+          name: 'Neo4j',
+          year: 2007,
+          era: 'modern',
+          kind: 'concept',
+          origin: 'Sweden',
+          summary:
+            'A graph database that stores records as nodes joined by relationships and queries them with the Cypher language. Emil Eifrem, Johan Svensson and Peter Neubauer started it in Sweden in 2007 as an open source project, version 1.0 came in 2010, and the company later worked on the ISO standard GQL.',
         },
         {
           id: 'newsql',

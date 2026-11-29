@@ -1192,6 +1192,25 @@ export const WIKI_TITLES: Record<string, string> = {
   'gnu-guix': 'GNU Guix',
   rdrand: 'RDRAND',
   hololens: 'Microsoft HoloLens',
+
+  // Lineage architect inbox 2026-11-28 (accessibility) and scout inbox 2026-11-29
+  optacon: 'Optacon',
+  'kurzweil-reading-machine': 'Ray Kurzweil',
+  dectalk: 'DECtalk',
+  'access-deaf-text': 'Telecommunications device for the deaf',
+  'tty-tdd': 'Telecommunications device for the deaf',
+  'closed-captioning': 'Closed captioning',
+  'screen-readers': 'Screen reader',
+  'ibm-screen-reader': 'Screen reader',
+  jaws: 'JAWS (screen reader)',
+  voiceover: 'VoiceOver',
+  nvda: 'NonVisual Desktop Access',
+  'web-accessibility': 'Web Content Accessibility Guidelines',
+  'wcag-1': 'Web Content Accessibility Guidelines',
+  'wcag-2': 'Web Content Accessibility Guidelines',
+  'access-reading-speech': 'Assistive technology',
+  neo4j: 'Neo4j',
+  ceph: 'Ceph (software)',
 }
 
 /**

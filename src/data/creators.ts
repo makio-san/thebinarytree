@@ -843,6 +843,17 @@ export const CREATORS: Record<string, string[]> = {
   gradle: ['Hans Dockter', 'Adam Murdoch', 'Szczepan Faber', 'Peter Niederwieser', 'Luke Daley', 'Rene Gröschke', 'Daz DeBoer'],
   eslint: ['Nicholas C. Zakas'],
   'gnu-guix': ['Ludovic Courtès'],
+
+  // Lineage architect inbox 2026-11-28 (accessibility) and scout inbox 2026-11-29
+  optacon: ['John Linvill'],
+  'kurzweil-reading-machine': ['Ray Kurzweil'],
+  dectalk: ['Dennis Klatt'],
+  'tty-tdd': ['Robert Weitbrecht', 'James C. Marsters', 'Andrew Saks'],
+  'ibm-screen-reader': ['Jim Thatcher', 'Jesse Wright'],
+  jaws: ['Ted Henter', 'Rex Skipper'],
+  nvda: ['Michael Curran'],
+  neo4j: ['Emil Eifrem', 'Johan Svensson', 'Peter Neubauer'],
+  ceph: ['Sage Weil'],
 }
 
 const NONE: readonly string[] = []
