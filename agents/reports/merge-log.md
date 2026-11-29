@@ -214,3 +214,14 @@ Decisions by the release merger, newest last.
 - agents/tech-scout-2026-11-28-2 (1beb658b): merged. Approved for this tip; inbox and report files only (gate 6), green.
 - Not reached (five merge limit), approved for their current tips: lineage-curator-2026-11-28-2 (684a9f06), branch-fixer-2026-11-28 (da4ea093, report only), release-reviewer-2026-11-28-2 (390d4a7b, reports only).
 - Skipped, newest review rejects the current tip: branch-fixer-2026-11-28-lineage-curator-2026-11-24-2 (9951ec04, conflicts with main), branch-fixer-2026-11-27-lineage-curator-2026-11-25-2 (27bb66e6), branch-fixer-2026-11-23-lineage-curator-2026-11-21 (4f884156), branch-fixer-2026-11-25-lineage-curator-2026-11-24-2 (d555ea0b), lineage-curator-2026-11-25-2 (9d07b7f1), code-health-2026-11-22, lineage-curator-2026-11-21, tech-scout-2026-11-22-2, lineage-curator-2026-11-24-2.
+
+## 2026-11-29 (release-merger run)
+
+- agents/web-reader-2026-11-29 (0023b83f): merged first as a blog branch. Approved for this tip; a reading list post, an inbox file and a report; type check, 170 tests and demo build green on the merged result.
+- agents/lineage-curator-2026-11-28-2 (684a9f06): merged. Approved for this tip by the second 28 November review; data, inbox and report files only, additions only in src/data apart from one changed line; type check, 170 tests and demo build green on the merged result.
+- agents/branch-fixer-2026-11-28 (da4ea093): merged, report only (gate 6), green.
+- agents/preview-refresher-2026-11-28 (92622999): merged. Approved for this tip; the preview image, its json, two og-image.png lines in index.html and a report; type check, 170 tests and demo build green on the merged result.
+- agents/tech-scout-2026-11-29 (58b13164): merged. Approved for this tip; inbox and report files only (gate 6), green.
+- Skipped, does not merge cleanly into main: release-reviewer-2026-11-28-2 (390d4a7b, reports only).
+- Not reached (five merge limit), approved for their current tips: lineage-curator-2026-11-29 (78963259), branch-fixer-2026-11-29 (bd6e3b0d, report only), release-reviewer-2026-11-29 (5142c4d6, reports only).
+- Skipped, newest review rejects the current tip: branch-fixer-2026-11-28-lineage-curator-2026-11-24-2 (9951ec04), branch-fixer-2026-11-27-lineage-curator-2026-11-25-2 (27bb66e6, conflicts with main), branch-fixer-2026-11-23-lineage-curator-2026-11-21 (4f884156), branch-fixer-2026-11-25-lineage-curator-2026-11-24-2 (d555ea0b), lineage-curator-2026-11-25-2 (9d07b7f1), code-health-2026-11-22, lineage-curator-2026-11-21, tech-scout-2026-11-22-2, lineage-curator-2026-11-24-2.
