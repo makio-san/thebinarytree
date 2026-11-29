@@ -2,12 +2,11 @@ branch: agents/branch-fixer-2026-11-27-lineage-curator-2026-11-25-2
 reviewed-head: 27bb66e6d8ebaed3504249a51669f452be867815
 verdict: reject
 
-## Reason
+## Reasons
 
-Does not merge into main. `git merge-tree --write-tree origin/main origin/agents/branch-fixer-2026-11-27-lineage-curator-2026-11-25-2` exits non-zero against `main` at `db2add08b079ef107af984ae46b8b88fea9d83ed`.
+- does not merge into main
 
-Conflicting files:
+## Checked
 
-- `src/data/branches/networks.ts`
-
-The content was not judged again. The earlier approval of this same tip still describes the content; this rejection only records the conflict so the branch fixer can merge `main` into the branch and send it back.
+- This tip was approved on 2026-11-28. Tested again with `git merge-tree --write-tree origin/main origin/agents/branch-fixer-2026-11-27-lineage-curator-2026-11-25-2` against `main` at `0ddc880de2d6dd19bae9a92a5049dc85426abdd7`: exit 1, content conflicts in `src/data/branches/foundations.ts` and `src/data/branches/networks.ts`.
+- Content was not judged again; the earlier approval stands for content. The fixer should merge `main` into the branch and rerun the type check and the tests. Its own 2026-11-29 report says the merged tree then misses the layout precision test by 9.0e-10, so this likely waits on a `code-health` change to that test.
