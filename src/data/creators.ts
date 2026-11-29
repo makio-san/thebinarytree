@@ -854,6 +854,10 @@ export const CREATORS: Record<string, string[]> = {
   nvda: ['Michael Curran'],
   neo4j: ['Emil Eifrem', 'Johan Svensson', 'Peter Neubauer'],
   ceph: ['Sage Weil'],
+  tcl: ['John Ousterhout'],
+  openapi: ['Tony Tam'],
+  tauri: ['Daniel Thompson-Yvetot', 'Lucas Nogueira'],
+  'universal-hashing': ['Larry Carter', 'Mark N. Wegman'],
 }
 
 const NONE: readonly string[] = []

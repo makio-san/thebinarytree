@@ -405,7 +405,19 @@ export const webPlatform = group(
           'modern',
           'component',
           'GitHub’s framework for desktop apps built from web technology, begun for the Atom editor. Behind Slack, Discord and Visual Studio Code.',
-          { origin: 'USA / China' },
+          {
+            origin: 'USA / China',
+            children: [
+              item(
+                'tauri',
+                'Tauri',
+                2020,
+                'modern',
+                'component',
+                'A framework for desktop and mobile apps with a web front end and a Rust back end, drawn by the system’s own WebView instead of a bundled browser. First released in June 2020 as a lighter alternative to Electron; 1.0 came in June 2022.',
+              ),
+            ],
+          },
         ),
         item(
           'deno',

@@ -844,6 +844,16 @@ export const languages: ComputerDatum = {
           summary:
             'A dynamic language for numerical and scientific computing, announced on 14 February 2012. Multiple dispatch and just in time compilation let it read like a scripting language and run close to C speed.',
         },
+        {
+          id: 'tcl',
+          name: 'Tcl',
+          year: 1988,
+          era: 'micro',
+          kind: 'language',
+          origin: 'USA',
+          summary:
+            'A small interpreted language in which everything, even assignment and procedure definition, is a command. John Ousterhout built it at Berkeley to be embedded in C programs, and it became common for GUIs, testing and scripted tools.',
+        },
       ],
     },
   ],

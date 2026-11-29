@@ -1211,6 +1211,13 @@ export const WIKI_TITLES: Record<string, string> = {
   'access-reading-speech': 'Assistive technology',
   neo4j: 'Neo4j',
   ceph: 'Ceph (software)',
+
+  // Lineage curator, 2026-11-29, second run.
+  tcl: 'Tcl (programming language)',
+  reactos: 'ReactOS',
+  openapi: 'OpenAPI Specification',
+  tauri: 'Tauri (software framework)',
+  'universal-hashing': 'Universal hashing',
 }
 
 /**

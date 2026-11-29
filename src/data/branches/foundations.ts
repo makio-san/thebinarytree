@@ -502,6 +502,15 @@ export const foundations: ComputerDatum = {
               summary:
                 'A way of hashing in which resizing the table moves only a small share of the keys, so cache servers can come and go. David Karger and colleagues at MIT named it in a 1997 paper on web caching, and two of the authors, Daniel Lewin and Tom Leighton, founded Akamai on it in 1998.',
             },
+            {
+              id: 'universal-hashing',
+              name: 'Universal Hashing',
+              year: 1977,
+              era: 'micro',
+              kind: 'concept',
+              summary:
+                'Pick the hash function at random from a family with a proven property, and collisions stay few on average even when an adversary chooses the data. Carter and Wegman introduced it in 1977; message authentication codes such as UMAC are built on it.',
+            },
           ],
         },
         {

@@ -752,6 +752,15 @@ export const operatingSystems: ComputerDatum = {
                 },
               ],
             },
+            {
+              id: 'reactos',
+              name: 'ReactOS',
+              year: 1998,
+              era: 'modern',
+              kind: 'os',
+              summary:
+                'A free operating system that reimplements the Windows NT design so that Windows programs and drivers run unchanged. It grew out of a 1996 project to clone Windows 95, had a first partial release in 1998 and is still alpha software.',
+            },
           ],
         },
       ],

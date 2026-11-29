@@ -448,6 +448,17 @@ export const tools: ComputerDatum = {
           origin: 'USA',
           summary:
             'A subset of JavaScript literals used as a data format. It won over XML by being small enough to read and write by hand.',
+          children: [
+            {
+              id: 'openapi',
+              name: 'OpenAPI Specification',
+              year: 2011,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A machine readable way to describe web APIs, begun by Tony Tam at Wordnik in 2010 as the Swagger specification and first published in August 2011. It became a separate project in 2015 under the OpenAPI Initiative at the Linux Foundation.',
+            },
+          ],
         },
         {
           id: 'yaml',
