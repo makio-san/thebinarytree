@@ -628,6 +628,16 @@ export const frontier: ComputerDatum = {
                                   summary:
                                     'A framework for Python and JavaScript that wires large language models into applications, for document analysis, chatbots and code analysis. Harrison Chase launched it as an open source project in October 2022, while working at the startup Robust Intelligence.',
                                 },
+                                {
+                                  id: 'mistral-ai',
+                                  name: 'Mistral AI',
+                                  year: 2023,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  origin: 'France',
+                                  summary:
+                                    'A Paris company founded in April 2023 by Arthur Mensch, formerly of Google DeepMind, and Guillaume Lample and Timothée Lacroix, formerly of Meta. It releases many of its models with open weights and is the main beneficiary of Europe’s push for AI of its own.',
+                                },
                               ],
                             },
                             {

@@ -200,6 +200,17 @@ export const networks: ComputerDatum = {
               kind: 'network',
               summary:
                 'The Lightweight Directory Access Protocol, a lighter way to reach X.500 directories over TCP/IP, first published as RFC 1487 in 1993. It became the usual central store for user accounts and passwords inside organisations.',
+              children: [
+                {
+                  id: 'openid',
+                  name: 'OpenID',
+                  year: 2005,
+                  era: 'modern',
+                  kind: 'network',
+                  summary:
+                    'A decentralized login standard that Brad Fitzpatrick, creator of LiveJournal, developed in May 2005, letting one identity provider sign a user in to many unrelated sites. OpenID Connect later rebuilt it as a layer on top of OAuth 2.0.',
+                },
+              ],
             },
             {
               id: 'dhcp',
@@ -219,6 +230,17 @@ export const networks: ComputerDatum = {
               kind: 'network',
               summary:
                 'A tiny publish and subscribe messaging protocol, written by Andy Stanford-Clark and Arlen Nipper in 1999 to monitor oil pipelines over expensive satellite links. It became the common language of the Internet of things and an OASIS and ISO standard.',
+              children: [
+                {
+                  id: 'rabbitmq',
+                  name: 'RabbitMQ',
+                  year: 2007,
+                  era: 'modern',
+                  kind: 'component',
+                  summary:
+                    'An open source message broker written in Erlang that originally implemented AMQP, begun in 2007 by Rabbit Technologies, a joint venture of LShift and CohesiveFT. It later added MQTT and STOMP, and passed through SpringSource, VMware and Pivotal.',
+                },
+              ],
             },
             {
               id: 'gopher',
@@ -523,6 +545,26 @@ export const networks: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A browser running each tab in its own process, with the fast V8 JavaScript engine. It made web applications competitive with desktop software.',
+            },
+            {
+              id: 'apache-lucene',
+              name: 'Apache Lucene',
+              year: 1999,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A full text search library that Doug Cutting wrote in Java in 1999. It joined Apache in September 2001 and became the usual foundation for production search, Solr and Elasticsearch included.',
+              children: [
+                {
+                  id: 'apache-solr',
+                  name: 'Apache Solr',
+                  year: 2004,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'A search server built on Lucene, written by Yonik Seeley at CNET Networks in 2004 to search the company website and donated to Apache in January 2006. It wraps the library in HTTP APIs, faceted search and replication.',
+                },
+              ],
             },
           ],
         },

@@ -843,6 +843,14 @@ export const CREATORS: Record<string, string[]> = {
   gradle: ['Hans Dockter', 'Adam Murdoch', 'Szczepan Faber', 'Peter Niederwieser', 'Luke Daley', 'Rene Gröschke', 'Daz DeBoer'],
   eslint: ['Nicholas C. Zakas'],
   'gnu-guix': ['Ludovic Courtès'],
+
+  // Scout inbox 2026-11-30
+  gnome: ['Miguel de Icaza', 'Federico Mena'],
+  kde: ['Matthias Ettrich'],
+  'apache-lucene': ['Doug Cutting'],
+  'apache-solr': ['Yonik Seeley'],
+  openid: ['Brad Fitzpatrick'],
+  'mistral-ai': ['Arthur Mensch', 'Guillaume Lample', 'Timothée Lacroix'],
 }
 
 const NONE: readonly string[] = []

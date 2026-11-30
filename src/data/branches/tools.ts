@@ -261,6 +261,15 @@ export const tools: ComputerDatum = {
           summary:
             'Rob Barnaby’s word processor for CP/M, published by MicroPro. It dominated microcomputers in the early and mid 1980s until WordPerfect overtook it from 1985.',
         },
+        {
+          id: 'intellij-idea',
+          name: 'IntelliJ IDEA',
+          year: 2001,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A Java IDE from JetBrains whose first version came out in January 2001, one of the first with deep code navigation and refactoring built in. It is also offered as an Apache licensed community edition.',
+        },
       ],
     },
     {
@@ -467,6 +476,17 @@ export const tools: ComputerDatum = {
           origin: 'USA',
           summary:
             'Google’s compact binary format for structured data, described once in a schema and compiled into code for each language. Used inside Google from early 2001 and released as open source in July 2008.',
+          children: [
+            {
+              id: 'apache-thrift',
+              name: 'Apache Thrift',
+              year: 2007,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'An interface definition language and binary RPC protocol developed at Facebook, described in an April 2007 paper and an Apache project since 2008. It generates client and server code for dozens of languages from one service definition.',
+            },
+          ],
         },
       ],
     },

@@ -1192,6 +1192,22 @@ export const WIKI_TITLES: Record<string, string> = {
   'gnu-guix': 'GNU Guix',
   rdrand: 'RDRAND',
   hololens: 'Microsoft HoloLens',
+
+  // Scout inbox 2026-11-30
+  'palm-os': 'Palm OS',
+  webos: 'WebOS',
+  gnome: 'GNOME',
+  kde: 'KDE',
+  'alpine-linux': 'Alpine Linux',
+  'apache-lucene': 'Apache Lucene',
+  'apache-solr': 'Apache Solr',
+  'apache-thrift': 'Apache Thrift',
+  rabbitmq: 'RabbitMQ',
+  dremel: 'Dremel (software)',
+  openid: 'OpenID',
+  loongson: 'Loongson',
+  'mistral-ai': 'Mistral AI',
+  'intellij-idea': 'IntelliJ IDEA',
 }
 
 /**

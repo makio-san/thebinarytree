@@ -339,6 +339,15 @@ export const dataStores: ComputerDatum = {
               summary:
                 'A column-oriented database for analytical queries answered in real time. Yandex built it to power its Metrica web analytics, where it went into production in 2012, and released it as open source on 15 June 2016.',
             },
+            {
+              id: 'dremel',
+              name: 'Dremel and BigQuery',
+              year: 2010,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'Google’s system for interactive queries over very large datasets, described in a 2010 paper. It is the query engine behind BigQuery, announced in May 2010, and it inspired Apache Drill and Impala.',
+            },
           ],
         },
         {
