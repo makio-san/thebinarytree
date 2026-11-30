@@ -248,6 +248,15 @@ export const networks: ComputerDatum = {
               summary:
                 'Rewriting the addresses in packets as they pass a router, so a whole private network can share one public IPv4 address. RFC 1631 called it a short-term solution to address depletion in 1994, and by 2004 it was widespread.',
             },
+            {
+              id: 'wireshark',
+              name: 'Wireshark',
+              year: 1998,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A free packet analyzer that Gerald Combs announced as Ethereal in July 1998, renamed Wireshark in 2006 over a trademark. It captures traffic and decodes each protocol layer, for troubleshooting and for teaching.',
+            },
           ],
         },
       ],
@@ -572,6 +581,18 @@ export const networks: ComputerDatum = {
           origin: 'USA',
           summary:
             'Bulletin boards running on a single machine, reached by dialling in. Online life before the internet.',
+          children: [
+            {
+              id: 'fidonet',
+              name: 'FidoNet',
+              year: 1984,
+              era: 'network',
+              kind: 'network',
+              origin: 'USA',
+              summary:
+                'A store and forward network that passed mail and forum messages between bulletin board systems over phone lines. Tom Jennings released the first FidoNet software in June 1984, and almost every BBS package came to support it.',
+            },
+          ],
         },
         {
           id: 'aws',

@@ -843,6 +843,17 @@ export const CREATORS: Record<string, string[]> = {
   gradle: ['Hans Dockter', 'Adam Murdoch', 'Szczepan Faber', 'Peter Niederwieser', 'Luke Daley', 'Rene Gröschke', 'Daz DeBoer'],
   eslint: ['Nicholas C. Zakas'],
   'gnu-guix': ['Ludovic Courtès'],
+  'hopfield-network': ['John Hopfield'],
+  'variational-autoencoder': ['Diederik P. Kingma', 'Max Welling'],
+  xgboost: ['Tianqi Chen', 'Carlos Guestrin'],
+  gnupg: ['Werner Koch'],
+  nmap: ['Gordon Lyon'],
+  wireshark: ['Gerald Combs'],
+  metasploit: ['H. D. Moore'],
+  iloveyou: ['Onel de Guzman'],
+  nix: ['Eelco Dolstra'],
+  fidonet: ['Tom Jennings'],
+  ffmpeg: ['Fabrice Bellard'],
 }
 
 const NONE: readonly string[] = []

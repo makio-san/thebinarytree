@@ -1192,6 +1192,20 @@ export const WIKI_TITLES: Record<string, string> = {
   'gnu-guix': 'GNU Guix',
   rdrand: 'RDRAND',
   hololens: 'Microsoft HoloLens',
+  'hopfield-network': 'Hopfield network',
+  'variational-autoencoder': 'Variational autoencoder',
+  'gpt-2': 'GPT-2',
+  xgboost: 'XGBoost',
+  gnupg: 'GNU Privacy Guard',
+  nmap: 'Nmap',
+  wireshark: 'Wireshark',
+  metasploit: 'Metasploit',
+  iloveyou: 'ILOVEYOU',
+  tizen: 'Tizen',
+  nix: 'Nix (package manager)',
+  fidonet: 'FidoNet',
+  ffmpeg: 'FFmpeg',
+  mariadb: 'MariaDB',
 }
 
 /**
