@@ -596,6 +596,16 @@ export const processors: ComputerDatum = {
               origin: 'USA',
               summary: 'One of the first 64 bit microprocessors to ship.',
             },
+            {
+              id: 'loongson',
+              name: 'Loongson',
+              year: 2002,
+              era: 'micro',
+              kind: 'processor',
+              origin: 'China',
+              summary:
+                'A family of Chinese processors begun at the Institute of Computing Technology of the Chinese Academy of Sciences, whose first chip, the 32 bit Godson-1, came out in 2002. Early chips were MIPS compatible, and later ones use the in house LoongArch architecture.',
+            },
           ],
         },
         {

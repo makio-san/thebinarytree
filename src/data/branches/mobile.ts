@@ -151,6 +151,17 @@ export const mobile: ComputerDatum = {
           origin: 'USA',
           summary:
             'A device that did few things well. Graffiti input and desktop synchronisation finally made the PDA sell.',
+          children: [
+            {
+              id: 'palm-os',
+              name: 'Palm OS',
+              year: 1996,
+              era: 'mobile',
+              kind: 'os',
+              summary:
+                'The operating system Palm wrote in 1996 for its handhelds, built around a touchscreen and a small suite of personal information apps. Later versions ran smartphones and were renamed Garnet OS, and Palm left it for webOS in 2009.',
+            },
+          ],
         },
         {
           id: 'amazon-kindle',

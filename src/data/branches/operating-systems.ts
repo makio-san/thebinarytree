@@ -488,6 +488,43 @@ export const operatingSystems: ComputerDatum = {
                           summary:
                             'Google’s operating system with the Chrome browser as its main interface, derived from ChromiumOS and through it from Gentoo Linux. Announced in July 2009, it first shipped on Chromebooks on 15 June 2011.',
                         },
+                        {
+                          id: 'webos',
+                          name: 'webOS',
+                          year: 2009,
+                          era: 'mobile',
+                          kind: 'os',
+                          summary:
+                            'A multitasking system on the Linux kernel that Palm launched in 2009 on the Pre smartphone. HP bought Palm and opened the source, and LG has run it on its smart TVs since 2014.',
+                        },
+                        {
+                          id: 'gnome',
+                          name: 'GNOME',
+                          year: 1997,
+                          era: 'modern',
+                          kind: 'os',
+                          summary:
+                            'A free desktop environment for Linux and BSD, started by Miguel de Icaza and Federico Mena on 15 August 1997, partly because KDE relied on a Qt toolkit that was not yet free software. Today it is the GNOME Shell plus a set of core applications, with Red Hat as the largest contributor.',
+                        },
+                        {
+                          id: 'kde',
+                          name: 'KDE',
+                          year: 1996,
+                          era: 'modern',
+                          kind: 'os',
+                          origin: 'Germany',
+                          summary:
+                            'A free software community founded in 1996 by Matthias Ettrich, a student at the University of Tübingen, to build a desktop on Trolltech’s Qt toolkit. Its products include the Plasma desktop and applications such as Krita and Kdenlive.',
+                        },
+                        {
+                          id: 'alpine-linux',
+                          name: 'Alpine Linux',
+                          year: 2005,
+                          era: 'modern',
+                          kind: 'os',
+                          summary:
+                            'A small, security minded Linux distribution first released in August 2005, which uses musl, BusyBox and OpenRC instead of glibc, GNU coreutils and systemd. Its size and quick start made it a common base for containers.',
+                        },
                       ],
                     },
                   ],
