@@ -43,6 +43,10 @@ export const CREATORS: Record<string, string[]> = {
   'church-turing': ['Alonzo Church', 'Alan Turing'],
   'shannon-thesis': ['Claude Shannon'],
   'information-theory': ['Claude Shannon'],
+  'simplex-algorithm': ['George Dantzig'],
+  'hash-table': ['Hans Peter Luhn'],
+  'linked-list': ['Allen Newell', 'Cliff Shaw', 'Herbert A. Simon'],
+  'skip-list': ['William Pugh'],
   'von-neumann-architecture': ['John von Neumann', 'J. Presper Eckert', 'John Mauchly'],
   'harvard-architecture': ['Howard Aiken'],
   cybernetics: ['Norbert Wiener'],
@@ -290,6 +294,7 @@ export const CREATORS: Record<string, string[]> = {
   assembler: ['David Wheeler'],
   'dragon-book': ['Donald Knuth'],
   yacc: ['Stephen Johnson', 'Mike Lesk', 'Eric Schmidt'],
+  'tree-sitter': ['Max Brunsfeld'],
   make: ['Stuart Feldman'],
   gcc: ['Richard Stallman'],
   llvm: ['Chris Lattner', 'Vikram Adve'],
@@ -679,6 +684,7 @@ export const CREATORS: Record<string, string[]> = {
   flac: ['Josh Coalson'],
   napster: ['Shawn Fanning', 'Sean Parker'],
   bittorrent: ['Bram Cohen'],
+  ipfs: ['Juan Benet'],
   ipod: ['Tony Fadell', 'Steve Jobs'],
   spotify: ['Daniel Ek', 'Martin Lorentzon'],
   flash: ['Jonathan Gay'],
@@ -783,9 +789,19 @@ export const CREATORS: Record<string, string[]> = {
   bravo: ['Butler Lampson', 'Charles Simonyi'],
   'microsoft-word': ['Charles Simonyi', 'Richard Brodie'],
   wordstar: ['Rob Barnaby'],
+  // Scout inbox 2026-11-27 (second run)
+  oberon: ['Niklaus Wirth'],
+  hack: ['Jay Fenlason', 'Kenny Woodland', 'Mike Thome', 'Jonathan Payne', 'Andries Brouwer'],
+  nethack: ['NetHack Development Team'],
+  'google-search': ['Larry Page', 'Sergey Brin'],
+  neovim: ['Thiago de Arruda'],
+  mamba: ['Albert Gu', 'Tri Dao'],
+
   // Scout inboxes 2026-11-22, 2026-11-24 (second run) and 2026-11-25, web reader inbox 2026-11-24
   'b-tree': ['Rudolf Bayer', 'Edward McCreight'],
   'lsm-tree': ['Patrick O’Neil', 'Edward Cheng', 'Dieter Gawlick', 'Elizabeth O’Neil'],
+  leveldb: ['Jeff Dean', 'Sanjay Ghemawat'],
+  'google-file-system': ['Sanjay Ghemawat', 'Howard Gobioff', 'Shun-Tak Leung'],
   crdt: ['Marc Shapiro', 'Nuno Preguiça', 'Carlos Baquero', 'Marek Zawirski'],
   cgroups: ['Paul Menage', 'Rohit Seth'],
   btrfs: ['Chris Mason'],
@@ -804,6 +820,49 @@ export const CREATORS: Record<string, string[]> = {
   rpm: ['Erik Troan', 'Marc Ewing'],
   'turbo-code': ['Claude Berrou'],
   ldpc: ['Robert G. Gallager'],
+
+  // Scout inboxes 2026-11-26 (remainder) and 2026-11-27, web reader inbox 2026-11-26
+  'red-black-tree': ['Leonidas J. Guibas', 'Robert Sedgewick'],
+  cockroachdb: ['Spencer Kimball', 'Peter Mattis', 'Ben Darnell'],
+  icq: ['Yair Goldfinger', 'Sefi Vigiser', 'Amnon Amir', 'Arik Vardi', 'Yossi Vardi'],
+  lean: ['Leonardo de Moura'],
+  'strassen-algorithm': ['Volker Strassen'],
+  'kolmogorov-complexity': ['Andrey Kolmogorov'],
+  cmake: ['Andy Cedilnik', 'Bill Hoffman', 'Brad King', 'Ken Martin', 'Alexander Neundorf'],
+  'quantum-error-correction': ['Peter Shor'],
+  'trapped-ion-quantum': ['Ignacio Cirac', 'Peter Zoller'],
+  'ray-tracing': ['Arthur Appel'],
+  roff: ['Ken Thompson'],
+
+  // Scout inboxes 2026-11-25 to 2026-11-28 (remainders), web reader inbox 2026-11-27
+  rocksdb: ['Dhruba Borthakur'],
+  'bloom-filter': ['Burton Howard Bloom'],
+  'consistent-hashing': ['David Karger', 'Eric Lehman', 'Tom Leighton', 'Rina Panigrahy', 'Matthew Levine', 'Daniel Lewin'],
+  'linux-namespaces': ['Al Viro'],
+  'euclidean-algorithm': ['Euclid'],
+  keras: ['François Chollet'],
+  'llama-cpp': ['Georgi Gerganov'],
+  freertos: ['Richard Barry'],
+  'gnu-hurd': ['Thomas Bushnell'],
+  'the-multiprogramming-system': ['Edsger W. Dijkstra'],
+
+  // Scout inbox 2026-11-28 (second run)
+  snowflake: ['Benoît Dageville', 'Thierry Cruanes', 'Marcin Żukowski'],
+  'apache-iceberg': ['Ryan Blue', 'Daniel Weeks'],
+  caffe: ['Yangqing Jia'],
+  langchain: ['Harrison Chase'],
+  'apache-maven': ['Jason van Zyl'],
+  gradle: ['Hans Dockter', 'Adam Murdoch', 'Szczepan Faber', 'Peter Niederwieser', 'Luke Daley', 'Rene Gröschke', 'Daz DeBoer'],
+  eslint: ['Nicholas C. Zakas'],
+  'gnu-guix': ['Ludovic Courtès'],
+
+  // Scout inbox 2026-11-30
+  gnome: ['Miguel de Icaza', 'Federico Mena'],
+  kde: ['Matthias Ettrich'],
+  'apache-lucene': ['Doug Cutting'],
+  'apache-solr': ['Yonik Seeley'],
+  openid: ['Brad Fitzpatrick'],
+  'mistral-ai': ['Arthur Mensch', 'Guillaume Lample', 'Timothée Lacroix'],
 }
 
 const NONE: readonly string[] = []

@@ -151,6 +151,17 @@ export const mobile: ComputerDatum = {
           origin: 'USA',
           summary:
             'A device that did few things well. Graffiti input and desktop synchronisation finally made the PDA sell.',
+          children: [
+            {
+              id: 'palm-os',
+              name: 'Palm OS',
+              year: 1996,
+              era: 'mobile',
+              kind: 'os',
+              summary:
+                'The operating system Palm wrote in 1996 for its handhelds, built around a touchscreen and a small suite of personal information apps. Later versions ran smartphones and were renamed Garnet OS, and Palm left it for webOS in 2009.',
+            },
+          ],
         },
         {
           id: 'amazon-kindle',
@@ -303,6 +314,16 @@ export const mobile: ComputerDatum = {
             'A head worn computer driven by eyes and hands instead of controllers, showing the room through cameras. Released in the US in February 2024, and Apple’s first new product category since the Watch.',
         },
         {
+          id: 'beagleboard',
+          name: 'BeagleBoard',
+          year: 2008,
+          era: 'modern',
+          kind: 'machine',
+          origin: 'USA',
+          summary:
+            'A low power open source single board computer from Texas Instruments, with Digi-Key and Newark element14, introduced on 28 July 2008. It was built to show off the OMAP3530 system on a chip and to teach open hardware and software in colleges.',
+        },
+        {
           id: 'raspberry-pi',
           name: 'Raspberry Pi',
           year: 2012,
@@ -322,6 +343,17 @@ export const mobile: ComputerDatum = {
           origin: 'Italy',
           summary:
             'An open hardware board so that people who are not electronics engineers can program a microcontroller.',
+          children: [
+            {
+              id: 'esp32',
+              name: 'ESP32',
+              year: 2016,
+              era: 'modern',
+              kind: 'processor',
+              summary:
+                'A family of low cost microcontrollers from Espressif Systems with Wi-Fi and Bluetooth built in, launched on 6 September 2016 as the successor to the ESP8266. An Arduino core supports it, and many Arduino-style boards are built around it.',
+            },
+          ],
         },
       ],
     },

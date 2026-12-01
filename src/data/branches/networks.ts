@@ -154,6 +154,15 @@ export const networks: ComputerDatum = {
           facts: ['ARPANET moved fully to TCP/IP in 1983', 'The end to end principle'],
           children: [
             {
+              id: 'mpls',
+              name: 'MPLS',
+              year: 2001,
+              era: 'network',
+              kind: 'network',
+              summary:
+                'Multiprotocol Label Switching forwards packets along set paths by short labels instead of looking up the address at every router. It grew out of Ipsilon’s IP Switching and Cisco’s Tag Switching, was standardised in RFC 3031 in 2001, and is now used mostly for traffic engineering and VPNs.',
+            },
+            {
               id: 'dns',
               name: 'DNS',
               year: 1983,
@@ -210,6 +219,17 @@ export const networks: ComputerDatum = {
               kind: 'network',
               summary:
                 'The Lightweight Directory Access Protocol, a lighter way to reach X.500 directories over TCP/IP, first published as RFC 1487 in 1993. It became the usual central store for user accounts and passwords inside organisations.',
+              children: [
+                {
+                  id: 'openid',
+                  name: 'OpenID',
+                  year: 2005,
+                  era: 'modern',
+                  kind: 'network',
+                  summary:
+                    'A decentralized login standard that Brad Fitzpatrick, creator of LiveJournal, developed in May 2005, letting one identity provider sign a user in to many unrelated sites. OpenID Connect later rebuilt it as a layer on top of OAuth 2.0.',
+                },
+              ],
             },
             {
               id: 'dhcp',
@@ -229,6 +249,17 @@ export const networks: ComputerDatum = {
               kind: 'network',
               summary:
                 'A tiny publish and subscribe messaging protocol, written by Andy Stanford-Clark and Arlen Nipper in 1999 to monitor oil pipelines over expensive satellite links. It became the common language of the Internet of things and an OASIS and ISO standard.',
+              children: [
+                {
+                  id: 'rabbitmq',
+                  name: 'RabbitMQ',
+                  year: 2007,
+                  era: 'modern',
+                  kind: 'component',
+                  summary:
+                    'An open source message broker written in Erlang that originally implemented AMQP, begun in 2007 by Rabbit Technologies, a joint venture of LShift and CohesiveFT. It later added MQTT and STOMP, and passed through SpringSource, VMware and Pivotal.',
+                },
+              ],
             },
             {
               id: 'gopher',
@@ -248,6 +279,15 @@ export const networks: ComputerDatum = {
               kind: 'network',
               summary:
                 'The successor to IPv4, first specified in RFC 1883 in December 1995 with 128 bit addresses so the internet would not run out. It became a full Internet Standard in 2017.',
+            },
+            {
+              id: 'nat',
+              name: 'Network Address Translation',
+              year: 1994,
+              era: 'network',
+              kind: 'concept',
+              summary:
+                'Rewriting the addresses in packets as they pass a router, so a whole private network can share one public IPv4 address. RFC 1631 called it a short-term solution to address depletion in 1994, and by 2004 it was widespread.',
             },
           ],
         },
@@ -381,6 +421,18 @@ export const networks: ComputerDatum = {
                   kind: 'concept',
                   summary:
                     'Grew out of the open sourcing of the Netscape code, and restarted browser competition.',
+                  children: [
+                    {
+                      id: 'kaios',
+                      name: 'KaiOS',
+                      year: 2017,
+                      era: 'modern',
+                      kind: 'os',
+                      origin: 'Hong Kong',
+                      summary:
+                        'A mobile Linux system for keypad feature phones, forked from Mozilla’s Firefox OS and running web apps on the Gecko engine. KaiOS Technologies of Hong Kong first released it in 2017, and the low cost JioPhone carried much of its growth.',
+                    },
+                  ],
                 },
               ],
             },
@@ -501,6 +553,18 @@ export const networks: ComputerDatum = {
               origin: 'USA',
               summary:
                 'Larry Page and Sergey Brin ranked a page by the number and weight of the links pointing at it. Developed at Stanford in 1996, it was the first ranking algorithm Google used.',
+              children: [
+                {
+                  id: 'google-search',
+                  name: 'Google Search',
+                  year: 1998,
+                  era: 'modern',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'Google’s first product, launched in 1998 and mostly built by Larry Page and Sergey Brin, ranking its results with PageRank. Google.com became the most visited website in the world.',
+                },
+              ],
             },
             {
               id: 'chrome',
@@ -510,6 +574,26 @@ export const networks: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A browser running each tab in its own process, with the fast V8 JavaScript engine. It made web applications competitive with desktop software.',
+            },
+            {
+              id: 'apache-lucene',
+              name: 'Apache Lucene',
+              year: 1999,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A full text search library that Doug Cutting wrote in Java in 1999. It joined Apache in September 2001 and became the usual foundation for production search, Solr and Elasticsearch included.',
+              children: [
+                {
+                  id: 'apache-solr',
+                  name: 'Apache Solr',
+                  year: 2004,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'A search server built on Lucene, written by Yonik Seeley at CNET Networks in 2004 to search the company website and donated to Apache in January 2006. It wraps the library in HTTP APIs, faceted search and replication.',
+                },
+              ],
             },
           ],
         },
@@ -602,6 +686,16 @@ export const networks: ComputerDatum = {
           origin: 'France',
           summary:
             'A French videotex service reached over telephone lines, launched as an experiment in Saint-Malo in July 1980 and sold across France from 1982. It offered shopping, train tickets, a telephone directory and chat years before the web, and ran until 30 June 2012.',
+        },
+        {
+          id: 'icq',
+          name: 'ICQ',
+          year: 1996,
+          era: 'network',
+          kind: 'network',
+          origin: 'Israel',
+          summary:
+            'The first widely adopted instant messenger, released in November 1996 by the Israeli company Mirabilis. A central service with personal accounts and one to one chats set the pattern for later messengers. It passed 100 million registered accounts around 2001 and shut down in June 2024.',
         },
       ],
     },
