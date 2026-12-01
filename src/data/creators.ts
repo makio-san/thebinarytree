@@ -851,6 +851,11 @@ export const CREATORS: Record<string, string[]> = {
   'apache-solr': ['Yonik Seeley'],
   openid: ['Brad Fitzpatrick'],
   'mistral-ai': ['Arthur Mensch', 'Guillaume Lample', 'Timothée Lacroix'],
+  mirai: ['Paras Jha', 'Josiah White', 'Dalton Norman'],
+  'certificate-transparency': ['Ben Laurie', 'Adam Langley', 'Emilia Kasper'],
+  'mixture-of-experts': ['Robert A. Jacobs', 'Michael I. Jordan', 'Steven J. Nowlan', 'Geoffrey Hinton'],
+  pebble: ['Eric Migicovsky'],
+  roblox: ['David Baszucki', 'Erik Cassel'],
 }
 
 const NONE: readonly string[] = []

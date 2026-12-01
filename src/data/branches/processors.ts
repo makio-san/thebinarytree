@@ -702,6 +702,15 @@ export const processors: ComputerDatum = {
                                 },
                               ],
                             },
+                            {
+                              id: 'snapdragon',
+                              name: 'Qualcomm Snapdragon',
+                              year: 2007,
+                              era: 'modern',
+                              kind: 'processor',
+                              summary:
+                                'Qualcomm’s systems on chip, produced from November 2007, with an ARM based CPU, an Adreno GPU, signal processors and often a cellular modem in one package. The first ones used Scorpion, a core Qualcomm designed itself, and later ones mix licensed ARM cores with in house ones.',
+                            },
                           ],
                         },
                       ],
