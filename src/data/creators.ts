@@ -787,6 +787,14 @@ export const CREATORS: Record<string, string[]> = {
   grep: ['Ken Thompson'],
   directx: ['Craig Eisler', 'Eric Engstrom', 'Alex St. John'],
   trackball: ['Ralph Benjamin'],
+  // Scout inbox 2026-11-27 (second run)
+  oberon: ['Niklaus Wirth'],
+  hack: ['Jay Fenlason', 'Kenny Woodland', 'Mike Thome', 'Jonathan Payne', 'Andries Brouwer'],
+  nethack: ['NetHack Development Team'],
+  'google-search': ['Larry Page', 'Sergey Brin'],
+  neovim: ['Thiago de Arruda'],
+  mamba: ['Albert Gu', 'Tri Dao'],
+
   // Scout inboxes 2026-11-22, 2026-11-24 (second run) and 2026-11-25, web reader inbox 2026-11-24
   'b-tree': ['Rudolf Bayer', 'Edward McCreight'],
   'lsm-tree': ['Patrick O’Neil', 'Edward Cheng', 'Dieter Gawlick', 'Elizabeth O’Neil'],
@@ -823,6 +831,36 @@ export const CREATORS: Record<string, string[]> = {
   'trapped-ion-quantum': ['Ignacio Cirac', 'Peter Zoller'],
   'ray-tracing': ['Arthur Appel'],
   roff: ['Ken Thompson'],
+
+  // Scout inboxes 2026-11-25 to 2026-11-28 (remainders), web reader inbox 2026-11-27
+  rocksdb: ['Dhruba Borthakur'],
+  'bloom-filter': ['Burton Howard Bloom'],
+  'consistent-hashing': ['David Karger', 'Eric Lehman', 'Tom Leighton', 'Rina Panigrahy', 'Matthew Levine', 'Daniel Lewin'],
+  'linux-namespaces': ['Al Viro'],
+  'euclidean-algorithm': ['Euclid'],
+  keras: ['François Chollet'],
+  'llama-cpp': ['Georgi Gerganov'],
+  freertos: ['Richard Barry'],
+  'gnu-hurd': ['Thomas Bushnell'],
+  'the-multiprogramming-system': ['Edsger W. Dijkstra'],
+
+  // Scout inbox 2026-11-28 (second run)
+  snowflake: ['Benoît Dageville', 'Thierry Cruanes', 'Marcin Żukowski'],
+  'apache-iceberg': ['Ryan Blue', 'Daniel Weeks'],
+  caffe: ['Yangqing Jia'],
+  langchain: ['Harrison Chase'],
+  'apache-maven': ['Jason van Zyl'],
+  gradle: ['Hans Dockter', 'Adam Murdoch', 'Szczepan Faber', 'Peter Niederwieser', 'Luke Daley', 'Rene Gröschke', 'Daz DeBoer'],
+  eslint: ['Nicholas C. Zakas'],
+  'gnu-guix': ['Ludovic Courtès'],
+
+  // Scout inbox 2026-11-30
+  gnome: ['Miguel de Icaza', 'Federico Mena'],
+  kde: ['Matthias Ettrich'],
+  'apache-lucene': ['Doug Cutting'],
+  'apache-solr': ['Yonik Seeley'],
+  openid: ['Brad Fitzpatrick'],
+  'mistral-ai': ['Arthur Mensch', 'Guillaume Lample', 'Timothée Lacroix'],
 }
 
 const NONE: readonly string[] = []

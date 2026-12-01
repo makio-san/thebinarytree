@@ -197,6 +197,16 @@ export const languages: ComputerDatum = {
           facts: ['Syntax defined in BNF', 'An improvement on almost all of its successors'],
           children: [
             {
+              id: 'pl-i',
+              name: 'PL/I',
+              year: 1964,
+              era: 'integrated',
+              kind: 'language',
+              origin: 'USA',
+              summary:
+                'IBM and its SHARE user group set out to extend Fortran for business work, found they could not, and designed a new language based loosely on ALGOL instead. The first definition appeared in 1964 and the first compiler in 1966; it is still in use on mainframes.',
+            },
+            {
               id: 'cpl',
               name: 'CPL',
               year: 1963,
@@ -418,6 +428,18 @@ export const languages: ComputerDatum = {
                   kind: 'language',
                   origin: 'Switzerland',
                   summary: 'Wirth’s successor, focused on modules and separate compilation.',
+                  children: [
+                    {
+                      id: 'oberon',
+                      name: 'Oberon',
+                      year: 1987,
+                      era: 'personal',
+                      kind: 'language',
+                      origin: 'Switzerland',
+                      summary:
+                        'Wirth’s successor to Modula-2, more powerful and at the same time simpler. Its main new idea was extending record types, and it was written together with an operating system of the same name at ETH Zurich.',
+                    },
+                  ],
                 },
               ],
             },
@@ -743,6 +765,15 @@ export const languages: ComputerDatum = {
               summary:
                 'A build of CPython without the global interpreter lock, so Python threads can run on several cores at once. Sam Gross proposed it in PEP 703, and it shipped as an experimental build of Python 3.13 in October 2024.',
             },
+            {
+              id: 'pypi',
+              name: 'Python Package Index',
+              year: 2003,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'The official repository of third party Python packages, proposed in PEP 301 in October 2002 and launched in 2003. pip installs from it by default, and it held more than 600,000 packages by March 2025.',
+            },
           ],
         },
         {
@@ -773,6 +804,15 @@ export const languages: ComputerDatum = {
               origin: 'USA',
               summary:
                 'Adds a compile time type system to JavaScript, and became the default for large front end projects.',
+            },
+            {
+              id: 'eslint',
+              name: 'ESLint',
+              year: 2013,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A static analysis tool that flags problem patterns and style issues in JavaScript code, created by Nicholas C. Zakas and first released on 30 June 2013. Its rules can be configured and custom ones loaded, and with a plugin it also reads JSX and TypeScript.',
             },
           ],
         },

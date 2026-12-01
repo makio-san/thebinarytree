@@ -222,6 +222,15 @@ export const frontier: ComputerDatum = {
           summary:
             'Europe’s first exascale supercomputer, inaugurated at Forschungszentrum Jülich in September 2025. Its booster, built by Eviden, holds about 24,000 NVIDIA GH200 Grace Hopper superchips.',
         },
+        {
+          id: 'openmp',
+          name: 'OpenMP',
+          year: 1997,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A standard set of compiler directives, library routines and environment variables for shared memory parallel programming in C, C++ and Fortran. Its review board of hardware and software vendors published the first specification, for Fortran, in October 1997. On clusters it is often paired with MPI, OpenMP inside each node and MPI between them.',
+        },
       ],
     },
     {
@@ -483,6 +492,16 @@ export const frontier: ComputerDatum = {
                           facts: ['The common basis of today’s large language models'],
                           children: [
                             {
+                              id: 'mamba',
+                              name: 'Mamba',
+                              year: 2023,
+                              era: 'modern',
+                              kind: 'concept',
+                              origin: 'USA',
+                              summary:
+                                'A sequence model built on selective state spaces by Albert Gu and Tri Dao, posted in December 2023. It drops attention, scales linearly with sequence length, and its 3 billion parameter version matched Transformers twice its size.',
+                            },
+                            {
                               id: 'llm',
                               name: 'Large Language Models',
                               year: 2020,
@@ -552,6 +571,17 @@ export const frontier: ComputerDatum = {
                                   origin: 'USA',
                                   summary:
                                     'Meta’s family of large language models with downloadable weights, first offered to researchers in February 2023 and later under licenses that allow commercial use. It started the open weight model ecosystem.',
+                                  children: [
+                                    {
+                                      id: 'llama-cpp',
+                                      name: 'llama.cpp',
+                                      year: 2023,
+                                      era: 'modern',
+                                      kind: 'language',
+                                      summary:
+                                        'An open source library by Georgi Gerganov for running large language models on ordinary hardware, first released on 10 March 2023. Its GGUF file format followed in August 2023, and it is the core of most local inference tools, Ollama and LM Studio among them.',
+                                    },
+                                  ],
                                 },
                                 {
                                   id: 'claude',
@@ -591,6 +621,35 @@ export const frontier: ComputerDatum = {
                                   summary:
                                     'Train a reward model on what people prefer, then optimise an agent against it. A 2017 paper from OpenAI and DeepMind trained Atari agents from human preferences this way, and the same idea was later used to teach language models to follow instructions.',
                                 },
+                                {
+                                  id: 'gpt-3',
+                                  name: 'GPT-3',
+                                  year: 2020,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  origin: 'USA',
+                                  summary:
+                                    'A 175 billion parameter decoder-only transformer from OpenAI, described in a May 2020 preprint by 31 of its researchers. It showed strong few-shot learning, doing new tasks from a handful of examples in the prompt.',
+                                },
+                                {
+                                  id: 'langchain',
+                                  name: 'LangChain',
+                                  year: 2022,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  summary:
+                                    'A framework for Python and JavaScript that wires large language models into applications, for document analysis, chatbots and code analysis. Harrison Chase launched it as an open source project in October 2022, while working at the startup Robust Intelligence.',
+                                },
+                                {
+                                  id: 'mistral-ai',
+                                  name: 'Mistral AI',
+                                  year: 2023,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  origin: 'France',
+                                  summary:
+                                    'A Paris company founded in April 2023 by Arthur Mensch, formerly of Google DeepMind, and Guillaume Lample and Timothée Lacroix, formerly of Meta. It releases many of its models with open weights and is the main beneficiary of Europe’s push for AI of its own.',
+                                },
                               ],
                             },
                             {
@@ -614,6 +673,17 @@ export const frontier: ComputerDatum = {
                           origin: 'USA',
                           summary:
                             'Google Brain’s machine learning library, released as open source in November 2015 as the successor to its internal DistBelief system. It put large scale neural network training in everyone’s hands.',
+                          children: [
+                            {
+                              id: 'keras',
+                              name: 'Keras',
+                              year: 2015,
+                              era: 'modern',
+                              kind: 'language',
+                              summary:
+                                'A high level Python interface for neural networks by François Chollet, first released on 27 March 2015. It once ran on Theano and other backends, was then built into TensorFlow, and Keras 3 runs on JAX, TensorFlow or PyTorch.',
+                            },
+                          ],
                         },
                         {
                           id: 'resnet',
@@ -633,6 +703,17 @@ export const frontier: ComputerDatum = {
                           origin: 'USA',
                           summary:
                             'A deep learning library for Python from Facebook’s AI lab, now Meta’s, built around eager tensors and automatic differentiation and first released in September 2016. It became the default framework for research and for most large language models.',
+                          children: [
+                            {
+                              id: 'onnx',
+                              name: 'ONNX',
+                              year: 2017,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'An open format for machine learning models, so a model trained in one framework such as PyTorch or TensorFlow can be exported and run elsewhere. The PyTorch team at Facebook built it as Toffee; it was renamed and announced with Microsoft in September 2017, and joined Linux Foundation AI in November 2019.',
+                            },
+                          ],
                         },
                         {
                           id: 'nerf',
@@ -653,6 +734,16 @@ export const frontier: ComputerDatum = {
                                 'A radiance field method that turns a set of photos into a three-dimensional scene and renders it in real time. Splatting dates from Lee Westover’s work in the early 1990s, and Bernhard Kerbl and Georgios Kopanas at Inria proposed the 3D Gaussian version in 2023.',
                             },
                           ],
+                        },
+                        {
+                          id: 'caffe',
+                          name: 'Caffe',
+                          year: 2013,
+                          era: 'modern',
+                          kind: 'concept',
+                          origin: 'USA',
+                          summary:
+                            'A deep learning framework in C++ with a Python interface, which Yangqing Jia wrote during his PhD in Trevor Darrell’s lab at UC Berkeley. An early version called DeCAF was used in the ImageNet challenge in spring 2013, and Caffe was released in December 2013. Its successor Caffe2 was merged into PyTorch in 2018.',
                         },
                       ],
                     },
@@ -774,6 +865,16 @@ export const frontier: ComputerDatum = {
           origin: 'USA',
           summary:
             'A database of millions of hand labelled images, first shown at CVPR in 2009, whose yearly recognition challenge from 2010 became the benchmark that deep learning broke open.',
+        },
+        {
+          id: 'theano',
+          name: 'Theano',
+          year: 2007,
+          era: 'modern',
+          kind: 'language',
+          origin: 'Canada',
+          summary:
+            'A Python library and optimizing compiler for array math that runs on CPU or GPU, developed from 2007 at the Montreal Institute for Learning Algorithms. In September 2017 the lab said major development would end with version 1.0, and the code lives on in the Aesara and PyTensor forks.',
         },
       ],
     },

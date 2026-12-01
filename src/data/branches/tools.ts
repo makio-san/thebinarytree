@@ -95,6 +95,26 @@ export const tools: ComputerDatum = {
               summary:
                 'An open source port of Blaze, the build tool Google began in 2006 for speed and correctness in one very large monorepo. First released in March 2015, with rules written in Starlark, a dialect of Python.',
             },
+            {
+              id: 'apache-maven',
+              name: 'Apache Maven',
+              year: 2004,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A build tool for Java projects that replaced spelled out build steps with conventions, so only the exceptions need to be written down, and fetches the declared dependencies from shared repositories. Jason van Zyl started it in 2002 as part of Apache Turbine, and version 1.0 came out on 13 July 2004.',
+              children: [
+                {
+                  id: 'gradle',
+                  name: 'Gradle',
+                  year: 2008,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'A build tool that builds on the ideas of Ant and Maven but describes builds in Groovy or Kotlin instead of XML, ordering tasks by a directed acyclic graph and skipping work that is already up to date. First released on 21 April 2008.',
+                },
+              ],
+            },
           ],
         },
         {
@@ -186,6 +206,17 @@ export const tools: ComputerDatum = {
               kind: 'concept',
               origin: 'Netherlands',
               summary: 'vi extended, and the modal editing model that refuses to die.',
+              children: [
+                {
+                  id: 'neovim',
+                  name: 'Neovim',
+                  year: 2014,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'A fork of Vim started in 2014 by Thiago de Arruda to rework its old code. It added Lua scripting, asynchronous I/O, a built in terminal and Language Server Protocol support.',
+                },
+              ],
             },
           ],
         },
@@ -241,6 +272,15 @@ export const tools: ComputerDatum = {
           origin: 'USA',
           summary:
             'Rob Barnaby’s word processor for CP/M, published by MicroPro. It dominated microcomputers in the early and mid 1980s until WordPerfect overtook it from 1985.',
+        },
+        {
+          id: 'intellij-idea',
+          name: 'IntelliJ IDEA',
+          year: 2001,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A Java IDE from JetBrains whose first version came out in January 2001, one of the first with deep code navigation and refactoring built in. It is also offered as an Apache licensed community edition.',
         },
       ],
     },
@@ -448,6 +488,17 @@ export const tools: ComputerDatum = {
           origin: 'USA',
           summary:
             'Google’s compact binary format for structured data, described once in a schema and compiled into code for each language. Used inside Google from early 2001 and released as open source in July 2008.',
+          children: [
+            {
+              id: 'apache-thrift',
+              name: 'Apache Thrift',
+              year: 2007,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'An interface definition language and binary RPC protocol developed at Facebook, described in an April 2007 paper and an Apache project since 2008. It generates client and server code for dozens of languages from one service definition.',
+            },
+          ],
         },
       ],
     },
