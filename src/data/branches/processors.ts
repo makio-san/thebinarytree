@@ -49,7 +49,8 @@ export const processors: ComputerDatum = {
               era: 'transistor',
               kind: 'machine',
               origin: 'USA',
-              summary: 'The first fully transistorised computer: 700 transistors, 100 watts.',
+              summary:
+                'Bell Labs’ transistor computer for the US Air Force, completed in 1954 with 684 transistors and over 10,000 germanium diodes. It is claimed as the first fully transistorised computer, but its 1 MHz clock was powered by a vacuum tube supply, so the claim is disputed.',
             },
             {
               id: 'mosfet',
@@ -146,7 +147,7 @@ export const processors: ComputerDatum = {
           kind: 'component',
           origin: 'USA',
           summary:
-            'The Intel 1103 held a bit in one transistor and one capacitor. It wiped core memory off the market and is still main memory today.',
+            'Memory that keeps each bit as a charge on a capacitor and must refresh it. Robert Dennard invented the one transistor cell at IBM in 1966; the first commercial DRAM, Intel’s 1103 of October 1970, still used a three transistor cell from Honeywell. It replaced core memory in many machines and is still main memory today.',
           children: [
             {
               id: 'high-bandwidth-memory',
@@ -176,7 +177,7 @@ export const processors: ComputerDatum = {
           kind: 'component',
           origin: 'Japan',
           summary:
-            'Fujio Masuoka developed erasable non volatile memory at Toshiba. The basis of the phone and the SSD.',
+            'Fujio Masuoka invented it at Toshiba in 1980, and he and his colleagues presented NOR flash in 1984 and NAND flash in 1987. The basis of the phone and the SSD.',
           children: [
             {
               id: 'xpoint-3d',
