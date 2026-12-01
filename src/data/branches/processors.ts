@@ -246,7 +246,8 @@ export const processors: ComputerDatum = {
               era: 'micro',
               kind: 'processor',
               origin: 'USA',
-              summary: 'The first 8 bit microprocessor, originally designed for a terminal project.',
+              summary:
+                'An early 8 bit microprocessor, introduced in April 1972. Computer Terminal Corporation designed its architecture for the Datapoint 2200 terminal and Intel built it.',
               children: [
                 {
                   id: 'intel-8080',
@@ -365,7 +366,7 @@ export const processors: ComputerDatum = {
                                                       kind: 'processor',
                                                       origin: 'USA',
                                                       summary:
-                                                        'The memory controller and the graphics core moved inside the processor.',
+                                                        'The memory controller moved inside the processor with Nehalem in November 2008. Graphics followed in the same package in January 2010, and onto the same die with Sandy Bridge in 2011.',
                                                       children: [
                                                         {
                                                           id: 'intel-sgx',
@@ -452,12 +453,12 @@ export const processors: ComputerDatum = {
                 {
                   id: 'wdc-65c816',
                   name: 'WDC 65C816',
-                  year: 1983,
+                  year: 1984,
                   era: 'micro',
                   kind: 'processor',
                   origin: 'USA',
                   summary:
-                    'The 16 bit compatible successor to the 6502, used in the Apple IIGS and the Super Nintendo.',
+                    'The 16 bit compatible successor to the 6502, finished in March 1984 and fully released in 1985. Used in the Apple IIGS and, modified, the Super Nintendo.',
                 },
               ],
             },
@@ -472,7 +473,7 @@ export const processors: ComputerDatum = {
           origin: 'USA',
           summary:
             'Federico Faggin left Intel and built a chip that ran 8080 software but did more. The processor of the ZX Spectrum, MSX, and countless embedded devices.',
-          facts: ['Some variants are still in production'],
+          facts: ['In production until 2024, 48 years after release'],
         },
         {
           id: 'tms1000',
@@ -482,7 +483,7 @@ export const processors: ComputerDatum = {
           kind: 'processor',
           origin: 'USA',
           summary:
-            'The first microcontroller, combining processor, memory, and I/O on one chip. It went into everything from calculators to toys.',
+            'The first high volume, general purpose commercial microcontroller, combining processor, memory, and I/O on one chip. Its designers had built TI’s first single chip microcontroller, the TMS1802NC calculator chip, in 1971.',
         },
       ],
     },
@@ -668,7 +669,7 @@ export const processors: ComputerDatum = {
                       kind: 'processor',
                       origin: 'England',
                       summary:
-                        'The core that made the mobile phone possible. Billions were produced; the Game Boy Advance used it too.',
+                        'The core that added the 16 bit Thumb instructions. It ran the Nokia 6110, the first ARM powered GSM phone, and the Nokia phones after it, and the Game Boy Advance used it too.',
                       children: [
                         {
                           id: 'arm-cortex-a',
@@ -678,7 +679,7 @@ export const processors: ComputerDatum = {
                           kind: 'processor',
                           origin: 'England',
                           summary:
-                            'The application processor family of the smartphone era. Most processors in the world today are from this line.',
+                            'ARM’s application processor family of the smartphone era, from the ARMv7-A Cortex-A8 to today’s ARMv9 cores.',
                           children: [
                             {
                               id: 'apple-a4',
@@ -769,7 +770,7 @@ export const processors: ComputerDatum = {
                   kind: 'processor',
                   origin: 'USA',
                   summary:
-                    'A chiplet approach that made high core counts cheap, and restored the balance in the server market.',
+                    'AMD’s return to the high end after years of retreat, in Ryzen from March 2017 and Epyc servers from June 2017. From Zen 2 in 2019 the processors were built from chiplets, which made high core counts cheap.',
                   children: [
                     {
                       id: 'amd-zen-6',
