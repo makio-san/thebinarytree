@@ -295,6 +295,18 @@ export const languages: ComputerDatum = {
                                       origin: 'Russia / Czechia',
                                       summary:
                                         'Runs alongside Java on the JVM, shorter and null safe. The default for Android development.',
+                                      children: [
+                                        {
+                                          id: 'jetpack-compose',
+                                          name: 'Jetpack Compose',
+                                          year: 2021,
+                                          era: 'modern',
+                                          kind: 'component',
+                                          origin: 'USA',
+                                          summary:
+                                            'Google’s declarative interface toolkit for Kotlin, where screens are written as composable functions. Previewed in May 2019 and ready for production in July 2021, it is the Android counterpart of SwiftUI.',
+                                        },
+                                      ],
                                     },
                                     {
                                       id: 'scala',
@@ -339,6 +351,18 @@ export const languages: ComputerDatum = {
                                   origin: 'USA',
                                   summary:
                                     'Apple’s safe and readable replacement for Objective-C.',
+                                  children: [
+                                    {
+                                      id: 'swiftui',
+                                      name: 'SwiftUI',
+                                      year: 2019,
+                                      era: 'modern',
+                                      kind: 'component',
+                                      origin: 'USA',
+                                      summary:
+                                        'Apple’s declarative framework for building interfaces in Swift, announced at WWDC on 3 June 2019 and shipped in iOS 13 and macOS Catalina. It now covers every Apple platform.',
+                                    },
+                                  ],
                                 },
                               ],
                             },
@@ -602,6 +626,17 @@ export const languages: ComputerDatum = {
               kind: 'language',
               summary:
                 'Purely functional and lazily evaluated, with side effects constrained by the type system.',
+              children: [
+                {
+                  id: 'elm',
+                  name: 'Elm',
+                  year: 2012,
+                  era: 'modern',
+                  kind: 'language',
+                  summary:
+                    'A purely functional language for web interfaces that compiles to JavaScript, begun by Evan Czaplicki as his thesis in 2012. Its compiler checks types so closely that it advertises no runtime exceptions in practice.',
+                },
+              ],
             },
             {
               id: 'fsharp',

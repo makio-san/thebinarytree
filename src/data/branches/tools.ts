@@ -238,6 +238,18 @@ export const tools: ComputerDatum = {
               origin: 'USA',
               summary:
                 'Leslie Lamport’s macros on top of TeX, written at SRI International in the early 1980s, so authors mark up structure and TeX handles the layout. Most mathematics and computer science papers are still written in it.',
+              children: [
+                {
+                  id: 'typst',
+                  name: 'Typst',
+                  year: 2023,
+                  era: 'modern',
+                  kind: 'language',
+                  origin: 'Germany',
+                  summary:
+                    'A markup based typesetting system meant to be as capable as LaTeX and much easier to learn. It began as two master’s theses at TU Berlin, and its compiler was released as open source in March 2023.',
+                },
+              ],
             },
           ],
         },

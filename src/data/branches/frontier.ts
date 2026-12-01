@@ -618,6 +618,30 @@ export const frontier: ComputerDatum = {
                                   origin: 'USA',
                                   summary:
                                     'A 175 billion parameter decoder-only transformer from OpenAI, described in a May 2020 preprint by 31 of its researchers. It showed strong few-shot learning, doing new tasks from a handful of examples in the prompt.',
+                                  children: [
+                                    {
+                                      id: 'gpt-4',
+                                      name: 'GPT-4',
+                                      year: 2023,
+                                      era: 'modern',
+                                      kind: 'concept',
+                                      origin: 'USA',
+                                      summary:
+                                        'OpenAI’s fourth GPT model, released in ChatGPT in March 2023 after an early version went into Bing Chat in February. OpenAI kept its size and technical details to itself, and a version called GPT-4V could also read images.',
+                                      children: [
+                                        {
+                                          id: 'gpt-5',
+                                          name: 'GPT-5',
+                                          year: 2025,
+                                          era: 'modern',
+                                          kind: 'concept',
+                                          origin: 'USA',
+                                          summary:
+                                            'OpenAI’s fifth GPT model, multimodal, launched on 7 August 2025 in ChatGPT, Microsoft Copilot and the OpenAI API.',
+                                        },
+                                      ],
+                                    },
+                                  ],
                                 },
                                 {
                                   id: 'langchain',
@@ -638,6 +662,43 @@ export const frontier: ComputerDatum = {
                                   summary:
                                     'A Paris company founded in April 2023 by Arthur Mensch, formerly of Google DeepMind, and Guillaume Lample and Timothée Lacroix, formerly of Meta. It releases many of its models with open weights and is the main beneficiary of Europe’s push for AI of its own.',
                                 },
+                                {
+                                  id: 'retrieval-augmented-generation',
+                                  name: 'Retrieval-Augmented Generation',
+                                  year: 2020,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  summary:
+                                    'A language model first looks up documents and then answers from them, so it can use private or newer facts than it was trained on. The term comes from a May 2020 paper by Patrick Lewis and colleagues at Facebook AI Research.',
+                                },
+                                {
+                                  id: 'chain-of-thought',
+                                  name: 'Chain-of-Thought Prompting',
+                                  year: 2022,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  summary:
+                                    'Asking a large model to write out its intermediate steps before the answer, which made it much better at arithmetic and reasoning problems. Described in a January 2022 paper from Google, the idea was later built into reasoning models.',
+                                },
+                                {
+                                  id: 'vllm',
+                                  name: 'vLLM and PagedAttention',
+                                  year: 2023,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  summary:
+                                    'A serving engine that stores a model’s attention cache in fixed size pages, an idea borrowed from virtual memory in operating systems, so far more requests fit on one GPU. The paper from Berkeley appeared in September 2023.',
+                                },
+                                {
+                                  id: 'agent2agent',
+                                  name: 'Agent2Agent',
+                                  year: 2025,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  origin: 'USA',
+                                  summary:
+                                    'An open protocol for AI agents from different vendors to find each other, exchange messages and share tasks. Google announced it in April 2025 and handed it to the Linux Foundation that June. It complements the Model Context Protocol, which connects an agent to tools rather than to other agents.',
+                                },
                               ],
                             },
                             {
@@ -649,6 +710,16 @@ export const frontier: ComputerDatum = {
                               origin: 'USA',
                               summary:
                                 'OpenAI’s speech recognition and transcription model, released as open source in September 2022. An encoder-decoder transformer that transcribes many languages and translates several of them into English.',
+                            },
+                            {
+                              id: 'flashattention',
+                              name: 'FlashAttention',
+                              year: 2022,
+                              era: 'modern',
+                              kind: 'concept',
+                              origin: 'USA',
+                              summary:
+                                'An exact attention algorithm that works in small tiles held in fast on-chip GPU memory instead of writing the whole attention matrix out. Published by Tri Dao and colleagues at Stanford in May 2022, it made long contexts much cheaper and became standard in training and serving.',
                             },
                           ],
                         },
@@ -800,6 +871,18 @@ export const frontier: ComputerDatum = {
               origin: 'England',
               summary:
                 'DeepMind’s protein structure predictor, which won the CASP14 assessment in 2020 with accuracy far above every other entry. Hassabis and Jumper shared the 2024 Nobel Prize in Chemistry for it.',
+              children: [
+                {
+                  id: 'alphafold-3',
+                  name: 'AlphaFold 3',
+                  year: 2024,
+                  era: 'modern',
+                  kind: 'concept',
+                  origin: 'England',
+                  summary:
+                    'Announced on 8 May 2024 by Google DeepMind and Isomorphic Labs, it predicts not only proteins but their complexes with DNA, RNA, ligands and ions. A simpler block called the Pairformer replaces the Evoformer of AlphaFold 2, and a diffusion model refines the atoms into place.',
+                },
+              ],
             },
             {
               id: 'alphazero',

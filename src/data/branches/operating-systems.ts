@@ -525,6 +525,15 @@ export const operatingSystems: ComputerDatum = {
                           summary:
                             'A small, security minded Linux distribution first released in August 2005, which uses musl, BusyBox and OpenRC instead of glibc, GNU coreutils and systemd. Its size and quick start made it a common base for containers.',
                         },
+                        {
+                          id: 'rust-for-linux',
+                          name: 'Rust for Linux',
+                          year: 2022,
+                          era: 'modern',
+                          kind: 'concept',
+                          summary:
+                            'The project to let kernel code be written in Rust as well as C. Announced in 2020 and merged by Torvalds in October 2022, it shipped its first Rust drivers in Linux 6.8 and stopped being experimental in December 2025.',
+                        },
                       ],
                     },
                   ],

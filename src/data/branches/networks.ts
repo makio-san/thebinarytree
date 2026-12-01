@@ -210,6 +210,15 @@ export const networks: ComputerDatum = {
                   summary:
                     'A decentralized login standard that Brad Fitzpatrick, creator of LiveJournal, developed in May 2005, letting one identity provider sign a user in to many unrelated sites. OpenID Connect later rebuilt it as a layer on top of OAuth 2.0.',
                 },
+                {
+                  id: 'saml',
+                  name: 'SAML',
+                  year: 2002,
+                  era: 'modern',
+                  kind: 'network',
+                  summary:
+                    'The Security Assertion Markup Language, an XML standard for an identity provider to tell a service who a user is. SAML 1.0 became an OASIS Standard in November 2002, and version 2.0 in 2005 made it the usual way to sign in to business software in the cloud.',
+                },
               ],
             },
             {

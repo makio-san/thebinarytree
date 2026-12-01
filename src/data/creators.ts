@@ -851,6 +851,15 @@ export const CREATORS: Record<string, string[]> = {
   'apache-solr': ['Yonik Seeley'],
   openid: ['Brad Fitzpatrick'],
   'mistral-ai': ['Arthur Mensch', 'Guillaume Lample', 'Timothée Lacroix'],
+  // Added by the lineage curator, 2026-12-01 (second run)
+  'retrieval-augmented-generation': ['Patrick Lewis', 'Ethan Perez', 'Aleksandra Piktus', 'Fabio Petroni', 'Vladimir Karpukhin', 'Naman Goyal', 'Heinrich Küttler', 'Mike Lewis', 'Wen-tau Yih', 'Tim Rocktäschel', 'Sebastian Riedel', 'Douwe Kiela'],
+  'chain-of-thought': ['Jason Wei', 'Xuezhi Wang', 'Dale Schuurmans', 'Maarten Bosma', 'Brian Ichter', 'Fei Xia', 'Ed Chi', 'Quoc Le', 'Denny Zhou'],
+  flashattention: ['Tri Dao', 'Daniel Y. Fu', 'Stefano Ermon', 'Atri Rudra', 'Christopher Ré'],
+  vllm: ['Woosuk Kwon', 'Zhuohan Li', 'Siyuan Zhuang', 'Ying Sheng', 'Lianmin Zheng', 'Cody Hao Yu', 'Joseph E. Gonzalez', 'Hao Zhang', 'Ion Stoica'],
+  argon2: ['Alex Biryukov', 'Daniel Dinu', 'Dmitry Khovratovich'],
+  elm: ['Evan Czaplicki'],
+  typst: ['Laurenz Mädje', 'Martin Haug'],
+  'hindley-milner': ['J. Roger Hindley', 'Robin Milner', 'Luis Damas'],
 }
 
 const NONE: readonly string[] = []

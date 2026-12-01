@@ -334,6 +334,17 @@ export const foundations: ComputerDatum = {
               origin: 'USA',
               summary:
                 'Alonzo Church’s model of computation, built from function abstraction and application. The root of functional programming.',
+              children: [
+                {
+                  id: 'hindley-milner',
+                  name: 'Hindley-Milner Type System',
+                  year: 1969,
+                  era: 'theory',
+                  kind: 'concept',
+                  summary:
+                    'A type system that infers the most general type of a program with no annotations. Hindley described it in 1969, Milner found it again with Algorithm W in 1978, and Damas proved the algorithm complete in 1982. It was first built into ML.',
+                },
+              ],
             },
             {
               id: 'turing-machine',

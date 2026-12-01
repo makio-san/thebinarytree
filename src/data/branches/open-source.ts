@@ -122,7 +122,20 @@ export const openSource = group(
                       'network',
                       'concept',
                       'The term open source was chosen in 1998 as a friendlier name for the idea, with a definition by Bruce Perens and the Open Source Initiative.',
-                      { origin: 'USA' },
+                      {
+                        origin: 'USA',
+                        children: [
+                          item(
+                            'open-source-ai-definition',
+                            'The Open Source AI Definition',
+                            2024,
+                            'modern',
+                            'concept',
+                            'The Open Source Initiative’s answer to what makes an AI system open source, released as version 1.0 in October 2024 after two years of drafting. It asks for the model’s parameters, the full code used to train it, and information about the data detailed enough to build a substantially equivalent system.',
+                            { origin: 'USA' },
+                          ),
+                        ],
+                      },
                     ),
                   ],
                 },

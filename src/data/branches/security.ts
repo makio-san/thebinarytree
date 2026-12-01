@@ -198,6 +198,17 @@ export const security: ComputerDatum = {
           kind: 'concept',
           summary:
             'Algorithms chosen to survive Shor’s. Being standardised now because traffic recorded today can be decrypted later.',
+          children: [
+            {
+              id: 'ml-dsa',
+              name: 'ML-DSA',
+              year: 2024,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'The lattice based signature scheme NIST standardised as FIPS 204 in August 2024, from the Dilithium submission of 2017. It is one of the first signature algorithms meant to survive a quantum computer.',
+            },
+          ],
         },
         {
           id: 'webauthn',
@@ -254,6 +265,28 @@ export const security: ComputerDatum = {
           kind: 'concept',
           summary:
             'Store a slow, salted hash rather than the password. Unix crypt introduced the salt; bcrypt and its successors added deliberate slowness.',
+          children: [
+            {
+              id: 'argon2',
+              name: 'Argon2',
+              year: 2015,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'Luxembourg',
+              summary:
+                'A memory hard password hashing function from the University of Luxembourg that won the Password Hashing Competition in 2015. It fills a large block of memory so that guessing passwords on GPUs costs more, and RFC 9106 recommends its Argon2id variant.',
+            },
+          ],
+        },
+        {
+          id: 'sha-1',
+          name: 'SHA-1',
+          year: 1995,
+          era: 'network',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'The 160 bit hash designed by the NSA and published by NIST as FIPS 180-1 in 1995, revising a 1993 version the NSA withdrew. It was everywhere for two decades, a practical collision was shown in 2017, and NIST wants it gone by 2030.',
         },
       ],
     },
@@ -347,6 +380,17 @@ export const security: ComputerDatum = {
           kind: 'concept',
           summary:
             'Something you know plus something you hold. The single most effective defence against stolen passwords.',
+          children: [
+            {
+              id: 'totp',
+              name: 'Time-Based One-Time Password',
+              year: 2011,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A code that changes every 30 seconds, computed from a shared secret and the current time. It extends the counter based HOTP algorithm and became RFC 6238 in May 2011. It is what most authenticator apps show.',
+            },
+          ],
         },
         {
           id: 'zero-trust',
