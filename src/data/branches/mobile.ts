@@ -295,6 +295,16 @@ export const mobile: ComputerDatum = {
             'Mark Weiser’s idea at PARC: the best technology is the technology you do not notice. The internet of things continues it.',
         },
         {
+          id: 'pebble',
+          name: 'Pebble',
+          year: 2013,
+          era: 'modern',
+          kind: 'device',
+          origin: 'USA',
+          summary:
+            'An e-paper smartwatch funded on Kickstarter in 2012, then the most funded project in its history, which began shipping in January 2013. It showed notifications from a connected phone and ran downloadable apps.',
+        },
+        {
           id: 'apple-watch',
           name: 'Apple Watch',
           year: 2015,

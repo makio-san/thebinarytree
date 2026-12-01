@@ -440,6 +440,15 @@ export const frontier: ComputerDatum = {
                 'The method that made multilayer networks trainable came into wide use, and put neural networks back on the agenda.',
               children: [
                 {
+                  id: 'mixture-of-experts',
+                  name: 'Mixture of Experts',
+                  year: 1991,
+                  era: 'micro',
+                  kind: 'concept',
+                  summary:
+                    'A network split into expert subnetworks with a gate that learns which experts should handle each input, described by Jacobs, Jordan, Nowlan and Hinton in 1991. Large language models such as DeepSeek’s now use sparse versions of it to run only part of the network per token.',
+                },
+                {
                   id: 'lstm',
                   name: 'LSTM',
                   year: 1997,
