@@ -1208,6 +1208,18 @@ export const WIKI_TITLES: Record<string, string> = {
   loongson: 'Loongson',
   'mistral-ai': 'Mistral AI',
   'intellij-idea': 'IntelliJ IDEA',
+  'xz-utils-backdoor': 'XZ Utils backdoor',
+  mirai: 'Mirai (malware)',
+  notpetya: '2017 Ukraine ransomware attacks',
+  'solarwinds-hack': '2020 United States federal government data breach',
+  'certificate-transparency': 'Certificate Transparency',
+  'ml-kem': 'ML-KEM',
+  'mixture-of-experts': 'Mixture of experts',
+  pebble: 'Pebble (watch)',
+  snapdragon: 'Qualcomm Snapdragon',
+  esim: 'ESIM',
+  roblox: 'Roblox',
+  fortnite: 'Fortnite',
 }
 
 /**
