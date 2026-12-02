@@ -461,7 +461,7 @@ export const security: ComputerDatum = {
           era: 'modern',
           kind: 'concept',
           summary:
-            'On 19 July 2024 a faulty update to CrowdStrikeâs Falcon Sensor crashed roughly 8.5 million Windows systems. It has been called the largest outage in the history of information technology.',
+            'On 19 July 2024 a faulty update to CrowdStrike’s Falcon Sensor crashed roughly 8.5 million Windows systems. It has been called the largest outage in the history of information technology.',
         },
       ],
     },

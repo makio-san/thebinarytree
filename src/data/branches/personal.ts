@@ -277,7 +277,7 @@ export const personal: ComputerDatum = {
                           era: 'modern',
                           kind: 'machine',
                           summary:
-                            'Appleâs thin and light notebook, which Steve Jobs introduced at Macworld on 15 January 2008 in a machined aluminium case. The line has been made ever since.',
+                            'Apple’s thin and light notebook, which Steve Jobs introduced at Macworld on 15 January 2008 in a machined aluminium case. The line has been made ever since.',
                         },
                       ],
                     },

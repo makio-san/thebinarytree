@@ -384,7 +384,7 @@ export const peripherals: ComputerDatum = {
               era: 'modern',
               kind: 'language',
               summary:
-                'Microsoftâs shell and scripting language, released as Windows PowerShell on 14 November 2006 after Jeffrey Snoverâs Monad Manifesto. It became open source and cross platform in August 2016.',
+                'Microsoft’s shell and scripting language, released as Windows PowerShell on 14 November 2006 after Jeffrey Snover’s Monad Manifesto. It became open source and cross platform in August 2016.',
             },
           ],
         },

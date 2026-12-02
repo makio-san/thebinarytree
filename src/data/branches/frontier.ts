@@ -646,7 +646,7 @@ export const frontier: ComputerDatum = {
                                       era: 'modern',
                                       kind: 'concept',
                                       summary:
-                                        'OpenAIâs text to image model, revealed in a blog post on 5 January 2021. It used a version of GPT-3 modified to generate pictures from a written prompt, and was followed by DALL-E 2 a year later.',
+                                        'OpenAI’s text to image model, revealed in a blog post on 5 January 2021. It used a version of GPT-3 modified to generate pictures from a written prompt, and was followed by DALL-E 2 a year later.',
                                     },
                                   ],
                                 },

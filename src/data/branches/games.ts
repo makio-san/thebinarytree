@@ -254,7 +254,7 @@ export const games: ComputerDatum = {
               era: 'modern',
               kind: 'device',
               summary:
-                'Nintendoâs home console, released in North America on 19 November 2006 as the successor to the GameCube. Its Wii Remote tracked motion, and development was led by Shigeru Miyamoto and Genyo Takeda.',
+                'Nintendo’s home console, released in North America on 19 November 2006 as the successor to the GameCube. Its Wii Remote tracked motion, and development was led by Shigeru Miyamoto and Genyo Takeda.',
             },
           ],
         },
@@ -509,7 +509,7 @@ export const games: ComputerDatum = {
               era: 'modern',
               kind: 'concept',
               summary:
-                'Epic Gamesâ engine, first developed by Tim Sweeney from 1995 for the 1998 shooter Unreal. Written in C++, it spread to other genres and to film and television production.',
+                'Epic Games’ engine, first developed by Tim Sweeney from 1995 for the 1998 shooter Unreal. Written in C++, it spread to other genres and to film and television production.',
             },
             {
               id: 'unity-engine',
@@ -518,7 +518,7 @@ export const games: ComputerDatum = {
               era: 'modern',
               kind: 'concept',
               summary:
-                'A cross platform game engine from Unity Technologies, announced and released in June 2005 at Appleâs developer conference as a Mac OS X engine.',
+                'A cross platform game engine from Unity Technologies, announced and released in June 2005 at Apple’s developer conference as a Mac OS X engine.',
             },
           ],
         },
