@@ -107,6 +107,17 @@ export const frontier: ComputerDatum = {
           origin: 'USA',
           summary:
             'Building a supercomputer at NASA out of ordinary PCs on a network. It made high performance computing cheap, and it is the logic of today’s data centres.',
+          children: [
+            {
+              id: 'infiniband',
+              name: 'InfiniBand',
+              year: 1999,
+              era: 'modern',
+              kind: 'network',
+              summary:
+                'A switched fabric networking standard with very high throughput and very low latency, used to connect the nodes of supercomputers and their storage. It came from the 1999 merger of two competing designs, Future I/O and Next Generation I/O, and from 2014 to June 2016 it was the most used interconnect on the TOP500 list.',
+            },
+          ],
         },
         {
           id: 'asci-red',
@@ -440,6 +451,15 @@ export const frontier: ComputerDatum = {
                 'The method that made multilayer networks trainable came into wide use, and put neural networks back on the agenda.',
               children: [
                 {
+                  id: 'mixture-of-experts',
+                  name: 'Mixture of Experts',
+                  year: 1991,
+                  era: 'micro',
+                  kind: 'concept',
+                  summary:
+                    'A network split into expert subnetworks with a gate that learns which experts should handle each input, described by Jacobs, Jordan, Nowlan and Hinton in 1991. Large language models such as DeepSeek’s now use sparse versions of it to run only part of the network per token.',
+                },
+                {
                   id: 'lstm',
                   name: 'LSTM',
                   year: 1997,
@@ -628,6 +648,16 @@ export const frontier: ComputerDatum = {
                                   summary:
                                     'A framework for Python and JavaScript that wires large language models into applications, for document analysis, chatbots and code analysis. Harrison Chase launched it as an open source project in October 2022, while working at the startup Robust Intelligence.',
                                 },
+                                {
+                                  id: 'mistral-ai',
+                                  name: 'Mistral AI',
+                                  year: 2023,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  origin: 'France',
+                                  summary:
+                                    'A Paris company founded in April 2023 by Arthur Mensch, formerly of Google DeepMind, and Guillaume Lample and Timothée Lacroix, formerly of Meta. It releases many of its models with open weights and is the main beneficiary of Europe’s push for AI of its own.',
+                                },
                               ],
                             },
                             {
@@ -748,6 +778,16 @@ export const frontier: ComputerDatum = {
                     'A technique from Google that learns a vector for each word from the words around it, so that words used alike land close together. It was cheap enough to train on very large text corpora, which made word embeddings common in language processing.',
                 },
               ],
+            },
+            {
+              id: 'support-vector-machine',
+              name: 'Support Vector Machine',
+              year: 1992,
+              era: 'micro',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A supervised learning model that separates classes with the widest possible margin, developed at AT&T Bell Laboratories. In 1992 Bernhard Boser, Isabelle Guyon and Vladimir Vapnik applied the kernel trick so it could classify nonlinear data, and Corinna Cortes and Vapnik published the soft margin form in 1995.',
             },
           ],
         },

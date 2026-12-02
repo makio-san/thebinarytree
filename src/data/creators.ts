@@ -748,6 +748,18 @@ export const CREATORS: Record<string, string[]> = {
   webkit: ['Lisa Melton'],
   tor: ['Paul Syverson', 'Roger Dingledine', 'Nick Mathewson'],
 
+  // Scout inbox 2026-11-25 (second run) and web reader inbox 2026-11-25
+  alohanet: ['Norman Abramson', 'Franklin Kuo'],
+  'actor-model': ['Carl Hewitt', 'Peter Bishop', 'Richard Steiger'],
+  csp: ['Tony Hoare'],
+  dbase: ['Wayne Ratliff'],
+  hypercard: ['Bill Atkinson', 'Dan Winkler'],
+  'perlin-noise': ['Ken Perlin'],
+  'support-vector-machine': ['Bernhard Boser', 'Isabelle Guyon', 'Vladimir Vapnik'],
+  'signal-protocol': ['Trevor Perrin', 'Moxie Marlinspike'],
+  ext4: ["Theodore Ts'o"],
+  tsmc: ['Morris Chang'],
+
   // Scout inbox 2026-11-23
   'hamming-code': ['Richard Hamming'],
   'reed-solomon': ['Irving S. Reed', 'Gustave Solomon'],
@@ -858,6 +870,19 @@ export const CREATORS: Record<string, string[]> = {
   openapi: ['Tony Tam'],
   tauri: ['Daniel Thompson-Yvetot', 'Lucas Nogueira'],
   'universal-hashing': ['Larry Carter', 'Mark N. Wegman'],
+
+  // Scout inbox 2026-11-30
+  gnome: ['Miguel de Icaza', 'Federico Mena'],
+  kde: ['Matthias Ettrich'],
+  'apache-lucene': ['Doug Cutting'],
+  'apache-solr': ['Yonik Seeley'],
+  openid: ['Brad Fitzpatrick'],
+  'mistral-ai': ['Arthur Mensch', 'Guillaume Lample', 'Timothée Lacroix'],
+  mirai: ['Paras Jha', 'Josiah White', 'Dalton Norman'],
+  'certificate-transparency': ['Ben Laurie', 'Adam Langley', 'Emilia Kasper'],
+  'mixture-of-experts': ['Robert A. Jacobs', 'Michael I. Jordan', 'Steven J. Nowlan', 'Geoffrey Hinton'],
+  pebble: ['Eric Migicovsky'],
+  roblox: ['David Baszucki', 'Erik Cassel'],
 }
 
 const NONE: readonly string[] = []
