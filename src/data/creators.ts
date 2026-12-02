@@ -868,6 +868,11 @@ export const CREATORS: Record<string, string[]> = {
   'mixture-of-experts': ['Robert A. Jacobs', 'Michael I. Jordan', 'Steven J. Nowlan', 'Geoffrey Hinton'],
   pebble: ['Eric Migicovsky'],
   roblox: ['David Baszucki', 'Erik Cassel'],
+  bert: ['Jacob Devlin', 'Ming-Wei Chang', 'Kenton Lee', 'Kristina Toutanova'],
+  powershell: ['Jeffrey Snover'],
+  'arch-linux': ['Judd Vinet'],
+  'unreal-engine': ['Tim Sweeney'],
+  wii: ['Shigeru Miyamoto', 'Genyo Takeda'],
 }
 
 const NONE: readonly string[] = []

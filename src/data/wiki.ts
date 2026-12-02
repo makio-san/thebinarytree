@@ -1238,6 +1238,19 @@ export const WIKI_TITLES: Record<string, string> = {
   esim: 'ESIM',
   roblox: 'Roblox',
   fortnite: 'Fortnite',
+  bert: 'BERT (language model)',
+  'dall-e': 'DALL-E',
+  'ecmascript-2015': 'ECMAScript version history',
+  cpp11: 'C++11',
+  powershell: 'PowerShell',
+  'arch-linux': 'Arch Linux',
+  'windows-vista': 'Windows Vista',
+  'windows-phone': 'Windows Phone',
+  'macbook-air': 'MacBook Air',
+  'unreal-engine': 'Unreal Engine',
+  'unity-engine': 'Unity (game engine)',
+  wii: 'Wii',
+  'crowdstrike-outage': '2024 CrowdStrike-related IT outages',
 }
 
 /**

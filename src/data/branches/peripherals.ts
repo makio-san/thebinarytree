@@ -376,6 +376,17 @@ export const peripherals: ComputerDatum = {
           kind: 'concept',
           summary:
             'Send text, get text back. Sixty years on it is still one of the most productive interfaces, because it composes.',
+          children: [
+            {
+              id: 'powershell',
+              name: 'PowerShell',
+              year: 2006,
+              era: 'modern',
+              kind: 'language',
+              summary:
+                'Microsoftâs shell and scripting language, released as Windows PowerShell on 14 November 2006 after Jeffrey Snoverâs Monad Manifesto. It became open source and cross platform in August 2016.',
+            },
+          ],
         },
       ],
     },

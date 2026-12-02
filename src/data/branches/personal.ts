@@ -270,6 +270,15 @@ export const personal: ComputerDatum = {
                           summary:
                             'A second large migration, to ARM with the M1. Again a translation layer, again backwards compatibility.',
                         },
+                        {
+                          id: 'macbook-air',
+                          name: 'MacBook Air',
+                          year: 2008,
+                          era: 'modern',
+                          kind: 'machine',
+                          summary:
+                            'Appleâs thin and light notebook, which Steve Jobs introduced at Macworld on 15 January 2008 in a machined aluminium case. The line has been made ever since.',
+                        },
                       ],
                     },
                   ],

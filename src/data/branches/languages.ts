@@ -318,6 +318,15 @@ export const languages: ComputerDatum = {
                                   summary:
                                     'Ownership and borrowing give memory safety at compile time without a garbage collector. Used in kernels and browser engines.',
                                 },
+                                {
+                                  id: 'cpp11',
+                                  name: 'C++11',
+                                  year: 2011,
+                                  era: 'modern',
+                                  kind: 'language',
+                                  summary:
+                                    'The 2011 revision of the C++ standard, known as C++0x while it was expected before 2010. It brought multithreading support, lambda functions and rvalue references for move semantics, and replaced C++03.',
+                                },
                               ],
                             },
                             {
@@ -813,6 +822,15 @@ export const languages: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A static analysis tool that flags problem patterns and style issues in JavaScript code, created by Nicholas C. Zakas and first released on 30 June 2013. Its rules can be configured and custom ones loaded, and with a plugin it also reads JSX and TypeScript.',
+            },
+            {
+              id: 'ecmascript-2015',
+              name: 'ECMAScript 2015',
+              year: 2015,
+              era: 'modern',
+              kind: 'language',
+              summary:
+                'The sixth edition of the JavaScript standard, first called ES6 and finalized in June 2015. It added classes, modules, arrow functions and promises, and a new edition has come out every June since.',
             },
           ],
         },
