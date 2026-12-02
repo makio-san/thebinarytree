@@ -774,6 +774,26 @@ export const languages: ComputerDatum = {
               summary:
                 'The official repository of third party Python packages, proposed in PEP 301 in October 2002 and launched in 2003. pip installs from it by default, and it held more than 600,000 packages by March 2025.',
             },
+            {
+              id: 'mypy',
+              name: 'mypy',
+              year: 2012,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A static type checker for Python, begun in 2012 by Jukka Lehtosalo as a PhD student at the University of Cambridge and borrowing heavily from his earlier language Alore. PEP 484, which gave Python 3.5 its type hints, says it was strongly inspired by mypy.',
+              children: [
+                {
+                  id: 'ty',
+                  name: 'ty',
+                  year: 2026,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'A Python type checker and language server from Astral, the makers of uv and Ruff, written in Rust and built around incremental checking for editors. Version 1.0 came out on 1 December 2026 as an alternative to mypy.',
+                },
+              ],
+            },
           ],
         },
         {
