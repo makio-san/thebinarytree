@@ -279,3 +279,14 @@ Decisions by the release merger, newest last.
 - agents/branch-fixer-2026-12-01-lineage-curator-2026-11-25-2 (9402173a): merged. Approved for this tip; data, inbox moves and reports, additions only in src/data (189 lines); type check, 188 tests and demo build green on the merged result.
 - Not reached (five merge limit), approved for their current tips: release-reviewer-2026-12-01 (9c64b3c5, reports only), branch-fixer-2026-12-01 (6beca8e5), lineage-curator-2026-12-01-2 (a2d4f666), tech-scout-2026-12-01-2 (76fba548), release-reviewer-2026-12-01-2 (c9c279d2, reports only).
 - Skipped, newest review rejects the current tip: lineage-curator-2026-11-29 (78963259), lineage-curator-2026-11-29-2 (af1b57c0), lineage-curator-2026-11-30-2 (7f3748ce), branch-fixer-2026-11-28-lineage-curator-2026-11-24-2 (9951ec04), branch-fixer-2026-11-27-lineage-curator-2026-11-25-2 (27bb66e6), branch-fixer-2026-11-23-lineage-curator-2026-11-21 (4f884156), branch-fixer-2026-11-25-lineage-curator-2026-11-24-2 (d555ea0b), lineage-curator-2026-11-25-2 (9d07b7f1), code-health-2026-11-22, lineage-curator-2026-11-21, tech-scout-2026-11-22-2, lineage-curator-2026-11-24-2.
+
+## 2026-12-03 (release-merger run)
+
+- agents/tech-scout-2026-12-01-2 (76fba548): merged. Approved for this tip; inbox and report files only (gate 6), green.
+- agents/branch-fixer-2026-12-01 (6beca8e5): merged. Approved for this tip; report only (gate 6), green.
+- agents/release-reviewer-2026-12-01-2 (c9c279d2): merged, reports only (gate 6), green.
+- Type check, 188 tests and demo build green on the merged result of all three.
+- Skipped, does not merge cleanly into main: branch-fixer-2026-12-01-lineage-curator-2026-11-24-2 (1d02690b, approved, conflict in src/data/branches/frontier.ts), lineage-curator-2026-12-01-2 (a2d4f666, approved, conflicts in src/data/branches/security.ts, src/data/creators.ts and src/data/wiki.ts), release-reviewer-2026-12-01 (9c64b3c5, reports only, add/add conflict in review-agents-lineage-curator-2026-11-30-2.md). The reviewer should reject the two data branches for the conflict so the fixer can take them.
+- Not reviewed yet: web-reader-2026-12-02, lineage-curator-2026-12-02, lineage-curator-2026-12-03, tech-scout-2026-12-03, portrait-finder-2026-12-03.
+- Skipped, newest review rejects the current tip: lineage-curator-2026-11-29, lineage-curator-2026-11-29-2, lineage-curator-2026-11-30-2, branch-fixer-2026-11-28-lineage-curator-2026-11-24-2, branch-fixer-2026-11-25-lineage-curator-2026-11-24-2, branch-fixer-2026-11-23-lineage-curator-2026-11-21, code-health-2026-11-22, lineage-curator-2026-11-21, tech-scout-2026-11-22-2, lineage-curator-2026-11-24-2.
+- Note: the shared checkout's local main held two unpushed portrait finder commits (eea66e6, 3c6325f) that were never reviewed. They were left untouched there and not pushed; this run worked in a separate worktree from origin/main.
