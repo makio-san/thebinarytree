@@ -24,13 +24,13 @@ A cryptography engineer reads the NSA's call for an immediate move to [post-quan
 
 *Jason A. Donenfeld, on the WireGuard mailing list, 2 December*
 
-The author of [WireGuard](node:wireguard) answers the same news in a short note to its users. A 256-bit pre-shared key leaves the protocol resting on [ChaCha20](node:chacha20) rather than on a curve, and he has begun work on a versioned v2, while admitting that elliptic curves were an ergonomic sweet spot that post-quantum primitives do not yet match. [Read it on lists.zx2c4.com](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
+The author of [WireGuard](node:wireguard) answers the same news in a short note to its users. A 256-bit pre-shared key leaves the protocol resting on [ChaCha20](node:chacha20) rather than on a curve, and he has begun work on a versioned v2, while granting that elliptic curves sat in an "ergonomic sweet spot" that WireGuard will now have to move on from. [Read it on lists.zx2c4.com](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
 
 ## Cryptopocalypse
 
 *Ben Recht, on arg min, 1 December*
 
-Written the day before the NSA advisory, a sharp and openly angry account of a week of rumours that AI labs had broken encryption. Recht goes back to [Shor's algorithm](node:shor-algorithm) and the [quantum](node:quantum) computers it still waits for, and argues that the paper that ended the rumours was a theory result far too large to run. Read it next to the two pieces above, which take a more worried view. [Read it on argmin.net](https://www.argmin.net/p/cryptopocalypse)
+A sharp and openly angry account of a week of rumours that AI labs had broken encryption. Recht goes back to [Shor's algorithm](node:shor-algorithm) and the [quantum](node:quantum) computers it still waits for, and argues that the paper that ended the rumours was a theory result far too large to run. Read it next to the two pieces above, which take a more worried view. [Read it on argmin.net](https://www.argmin.net/p/cryptopocalypse)
 
 ## ty 1.0
 
