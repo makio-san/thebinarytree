@@ -506,6 +506,18 @@ export const games: ComputerDatum = {
       origin: 'USA',
       summary:
         'Valve’s game client, launched in September 2003 to update Valve’s own games, which began selling other studios’ games in late 2005. It made digital distribution the normal way to buy PC games.',
+      children: [
+        {
+          id: 'proton',
+          name: 'Proton',
+          year: 2018,
+          era: 'modern',
+          kind: 'component',
+          origin: 'USA',
+          summary:
+            'Valve’s compatibility layer, built with CodeWeavers on a patched Wine, that runs Windows games on Linux through Steam Play. First released on 21 August 2018, it made Linux gaming and the Steam Deck practical.',
+        },
+      ],
     },
   ],
 }
