@@ -447,6 +447,17 @@ export const tools: ComputerDatum = {
           kind: 'concept',
           summary:
             'Dates written largest unit first, so lexical order is chronological order. A small standard that removes a whole class of bug.',
+          children: [
+            {
+              id: 'year-2000-problem',
+              name: 'Year 2000 problem',
+              year: 2000,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'Many programs stored years as two digits, so 2000 could not be told apart from 1900. After years of remediation, few major errors occurred when the date arrived.',
+            },
+          ],
         },
         {
           id: 'json',
