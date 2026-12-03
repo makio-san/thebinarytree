@@ -560,7 +560,6 @@ export const WIKI_TITLES: Record<string, string> = {
   'ieee-754': "William Kahan",
   posix: "Unix",
   'iso-8601': 'ISO 8601',
-  'year-2000-problem': 'Year 2000 problem',
   json: "Douglas Crockford",
   yaml: 'YAML',
   'protocol-buffers': 'Protocol Buffers',
