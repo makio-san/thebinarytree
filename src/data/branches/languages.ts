@@ -643,6 +643,15 @@ export const languages: ComputerDatum = {
             },
           ],
         },
+        {
+          id: 'tla-plus',
+          name: 'TLA+',
+          year: 1999,
+          era: 'modern',
+          kind: 'language',
+          summary:
+            'Leslie Lamport’s language for specifying concurrent and distributed systems in logic and set theory. Later that year Yuan Yu wrote the TLC model checker, which searches a specification for design errors before any code exists.',
+        },
       ],
     },
     {
