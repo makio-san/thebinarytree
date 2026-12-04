@@ -190,7 +190,8 @@ export const mobile: ComputerDatum = {
           era: 'mobile',
           kind: 'device',
           origin: 'USA',
-          summary: 'The first handheld mobile phone sold: a kilogram, and 30 minutes of talk time.',
+          summary:
+            'The first commercially available handheld cellular phone: unveiled in March 1983, approved by the FCC that September, and on sale from 1984 for 3,995 dollars. About a kilogram, with 30 minutes of talk time.',
         },
         {
           id: 'ibm-simon',
@@ -219,7 +220,7 @@ export const mobile: ComputerDatum = {
               era: 'mobile',
               kind: 'device',
               origin: 'Finland',
-              summary: 'Became an icon for durability and battery life, with over 100 million sold.',
+              summary: 'Became an icon for durability and battery life, with 126 million sold.',
             },
           ],
         },
@@ -343,7 +344,7 @@ export const mobile: ComputerDatum = {
           origin: 'England',
           summary:
             'A 35 dollar single board computer built to revive programming in schools. The spirit of the BBC Micro, on an ARM processor.',
-          facts: ['Over forty million sold'],
+          facts: ['Over 75 million sold by March 2026', 'The best-selling British computer since 2015'],
         },
         {
           id: 'arduino',
