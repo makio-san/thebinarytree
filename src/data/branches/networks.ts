@@ -171,6 +171,17 @@ export const networks: ComputerDatum = {
               origin: 'USA',
               summary:
                 'A distributed naming system, built once a single hand maintained host list stopped scaling.',
+              children: [
+                {
+                  id: 'dns-over-https',
+                  name: 'DNS over HTTPS',
+                  year: 2018,
+                  era: 'modern',
+                  kind: 'network',
+                  summary:
+                    'DNS queries sent inside encrypted HTTPS exchanges, so networks along the way can neither read nor alter them. The IETF published it as RFC 8484 in October 2018, and Firefox and Chrome turned it on by default in 2020.',
+                },
+              ],
             },
             {
               id: 'ntp',
