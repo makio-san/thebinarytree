@@ -154,6 +154,17 @@ export const tools: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A portable, sandboxed binary instruction format. Compiled languages in the browser at near-native speed, and increasingly outside it.',
+              children: [
+                {
+                  id: 'wasi',
+                  name: 'WASI',
+                  year: 2019,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'The WebAssembly System Interface, a portable set of system calls that lets WebAssembly run outside the browser. Mozilla announced the standardization effort in March 2019.',
+                },
+              ],
             },
           ],
         },

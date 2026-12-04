@@ -99,6 +99,16 @@ export const peripherals: ComputerDatum = {
           summary:
             'The first widespread way of tying a physical object to a database record. The first item scanned was a pack of chewing gum.',
         },
+        {
+          id: 'braingate',
+          name: 'BrainGate',
+          year: 2004,
+          era: 'modern',
+          kind: 'device',
+          origin: 'USA',
+          summary:
+            'A brain implant from Brown University and Cyberkinetics that turns the firing of neurons into computer commands. In a clinical trial that began in 2004, a man with tetraplegia moved a cursor and opened email just by thinking, as reported in Nature in 2006.',
+        },
       ],
     },
     {
