@@ -426,6 +426,15 @@ export const games: ComputerDatum = {
                 'OpenGL ES in the browser, with no plugin. It is what draws the tree you are looking at.',
               children: [
                 {
+                  id: 'gltf',
+                  name: 'glTF',
+                  year: 2015,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'A royalty free Khronos format for delivering 3D scenes and models, with geometry, materials, hierarchy and animation laid out so an application can load them with little processing. It began as WebGL Transmission Format, and Khronos finalized version 1.0 on 19 October 2015.',
+                },
+                {
                   id: 'webgpu',
                   name: 'WebGPU',
                   year: 2023,

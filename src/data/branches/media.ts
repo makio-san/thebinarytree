@@ -528,7 +528,20 @@ export const media = group(
           'micro',
           'concept',
           'Pixar’s rendering interface and software, the standard behind much film computer graphics.',
-          { origin: 'USA' },
+          {
+            origin: 'USA',
+            children: [
+              item(
+                'openusd',
+                'Universal Scene Description (OpenUSD)',
+                2016,
+                'modern',
+                'concept',
+                'Pixar’s framework for exchanging and layering 3D scene data, so many people and tools can edit one scene without overwriting each other. Pixar released it as open source in 2016, and in August 2023 Pixar, Adobe, Apple, Autodesk and NVIDIA formed the Alliance for OpenUSD to standardise it.',
+                { origin: 'USA' },
+              ),
+            ],
+          },
         ),
         item(
           'photoshop',

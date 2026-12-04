@@ -411,6 +411,18 @@ export const frontier: ComputerDatum = {
           kind: 'concept',
           summary:
             'Making an image by modelling the paths light takes through a scene. Arthur Appel published the first use of a computer to trace rays for shaded pictures in 1968, and since 2018 graphics cards accelerate it in real time.',
+          children: [
+            {
+              id: 'dlss',
+              name: 'Deep Learning Super Sampling',
+              year: 2019,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'Nvidia renders a game at a lower resolution and lets a neural network on the GPU infer a sharper, larger frame, which bought back the speed that ray tracing costs. It first shipped in early 2019 in Final Fantasy XV, 3DMark Port Royal, Battlefield V and Metro Exodus.',
+            },
+          ],
         },
       ],
     },
