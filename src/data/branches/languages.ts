@@ -351,6 +351,17 @@ export const languages: ComputerDatum = {
                               origin: 'USA',
                               summary:
                                 'An attempt to get back C’s simplicity and fast compilation. Concurrency through goroutines; most cloud infrastructure is written in it.',
+                              children: [
+                                {
+                                  id: 'structured-concurrency',
+                                  name: 'Structured Concurrency',
+                                  year: 2016,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  summary:
+                                    'Every task started inside a block must finish before the block ends, so an error reaches the code that started it. Martin Sústrik put it forward in 2016 with his C library libdill, starting from goroutines, and Nathaniel J. Smith’s Trio and his 2018 essay on the go statement spread it.',
+                                },
+                              ],
                             },
                             {
                               id: 'zig',
@@ -619,6 +630,17 @@ export const languages: ComputerDatum = {
               kind: 'language',
               summary:
                 'A proof assistant and functional programming language, developed mainly by Leonardo de Moura at Microsoft Research from 2013. A proof written in it is checked by the machine, and de Moura and Sebastian Ullrich described Lean 4 in 2021.',
+              children: [
+                {
+                  id: 'mathlib',
+                  name: 'Mathlib',
+                  year: 2017,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'The community library of formalized mathematics for Lean, split out of Lean’s core library in the summer of 2017 and first led by Mario Carneiro and Johannes Hölzl at Carnegie Mellon. In two years it grew from 15,000 to 140,000 lines written by 73 people.',
+                },
+              ],
             },
           ],
         },

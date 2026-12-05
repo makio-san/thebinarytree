@@ -868,6 +868,14 @@ export const CREATORS: Record<string, string[]> = {
   'mixture-of-experts': ['Robert A. Jacobs', 'Michael I. Jordan', 'Steven J. Nowlan', 'Geoffrey Hinton'],
   pebble: ['Eric Migicovsky'],
   roblox: ['David Baszucki', 'Erik Cassel'],
+
+  // Additions from the web reader inboxes of 3 to 5 December 2026.
+  ed25519: ['Daniel J. Bernstein', 'Niels Duif', 'Tanja Lange', 'Peter Schwabe', 'Bo-Yin Yang'],
+  'lighthill-report': ['James Lighthill'],
+  mathlib: ['Mario Carneiro', 'Johannes Hölzl'],
+  'tandem-nonstop': ['Jimmy Treybig', 'Mike Green', 'James Katzman', 'Jack Loustaunou'],
+  'structured-concurrency': ['Martin Sústrik', 'Nathaniel J. Smith'],
+
 }
 
 const NONE: readonly string[] = []

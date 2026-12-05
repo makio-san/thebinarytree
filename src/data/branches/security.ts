@@ -201,6 +201,17 @@ export const security: ComputerDatum = {
           kind: 'concept',
           summary:
             'The same guarantees with far smaller keys, which matters when the device is a phone or a smartcard.',
+          children: [
+            {
+              id: 'ed25519',
+              name: 'Ed25519',
+              year: 2011,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A fast public key signature system on a twisted Edwards curve, described in a paper dated September 2011 and presented at CHES that year. It signs without fresh randomness, which its authors tied to the collapse of the PlayStation 3 security system, and its code never branches on secret data.',
+            },
+          ],
         },
         {
           id: 'pgp',

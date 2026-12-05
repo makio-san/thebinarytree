@@ -623,6 +623,16 @@ export const machines: ComputerDatum = {
           origin: 'Norway',
           summary: 'One of the more successful examples of the European minicomputer industry.',
         },
+        {
+          id: 'tandem-nonstop',
+          name: 'Tandem NonStop',
+          year: 1976,
+          era: 'micro',
+          kind: 'machine',
+          origin: 'USA',
+          summary:
+            'A fault tolerant computer built from independent processors with no shared memory, which cooperate by passing messages so a failed part can be taken over by its backup. Tandem Computers, founded in Cupertino in 1974, brought it to market in 1976, and banks, stock exchanges and card networks ran on it.',
+        },
       ],
     },
   ],

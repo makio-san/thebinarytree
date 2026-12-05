@@ -430,6 +430,18 @@ export const frontier: ComputerDatum = {
           origin: 'USA',
           summary:
             'The meeting where the term "artificial intelligence" appeared. The field was planned as a summer project.',
+          children: [
+            {
+              id: 'lighthill-report',
+              name: 'Lighthill Report',
+              year: 1973,
+              era: 'micro',
+              kind: 'concept',
+              origin: 'England',
+              summary:
+                'James Lighthill’s survey of AI research for the British Science Research Council, published in 1973. Its pessimistic verdict was the basis for ending support for AI research at most British universities, part of the first AI winter.',
+            },
+          ],
         },
         {
           id: 'perceptron',
