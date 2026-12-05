@@ -32,9 +32,12 @@ describe('cone layout', () => {
 
     // Tight on purpose. The deepest chain in the dataset (x86, fourteen levels)
     // sits about 4e-7 from the boundary, so this doubles as a regression guard
-    // on the numerics in `hyperbolicDistance`.
+    // on the numerics in `hyperbolicDistance`. Eight places, not nine: with the
+    // December 2026 dataset the rounding error on that chain moves between 3e-10
+    // and 1e-9 as nodes are added elsewhere, which nine places cannot absorb,
+    // while a real numerical fault is off by orders of magnitude more.
     for (const { source, target } of tree.links) {
-      expect(hyperbolicDistance(source.position, target.position)).toBeCloseTo(1.1, 9)
+      expect(hyperbolicDistance(source.position, target.position)).toBeCloseTo(1.1, 8)
     }
   })
 
