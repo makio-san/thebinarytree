@@ -26,7 +26,7 @@ The two designs that lost the [Ada](node:ada) competition in its first round, Bl
 
 ![A GRiD Compass laptop in a display case at the National Air and Space Museum](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/GRiD_Compass_at_National_Air_and_Space_Museum_%281%29.jpg/960px-GRiD_Compass_at_National_Air_and_Space_Museum_%281%29.jpg "Photo: inazakira, CC BY-SA 2.0, via Wikimedia Commons")
 
-A short guide to a new oral history. Wulff wrote system software for the [GRiD Compass](node:grid-compass) portables, then joined Adobe in 1989 and became known as the Windows guy in a company of Mac users. That is how he ended up porting John Warnock's document demo in three days for a meeting with IBM, and then leading the engineering of Acrobat, which shipped with the and the [PDF](node:pdf) in 1993. The full interview, in video and transcript, is linked from the post. [Read it on computerhistory.org](https://computerhistory.org/blog/bob-wulff-acrobat-pdf-oral-history/)
+A short guide to a new oral history. Wulff wrote system software for the [GRiD Compass](node:grid-compass) portables, then joined Adobe in 1989 and became known as the Windows guy in a company of Mac users. That is how he ended up porting John Warnock's document demo in three days for a meeting with IBM, and then leading the engineering of Acrobat, which shipped with the [PDF](node:pdf) format in 1993. The full interview, in video and transcript, is linked from the post. [Read it on computerhistory.org](https://computerhistory.org/blog/bob-wulff-acrobat-pdf-oral-history/)
 
 ## Where the name artificial intelligence came from and why super intelligence is something else altogether
 
