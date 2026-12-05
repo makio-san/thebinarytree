@@ -876,6 +876,15 @@ export const CREATORS: Record<string, string[]> = {
   'tandem-nonstop': ['Jimmy Treybig', 'Mike Green', 'James Katzman', 'Jack Loustaunou'],
   'structured-concurrency': ['Martin Sústrik', 'Nathaniel J. Smith'],
 
+  // Geographic information systems.
+  cgis: ['Roger Tomlinson'],
+  symap: ['Howard T. Fisher', 'Betty Benson'],
+  'odyssey-gis': ['Scott Morehouse'],
+  'arc-info': ['Jack Dangermond', 'Scott Morehouse'],
+  qgis: ['Gary Sherman'],
+  openstreetmap: ['Steve Coast'],
+  'google-earth': ['John Hanke', 'Brian McClendon', 'Michael Jones'],
+  leaflet: ['Volodymyr Agafonkin'],
 }
 
 const NONE: readonly string[] = []

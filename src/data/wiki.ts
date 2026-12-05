@@ -1245,6 +1245,19 @@ export const WIKI_TITLES: Record<string, string> = {
   'tandem-nonstop': 'NonStop (server computers)',
   'structured-concurrency': 'Structured concurrency',
 
+  // Geographic information systems.
+  gis: 'Geographic information system',
+  cgis: 'Canada Geographic Information System',
+  symap: 'Harvard Laboratory for Computer Graphics and Spatial Analysis',
+  dime: 'Dual Independent Map Encoding',
+  'arc-info': 'ArcGIS',
+  'grass-gis': 'GRASS GIS',
+  'tiger-line': 'Topologically Integrated Geographic Encoding and Referencing',
+  postgis: 'PostGIS',
+  qgis: 'QGIS',
+  openstreetmap: 'OpenStreetMap',
+  'google-earth': 'Google Earth',
+  leaflet: 'Leaflet (software)',
 }
 
 /**

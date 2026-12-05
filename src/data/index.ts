@@ -16,6 +16,7 @@ import { dataStores } from './branches/data-stores'
 import { foundations } from './branches/foundations'
 import { frontier } from './branches/frontier'
 import { games } from './branches/games'
+import { gis } from './branches/gis'
 import { languages } from './branches/languages'
 import { machines } from './branches/machines'
 import { media } from './branches/media'
@@ -42,7 +43,7 @@ export const computerHistory: ComputerDatum = {
   kind: 'group',
   summary:
     'The family tree of computing, from the abacus to the quantum processor. Click a branch to bring it to the centre.',
-  facts: ['Twenty main lineages', 'Around 5000 years'],
+  facts: ['Twenty-one main lineages', 'Around 5000 years'],
   children: [
     foundations,
     machines,
@@ -61,6 +62,7 @@ export const computerHistory: ComputerDatum = {
     blockchain,
     games,
     media,
+    gis,
     mobile,
     robotics,
     frontier,
