@@ -205,10 +205,10 @@ export const openSource = group(
               item(
                 'spdx',
                 'SPDX',
-                2021,
+                2011,
                 'modern',
                 'concept',
-                'An open format for listing the components, licenses and copyrights inside a piece of software, a common basis for the software bill of materials. Version 2.2.1 became the international standard ISO/IEC 5962:2021 in August 2021.',
+                'An open format for listing the components, licenses and copyrights inside a piece of software, a common basis for the software bill of materials. Version 1.0 came out of a Linux Foundation workgroup in August 2011, and version 2.2.1 became the international standard ISO/IEC 5962:2021 in August 2021.',
               ),
               item(
                 'zephyr',
