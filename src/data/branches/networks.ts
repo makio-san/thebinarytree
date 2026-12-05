@@ -320,6 +320,17 @@ export const networks: ComputerDatum = {
           summary:
             'Robert Metcalfe and David Boggs developed it at Xerox PARC. Rather than preventing collisions it detects them and retries, which turned out to be the practical answer.',
           facts: ['First rate 2.94 Mbit/s', '400 Gbit/s versions exist today'],
+          children: [
+            {
+              id: 'ultra-ethernet',
+              name: 'Ultra Ethernet',
+              year: 2025,
+              era: 'modern',
+              kind: 'network',
+              summary:
+                'An Ethernet based communication stack for AI and supercomputer clusters, bringing modern RDMA to Ethernet and IP as an open, multi vendor specification. The Ultra Ethernet Consortium released version 1.0 on 11 June 2025.',
+            },
+          ],
         },
         {
           id: 'token-ring',

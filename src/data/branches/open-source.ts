@@ -203,6 +203,14 @@ export const openSource = group(
             origin: 'USA',
             children: [
               item(
+                'spdx',
+                'SPDX',
+                2021,
+                'modern',
+                'concept',
+                'An open format for listing the components, licenses and copyrights inside a piece of software, a common basis for the software bill of materials. Version 2.2.1 became the international standard ISO/IEC 5962:2021 in August 2021.',
+              ),
+              item(
                 'zephyr',
                 'Zephyr',
                 2016,
@@ -336,7 +344,19 @@ export const openSource = group(
                 'modern',
                 'component',
                 'HashiCorp’s declarative tool for cloud infrastructure: write down what you want and it works out the changes.',
-                { origin: 'USA' },
+                {
+                  origin: 'USA',
+                  children: [
+                    item(
+                      'opentofu',
+                      'OpenTofu',
+                      2024,
+                      'modern',
+                      'component',
+                      'The open source fork of Terraform, begun as OpenTF in August 2023 after HashiCorp moved Terraform from the MPL to the Business Source License, and renamed OpenTofu that September. The Linux Foundation hosts it, and its first stable release came out on 10 January 2024.',
+                    ),
+                  ],
+                },
               ),
             ],
           },

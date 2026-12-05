@@ -431,6 +431,17 @@ export const operatingSystems: ComputerDatum = {
                           kind: 'concept',
                           summary:
                             'Small programs, checked by a verifier, that run inside the Linux kernel without kernel modules, first exposed through the bpf system call in Linux 3.18. It now underpins networking, tracing and security tools across the cloud.',
+                          children: [
+                            {
+                              id: 'sched-ext',
+                              name: 'sched_ext',
+                              year: 2024,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'A Linux scheduler class whose CPU scheduling policy is written as BPF programs and loaded at run time, so the kernel no longer has one scheduler for everything. Tejun Heo and David Vernet wrote it, and it was merged for Linux 6.12, released in November 2024.',
+                            },
+                          ],
                         },
                         {
                           id: 'wayland',

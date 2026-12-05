@@ -650,6 +650,18 @@ export const telecom = group(
           'modern',
           'network',
           'Bluetooth 4.0 added a low energy mode that lets a sensor run for months on a coin cell.',
+          {
+            children: [
+              item(
+                'le-audio',
+                'LE Audio',
+                2022,
+                'modern',
+                'network',
+                'The second generation of Bluetooth audio, carried over Bluetooth Low Energy with the LC3 codec, hearing aid support and Auracast broadcast, which lets one source send sound to any number of listeners. The Bluetooth SIG completed the specifications on 12 July 2022.',
+              ),
+            ],
+          },
         ),
         item(
           'matter',

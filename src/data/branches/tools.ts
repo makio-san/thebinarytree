@@ -340,6 +340,15 @@ export const tools: ComputerDatum = {
               facts: ['Every commit is named by the hash of its content', 'Branching costs nothing'],
               children: [
                 {
+                  id: 'jujutsu',
+                  name: 'Jujutsu',
+                  year: 2019,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'A version control system that keeps its commits in Git repositories but treats the working copy as a real commit and records every operation, so any mistake can be undone. Martin von Zweigbergk started it as a hobby project in late 2019, and it grew into a full time project at Google.',
+                },
+                {
                   id: 'github',
                   name: 'GitHub',
                   year: 2008,

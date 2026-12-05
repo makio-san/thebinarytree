@@ -1238,6 +1238,11 @@ export const WIKI_TITLES: Record<string, string> = {
   esim: 'ESIM',
   roblox: 'Roblox',
   fortnite: 'Fortnite',
+  cpp20: 'C++20',
+  'intel-18a': '2 nm process',
+  ddr5: 'DDR5 SDRAM',
+  opentofu: 'OpenTofu',
+  spdx: 'Software Package Data Exchange',
 }
 
 /**

@@ -266,6 +266,15 @@ export const languages: ComputerDatum = {
                                 'Bjarne Stroustrup added classes and templates to C. Its zero cost abstraction principle made it the language of games, browsers, and financial infrastructure.',
                               children: [
                                 {
+                                  id: 'cpp20',
+                                  name: 'C++20',
+                                  year: 2020,
+                                  era: 'modern',
+                                  kind: 'language',
+                                  summary:
+                                    'The revision of C++ that added concepts, modules, coroutines and ranges. ISO approved it on 4 September 2020 and published it as ISO/IEC 14882:2020 that December.',
+                                },
+                                {
                                   id: 'java',
                                   name: 'Java',
                                   year: 1995,
