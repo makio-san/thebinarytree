@@ -275,6 +275,15 @@ export const mobile: ComputerDatum = {
             },
           ],
         },
+        {
+          id: 'qi',
+          name: 'Qi',
+          year: 2010,
+          era: 'modern',
+          kind: 'component',
+          summary:
+            'An open standard for charging a phone by laying it on a pad, using magnetic induction. The Wireless Power Consortium launched Qi 1.0 in September 2010 with the first certified products, and by 2023 more than 350 manufacturers, Apple and Samsung among them, worked with it.',
+        },
       ],
     },
     {
@@ -343,6 +352,17 @@ export const mobile: ComputerDatum = {
           summary:
             'A 35 dollar single board computer built to revive programming in schools. The spirit of the BBC Micro, on an ARM processor.',
           facts: ['Over forty million sold'],
+          children: [
+            {
+              id: 'rp2040',
+              name: 'RP2040',
+              year: 2021,
+              era: 'modern',
+              kind: 'processor',
+              summary:
+                'The first chip designed by Raspberry Pi, a dual core Arm Cortex-M0+ microcontroller launched on 21 January 2021 on the 4 dollar Raspberry Pi Pico board. Its successor is the RP2350.',
+            },
+          ],
         },
         {
           id: 'arduino',

@@ -180,6 +180,15 @@ export const security: ComputerDatum = {
                   summary:
                     'Public append only logs of every certificate a trusted authority issues, so a wrongly issued one can be spotted. Ben Laurie, Adam Langley and Emilia Kasper began the work at Google in 2011 after the DigiNotar compromise, and it was published as RFC 6962 in 2013.',
                 },
+                {
+                  id: 'c2pa',
+                  name: 'C2PA (Content Credentials)',
+                  year: 2022,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'An open standard for attaching signed records to images, video and audio that say who made them and how they were edited. The Coalition for Content Provenance and Authenticity released version 1.0 of the specification on 26 January 2022.',
+                },
               ],
             },
             {
