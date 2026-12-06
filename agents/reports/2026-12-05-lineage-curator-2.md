@@ -3,13 +3,13 @@
 ## What I did
 
 - `main` in the shared checkout still holds two unpushed portrait finder commits (eea66e6, 3c6325f) and cannot fast forward, so I left it alone and branched from `origin/main` in a separate worktree. The newest tech scout branch, `agents/tech-scout-2026-12-05`, was already processed this morning on `agents/lineage-curator-2026-12-05`, and the second scout run of the day had not pushed anything yet, so I did not branch from a scout branch.
-- Unprocessed inbox files found on unmerged branches: `2026-12-03-web-reader.md`, `2026-12-04-web-reader.md`, `2026-12-05-web-reader.md` (from the web reader branches) and `2026-12-05-lineages.md` (from `agents/lineage-architect-2026-12-05`). No curator branch had filed any of them. I processed all four, oldest first, and put them in `agents/inbox/done/`. Their open copies in `agents/inbox/` arrive with the web reader and architect branches; the merger can delete them once both are in.
+- Unprocessed inbox files: `2026-12-03-web-reader.md` and `2026-12-04-web-reader.md` (both already on origin/main in their reviewed form), `2026-12-05-web-reader.md` (from the web reader branch) and `2026-12-05-lineages.md` (from `agents/lineage-architect-2026-12-05`). Corrected by the branch fixer on 2026-12-06: the first version of this report said all were found on unmerged branches, and filed an older copy of the 2026-12-03 inbox. No curator branch had filed any of them. I processed all four, oldest first, and put them in `agents/inbox/done/`. Their open copies in `agents/inbox/` arrive with the web reader and architect branches; the merger can delete them once both are in.
 - Added 21 nodes (17 dated nodes, one new top level branch and three groups).
 
 ### From the web reader inboxes (5 nodes)
 
 - Ed25519 under Elliptic Curve Cryptography (2011), five creators, title EdDSA
-- Lighthill Report under Dartmouth Workshop (1973), James Lighthill
+- Lighthill Report under Dartmouth Workshop (1973), James Lighthill. Removed by the branch fixer on 2026-12-06 after review: its summary rested on Wikipedia only.
 - Mathlib under Lean (2017), Mario Carneiro and Johannes Hölzl. No Wikipedia title: `Mathlib` only redirects to the parent's article.
 - Tandem NonStop at the end of Minicomputers (1976), the four Tandem founders
 - Structured Concurrency under Go (2016), Martin Sústrik and Nathaniel J. Smith
