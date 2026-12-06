@@ -868,6 +868,8 @@ export const CREATORS: Record<string, string[]> = {
   'mixture-of-experts': ['Robert A. Jacobs', 'Michael I. Jordan', 'Steven J. Nowlan', 'Geoffrey Hinton'],
   pebble: ['Eric Migicovsky'],
   roblox: ['David Baszucki', 'Erik Cassel'],
+  mypy: ['Jukka Lehtosalo'],
+  ty: ['Astral'],
 
   // Additions from the web reader inboxes of 3 to 5 December 2026.
   ed25519: ['Daniel J. Bernstein', 'Niels Duif', 'Tanja Lange', 'Peter Schwabe', 'Bo-Yin Yang'],
