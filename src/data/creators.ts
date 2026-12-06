@@ -871,7 +871,6 @@ export const CREATORS: Record<string, string[]> = {
 
   // Additions from the web reader inboxes of 3 to 5 December 2026.
   ed25519: ['Daniel J. Bernstein', 'Niels Duif', 'Tanja Lange', 'Peter Schwabe', 'Bo-Yin Yang'],
-  'lighthill-report': ['James Lighthill'],
   mathlib: ['Mario Carneiro', 'Johannes Hölzl'],
   'tandem-nonstop': ['Jimmy Treybig', 'Mike Green', 'James Katzman', 'Jack Loustaunou'],
   'structured-concurrency': ['Martin Sústrik', 'Nathaniel J. Smith'],

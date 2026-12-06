@@ -1241,7 +1241,6 @@ export const WIKI_TITLES: Record<string, string> = {
 
   // Additions from the web reader inboxes of 3 to 5 December 2026.
   ed25519: 'EdDSA',
-  'lighthill-report': 'Lighthill report',
   'tandem-nonstop': 'NonStop (server computers)',
   'structured-concurrency': 'Structured concurrency',
 
