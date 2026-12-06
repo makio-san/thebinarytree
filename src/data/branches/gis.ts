@@ -48,7 +48,7 @@ export const gis = group(
                 1978,
                 'micro',
                 'concept',
-                'The Harvard lab put its mapping programs under one interface and one data model in 1978, aiming at a vector GIS that could do many kinds of spatial analysis in a single system. Written in Fortran, it became the template for later commercial GIS.',
+                'In 1978 the Harvard lab’s suite of mapping programs became the Odyssey project, aiming at a vector GIS that could do many kinds of spatial analysis in a single system. Written in Fortran and released with seven analysis programs in 1982, it became the template for later commercial GIS.',
                 {
                   origin: 'USA',
                   children: [
@@ -58,7 +58,7 @@ export const gis = group(
                       1982,
                       'micro',
                       'concept',
-                      'Esri’s command line GIS and the ancestor of ArcGIS. Jack Dangermond, who had worked at the Harvard lab, founded Esri in 1969; Odyssey’s lead Scott Morehouse joined him and built ARC/INFO on Odyssey’s geoprocessing model. The ArcGIS article gives 1982 for the first release, the general GIS article 1983.',
+                      'Esri’s command line GIS and the ancestor of ArcGIS. Jack Dangermond, who had worked at the Harvard lab, founded Esri in 1969; Odyssey’s lead Scott Morehouse joined him and built ARC/INFO on Odyssey’s geoprocessing model. It was first released in 1982.',
                       { origin: 'USA' },
                     ),
                   ],
