@@ -452,7 +452,20 @@ export const telecom = group(
                             'mobile',
                             'concept',
                             'The first text message, "Merry Christmas", was sent in December 1992. It was meant as a service message and became a culture.',
-                            { origin: 'England' },
+                            {
+                              origin: 'England',
+                              children: [
+                                item(
+                                  'm-pesa',
+                                  'M-PESA',
+                                  2007,
+                                  'mobile',
+                                  'concept',
+                                  'Safaricom and Vodafone’s money transfer service, launched in Kenya in March 2007. Balances move by PIN secured text messages, and cash goes in and out at shops acting as agents.',
+                                  { origin: 'Kenya' },
+                                ),
+                              ],
+                            },
                           ),
                           item(
                             'umts',
@@ -553,6 +566,15 @@ export const telecom = group(
           'concept',
           'A messaging app that used the data connection instead of SMS charges. Acquired by Facebook in 2014.',
           { origin: 'USA' },
+        ),
+        item(
+          'wechat',
+          'WeChat',
+          2011,
+          'modern',
+          'concept',
+          'Tencent’s messaging app, which grew into a super app for payments and almost every daily service in China. It passed one billion monthly users in 2018.',
+          { origin: 'China' },
         ),
       ],
     ),
