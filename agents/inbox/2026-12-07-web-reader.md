@@ -9,7 +9,7 @@ One candidate named in the ESLint piece read this morning that the tree lacks. T
 - parent: javascript
 - creators: Lars Bak
 - wikipedia: V8 (JavaScript engine)
-- summary: The JavaScript engine Google built for Chrome, released as open source on the day Chrome launched, 2 September 2008. It compiles JavaScript to machine code just in time instead of interpreting it, and its speed is what let Node.js take JavaScript onto the server.
+- summary: The JavaScript and WebAssembly engine Google built for Chrome, released as open source on the day Chrome launched, 2 September 2008. It is also used outside the browser, and Node.js, first released in 2009, embeds it.
 - sources: https://v8.dev/blog/10-years, https://en.wikipedia.org/wiki/V8_(JavaScript_engine)
 - confidence: high
 - found via: https://github.com/eslint/eslint/discussions/21626

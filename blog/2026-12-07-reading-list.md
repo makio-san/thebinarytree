@@ -16,7 +16,7 @@ The lead maintainer of [ESLint](node:eslint) answers a question that keeps comin
 
 *int08h, on int08h.com, 4 December*
 
-A dated timeline of one strange week in cryptography: OpenAI told its researchers to stay away from code breaking maths, vendors put out joint statements, and Bruce Schneier heard that P-256 was broken. The author reads it all as a sign that 256-bit [elliptic curves](node:ecc) give much less than their promised 128 bits, recalls the export rules that once hit [PGP](node:pgp), and ends with a table of who already ships [post-quantum](node:post-quantum) hybrids with [ML-KEM](node:ml-kem). The post is under CC BY-SA 4.0. [Read it on int08h.com](https://www.int08h.com/post/how-cooked-are-your-keys/)
+A dated timeline of one strange week in cryptography: OpenAI told its researchers to stay away from code breaking maths, vendors put out joint statements, and Bruce Schneier heard that P-256 was broken. The author reads it all as a sign that P-256, an [elliptic curve](node:ecc), probably gives much less than its promised 128 bits, though no one yet knows how far the weakness reaches. The post recalls the export rules that once hit [PGP](node:pgp), and ends with a table of who already ships [post-quantum](node:post-quantum) hybrids with [ML-KEM](node:ml-kem). The post is under CC BY-SA 4.0. [Read it on int08h.com](https://www.int08h.com/post/how-cooked-are-your-keys/)
 
 ## EuSpRIG at 25: From Cell Errors to Sociotechnical Risk in the Age of AI
 
