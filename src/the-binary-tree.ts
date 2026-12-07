@@ -14,6 +14,7 @@
 
 import { lengthSq } from './math'
 import { hierarchy, pathToRoot } from './model/hierarchy'
+import { searchScore } from './model/search-score'
 import type { DataLoader } from './model/loaders'
 import type { Tree, TreeDatum, TreeNode } from './model/types'
 import { type LayoutOptions, coneLayout } from './layout/cone-layout'
@@ -704,12 +705,8 @@ export class BinaryTree {
 
     const scored: { node: TreeNode; score: number }[] = []
     for (const { node, name, summary } of this.searchIndex) {
-      const at = name.indexOf(needle)
-      if (at < 0) {
-        if (summary.includes(needle)) scored.push({ node, score: 400 + node.depth })
-        continue
-      }
-      scored.push({ node, score: at * 4 + node.depth + name.length * 0.05 })
+      const score = searchScore(name, summary, needle, node.depth)
+      if (score !== undefined) scored.push({ node, score })
     }
 
     scored.sort((a, b) => a.score - b.score)
