@@ -266,6 +266,15 @@ export const languages: ComputerDatum = {
                                 'Bjarne Stroustrup added classes and templates to C. Its zero cost abstraction principle made it the language of games, browsers, and financial infrastructure.',
                               children: [
                                 {
+                                  id: 'qt',
+                                  name: 'Qt',
+                                  year: 1995,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  summary:
+                                    'A cross platform C++ framework for graphical applications, first released publicly by Trolltech on 20 May 1995. The same code runs as a native application on Linux, Windows, macOS, Android and embedded systems with little or no change.',
+                                },
+                                {
                                   id: 'java',
                                   name: 'Java',
                                   year: 1995,
@@ -725,6 +734,15 @@ export const languages: ComputerDatum = {
           facts: ['Indentation defines blocks', 'Became the default for scientific computing'],
           children: [
             {
+              id: 'scipy',
+              name: 'SciPy',
+              year: 2001,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'Travis Oliphant, Eric Jones and Pearu Peterson merged their Python modules into one package in 2001, with optimization, linear algebra, integration, signal processing and differential equation solvers. It is older than NumPy, and now builds on NumPy arrays.',
+            },
+            {
               id: 'numpy',
               name: 'NumPy',
               year: 2006,
@@ -815,6 +833,26 @@ export const languages: ComputerDatum = {
           summary:
             'Brendan Eich wrote it at Netscape in ten days. Being the browser’s only language made it the most widely deployed runtime in the world.',
           children: [
+            {
+              id: 'dart',
+              name: 'Dart',
+              year: 2011,
+              era: 'modern',
+              kind: 'language',
+              origin: 'USA',
+              summary:
+                'A class based, garbage collected language designed at Google by Lars Bak and Kasper Lund and announced in October 2011 for structured web programming. It compiles to machine code, JavaScript or WebAssembly, and Flutter apps are written in it.',
+            },
+            {
+              id: 'spidermonkey',
+              name: 'SpiderMonkey',
+              year: 1995,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'The first JavaScript engine, written by Brendan Eich at Netscape and later maintained as open source by Mozilla. It runs JavaScript and WebAssembly in Firefox and is embedded in MongoDB, Adobe Acrobat and GNOME.',
+            },
             {
               id: 'nodejs',
               name: 'Node.js',

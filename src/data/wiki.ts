@@ -700,6 +700,17 @@ export const WIKI_TITLES: Record<string, string> = {
 
   // Open source, cloud and DevOps
   'gnu-project': 'GNU',
+  lilith: 'Lilith (computer)',
+  ceres: 'Ceres (workstation)',
+  spidermonkey: 'SpiderMonkey',
+  dart: 'Dart (programming language)',
+  qt: 'Qt (software)',
+  scipy: 'SciPy',
+  lynx: 'Lynx (web browser)',
+  'matrix-protocol': 'Matrix (protocol)',
+  openvpn: 'OpenVPN',
+  couchdb: 'Apache CouchDB',
+  toml: 'TOML',
   fsf: 'Free Software Foundation',
   gpl: 'GNU General Public License',
   lgpl: 'GNU Lesser General Public License',

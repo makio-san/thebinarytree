@@ -466,6 +466,17 @@ export const tools: ComputerDatum = {
           kind: 'concept',
           summary:
             'A data format that marks nesting with indentation instead of brackets, first proposed by Clark Evans in May 2001 and designed with Ingy döt Net and Oren Ben-Kiki. It became the usual format for configuration files, from CI pipelines to Kubernetes.',
+          children: [
+            {
+              id: 'toml',
+              name: 'TOML',
+              year: 2013,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                "A minimal configuration file format that Tom Preston-Werner started in February 2013 to pin down the loose INI style. Rust's Cargo.toml and Python's pyproject.toml are written in it.",
+            },
+          ],
         },
         {
           id: 'protocol-buffers',

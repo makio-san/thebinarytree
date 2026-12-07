@@ -519,6 +519,17 @@ export const CREATORS: Record<string, string[]> = {
 
   // Open source, cloud and DevOps
   'gnu-project': ['Richard Stallman'],
+  lilith: ['Niklaus Wirth', 'Richard Ohran'],
+  ceres: ['Niklaus Wirth', 'Hans Eberle', 'Beat Heeb'],
+  spidermonkey: ['Brendan Eich'],
+  dart: ['Lars Bak', 'Kasper Lund'],
+  qt: ['Haavard Nord', 'Eirik Chambe-Eng'],
+  scipy: ['Travis Oliphant', 'Eric Jones', 'Pearu Peterson'],
+  lynx: ['Lou Montulli', 'Michael Grobe', 'Charles Rezac'],
+  'matrix-protocol': ['Matthew Hodgson', 'Amandine Le Pape'],
+  openvpn: ['James Yonan'],
+  couchdb: ['Damien Katz'],
+  toml: ['Tom Preston-Werner'],
   fsf: ['Richard Stallman'],
   gpl: ['Richard Stallman'],
   lgpl: ['Richard Stallman'],
