@@ -152,6 +152,17 @@ export const tools: ComputerDatum = {
               year: 2017,
               era: 'modern',
               kind: 'concept',
+              children: [
+                {
+                  id: 'wasm-3',
+                  name: 'WebAssembly 3.0',
+                  year: 2025,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'The third version of the standard, declared complete on 17 September 2025. It added a 64 bit address space, several memories per module, garbage collected types, typed references, tail calls and exception handling, which let languages such as Java, Kotlin and Dart compile to it.',
+                },
+              ],
               summary:
                 'A portable, sandboxed binary instruction format. Compiled languages in the browser at near-native speed, and increasingly outside it.',
             },

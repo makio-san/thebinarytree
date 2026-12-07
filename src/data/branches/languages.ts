@@ -807,6 +807,15 @@ export const languages: ComputerDatum = {
             'Brendan Eich wrote it at Netscape in ten days. Being the browser’s only language made it the most widely deployed runtime in the world.',
           children: [
             {
+              id: 'temporal-js',
+              name: 'Temporal',
+              year: 2025,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'The modern date and time API for JavaScript, with time zones, calendars and exact instants, replacing the Date object copied from Java in 1995. It first shipped in Firefox 139 in May 2025, then in Chrome 144 in January 2026 and Node.js 26 in May 2026.',
+            },
+            {
               id: 'nodejs',
               name: 'Node.js',
               year: 2009,
