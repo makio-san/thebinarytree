@@ -540,6 +540,15 @@ export const media = group(
           { origin: 'USA' },
         ),
         item(
+          'figma',
+          'Figma',
+          2016,
+          'modern',
+          'concept',
+          'An interface design tool that runs in the browser and lets several people edit one design at once, drawing its vectors with WebGL. Its first public release was in September 2016.',
+          { origin: 'USA' },
+        ),
+        item(
           'truetype',
           'TrueType',
           1991,

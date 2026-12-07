@@ -939,6 +939,17 @@ export const frontier: ComputerDatum = {
           origin: 'USA',
           summary:
             'Put a quantum processor on the cloud for anyone to use, and took the field out of the academic lab.',
+          children: [
+            {
+              id: 'qiskit',
+              name: 'Qiskit',
+              year: 2017,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'IBM Research’s open source Python toolkit for writing quantum circuits and running them on real quantum processors or on simulators.',
+            },
+          ],
         },
         {
           id: 'sycamore',

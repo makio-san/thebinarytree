@@ -433,6 +433,7 @@ export const CREATORS: Record<string, string[]> = {
   'mega-drive': ['Hideki Sato'],
   playstation: ['Ken Kutaragi'],
   'playstation-2': ['Ken Kutaragi'],
+  'playstation-3': ['Ken Kutaragi'],
   xbox: ['Seamus Blackley', 'Kevin Bachus', 'Ted Hase', 'Otto Berkes'],
   switch: ['Yoshiaki Koizumi', 'Shinya Takahashi'],
   'wolfenstein-3d': ['John Carmack'],
@@ -574,6 +575,7 @@ export const CREATORS: Record<string, string[]> = {
   'i-mode': ['Takeshi Natsuno', 'Mari Matsunaga'],
   emoji: ['Shigetaka Kurita'],
   whatsapp: ['Jan Koum', 'Brian Acton'],
+  wechat: ['Allen Zhang'],
   'fibre-proposal': ['Charles Kao', 'George Hockham'],
   'low-loss-fibre': ['Robert Maurer', 'Donald Keck', 'Peter Schultz'],
   edfa: ['David Payne', 'Emmanuel Desurvire'],
@@ -696,6 +698,7 @@ export const CREATORS: Record<string, string[]> = {
   twitch: ['Justin Kan', 'Emmett Shear'],
   autocad: ['John Walker'],
   photoshop: ['Thomas Knoll', 'John Knoll'],
+  figma: ['Dylan Field', 'Evan Wallace'],
   renderman: ['Ed Catmull', 'Pat Hanrahan'],
   pdf: ['John Warnock', 'Charles Geschke'],
   'qr-code': ['Masahiro Hara'],
@@ -829,6 +832,7 @@ export const CREATORS: Record<string, string[]> = {
   cockroachdb: ['Spencer Kimball', 'Peter Mattis', 'Ben Darnell'],
   icq: ['Yair Goldfinger', 'Sefi Vigiser', 'Amnon Amir', 'Arik Vardi', 'Yossi Vardi'],
   lean: ['Leonardo de Moura'],
+  'tla-plus': ['Leslie Lamport'],
   'strassen-algorithm': ['Volker Strassen'],
   'kolmogorov-complexity': ['Andrey Kolmogorov'],
   cmake: ['Andy Cedilnik', 'Bill Hoffman', 'Brad King', 'Ken Martin', 'Alexander Neundorf'],
@@ -871,6 +875,8 @@ export const CREATORS: Record<string, string[]> = {
   'mixture-of-experts': ['Robert A. Jacobs', 'Michael I. Jordan', 'Steven J. Nowlan', 'Geoffrey Hinton'],
   pebble: ['Eric Migicovsky'],
   roblox: ['David Baszucki', 'Erik Cassel'],
+  mypy: ['Jukka Lehtosalo'],
+  ty: ['Astral'],
 }
 
 const NONE: readonly string[] = []
