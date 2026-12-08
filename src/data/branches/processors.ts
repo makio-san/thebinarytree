@@ -49,7 +49,8 @@ export const processors: ComputerDatum = {
               era: 'transistor',
               kind: 'machine',
               origin: 'USA',
-              summary: 'The first fully transistorised computer: 700 transistors, 100 watts.',
+              summary:
+                'Bell Labs’ transistor computer for the US Air Force, completed in 1954 with 684 transistors and over 10,000 germanium diodes. It is claimed as the first fully transistorised computer, but its 1 MHz clock was powered by a vacuum tube supply, so the claim is disputed.',
             },
             {
               id: 'mosfet',
@@ -136,6 +137,16 @@ export const processors: ComputerDatum = {
               summary:
                 'Chip patterning with 13.5 nm extreme ultraviolet light, in high volume manufacturing from 2019. As of 2025 ASML is the only company selling the machines, which leading 5 nm and 3 nm chips depend on.',
             },
+            {
+              id: 'tsmc',
+              name: 'TSMC and the Foundry Model',
+              year: 1987,
+              era: 'micro',
+              kind: 'concept',
+              origin: 'Taiwan',
+              summary:
+                'Morris Chang founded the Taiwan Semiconductor Manufacturing Company in 1987 as the first dedicated semiconductor foundry, making chips that other companies design. Splitting design from manufacture is what lets fabless companies such as Nvidia and Qualcomm exist.',
+            },
           ],
         },
         {
@@ -146,7 +157,7 @@ export const processors: ComputerDatum = {
           kind: 'component',
           origin: 'USA',
           summary:
-            'The Intel 1103 held a bit in one transistor and one capacitor. It wiped core memory off the market and is still main memory today.',
+            'Memory that keeps each bit as a charge on a capacitor and must refresh it. Robert Dennard invented the one transistor cell at IBM in 1966; the first commercial DRAM, Intel’s 1103 of October 1970, still used a three transistor cell from Honeywell. It replaced core memory in many machines and is still main memory today.',
           children: [
             {
               id: 'high-bandwidth-memory',
@@ -176,7 +187,7 @@ export const processors: ComputerDatum = {
           kind: 'component',
           origin: 'Japan',
           summary:
-            'Fujio Masuoka developed erasable non volatile memory at Toshiba. The basis of the phone and the SSD.',
+            'Fujio Masuoka invented it at Toshiba in 1980, and he and his colleagues presented NOR flash in 1984 and NAND flash in 1987. The basis of the phone and the SSD.',
           children: [
             {
               id: 'xpoint-3d',
@@ -245,7 +256,8 @@ export const processors: ComputerDatum = {
               era: 'micro',
               kind: 'processor',
               origin: 'USA',
-              summary: 'The first 8 bit microprocessor, originally designed for a terminal project.',
+              summary:
+                'An early 8 bit microprocessor, introduced in April 1972. Computer Terminal Corporation designed its architecture for the Datapoint 2200 terminal and Intel built it.',
               children: [
                 {
                   id: 'intel-8080',
@@ -364,7 +376,7 @@ export const processors: ComputerDatum = {
                                                       kind: 'processor',
                                                       origin: 'USA',
                                                       summary:
-                                                        'The memory controller and the graphics core moved inside the processor.',
+                                                        'The memory controller moved inside the processor with Nehalem in November 2008. Graphics followed in the same package in January 2010, and onto the same die with Sandy Bridge in 2011.',
                                                       children: [
                                                         {
                                                           id: 'intel-sgx',
@@ -461,12 +473,12 @@ export const processors: ComputerDatum = {
                 {
                   id: 'wdc-65c816',
                   name: 'WDC 65C816',
-                  year: 1983,
+                  year: 1984,
                   era: 'micro',
                   kind: 'processor',
                   origin: 'USA',
                   summary:
-                    'The 16 bit compatible successor to the 6502, used in the Apple IIGS and the Super Nintendo.',
+                    'The 16 bit compatible successor to the 6502, finished in March 1984 and fully released in 1985. Used in the Apple IIGS and, modified, the Super Nintendo.',
                 },
               ],
             },
@@ -481,7 +493,7 @@ export const processors: ComputerDatum = {
           origin: 'USA',
           summary:
             'Federico Faggin left Intel and built a chip that ran 8080 software but did more. The processor of the ZX Spectrum, MSX, and countless embedded devices.',
-          facts: ['Some variants are still in production'],
+          facts: ['In production until 2024, 48 years after release'],
         },
         {
           id: 'tms1000',
@@ -491,7 +503,7 @@ export const processors: ComputerDatum = {
           kind: 'processor',
           origin: 'USA',
           summary:
-            'The first microcontroller, combining processor, memory, and I/O on one chip. It went into everything from calculators to toys.',
+            'The first high volume, general purpose commercial microcontroller, combining processor, memory, and I/O on one chip. Its designers had built TI’s first single chip microcontroller, the TMS1802NC calculator chip, in 1971.',
         },
       ],
     },
@@ -677,7 +689,7 @@ export const processors: ComputerDatum = {
                       kind: 'processor',
                       origin: 'England',
                       summary:
-                        'The core that made the mobile phone possible. Billions were produced; the Game Boy Advance used it too.',
+                        'The core that added the 16 bit Thumb instructions. It ran the Nokia 6110, the first ARM powered GSM phone, and the Nokia phones after it, and the Game Boy Advance used it too.',
                       children: [
                         {
                           id: 'arm-cortex-a',
@@ -687,7 +699,7 @@ export const processors: ComputerDatum = {
                           kind: 'processor',
                           origin: 'England',
                           summary:
-                            'The application processor family of the smartphone era. Most processors in the world today are from this line.',
+                            'ARM’s application processor family of the smartphone era, from the ARMv7-A Cortex-A8 to today’s ARMv9 cores.',
                           children: [
                             {
                               id: 'apple-a4',
@@ -712,7 +724,36 @@ export const processors: ComputerDatum = {
                                 },
                               ],
                             },
+                            {
+                              id: 'snapdragon',
+                              name: 'Qualcomm Snapdragon',
+                              year: 2007,
+                              era: 'modern',
+                              kind: 'processor',
+                              summary:
+                                'Qualcomm’s systems on chip, produced from November 2007, with an ARM based CPU, an Adreno GPU, signal processors and often a cellular modem in one package. The first ones used Scorpion, a core Qualcomm designed itself, and later ones mix licensed ARM cores with in house ones.',
+                            },
+                            {
+                              id: 'arm-neoverse',
+                              name: 'Arm Neoverse',
+                              year: 2019,
+                              era: 'modern',
+                              kind: 'processor',
+                              origin: 'England',
+                              summary:
+                                'Arm’s cores for servers and data centres. The first, Neoverse N1, announced on 20 February 2019, was derived from the Cortex-A76 and became the core of the 64 core AWS Graviton2 and the Ampere Altra.',
+                            },
                           ],
+                        },
+                        {
+                          id: 'arm-trustzone',
+                          name: 'ARM TrustZone',
+                          year: 2004,
+                          era: 'modern',
+                          kind: 'concept',
+                          origin: 'England',
+                          summary:
+                            'Security extensions that run secure code in a domain of its own beside the normal operating system on the same ARM processor. Announced in 2003, it first came in the ARM1176JZ-S and ARM1176JZF-S cores, released to partners in 2004.',
                         },
                       ],
                     },
@@ -731,6 +772,17 @@ export const processors: ComputerDatum = {
           origin: 'USA',
           summary:
             'A royalty free, open instruction set that started at Berkeley. Spreading fast because you can design a processor without paying for a licence.',
+          children: [
+            {
+              id: 'risc-v-vector',
+              name: 'RISC-V Vector Extension',
+              year: 2021,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'The vector instructions of RISC-V, known as RVV. Version 1.0 was ratified by RISC-V International in 2021.',
+            },
+          ],
         },
       ],
     },
@@ -778,7 +830,7 @@ export const processors: ComputerDatum = {
                   kind: 'processor',
                   origin: 'USA',
                   summary:
-                    'A chiplet approach that made high core counts cheap, and restored the balance in the server market.',
+                    'AMD’s return to the high end after years of retreat, in Ryzen from March 2017 and Epyc servers from June 2017. From Zen 2 in 2019 the processors were built from chiplets, which made high core counts cheap.',
                   children: [
                     {
                       id: 'amd-zen-6',
@@ -788,6 +840,16 @@ export const processors: ComputerDatum = {
                       kind: 'processor',
                       summary:
                         'The sixth generation of AMD’s Zen microarchitecture. AMD announced the first chips to use it, the Epyc 9006 server processors codenamed Venice, on 23 July 2026, along with a dense variant of up to 256 cores.',
+                    },
+                    {
+                      id: 'amd-3d-v-cache',
+                      name: 'AMD 3D V-Cache',
+                      year: 2022,
+                      era: 'modern',
+                      kind: 'component',
+                      origin: 'USA',
+                      summary:
+                        'A 64 MB slab of cache bonded copper to copper on top of a Zen 3 compute die. The Ryzen 7 5800X3D of 20 April 2022 was the first PC processor with stacked L3 cache.',
                     },
                   ],
                 },
