@@ -139,6 +139,17 @@ export const security: ComputerDatum = {
           origin: 'USA',
           summary:
             'Two parties agree a shared secret over a channel anyone can read. Published openly, which was itself a break with how cryptography had always been done.',
+          children: [
+            {
+              id: 'signal-protocol',
+              name: 'Signal Protocol',
+              year: 2013,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A cryptographic protocol for end to end encrypted messaging and calls. Trevor Perrin and Moxie Marlinspike started it at Open Whisper Systems in 2013 for the TextSecure app, which became Signal, and WhatsApp later adopted it. Its handshake is built on elliptic curve Diffie-Hellman.',
+            },
+          ],
         },
         {
           id: 'rsa',
@@ -159,6 +170,17 @@ export const security: ComputerDatum = {
               origin: 'International',
               summary:
                 'The ITU standard format for public key certificates, first issued in July 1988 alongside the X.500 directory. Every TLS certificate behind HTTPS is an X.509 certificate.',
+              children: [
+                {
+                  id: 'certificate-transparency',
+                  name: 'Certificate Transparency',
+                  year: 2013,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'Public append only logs of every certificate a trusted authority issues, so a wrongly issued one can be spotted. Ben Laurie, Adam Langley and Emilia Kasper began the work at Google in 2011 after the DigiNotar compromise, and it was published as RFC 6962 in 2013.',
+                },
+              ],
             },
             {
               id: 'homomorphic-encryption',
@@ -209,6 +231,17 @@ export const security: ComputerDatum = {
           kind: 'concept',
           summary:
             'Algorithms chosen to survive Shor’s. Being standardised now because traffic recorded today can be decrypted later.',
+          children: [
+            {
+              id: 'ml-kem',
+              name: 'ML-KEM (Kyber)',
+              year: 2024,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A key encapsulation mechanism built on a lattice problem, submitted to NIST as Kyber in 2017. It won the competition for the first post-quantum standard and was published as FIPS 203 in August 2024.',
+            },
+          ],
         },
         {
           id: 'webauthn',
@@ -334,6 +367,43 @@ export const security: ComputerDatum = {
           kind: 'concept',
           summary:
             'A ransomware worm that encrypted Windows machines in 150 countries in May 2017. It spread through EternalBlue, an NSA exploit leaked a month earlier, mostly on machines missing a patch that already existed.',
+        },
+        {
+          id: 'mirai',
+          name: 'Mirai',
+          year: 2016,
+          era: 'modern',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'Malware that turned IP cameras and home routers running Linux into a botnet. Found in August 2016, it drove some of the largest denial of service attacks seen, including the October 2016 attack on Dyn, and its source was then published for anyone to reuse.',
+        },
+        {
+          id: 'notpetya',
+          name: 'NotPetya',
+          year: 2017,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'Destructive malware disguised as ransomware, spread on 27 June 2017 through an update of the Ukrainian accounting program M.E.Doc. Most infections were in Ukraine, and the US and UK governments blamed the Russian military intelligence agency, the GRU.',
+        },
+        {
+          id: 'solarwinds-hack',
+          name: 'SolarWinds Supply Chain Attack',
+          year: 2020,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'Attackers suspected of working for the Russian government planted code in updates of SolarWinds Orion, network monitoring software, from March 2020, reaching US federal agencies and thousands of other organisations. FireEye found it in December 2020 while investigating the theft of its own tools.',
+        },
+        {
+          id: 'xz-utils-backdoor',
+          name: 'XZ Utils Backdoor',
+          year: 2024,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A backdoor planted in the XZ Utils compression library in February 2024 by "Jia Tan", a contributor who had spent over two years gaining maintainer trust. Andres Freund found it on 29 March 2024, before the affected versions reached most production systems.',
         },
         {
           id: 'buffer-overflow',

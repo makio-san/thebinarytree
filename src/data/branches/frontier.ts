@@ -107,6 +107,17 @@ export const frontier: ComputerDatum = {
           origin: 'USA',
           summary:
             'Building a supercomputer at NASA out of ordinary PCs on a network. It made high performance computing cheap, and it is the logic of today’s data centres.',
+          children: [
+            {
+              id: 'infiniband',
+              name: 'InfiniBand',
+              year: 1999,
+              era: 'modern',
+              kind: 'network',
+              summary:
+                'A switched fabric networking standard with very high throughput and very low latency, used to connect the nodes of supercomputers and their storage. It came from the 1999 merger of two competing designs, Future I/O and Next Generation I/O, and from 2014 to June 2016 it was the most used interconnect on the TOP500 list.',
+            },
+          ],
         },
         {
           id: 'asci-red',
@@ -256,6 +267,17 @@ export const frontier: ComputerDatum = {
                   kind: 'device',
                   summary:
                     'Palmer Luckey’s low cost virtual reality headset, shipped to developers as DK1 in March 2013, with the consumer version following in 2016. It restarted consumer VR.',
+                  children: [
+                    {
+                      id: 'openxr',
+                      name: 'OpenXR',
+                      year: 2019,
+                      era: 'modern',
+                      kind: 'concept',
+                      summary:
+                        'The Khronos Group’s open, royalty free standard for talking to virtual and augmented reality headsets. Announced in 2017, it reached version 1.0 at SIGGRAPH on 29 July 2019.',
+                    },
+                  ],
                 },
               ],
             },
@@ -354,6 +376,17 @@ export const frontier: ComputerDatum = {
                       kind: 'concept',
                       summary:
                         'An open standard for programs that run across CPUs, GPUs and other accelerators from any vendor. Apple wrote the initial proposal, the Khronos Group approved version 1.0 in December 2008, and it first shipped with Mac OS X Snow Leopard in August 2009.',
+                      children: [
+                        {
+                          id: 'sycl',
+                          name: 'SYCL',
+                          year: 2015,
+                          era: 'modern',
+                          kind: 'language',
+                          summary:
+                            'A Khronos standard for writing code for CPUs, GPUs and other accelerators in a single source file of standard C++. Announced in 2014, its final 1.2 specification was released on 11 May 2015.',
+                        },
+                      ],
                     },
                     {
                       id: 'nvlink',
@@ -439,6 +472,15 @@ export const frontier: ComputerDatum = {
               summary:
                 'The method that made multilayer networks trainable came into wide use, and put neural networks back on the agenda.',
               children: [
+                {
+                  id: 'mixture-of-experts',
+                  name: 'Mixture of Experts',
+                  year: 1991,
+                  era: 'micro',
+                  kind: 'concept',
+                  summary:
+                    'A network split into expert subnetworks with a gate that learns which experts should handle each input, described by Jacobs, Jordan, Nowlan and Hinton in 1991. Large language models such as DeepSeek’s now use sparse versions of it to run only part of the network per token.',
+                },
                 {
                   id: 'lstm',
                   name: 'LSTM',
@@ -638,6 +680,16 @@ export const frontier: ComputerDatum = {
                                   summary:
                                     'OpenAI’s second GPT model, a direct scale up of the first with ten times the parameters and data, trained on 8 million web pages. It was released in stages through 2019, ending with the full 1.5 billion parameter model in November.',
                                 },
+                                {
+                                  id: 'mistral-ai',
+                                  name: 'Mistral AI',
+                                  year: 2023,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  origin: 'France',
+                                  summary:
+                                    'A Paris company founded in April 2023 by Arthur Mensch, formerly of Google DeepMind, and Guillaume Lample and Timothée Lacroix, formerly of Meta. It releases many of its models with open weights and is the main beneficiary of Europe’s push for AI of its own.',
+                                },
                               ],
                             },
                             {
@@ -778,6 +830,16 @@ export const frontier: ComputerDatum = {
               summary:
                 'A recurrent network in which every neuron connects to every other, and stored patterns are recalled by settling into low points of an energy function. John Hopfield’s 1982 paper borrowed the method from the physics of spin glasses.',
             },
+            {
+              id: 'support-vector-machine',
+              name: 'Support Vector Machine',
+              year: 1992,
+              era: 'micro',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A supervised learning model that separates classes with the widest possible margin, developed at AT&T Bell Laboratories. In 1992 Bernhard Boser, Isabelle Guyon and Vladimir Vapnik applied the kernel trick so it could classify nonlinear data, and Corinna Cortes and Vapnik published the soft margin form in 1995.',
+            },
           ],
         },
         {
@@ -917,6 +979,17 @@ export const frontier: ComputerDatum = {
           origin: 'USA',
           summary:
             'Put a quantum processor on the cloud for anyone to use, and took the field out of the academic lab.',
+          children: [
+            {
+              id: 'qiskit',
+              name: 'Qiskit',
+              year: 2017,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'IBM Research’s open source Python toolkit for writing quantum circuits and running them on real quantum processors or on simulators.',
+            },
+          ],
         },
         {
           id: 'sycamore',

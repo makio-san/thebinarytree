@@ -431,6 +431,7 @@ export const CREATORS: Record<string, string[]> = {
   'mega-drive': ['Hideki Sato'],
   playstation: ['Ken Kutaragi'],
   'playstation-2': ['Ken Kutaragi'],
+  'playstation-3': ['Ken Kutaragi'],
   xbox: ['Seamus Blackley', 'Kevin Bachus', 'Ted Hase', 'Otto Berkes'],
   switch: ['Yoshiaki Koizumi', 'Shinya Takahashi'],
   'wolfenstein-3d': ['John Carmack'],
@@ -512,6 +513,9 @@ export const CREATORS: Record<string, string[]> = {
   'oculus-rift': ['Palmer Luckey'],
   'project-jupyter': ['Fernando Pérez', 'Brian Granger'],
   'tls-1-3': ['Eric Rescorla'],
+  'encrypted-client-hello': ['Eric Rescorla', 'Kazuho Oku', 'Nick Sullivan', 'Christopher A. Wood'],
+  acme: ['Richard Barnes', 'Jacob Hoffman-Andrews', 'Daniel McCarney', 'James Kasten'],
+  mlir: ['Chris Lattner', 'Tatiana Shpeisman'],
   wireguard: ['Jason A. Donenfeld'],
   ebpf: ['Alexei Starovoitov', 'Daniel Borkmann'],
   finfet: ['Digh Hisamoto', 'Chenming Hu'],
@@ -571,6 +575,7 @@ export const CREATORS: Record<string, string[]> = {
   'i-mode': ['Takeshi Natsuno', 'Mari Matsunaga'],
   emoji: ['Shigetaka Kurita'],
   whatsapp: ['Jan Koum', 'Brian Acton'],
+  wechat: ['Allen Zhang'],
   'fibre-proposal': ['Charles Kao', 'George Hockham'],
   'low-loss-fibre': ['Robert Maurer', 'Donald Keck', 'Peter Schultz'],
   edfa: ['David Payne', 'Emmanuel Desurvire'],
@@ -693,6 +698,7 @@ export const CREATORS: Record<string, string[]> = {
   twitch: ['Justin Kan', 'Emmett Shear'],
   autocad: ['John Walker'],
   photoshop: ['Thomas Knoll', 'John Knoll'],
+  figma: ['Dylan Field', 'Evan Wallace'],
   renderman: ['Ed Catmull', 'Pat Hanrahan'],
   pdf: ['John Warnock', 'Charles Geschke'],
   'qr-code': ['Masahiro Hara'],
@@ -747,6 +753,18 @@ export const CREATORS: Record<string, string[]> = {
   markdown: ['John Gruber', 'Aaron Swartz'],
   webkit: ['Lisa Melton'],
   tor: ['Paul Syverson', 'Roger Dingledine', 'Nick Mathewson'],
+
+  // Scout inbox 2026-11-25 (second run) and web reader inbox 2026-11-25
+  alohanet: ['Norman Abramson', 'Franklin Kuo'],
+  'actor-model': ['Carl Hewitt', 'Peter Bishop', 'Richard Steiger'],
+  csp: ['Tony Hoare'],
+  dbase: ['Wayne Ratliff'],
+  hypercard: ['Bill Atkinson', 'Dan Winkler'],
+  'perlin-noise': ['Ken Perlin'],
+  'support-vector-machine': ['Bernhard Boser', 'Isabelle Guyon', 'Vladimir Vapnik'],
+  'signal-protocol': ['Trevor Perrin', 'Moxie Marlinspike'],
+  ext4: ["Theodore Ts'o"],
+  tsmc: ['Morris Chang'],
 
   // Scout inbox 2026-11-23
   'hamming-code': ['Richard Hamming'],
@@ -814,6 +832,7 @@ export const CREATORS: Record<string, string[]> = {
   cockroachdb: ['Spencer Kimball', 'Peter Mattis', 'Ben Darnell'],
   icq: ['Yair Goldfinger', 'Sefi Vigiser', 'Amnon Amir', 'Arik Vardi', 'Yossi Vardi'],
   lean: ['Leonardo de Moura'],
+  'tla-plus': ['Leslie Lamport'],
   'strassen-algorithm': ['Volker Strassen'],
   'kolmogorov-complexity': ['Andrey Kolmogorov'],
   cmake: ['Andy Cedilnik', 'Bill Hoffman', 'Brad King', 'Ken Martin', 'Alexander Neundorf'],
@@ -854,6 +873,21 @@ export const CREATORS: Record<string, string[]> = {
   nix: ['Eelco Dolstra'],
   fidonet: ['Tom Jennings'],
   ffmpeg: ['Fabrice Bellard'],
+
+  // Scout inbox 2026-11-30
+  gnome: ['Miguel de Icaza', 'Federico Mena'],
+  kde: ['Matthias Ettrich'],
+  'apache-lucene': ['Doug Cutting'],
+  'apache-solr': ['Yonik Seeley'],
+  openid: ['Brad Fitzpatrick'],
+  'mistral-ai': ['Arthur Mensch', 'Guillaume Lample', 'Timothée Lacroix'],
+  mirai: ['Paras Jha', 'Josiah White', 'Dalton Norman'],
+  'certificate-transparency': ['Ben Laurie', 'Adam Langley', 'Emilia Kasper'],
+  'mixture-of-experts': ['Robert A. Jacobs', 'Michael I. Jordan', 'Steven J. Nowlan', 'Geoffrey Hinton'],
+  pebble: ['Eric Migicovsky'],
+  roblox: ['David Baszucki', 'Erik Cassel'],
+  mypy: ['Jukka Lehtosalo'],
+  ty: ['Astral'],
 }
 
 const NONE: readonly string[] = []

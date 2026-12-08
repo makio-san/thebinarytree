@@ -262,6 +262,15 @@ export const dataStores: ComputerDatum = {
             'A relational database as a library writing to one file, with no server. Probably the most widely deployed database engine in existence: it ships inside phones, browsers and aircraft.',
           facts: ['Public domain', 'Tested to a level closer to avionics than to typical software'],
         },
+        {
+          id: 'dbase',
+          name: 'dBase',
+          year: 1978,
+          era: 'personal',
+          kind: 'concept',
+          summary:
+            'One of the first database management systems for microcomputers and the most successful of its day. Wayne Ratliff released it as Vulcan in 1978, and Ashton-Tate licensed it in 1980 and sold it as dBASE II.',
+        },
       ],
     },
     {
@@ -350,6 +359,15 @@ export const dataStores: ComputerDatum = {
               summary:
                 'A column-oriented database for analytical queries answered in real time. Yandex built it to power its Metrica web analytics, where it went into production in 2012, and released it as open source on 15 June 2016.',
             },
+            {
+              id: 'dremel',
+              name: 'Dremel and BigQuery',
+              year: 2010,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'Google’s system for interactive queries over very large datasets, described in a 2010 paper. It is the query engine behind BigQuery, announced in May 2010, and it inspired Apache Drill and Impala.',
+            },
           ],
         },
         {
@@ -401,6 +419,18 @@ export const dataStores: ComputerDatum = {
               origin: 'USA',
               summary:
                 'Kept intermediate results in memory instead of writing them to disk between stages, which made iterative work practical.',
+              children: [
+                {
+                  id: 'delta-lake',
+                  name: 'Delta Lake',
+                  year: 2019,
+                  era: 'modern',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'A table format that brings ACID transactions to the files of a data lake. Databricks launched it in October 2017, opened the source in 2019 and gave it to the Linux Foundation that October.',
+                },
+              ],
             },
           ],
         },

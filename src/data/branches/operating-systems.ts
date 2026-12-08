@@ -451,6 +451,15 @@ export const operatingSystems: ComputerDatum = {
                             'The init system and service manager that runs as process 1 on nearly every Linux distribution since about 2015. It replaced shell script startup and brought logging, devices and logins under one suite.',
                         },
                         {
+                          id: 'ext4',
+                          name: 'ext4',
+                          year: 2008,
+                          era: 'modern',
+                          kind: 'concept',
+                          summary:
+                            'A journaling file system for Linux, developed as the successor to ext3 after Theodore Ts’o announced the plan in June 2006. It was marked stable in Linux 2.6.28, released on 25 December 2008, and Google chose it for Android 2.3.',
+                        },
+                        {
                           id: 'cgroups',
                           name: 'cgroups',
                           year: 2007,
@@ -506,9 +515,56 @@ export const operatingSystems: ComputerDatum = {
                           summary:
                             'Eelco Dolstra’s package manager from 2003, with its own functional programming language for configuring Unix and Unix-like systems.',
                         },
+                        {
+                          id: 'webos',
+                          name: 'webOS',
+                          year: 2009,
+                          era: 'mobile',
+                          kind: 'os',
+                          summary:
+                            'A multitasking system on the Linux kernel that Palm launched in 2009 on the Pre smartphone. HP bought Palm and opened the source, and LG has run it on its smart TVs since 2014.',
+                        },
+                        {
+                          id: 'gnome',
+                          name: 'GNOME',
+                          year: 1997,
+                          era: 'modern',
+                          kind: 'os',
+                          summary:
+                            'A free desktop environment for Linux and BSD, started by Miguel de Icaza and Federico Mena on 15 August 1997, partly because KDE relied on a Qt toolkit that was not yet free software. Today it is the GNOME Shell plus a set of core applications, with Red Hat as the largest contributor.',
+                        },
+                        {
+                          id: 'kde',
+                          name: 'KDE',
+                          year: 1996,
+                          era: 'modern',
+                          kind: 'os',
+                          origin: 'Germany',
+                          summary:
+                            'A free software community founded in 1996 by Matthias Ettrich, a student at the University of Tübingen, to build a desktop on Trolltech’s Qt toolkit. Its products include the Plasma desktop and applications such as Krita and Kdenlive.',
+                        },
+                        {
+                          id: 'alpine-linux',
+                          name: 'Alpine Linux',
+                          year: 2005,
+                          era: 'modern',
+                          kind: 'os',
+                          summary:
+                            'A small, security minded Linux distribution first released in August 2005, which uses musl, BusyBox and OpenRC instead of glibc, GNU coreutils and systemd. Its size and quick start made it a common base for containers.',
+                        },
                       ],
                     },
                   ],
+                },
+                {
+                  id: 'chroot',
+                  name: 'chroot',
+                  year: 1979,
+                  era: 'network',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'A Unix system call that changes the apparent root directory of a process, so a program cannot name files outside a chosen directory tree. It was introduced during the development of Version 7 Unix in 1979, and FreeBSD expanded the idea into the jail in 2000.',
                 },
               ],
             },

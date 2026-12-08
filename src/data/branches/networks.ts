@@ -38,6 +38,25 @@ export const networks: ComputerDatum = {
           summary:
             'Leonard Kleinrock modelled delay and queueing in data networks, giving packet networks their mathematical basis.',
         },
+        {
+          id: 'alohanet',
+          name: 'ALOHAnet',
+          year: 1971,
+          era: 'network',
+          kind: 'network',
+          origin: 'USA',
+          summary:
+            'A packet radio network at the University of Hawaii, begun in 1968 under Norman Abramson and Franklin Kuo and operational in June 1971, the first public demonstration of a wireless packet data network. A station sent without waiting and sent again if no acknowledgement came back, a random access method later used in Ethernet and Wi-Fi.',
+        },
+        {
+          id: 'x-25',
+          name: 'X.25',
+          year: 1976,
+          era: 'network',
+          kind: 'network',
+          summary:
+            'A protocol suite for packet switched wide area networks, finalised by the CCITT in 1976. Telephone companies ran public data networks on it from the late 1970s to the 1990s, and cash machines and card payments used it.',
+        },
       ],
     },
     {
@@ -200,6 +219,17 @@ export const networks: ComputerDatum = {
               kind: 'network',
               summary:
                 'The Lightweight Directory Access Protocol, a lighter way to reach X.500 directories over TCP/IP, first published as RFC 1487 in 1993. It became the usual central store for user accounts and passwords inside organisations.',
+              children: [
+                {
+                  id: 'openid',
+                  name: 'OpenID',
+                  year: 2005,
+                  era: 'modern',
+                  kind: 'network',
+                  summary:
+                    'A decentralized login standard that Brad Fitzpatrick, creator of LiveJournal, developed in May 2005, letting one identity provider sign a user in to many unrelated sites. OpenID Connect later rebuilt it as a layer on top of OAuth 2.0.',
+                },
+              ],
             },
             {
               id: 'dhcp',
@@ -219,6 +249,17 @@ export const networks: ComputerDatum = {
               kind: 'network',
               summary:
                 'A tiny publish and subscribe messaging protocol, written by Andy Stanford-Clark and Arlen Nipper in 1999 to monitor oil pipelines over expensive satellite links. It became the common language of the Internet of things and an OASIS and ISO standard.',
+              children: [
+                {
+                  id: 'rabbitmq',
+                  name: 'RabbitMQ',
+                  year: 2007,
+                  era: 'modern',
+                  kind: 'component',
+                  summary:
+                    'An open source message broker written in Erlang that originally implemented AMQP, begun in 2007 by Rabbit Technologies, a joint venture of LShift and CohesiveFT. It later added MQTT and STOMP, and passed through SpringSource, VMware and Pivotal.',
+                },
+              ],
             },
             {
               id: 'gopher',
@@ -327,6 +368,16 @@ export const networks: ComputerDatum = {
           kind: 'network',
           origin: 'Sweden',
           summary: 'A short range personal area standard, named after a Danish king.',
+        },
+        {
+          id: 'nfs',
+          name: 'Network File System',
+          year: 1984,
+          era: 'network',
+          kind: 'network',
+          origin: 'USA',
+          summary:
+            'A distributed file system protocol developed at Sun Microsystems in 1984, which lets a client use files over a network much as it uses local storage. Every version after the first is published as an RFC, so anyone can implement it.',
         },
       ],
     },
@@ -441,6 +492,17 @@ export const networks: ComputerDatum = {
                   kind: 'concept',
                   summary:
                     'A free, automated certificate authority run by the nonprofit Internet Security Research Group, out of beta in April 2016. It made HTTPS the default on the web and is now the largest certificate authority in the world.',
+                  children: [
+                    {
+                      id: 'acme',
+                      name: 'ACME',
+                      year: 2019,
+                      era: 'modern',
+                      kind: 'network',
+                      summary:
+                        'The protocol that lets a web server prove it controls a domain and get a certificate with no human in the loop. Designed by the Internet Security Research Group for Let’s Encrypt and published as RFC 8555 in March 2019.',
+                    },
+                  ],
                 },
                 {
                   id: 'tls-1-3',
@@ -450,6 +512,17 @@ export const networks: ComputerDatum = {
                   kind: 'network',
                   summary:
                     'The 2018 revision of TLS, RFC 8446, which cut the handshake to one round trip and dropped old, weak ciphers. It is the version QUIC and HTTP/3 are built on.',
+                  children: [
+                    {
+                      id: 'encrypted-client-hello',
+                      name: 'Encrypted Client Hello',
+                      year: 2026,
+                      era: 'modern',
+                      kind: 'network',
+                      summary:
+                        'A TLS extension that encrypts the opening ClientHello, which hides the name of the site being visited from anyone watching the network. Published as RFC 9849 in March 2026, with RFC 9848 for advertising its keys in DNS.',
+                    },
+                  ],
                 },
               ],
             },
@@ -532,6 +605,26 @@ export const networks: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A browser running each tab in its own process, with the fast V8 JavaScript engine. It made web applications competitive with desktop software.',
+            },
+            {
+              id: 'apache-lucene',
+              name: 'Apache Lucene',
+              year: 1999,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A full text search library that Doug Cutting wrote in Java in 1999. It joined Apache in September 2001 and became the usual foundation for production search, Solr and Elasticsearch included.',
+              children: [
+                {
+                  id: 'apache-solr',
+                  name: 'Apache Solr',
+                  year: 2004,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'A search server built on Lucene, written by Yonik Seeley at CNET Networks in 2004 to search the company website and donated to Apache in January 2006. It wraps the library in HTTP APIs, faceted search and replication.',
+                },
+              ],
             },
           ],
         },
@@ -626,6 +719,16 @@ export const networks: ComputerDatum = {
               ],
             },
           ],
+        },
+        {
+          id: 'minitel',
+          name: 'Minitel',
+          year: 1980,
+          era: 'network',
+          kind: 'network',
+          origin: 'France',
+          summary:
+            'A French videotex service reached over telephone lines, launched as an experiment in Saint-Malo in July 1980 and sold across France from 1982. It offered shopping, train tickets, a telephone directory and chat years before the web, and ran until 30 June 2012.',
         },
         {
           id: 'icq',
