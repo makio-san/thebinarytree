@@ -38,6 +38,25 @@ export const networks: ComputerDatum = {
           summary:
             'Leonard Kleinrock modelled delay and queueing in data networks, giving packet networks their mathematical basis.',
         },
+        {
+          id: 'alohanet',
+          name: 'ALOHAnet',
+          year: 1971,
+          era: 'network',
+          kind: 'network',
+          origin: 'USA',
+          summary:
+            'A packet radio network at the University of Hawaii, begun in 1968 under Norman Abramson and Franklin Kuo and operational in June 1971, the first public demonstration of a wireless packet data network. A station sent without waiting and sent again if no acknowledgement came back, a random access method later used in Ethernet and Wi-Fi.',
+        },
+        {
+          id: 'x-25',
+          name: 'X.25',
+          year: 1976,
+          era: 'network',
+          kind: 'network',
+          summary:
+            'A protocol suite for packet switched wide area networks, finalised by the CCITT in 1976. Telephone companies ran public data networks on it from the late 1970s to the 1990s, and cash machines and card payments used it.',
+        },
       ],
     },
     {
@@ -70,6 +89,68 @@ export const networks: ComputerDatum = {
           origin: 'USA',
           summary:
             'Ray Tomlinson got messages working between machines over the network, and picked the @ sign to separate user from host.',
+          children: [
+            {
+              id: 'smtp',
+              name: 'SMTP',
+              year: 1982,
+              era: 'network',
+              kind: 'network',
+              origin: 'USA',
+              summary:
+                'The protocol mail servers still use to hand messages to each other, specified by Jon Postel in RFC 821 in August 1982. It built on the mail exchange ARPANET had used since 1971.',
+            },
+            {
+              id: 'pop3',
+              name: 'POP',
+              year: 1984,
+              era: 'network',
+              kind: 'network',
+              origin: 'USA',
+              summary:
+                'A simple way for a mail client to download its messages from a server and then disconnect. Joyce Reynolds wrote the first version as RFC 918 in 1984, and version 3, the one still in use, followed from Marshall Rose as RFC 1081 in 1988.',
+            },
+            {
+              id: 'imap',
+              name: 'IMAP',
+              year: 1986,
+              era: 'network',
+              kind: 'network',
+              origin: 'USA',
+              summary:
+                'Mark Crispin designed it in 1986 so mail could stay on the server and be managed from several clients, where POP only downloaded it. Version 2 became RFC 1064 in 1988, and almost every mail client speaks it today.',
+            },
+            {
+              id: 'mime',
+              name: 'MIME',
+              year: 1992,
+              era: 'network',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'Multipurpose Internet Mail Extensions, RFC 1341 in June 1992, let an email carry attachments, images and text in any character set, not just ASCII. HTTP later borrowed its content types, so every web response still names its MIME type.',
+            },
+            {
+              id: 'exchange-server',
+              name: 'Microsoft Exchange Server',
+              year: 1996,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'Microsoft’s mail and calendar server, first released on 2 April 1996 as Exchange Server 4.0, the successor to Microsoft Mail 3.5. It speaks its own MAPI protocol to clients and SMTP to other mail servers.',
+            },
+          ],
+        },
+        {
+          id: 'telnet',
+          name: 'Telnet',
+          year: 1969,
+          era: 'network',
+          kind: 'network',
+          origin: 'USA',
+          summary:
+            'The first way to log in to a remote computer over ARPANET, proposed by Steve Carr in RFC 15 in September 1969 and standardised as RFC 854 in 1983. It sent everything, passwords included, in plain text, which is why SSH replaced it.',
         },
         {
           id: 'tcp-ip',
@@ -83,6 +164,15 @@ export const networks: ComputerDatum = {
           facts: ['ARPANET moved fully to TCP/IP in 1983', 'The end to end principle'],
           children: [
             {
+              id: 'mpls',
+              name: 'MPLS',
+              year: 2001,
+              era: 'network',
+              kind: 'network',
+              summary:
+                'Multiprotocol Label Switching forwards packets along set paths by short labels instead of looking up the address at every router. It grew out of Ipsilon’s IP Switching and Cisco’s Tag Switching, was standardised in RFC 3031 in 2001, and is now used mostly for traffic engineering and VPNs.',
+            },
+            {
               id: 'dns',
               name: 'DNS',
               year: 1983,
@@ -91,6 +181,16 @@ export const networks: ComputerDatum = {
               origin: 'USA',
               summary:
                 'A distributed naming system, built once a single hand maintained host list stopped scaling.',
+            },
+            {
+              id: 'ntp',
+              name: 'NTP',
+              year: 1985,
+              era: 'network',
+              kind: 'network',
+              origin: 'USA',
+              summary:
+                'David Mills’s protocol for keeping computer clocks in step over a network, published as RFC 958 in 1985. It is one of the oldest internet protocols still in use.',
             },
             {
               id: 'nsfnet',
@@ -111,6 +211,94 @@ export const networks: ComputerDatum = {
               summary:
                 'The protocol by which independent networks announce routes to each other, and the routing backbone of the internet today.',
             },
+            {
+              id: 'snmp',
+              name: 'SNMP',
+              year: 1988,
+              era: 'network',
+              kind: 'network',
+              origin: 'USA',
+              summary:
+                'A standard way to ask routers, switches and printers how they are doing and to change their settings remotely. Published as RFC 1067 in August 1988, it became the base of network monitoring.',
+            },
+            {
+              id: 'ldap',
+              name: 'LDAP',
+              year: 1993,
+              era: 'network',
+              kind: 'network',
+              summary:
+                'The Lightweight Directory Access Protocol, a lighter way to reach X.500 directories over TCP/IP, first published as RFC 1487 in 1993. It became the usual central store for user accounts and passwords inside organisations.',
+              children: [
+                {
+                  id: 'openid',
+                  name: 'OpenID',
+                  year: 2005,
+                  era: 'modern',
+                  kind: 'network',
+                  summary:
+                    'A decentralized login standard that Brad Fitzpatrick, creator of LiveJournal, developed in May 2005, letting one identity provider sign a user in to many unrelated sites. OpenID Connect later rebuilt it as a layer on top of OAuth 2.0.',
+                },
+              ],
+            },
+            {
+              id: 'dhcp',
+              name: 'DHCP',
+              year: 1993,
+              era: 'network',
+              kind: 'network',
+              origin: 'USA',
+              summary:
+                'Ralph Droms’s protocol for handing a device its IP address and network settings when it joins a network, published as RFC 1531 in October 1993. It is why plugging in a cable or joining Wi-Fi needs no manual setup.',
+            },
+            {
+              id: 'mqtt',
+              name: 'MQTT',
+              year: 1999,
+              era: 'network',
+              kind: 'network',
+              summary:
+                'A tiny publish and subscribe messaging protocol, written by Andy Stanford-Clark and Arlen Nipper in 1999 to monitor oil pipelines over expensive satellite links. It became the common language of the Internet of things and an OASIS and ISO standard.',
+              children: [
+                {
+                  id: 'rabbitmq',
+                  name: 'RabbitMQ',
+                  year: 2007,
+                  era: 'modern',
+                  kind: 'component',
+                  summary:
+                    'An open source message broker written in Erlang that originally implemented AMQP, begun in 2007 by Rabbit Technologies, a joint venture of LShift and CohesiveFT. It later added MQTT and STOMP, and passed through SpringSource, VMware and Pivotal.',
+                },
+              ],
+            },
+            {
+              id: 'gopher',
+              name: 'Gopher',
+              year: 1991,
+              era: 'network',
+              kind: 'network',
+              origin: 'USA',
+              summary:
+                'A menu driven system for finding and fetching documents across the internet, released at the University of Minnesota in 1991. It caught on while the web was still new, until the university announced licence fees for its server in 1993.',
+            },
+            {
+              id: 'ipv6',
+              name: 'IPv6',
+              year: 1995,
+              era: 'network',
+              kind: 'network',
+              summary:
+                'The successor to IPv4, first specified in RFC 1883 in December 1995 with 128 bit addresses so the internet would not run out. It became a full Internet Standard in 2017.',
+            },
+            {
+              id: 'nat',
+              name: 'Network Address Translation',
+              year: 1994,
+              era: 'network',
+              kind: 'concept',
+              summary:
+                'Rewriting the addresses in packets as they pass a router, so a whole private network can share one public IPv4 address. RFC 1631 called it a short-term solution to address depletion in 1994, and by 2004 it was widespread.',
+            },
           ],
         },
       ],
@@ -122,6 +310,16 @@ export const networks: ComputerDatum = {
       kind: 'group',
       summary: 'Connecting machines inside one building.',
       children: [
+        {
+          id: 'smb',
+          name: 'Server Message Block',
+          year: 1983,
+          era: 'network',
+          kind: 'network',
+          origin: 'USA',
+          summary:
+            'Barry Feigenbaum designed it at IBM in 1983 to share files and printers between PCs running PC DOS. Microsoft and 3Com carried it into LAN Manager in 1987, and it is still how Windows machines share files.',
+        },
         {
           id: 'ethernet',
           name: 'Ethernet',
@@ -151,6 +349,17 @@ export const networks: ComputerDatum = {
           kind: 'network',
           summary:
             'The 802.11 standard made wireless local networking uniform. Laptops and phones being genuinely portable depends on it.',
+          children: [
+            {
+              id: 'wifi-7',
+              name: 'Wi-Fi 7',
+              year: 2024,
+              era: 'modern',
+              kind: 'network',
+              summary:
+                'IEEE 802.11be, built upon Wi-Fi 6 and working in the 2.4, 5 and 6 GHz bands. The Wi-Fi Alliance opened its Wi-Fi Certified 7 program on 8 January 2024, after draft based products had reached shops in early 2023.',
+            },
+          ],
         },
         {
           id: 'bluetooth',
@@ -160,6 +369,16 @@ export const networks: ComputerDatum = {
           kind: 'network',
           origin: 'Sweden',
           summary: 'A short range personal area standard, named after a Danish king.',
+        },
+        {
+          id: 'nfs',
+          name: 'Network File System',
+          year: 1984,
+          era: 'network',
+          kind: 'network',
+          origin: 'USA',
+          summary:
+            'A distributed file system protocol developed at Sun Microsystems in 1984, which lets a client use files over a network much as it uses local storage. Every version after the first is published as an RFC, so anyone can implement it.',
         },
       ],
     },
@@ -174,6 +393,16 @@ export const networks: ComputerDatum = {
         'Tim Berners-Lee designed HTTP, HTML, and the URL at CERN to link documents. Releasing it royalty free in 1993 is the real reason it spread.',
       facts: ['The first server ran on a NeXT machine', 'Placed in the public domain in 1993'],
       children: [
+        {
+          id: 'webkit',
+          name: 'WebKit',
+          year: 2003,
+          era: 'modern',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            "Lisa Melton started it at Apple in June 2001 as a fork of KDE's KHTML and KJS, and it came out with Safari in January 2003. It runs almost every browser on iOS, and Google forked Blink from it in 2013.",
+        },
         {
           id: 'mosaic',
           name: 'NCSA Mosaic',
@@ -202,6 +431,18 @@ export const networks: ComputerDatum = {
                   kind: 'concept',
                   summary:
                     'Grew out of the open sourcing of the Netscape code, and restarted browser competition.',
+                  children: [
+                    {
+                      id: 'kaios',
+                      name: 'KaiOS',
+                      year: 2017,
+                      era: 'modern',
+                      kind: 'os',
+                      origin: 'Hong Kong',
+                      summary:
+                        'A mobile Linux system for keypad feature phones, forked from Mozilla’s Firefox OS and running web apps on the Gecko engine. KaiOS Technologies of Hong Kong first released it in 2017, and the low cost JioPhone carried much of its growth.',
+                    },
+                  ],
                 },
               ],
             },
@@ -236,6 +477,15 @@ export const networks: ComputerDatum = {
                 'Netscape’s SSL became a standard, and encrypted connections are now the default.',
               children: [
                 {
+                  id: 'heartbleed',
+                  name: 'Heartbleed',
+                  year: 2014,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'A missing bounds check in OpenSSL’s TLS heartbeat code that let anyone read a server’s memory, disclosed and fixed on 7 April 2014. Neel Mehta at Google and a team at Codenomicon found it independently.',
+                },
+                {
                   id: 'lets-encrypt',
                   name: 'Let’s Encrypt',
                   year: 2016,
@@ -243,6 +493,17 @@ export const networks: ComputerDatum = {
                   kind: 'concept',
                   summary:
                     'A free, automated certificate authority run by the nonprofit Internet Security Research Group, out of beta in April 2016. It made HTTPS the default on the web and is now the largest certificate authority in the world.',
+                  children: [
+                    {
+                      id: 'acme',
+                      name: 'ACME',
+                      year: 2019,
+                      era: 'modern',
+                      kind: 'network',
+                      summary:
+                        'The protocol that lets a web server prove it controls a domain and get a certificate with no human in the loop. Designed by the Internet Security Research Group for Let’s Encrypt and published as RFC 8555 in March 2019.',
+                    },
+                  ],
                 },
                 {
                   id: 'tls-1-3',
@@ -252,6 +513,17 @@ export const networks: ComputerDatum = {
                   kind: 'network',
                   summary:
                     'The 2018 revision of TLS, RFC 8446, which cut the handshake to one round trip and dropped old, weak ciphers. It is the version QUIC and HTTP/3 are built on.',
+                  children: [
+                    {
+                      id: 'encrypted-client-hello',
+                      name: 'Encrypted Client Hello',
+                      year: 2026,
+                      era: 'modern',
+                      kind: 'network',
+                      summary:
+                        'A TLS extension that encrypts the opening ClientHello, which hides the name of the site being visited from anyone watching the network. Published as RFC 9849 in March 2026, with RFC 9848 for advertising its keys in DNS.',
+                    },
+                  ],
                 },
               ],
             },
@@ -272,7 +544,26 @@ export const networks: ComputerDatum = {
                   summary:
                     'HTTP carried over QUIC, a transport built on UDP instead of TCP. QUIC became RFC 9000 in May 2021 and HTTP/3 became RFC 9114 in June 2022, the first time the web moved off TCP.',
                 },
+                {
+                  id: 'grpc',
+                  name: 'gRPC',
+                  year: 2016,
+                  era: 'modern',
+                  kind: 'component',
+                  origin: 'USA',
+                  summary:
+                    'An open source remote procedure call framework on HTTP/2 and Protocol Buffers, grown from Stubby, the RPC system Google had used internally for over a decade. Google opened it in 2015 and version 1.0 shipped in August 2016; it is now a common way for microservices to talk.',
+                },
               ],
+            },
+            {
+              id: 'oauth',
+              name: 'OAuth',
+              year: 2007,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A way to let one site act on your account at another without handing over your password. It began at Twitter in November 2006, OAuth Core 1.0 came out in October 2007, and OAuth 2.0 became RFC 6749 in 2012.',
             },
           ],
         },
@@ -286,6 +577,28 @@ export const networks: ComputerDatum = {
             'Using link structure as a ranking signal moved the web from browsable to searchable.',
           children: [
             {
+              id: 'pagerank',
+              name: 'PageRank',
+              year: 1996,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'Larry Page and Sergey Brin ranked a page by the number and weight of the links pointing at it. Developed at Stanford in 1996, it was the first ranking algorithm Google used.',
+              children: [
+                {
+                  id: 'google-search',
+                  name: 'Google Search',
+                  year: 1998,
+                  era: 'modern',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'Google’s first product, launched in 1998 and mostly built by Larry Page and Sergey Brin, ranking its results with PageRank. Google.com became the most visited website in the world.',
+                },
+              ],
+            },
+            {
               id: 'chrome',
               name: 'Google Chrome',
               year: 2008,
@@ -294,7 +607,45 @@ export const networks: ComputerDatum = {
               summary:
                 'A browser running each tab in its own process, with the fast V8 JavaScript engine. It made web applications competitive with desktop software.',
             },
+            {
+              id: 'apache-lucene',
+              name: 'Apache Lucene',
+              year: 1999,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A full text search library that Doug Cutting wrote in Java in 1999. It joined Apache in September 2001 and became the usual foundation for production search, Solr and Elasticsearch included.',
+              children: [
+                {
+                  id: 'apache-solr',
+                  name: 'Apache Solr',
+                  year: 2004,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'A search server built on Lucene, written by Yonik Seeley at CNET Networks in 2004 to search the company website and donated to Apache in January 2006. It wraps the library in HTTP APIs, faceted search and replication.',
+                },
+              ],
+            },
           ],
+        },
+        {
+          id: 'web-2-0',
+          name: 'Web 2.0',
+          year: 2004,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'The name for websites built on what their users contribute. Darcy DiNucci coined it in 1999, and Tim O’Reilly and Dale Dougherty made it common at the first Web 2.0 Conference in 2004.',
+        },
+        {
+          id: 'ladybird',
+          name: 'Ladybird',
+          year: 2022,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'An open source browser whose engine is not based on Chromium, Gecko or WebKit. It began in 2019 as part of SerenityOS, Andreas Kling made it a separate project in September 2022, and a first alpha came out in 2026.',
         },
       ],
     },
@@ -357,6 +708,26 @@ export const networks: ComputerDatum = {
               ],
             },
           ],
+        },
+        {
+          id: 'minitel',
+          name: 'Minitel',
+          year: 1980,
+          era: 'network',
+          kind: 'network',
+          origin: 'France',
+          summary:
+            'A French videotex service reached over telephone lines, launched as an experiment in Saint-Malo in July 1980 and sold across France from 1982. It offered shopping, train tickets, a telephone directory and chat years before the web, and ran until 30 June 2012.',
+        },
+        {
+          id: 'icq',
+          name: 'ICQ',
+          year: 1996,
+          era: 'network',
+          kind: 'network',
+          origin: 'Israel',
+          summary:
+            'The first widely adopted instant messenger, released in November 1996 by the Israeli company Mirabilis. A central service with personal accounts and one to one chats set the pattern for later messengers. It passed 100 million registered accounts around 2001 and shut down in June 2024.',
         },
       ],
     },

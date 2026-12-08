@@ -379,6 +379,59 @@ export const foundations: ComputerDatum = {
           summary:
             'Shannon measured information in bits and defined channel capacity and the limit for error free transmission over noise.',
           facts: ['The word "bit" entered common use with this paper'],
+          children: [
+            {
+              id: 'hamming-code',
+              name: 'Hamming Code',
+              year: 1950,
+              era: 'theory',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'Richard Hamming wanted punched card readers to fix their own errors. His codes correct any single flipped bit, and Hamming(7,4) does it with three parity bits for every four of data.',
+              children: [
+                {
+                  id: 'reed-solomon',
+                  name: 'Reed-Solomon Codes',
+                  year: 1960,
+                  era: 'theory',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'Irving Reed and Gustave Solomon built codes on symbols rather than single bits, so a whole burst of damage can be repaired. They sit inside CDs, DVDs, Blu-ray, QR codes, DSL and RAID 6.',
+                },
+                {
+                  id: 'ldpc',
+                  name: 'LDPC Codes',
+                  year: 1960,
+                  era: 'theory',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'Low-density parity-check codes, which Robert Gallager devised in his 1960 doctoral dissertation at MIT. They were ignored for decades because decoding was too costly, came back in the mid 1990s, and are now used from wireless links to flash storage.',
+                },
+                {
+                  id: 'turbo-code',
+                  name: 'Turbo Codes',
+                  year: 1993,
+                  era: 'network',
+                  kind: 'concept',
+                  origin: 'France',
+                  summary:
+                    'Error correcting codes that were the first practical ones to come close to the Shannon limit. The patent was filed in 1991 with Claude Berrou as sole inventor, the paper by Berrou, Alain Glavieux and Punya Thitimajshima followed in 1993, and 3G and 4G mobile networks use them.',
+                },
+              ],
+            },
+            {
+              id: 'kolmogorov-complexity',
+              name: 'Kolmogorov Complexity',
+              year: 1963,
+              era: 'theory',
+              kind: 'concept',
+              summary:
+                'The information in a string measured as the length of the shortest program that prints it. Andrey Kolmogorov first published on it in 1963, it also carries the names of Ray Solomonoff and Gregory Chaitin, and no single program can compute it exactly for infinitely many strings.',
+            },
+          ],
         },
         {
           id: 'von-neumann-architecture',
@@ -412,6 +465,97 @@ export const foundations: ComputerDatum = {
             'Norbert Wiener put feedback and control in one framework covering both animals and machines.',
         },
         {
+          id: 'simplex-algorithm',
+          name: 'Simplex Algorithm',
+          year: 1947,
+          era: 'theory',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'George Dantzig’s method for linear programming: walk the corners of the feasible region until none is better. It grew out of his planning work for the US Army Air Force and took shape in mid-1947, once he added an objective function to the problem.',
+        },
+        {
+          id: 'hash-table',
+          name: 'Hash Table',
+          year: 1953,
+          era: 'theory',
+          kind: 'concept',
+          summary:
+            'Compute an index from the key and look there, so finding an item takes about as long with a million entries as with ten. Hans Peter Luhn described hashing with chaining in an internal IBM memorandum in January 1953.',
+          children: [
+            {
+              id: 'bloom-filter',
+              name: 'Bloom Filter',
+              year: 1970,
+              era: 'theory',
+              kind: 'concept',
+              summary:
+                'A compact probabilistic structure that answers whether an item is possibly in a set or definitely not, with false positives but never false negatives. Burton Howard Bloom conceived it in 1970 for cases where error-free hashing would need too much memory, such as a hyphenation dictionary that would otherwise go to disk.',
+            },
+            {
+              id: 'consistent-hashing',
+              name: 'Consistent Hashing',
+              year: 1997,
+              era: 'network',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A way of hashing in which resizing the table moves only a small share of the keys, so cache servers can come and go. David Karger and colleagues at MIT named it in a 1997 paper on web caching, and two of the authors, Daniel Lewin and Tom Leighton, founded Akamai on it in 1998.',
+            },
+          ],
+        },
+        {
+          id: 'linked-list',
+          name: 'Linked List',
+          year: 1956,
+          era: 'theory',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'Each element points to the next, so items go in or out without moving the rest. Allen Newell, Cliff Shaw and Herbert Simon built it in 1955 and 1956 at RAND and Carnegie Mellon as the main structure of their Information Processing Language.',
+          children: [
+            {
+              id: 'skip-list',
+              name: 'Skip List',
+              year: 1989,
+              era: 'personal',
+              kind: 'concept',
+              summary:
+                'A sorted linked list with extra layers of shortcut links chosen at random, which gives logarithmic search and insertion on average with no rebalancing. William Pugh invented it in 1989 and published it in 1990 as a probabilistic alternative to balanced trees.',
+            },
+          ],
+        },
+        {
+          id: 'dijkstra-algorithm',
+          name: "Dijkstra's Algorithm",
+          year: 1956,
+          era: 'theory',
+          kind: 'concept',
+          origin: 'Netherlands',
+          summary:
+            'Shortest paths from one node to every other in a weighted graph. Edsger Dijkstra conceived it in 1956 and published it in 1959, and link state routing such as OSPF and IS-IS still runs it.',
+        },
+        {
+          id: 'quicksort',
+          name: 'Quicksort',
+          year: 1959,
+          era: 'theory',
+          kind: 'concept',
+          origin: 'England',
+          summary:
+            'Tony Hoare’s divide and conquer sort: pick a pivot, split the rest around it, recurse. Developed in 1959, published in 1961, and still one of the most used sorting algorithms.',
+        },
+        {
+          id: 'cooley-tukey-fft',
+          name: 'Cooley-Tukey FFT',
+          year: 1965,
+          era: 'theory',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'James Cooley and John Tukey showed how to compute a discrete Fourier transform in N log N steps by splitting it into smaller ones. Gauss had found the trick long before, but their 1965 paper is what made FFTs popular.',
+        },
+        {
           id: 'complexity-theory',
           name: 'Complexity Theory',
           year: 1965,
@@ -429,7 +573,43 @@ export const foundations: ComputerDatum = {
               summary:
                 'Stephen Cook showed satisfiability to be among the hardest problems in NP. Whether P equals NP is still open.',
             },
+            {
+              id: 'strassen-algorithm',
+              name: 'Strassen Algorithm',
+              year: 1969,
+              era: 'theory',
+              kind: 'concept',
+              summary:
+                'Volker Strassen showed in 1969 that two matrices can be multiplied in fewer steps than the schoolbook method needs, proving the obvious algorithm was not optimal. It set off the long search for the true cost of matrix multiplication.',
+            },
           ],
+        },
+        {
+          id: 'actor-model',
+          name: 'Actor Model',
+          year: 1973,
+          era: 'theory',
+          kind: 'concept',
+          summary:
+            'A mathematical model of concurrent computation in which actors hold private state and affect each other only by sending messages. Carl Hewitt, Peter Bishop and Richard Steiger published it in 1973, and several practical concurrent systems are built on it.',
+        },
+        {
+          id: 'csp',
+          name: 'Communicating Sequential Processes',
+          year: 1978,
+          era: 'theory',
+          kind: 'concept',
+          summary:
+            'A formal language for describing how concurrent processes interact by passing messages over channels, first described by Tony Hoare in a 1978 article. It shaped occam and influenced Erlang and Go.',
+        },
+        {
+          id: 'euclidean-algorithm',
+          name: 'Euclidean Algorithm',
+          year: -300,
+          era: 'theory',
+          kind: 'concept',
+          summary:
+            'A method for the greatest common divisor of two whole numbers, described by Euclid in his Elements around 300 BC and one of the oldest algorithms still in common use. Gabriel Lamé’s 1844 analysis of its steps is counted as the start of computational complexity theory, and its extended form finds the inverses that RSA needs.',
         },
       ],
     },

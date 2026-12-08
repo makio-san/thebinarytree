@@ -48,6 +48,26 @@ export const languages: ComputerDatum = {
           origin: 'England',
           summary: 'One of the first attempts at a high level language, written for the Manchester machines.',
         },
+        {
+          id: 'apl',
+          name: 'APL',
+          year: 1966,
+          era: 'integrated',
+          kind: 'language',
+          origin: 'USA',
+          summary:
+            "Kenneth Iverson's mathematical notation, named after his 1962 book A Programming Language, running as a time-sharing system at IBM by November 1966. The whole array is the basic value, written with a set of special symbols.",
+        },
+        {
+          id: 'forth',
+          name: 'Forth',
+          year: 1970,
+          era: 'integrated',
+          kind: 'language',
+          origin: 'USA',
+          summary:
+            "Chuck Moore's stack language and interactive system, grown from the personal programming system he had kept since 1968 and first used by others in 1970, starting with Elizabeth Rather at the National Radio Astronomy Observatory. A whole development environment could fit in the memory of an 8-bit machine.",
+        },
       ],
     },
     {
@@ -86,6 +106,16 @@ export const languages: ComputerDatum = {
                 },
               ],
             },
+            {
+              id: 'matlab',
+              name: 'MATLAB',
+              year: 1984,
+              era: 'personal',
+              kind: 'language',
+              origin: 'USA',
+              summary:
+                'Cleve Moler wrote the first MATLAB in the late 1970s as an interactive matrix calculator for his students. Jack Little and Steve Bangert rewrote it in C, and MathWorks released it commercially in 1984.',
+            },
           ],
         },
       ],
@@ -108,6 +138,16 @@ export const languages: ComputerDatum = {
             'John McCarthy derived it from the lambda calculus. It introduced recursion, garbage collection, the conditional expression, and programs that write programs.',
           facts: ['Code and data share one structure', 'The first language with garbage collection'],
           children: [
+            {
+              id: 'mathematica',
+              name: 'Wolfram Mathematica',
+              year: 1988,
+              era: 'personal',
+              kind: 'language',
+              origin: 'USA',
+              summary:
+                'Stephen Wolfram’s system for symbolic and numeric mathematics, released in June 1988. The Wolfram Language underneath is fundamentally based on Lisp.',
+            },
             {
               id: 'scheme',
               name: 'Scheme',
@@ -157,6 +197,16 @@ export const languages: ComputerDatum = {
           facts: ['Syntax defined in BNF', 'An improvement on almost all of its successors'],
           children: [
             {
+              id: 'pl-i',
+              name: 'PL/I',
+              year: 1964,
+              era: 'integrated',
+              kind: 'language',
+              origin: 'USA',
+              summary:
+                'IBM and its SHARE user group set out to extend Fortran for business work, found they could not, and designed a new language based loosely on ALGOL instead. The first definition appeared in 1964 and the first compiler in 1966; it is still in use on mainframes.',
+            },
+            {
               id: 'cpl',
               name: 'CPL',
               year: 1963,
@@ -195,6 +245,16 @@ export const languages: ComputerDatum = {
                             'Dennis Ritchie added a type system to B. Unix was rewritten in it, and it became the common language of systems programming and still is.',
                           facts: ['Close to the hardware but portable', 'Most kernels today are written in C'],
                           children: [
+                              {
+                                id: 'verilog',
+                                name: 'Verilog',
+                                year: 1984,
+                                era: 'micro',
+                                kind: 'language',
+                                origin: 'USA',
+                                summary:
+                                  'A hardware description language written by Prabhu Goel, Phil Moorby and Chi-Lai Huang between late 1983 and early 1984 to simulate digital circuits, with a syntax deliberately close to C. Standardised as IEEE 1364 and merged into SystemVerilog in 2009.',
+                              },
                             {
                               id: 'cpp',
                               name: 'C++',
@@ -368,6 +428,18 @@ export const languages: ComputerDatum = {
                   kind: 'language',
                   origin: 'Switzerland',
                   summary: 'Wirth’s successor, focused on modules and separate compilation.',
+                  children: [
+                    {
+                      id: 'oberon',
+                      name: 'Oberon',
+                      year: 1987,
+                      era: 'personal',
+                      kind: 'language',
+                      origin: 'Switzerland',
+                      summary:
+                        'Wirth’s successor to Modula-2, more powerful and at the same time simpler. Its main new idea was extending record types, and it was written together with an operating system of the same name at ETH Zurich.',
+                    },
+                  ],
                 },
               ],
             },
@@ -379,6 +451,18 @@ export const languages: ComputerDatum = {
               kind: 'language',
               summary:
                 'Designed for the US Department of Defense: strongly typed, with concurrency in the language. Still used in avionics and rail software.',
+              children: [
+                {
+                  id: 'vhdl',
+                  name: 'VHDL',
+                  year: 1987,
+                  era: 'micro',
+                  kind: 'language',
+                  origin: 'USA',
+                  summary:
+                    "A hardware description language begun in 1983 under a US Air Force contract for the Defense Department's VHSIC program, so that suppliers could document the behaviour of their chips. It borrows heavily from Ada in concept and syntax and became the standard IEEE 1076 in 1987.",
+                },
+              ],
             },
           ],
         },
@@ -527,6 +611,15 @@ export const languages: ComputerDatum = {
               kind: 'language',
               summary: 'The ML tradition carried onto .NET.',
             },
+            {
+              id: 'lean',
+              name: 'Lean',
+              year: 2013,
+              era: 'modern',
+              kind: 'language',
+              summary:
+                'A proof assistant and functional programming language, developed mainly by Leonardo de Moura at Microsoft Research from 2013. A proof written in it is checked by the machine, and de Moura and Sebastian Ullrich described Lean 4 in 2021.',
+            },
           ],
         },
         {
@@ -549,6 +642,15 @@ export const languages: ComputerDatum = {
               summary: 'Modern syntax and tooling on the Erlang virtual machine.',
             },
           ],
+        },
+        {
+          id: 'tla-plus',
+          name: 'TLA+',
+          year: 1999,
+          era: 'modern',
+          kind: 'language',
+          summary:
+            'Leslie Lamport’s language for specifying concurrent and distributed systems in logic and set theory. Later that year Yuan Yu wrote the TLC model checker, which searches a specification for design errors before any code exists.',
         },
       ],
     },
@@ -598,6 +700,15 @@ export const languages: ComputerDatum = {
                   summary:
                     'A language that treats programmer happiness as a design criterion. Rails made web development fast.',
                 },
+                {
+                  id: 'cpan',
+                  name: 'CPAN',
+                  year: 1995,
+                  era: 'network',
+                  kind: 'concept',
+                  summary:
+                    'The Comprehensive Perl Archive Network, conceived in 1993 and online since October 1995 to unify scattered Perl archives. It was modelled on the CTAN archive for TeX, and later package indexes such as PyPI are described by comparison with it.',
+                },
               ],
             },
           ],
@@ -614,6 +725,38 @@ export const languages: ComputerDatum = {
           facts: ['Indentation defines blocks', 'Became the default for scientific computing'],
           children: [
             {
+              id: 'numpy',
+              name: 'NumPy',
+              year: 2006,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                "Travis Oliphant merged the competing Numarray into Jim Hugunin's Numeric, begun in 1995, and released the result as NumPy in 2006. Large multi-dimensional arrays with fast whole-array operations, under nearly all scientific Python.",
+              children: [
+                {
+                  id: 'pandas',
+                  name: 'pandas',
+                  year: 2009,
+                  era: 'modern',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'Wes McKinney started it at AQR Capital in 2008 for quantitative work on financial data and got it open sourced in 2009. Tables and time series on top of NumPy, bringing R style data frames to Python.',
+                },
+                {
+                  id: 'scikit-learn',
+                  name: 'scikit-learn',
+                  year: 2010,
+                  era: 'modern',
+                  kind: 'concept',
+                  origin: 'France',
+                  summary:
+                    "Began as David Cournapeau's Google Summer of Code project in 2007. Researchers at INRIA took it over and published the first public release in early 2010; it is the standard library for classical machine learning in Python.",
+                },
+              ],
+            },
+            {
               id: 'project-jupyter',
               name: 'Project Jupyter',
               year: 2014,
@@ -621,6 +764,44 @@ export const languages: ComputerDatum = {
               kind: 'concept',
               summary:
                 'Interactive notebooks that mix code, results and prose, spun off from IPython in 2014 and named for Julia, Python and R. The notebook became the standard working surface of data science.',
+            },
+            {
+              id: 'free-threaded-cpython',
+              name: 'Free-threaded CPython',
+              year: 2024,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A build of CPython without the global interpreter lock, so Python threads can run on several cores at once. Sam Gross proposed it in PEP 703, and it shipped as an experimental build of Python 3.13 in October 2024.',
+            },
+            {
+              id: 'pypi',
+              name: 'Python Package Index',
+              year: 2003,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'The official repository of third party Python packages, proposed in PEP 301 in October 2002 and launched in 2003. pip installs from it by default, and it held more than 600,000 packages by March 2025.',
+            },
+            {
+              id: 'mypy',
+              name: 'mypy',
+              year: 2012,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A static type checker for Python, begun in 2012 by Jukka Lehtosalo as a PhD student at the University of Cambridge and borrowing heavily from his earlier language Alore. PEP 484, which gave Python 3.5 its type hints, says it was strongly inspired by mypy.',
+              children: [
+                {
+                  id: 'ty',
+                  name: 'ty',
+                  year: 2026,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'A Python type checker and language server from Astral, the makers of uv and Ruff, written in Rust and built around incremental checking for editors. Version 1.0 came out on 1 December 2026 as an alternative to mypy.',
+                },
+              ],
             },
           ],
         },
@@ -653,6 +834,15 @@ export const languages: ComputerDatum = {
               summary:
                 'Adds a compile time type system to JavaScript, and became the default for large front end projects.',
             },
+            {
+              id: 'eslint',
+              name: 'ESLint',
+              year: 2013,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A static analysis tool that flags problem patterns and style issues in JavaScript code, created by Nicholas C. Zakas and first released on 30 June 2013. Its rules can be configured and custom ones loaded, and with a plugin it also reads JSX and TypeScript.',
+            },
           ],
         },
         {
@@ -673,6 +863,15 @@ export const languages: ComputerDatum = {
           kind: 'language',
           origin: 'New Zealand',
           summary: 'A language and environment built for statistics and graphics.',
+        },
+        {
+          id: 'julia',
+          name: 'Julia',
+          year: 2012,
+          era: 'modern',
+          kind: 'language',
+          summary:
+            'A dynamic language for numerical and scientific computing, announced on 14 February 2012. Multiple dispatch and just in time compilation let it read like a scripting language and run close to C speed.',
         },
       ],
     },

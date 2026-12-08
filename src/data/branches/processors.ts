@@ -49,7 +49,8 @@ export const processors: ComputerDatum = {
               era: 'transistor',
               kind: 'machine',
               origin: 'USA',
-              summary: 'The first fully transistorised computer: 700 transistors, 100 watts.',
+              summary:
+                'Bell Labs’ transistor computer for the US Air Force, completed in 1954 with 684 transistors and over 10,000 germanium diodes. It is claimed as the first fully transistorised computer, but its 1 MHz clock was powered by a vacuum tube supply, so the claim is disputed.',
             },
             {
               id: 'mosfet',
@@ -70,6 +71,18 @@ export const processors: ComputerDatum = {
                   kind: 'component',
                   summary:
                     'A transistor whose channel stands up as a fin with the gate wrapped around it, built at Berkeley by Chenming Hu’s group and Digh Hisamoto in 1999 from Hisamoto’s 1989 design. Intel announced it as Tri-Gate at 22 nm in 2011, and it became the transistor of leading chips for a decade.',
+                  children: [
+                    {
+                      id: 'gaafet',
+                      name: 'Gate-All-Around FET',
+                      year: 2022,
+                      era: 'modern',
+                      kind: 'component',
+                      origin: 'South Korea',
+                      summary:
+                        'The gate wraps the channel on every side, using stacked nanosheets instead of a single fin. Samsung started initial production of its 3 nm node with it, under the name MBCFET, in June 2022.',
+                    },
+                  ],
                 },
               ],
             },
@@ -96,6 +109,16 @@ export const processors: ComputerDatum = {
           facts: ['Kilby, Nobel Prize in Physics 2000', 'Noyce’s planar process enabled mass production'],
           children: [
             {
+              id: 'fpga',
+              name: 'FPGA',
+              year: 1985,
+              era: 'micro',
+              kind: 'component',
+              origin: 'USA',
+              summary:
+                'A chip whose logic blocks and the wiring between them can be programmed after manufacture. Xilinx produced the first commercially viable one, the XC2064, with 64 configurable logic blocks, in 1985.',
+            },
+            {
               id: 'moores-law',
               name: "Moore's Law",
               year: 1965,
@@ -114,6 +137,16 @@ export const processors: ComputerDatum = {
               summary:
                 'Chip patterning with 13.5 nm extreme ultraviolet light, in high volume manufacturing from 2019. As of 2025 ASML is the only company selling the machines, which leading 5 nm and 3 nm chips depend on.',
             },
+            {
+              id: 'tsmc',
+              name: 'TSMC and the Foundry Model',
+              year: 1987,
+              era: 'micro',
+              kind: 'concept',
+              origin: 'Taiwan',
+              summary:
+                'Morris Chang founded the Taiwan Semiconductor Manufacturing Company in 1987 as the first dedicated semiconductor foundry, making chips that other companies design. Splitting design from manufacture is what lets fabless companies such as Nvidia and Qualcomm exist.',
+            },
           ],
         },
         {
@@ -124,7 +157,27 @@ export const processors: ComputerDatum = {
           kind: 'component',
           origin: 'USA',
           summary:
-            'The Intel 1103 held a bit in one transistor and one capacitor. It wiped core memory off the market and is still main memory today.',
+            'Memory that keeps each bit as a charge on a capacitor and must refresh it. Robert Dennard invented the one transistor cell at IBM in 1966; the first commercial DRAM, Intel’s 1103 of October 1970, still used a three transistor cell from Honeywell. It replaced core memory in many machines and is still main memory today.',
+          children: [
+            {
+              id: 'high-bandwidth-memory',
+              name: 'High Bandwidth Memory',
+              year: 2013,
+              era: 'modern',
+              kind: 'component',
+              summary:
+                'DRAM dies stacked on top of each other and set beside the processor, for far more bandwidth than memory on a board. JEDEC adopted it in October 2013, AMD’s Fiji GPUs shipped it first in 2015, and it now feeds the large AI accelerators.',
+            },
+            {
+              id: 'rowhammer',
+              name: 'Rowhammer',
+              year: 2014,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A flaw of dense DRAM in which reading the same memory rows many times flips bits in neighbouring rows. A 2014 analysis named the effect, and in March 2015 Google’s Project Zero showed two working privilege escalation exploits based on it.',
+            },
+          ],
         },
         {
           id: 'flash-memory',
@@ -134,7 +187,47 @@ export const processors: ComputerDatum = {
           kind: 'component',
           origin: 'Japan',
           summary:
-            'Fujio Masuoka developed erasable non volatile memory at Toshiba. The basis of the phone and the SSD.',
+            'Fujio Masuoka invented it at Toshiba in 1980, and he and his colleagues presented NOR flash in 1984 and NAND flash in 1987. The basis of the phone and the SSD.',
+          children: [
+            {
+              id: 'xpoint-3d',
+              name: '3D XPoint',
+              year: 2015,
+              era: 'modern',
+              kind: 'component',
+              summary:
+                'A non-volatile memory developed jointly by Intel and Micron that stores bits as a change of resistance in a stackable cross grid. Announced in July 2015, it was sold as Intel Optane from April 2017 to July 2022 and then discontinued.',
+            },
+          ],
+        },
+        {
+          id: 'delay-line-memory',
+          name: 'Delay-Line Memory',
+          year: 1944,
+          era: 'tube',
+          kind: 'component',
+          origin: 'USA',
+          summary:
+            'Bits kept alive as pulses circulating through a column of mercury, read and rewritten as they came round. J. Presper Eckert turned radar delay lines into computer memory from 1944, and EDSAC began work with 16 of them.',
+        },
+        {
+          id: 'williams-tube',
+          name: 'Williams Tube',
+          year: 1947,
+          era: 'tube',
+          kind: 'component',
+          origin: 'UK',
+          summary:
+            'The first random access digital memory, storing bits as charged dots on a cathode ray tube. Freddie Williams and Tom Kilburn patented it in 1946 and 1947, and the Manchester Baby was built to test it.',
+        },
+        {
+          id: 'eprom',
+          name: 'EPROM',
+          year: 1971,
+          era: 'micro',
+          kind: 'component',
+          summary:
+            'Read only memory that can be erased with ultraviolet light through a quartz window and programmed again. Dov Frohman invented it in 1971; each bit is a floating-gate transistor.',
         },
       ],
     },
@@ -163,7 +256,8 @@ export const processors: ComputerDatum = {
               era: 'micro',
               kind: 'processor',
               origin: 'USA',
-              summary: 'The first 8 bit microprocessor, originally designed for a terminal project.',
+              summary:
+                'An early 8 bit microprocessor, introduced in April 1972. Computer Terminal Corporation designed its architecture for the Datapoint 2200 terminal and Intel built it.',
               children: [
                 {
                   id: 'intel-8080',
@@ -282,13 +376,44 @@ export const processors: ComputerDatum = {
                                                       kind: 'processor',
                                                       origin: 'USA',
                                                       summary:
-                                                        'The memory controller and the graphics core moved inside the processor.',
+                                                        'The memory controller moved inside the processor with Nehalem in November 2008. Graphics followed in the same package in January 2010, and onto the same die with Sandy Bridge in 2011.',
+                                                      children: [
+                                                        {
+                                                          id: 'intel-sgx',
+                                                          name: 'Intel SGX',
+                                                          year: 2015,
+                                                          era: 'modern',
+                                                          kind: 'concept',
+                                                          summary:
+                                                            'Processor instructions that let a program keep code and data in an encrypted region of memory, an enclave, that even the operating system cannot read. Intel introduced it in 2015 with the sixth generation Core processors based on Skylake.',
+                                                        },
+                                                        {
+                                                          id: 'rdrand',
+                                                          name: 'RDRAND',
+                                                          year: 2012,
+                                                          era: 'modern',
+                                                          kind: 'concept',
+                                                          origin: 'USA',
+                                                          summary:
+                                                            'A processor instruction that returns random numbers from a generator on the chip, seeded by an on-chip entropy source and built to the NIST SP 800-90A standard. Intel introduced it around 2012 in its Ivy Bridge processors and AMD added it in June 2015; the companion RDSEED, from Broadwell, gives lower level access to the entropy source.',
+                                                        },
+                                                      ],
                                                     },
                                                   ],
                                                 },
                                               ],
                                             },
                                           ],
+                                        },
+                                        {
+                                          id: 'mmx',
+                                          name: 'MMX',
+                                          year: 1997,
+                                          era: 'modern',
+                                          kind: 'concept',
+                                          origin: 'USA',
+                                          summary:
+                                            'Intel’s first SIMD extension to x86, one instruction working on several small values at once, introduced with the Pentium MMX in January 1997. SSE and AVX extended it.',
                                         },
                                       ],
                                     },
@@ -338,12 +463,12 @@ export const processors: ComputerDatum = {
                 {
                   id: 'wdc-65c816',
                   name: 'WDC 65C816',
-                  year: 1983,
+                  year: 1984,
                   era: 'micro',
                   kind: 'processor',
                   origin: 'USA',
                   summary:
-                    'The 16 bit compatible successor to the 6502, used in the Apple IIGS and the Super Nintendo.',
+                    'The 16 bit compatible successor to the 6502, finished in March 1984 and fully released in 1985. Used in the Apple IIGS and, modified, the Super Nintendo.',
                 },
               ],
             },
@@ -358,7 +483,7 @@ export const processors: ComputerDatum = {
           origin: 'USA',
           summary:
             'Federico Faggin left Intel and built a chip that ran 8080 software but did more. The processor of the ZX Spectrum, MSX, and countless embedded devices.',
-          facts: ['Some variants are still in production'],
+          facts: ['In production until 2024, 48 years after release'],
         },
         {
           id: 'tms1000',
@@ -368,7 +493,7 @@ export const processors: ComputerDatum = {
           kind: 'processor',
           origin: 'USA',
           summary:
-            'The first microcontroller, combining processor, memory, and I/O on one chip. It went into everything from calculators to toys.',
+            'The first high volume, general purpose commercial microcontroller, combining processor, memory, and I/O on one chip. Its designers had built TI’s first single chip microcontroller, the TMS1802NC calculator chip, in 1971.',
         },
       ],
     },
@@ -483,6 +608,16 @@ export const processors: ComputerDatum = {
               origin: 'USA',
               summary: 'One of the first 64 bit microprocessors to ship.',
             },
+            {
+              id: 'loongson',
+              name: 'Loongson',
+              year: 2002,
+              era: 'micro',
+              kind: 'processor',
+              origin: 'China',
+              summary:
+                'A family of Chinese processors begun at the Institute of Computing Technology of the Chinese Academy of Sciences, whose first chip, the 32 bit Godson-1, came out in 2002. Early chips were MIPS compatible, and later ones use the in house LoongArch architecture.',
+            },
           ],
         },
         {
@@ -544,7 +679,7 @@ export const processors: ComputerDatum = {
                       kind: 'processor',
                       origin: 'England',
                       summary:
-                        'The core that made the mobile phone possible. Billions were produced; the Game Boy Advance used it too.',
+                        'The core that added the 16 bit Thumb instructions. It ran the Nokia 6110, the first ARM powered GSM phone, and the Nokia phones after it, and the Game Boy Advance used it too.',
                       children: [
                         {
                           id: 'arm-cortex-a',
@@ -554,7 +689,7 @@ export const processors: ComputerDatum = {
                           kind: 'processor',
                           origin: 'England',
                           summary:
-                            'The application processor family of the smartphone era. Most processors in the world today are from this line.',
+                            'ARM’s application processor family of the smartphone era, from the ARMv7-A Cortex-A8 to today’s ARMv9 cores.',
                           children: [
                             {
                               id: 'apple-a4',
@@ -579,7 +714,36 @@ export const processors: ComputerDatum = {
                                 },
                               ],
                             },
+                            {
+                              id: 'snapdragon',
+                              name: 'Qualcomm Snapdragon',
+                              year: 2007,
+                              era: 'modern',
+                              kind: 'processor',
+                              summary:
+                                'Qualcomm’s systems on chip, produced from November 2007, with an ARM based CPU, an Adreno GPU, signal processors and often a cellular modem in one package. The first ones used Scorpion, a core Qualcomm designed itself, and later ones mix licensed ARM cores with in house ones.',
+                            },
+                            {
+                              id: 'arm-neoverse',
+                              name: 'Arm Neoverse',
+                              year: 2019,
+                              era: 'modern',
+                              kind: 'processor',
+                              origin: 'England',
+                              summary:
+                                'Arm’s cores for servers and data centres. The first, Neoverse N1, announced on 20 February 2019, was derived from the Cortex-A76 and became the core of the 64 core AWS Graviton2 and the Ampere Altra.',
+                            },
                           ],
+                        },
+                        {
+                          id: 'arm-trustzone',
+                          name: 'ARM TrustZone',
+                          year: 2004,
+                          era: 'modern',
+                          kind: 'concept',
+                          origin: 'England',
+                          summary:
+                            'Security extensions that run secure code in a domain of its own beside the normal operating system on the same ARM processor. Announced in 2003, it first came in the ARM1176JZ-S and ARM1176JZF-S cores, released to partners in 2004.',
                         },
                       ],
                     },
@@ -598,6 +762,17 @@ export const processors: ComputerDatum = {
           origin: 'USA',
           summary:
             'A royalty free, open instruction set that started at Berkeley. Spreading fast because you can design a processor without paying for a licence.',
+          children: [
+            {
+              id: 'risc-v-vector',
+              name: 'RISC-V Vector Extension',
+              year: 2021,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'The vector instructions of RISC-V, known as RVV. Version 1.0 was ratified by RISC-V International in 2021.',
+            },
+          ],
         },
       ],
     },
@@ -645,7 +820,28 @@ export const processors: ComputerDatum = {
                   kind: 'processor',
                   origin: 'USA',
                   summary:
-                    'A chiplet approach that made high core counts cheap, and restored the balance in the server market.',
+                    'AMD’s return to the high end after years of retreat, in Ryzen from March 2017 and Epyc servers from June 2017. From Zen 2 in 2019 the processors were built from chiplets, which made high core counts cheap.',
+                  children: [
+                    {
+                      id: 'amd-zen-6',
+                      name: 'AMD Zen 6',
+                      year: 2026,
+                      era: 'modern',
+                      kind: 'processor',
+                      summary:
+                        'The sixth generation of AMD’s Zen microarchitecture. AMD announced the first chips to use it, the Epyc 9006 server processors codenamed Venice, on 23 July 2026, along with a dense variant of up to 256 cores.',
+                    },
+                    {
+                      id: 'amd-3d-v-cache',
+                      name: 'AMD 3D V-Cache',
+                      year: 2022,
+                      era: 'modern',
+                      kind: 'component',
+                      origin: 'USA',
+                      summary:
+                        'A 64 MB slab of cache bonded copper to copper on top of a Zen 3 compute die. The Ryzen 7 5800X3D of 20 April 2022 was the first PC processor with stacked L3 cache.',
+                    },
+                  ],
                 },
               ],
             },

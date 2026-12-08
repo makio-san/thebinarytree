@@ -47,7 +47,7 @@ export const security: ComputerDatum = {
           kind: 'concept',
           origin: 'USA',
           summary:
-            'A truly random key as long as the message, used once. The only cipher proven unbreakable, and almost unusable for exactly the reason that makes it so.',
+            'A truly random key as long as the message, used once. Frank Miller described it in 1882 and it was reinvented in 1917, when Gilbert Vernam built the XOR cipher and Joseph Mauborgne saw that a random, never reused key made it unbreakable. The only cipher proven unbreakable, and almost unusable for exactly the reason that makes it so.',
         },
         {
           id: 'enigma',
@@ -68,7 +68,7 @@ export const security: ComputerDatum = {
           kind: 'machine',
           origin: 'Germany',
           summary:
-            'High command traffic, far stronger than Enigma. Breaking it needed Colossus, so cryptanalysis is what built the first electronic computers.',
+            'Teleprinter cipher for German High Command traffic, far stronger than Enigma. Broken first by hand and then with the Robinson machines and the Colossus computers, so cryptanalysis is what built the first electronic computers.',
         },
       ],
     },
@@ -87,7 +87,7 @@ export const security: ComputerDatum = {
           kind: 'concept',
           origin: 'USA',
           summary:
-            'The first public standard cipher, and the first to be studied openly by everyone. Its 56 bit key was arguably too short on the day it shipped and was brute forced in 1998.',
+            'An IBM cipher based on Horst Feistel’s Lucifer, published as a US federal standard in January 1977. The open academic scrutiny it received shaped the modern understanding of block ciphers. Its 56 bit key was arguably too short on the day it shipped, and the EFF’s DES cracker broke it by brute force in 1998.',
         },
         {
           id: 'aes',
@@ -149,6 +149,17 @@ export const security: ComputerDatum = {
           origin: 'USA',
           summary:
             'Two parties agree a shared secret over a channel anyone can read. Published openly, which was itself a break with how cryptography had always been done.',
+          children: [
+            {
+              id: 'signal-protocol',
+              name: 'Signal Protocol',
+              year: 2013,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A cryptographic protocol for end to end encrypted messaging and calls. Trevor Perrin and Moxie Marlinspike started it at Open Whisper Systems in 2013 for the TextSecure app, which became Signal, and WhatsApp later adopted it. Its handshake is built on elliptic curve Diffie-Hellman.',
+            },
+          ],
         },
         {
           id: 'rsa',
@@ -159,6 +170,38 @@ export const security: ComputerDatum = {
           origin: 'USA',
           summary:
             'Encryption and signatures from the difficulty of factoring large numbers. It made the certificate, and therefore the padlock in the browser, possible.',
+          children: [
+            {
+              id: 'x509',
+              name: 'X.509',
+              year: 1988,
+              era: 'network',
+              kind: 'concept',
+              origin: 'International',
+              summary:
+                'The ITU standard format for public key certificates, first issued in July 1988 alongside the X.500 directory. Every TLS certificate behind HTTPS is an X.509 certificate.',
+              children: [
+                {
+                  id: 'certificate-transparency',
+                  name: 'Certificate Transparency',
+                  year: 2013,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'Public append only logs of every certificate a trusted authority issues, so a wrongly issued one can be spotted. Ben Laurie, Adam Langley and Emilia Kasper began the work at Google in 2011 after the DigiNotar compromise, and it was published as RFC 6962 in 2013.',
+                },
+              ],
+            },
+            {
+              id: 'homomorphic-encryption',
+              name: 'Fully Homomorphic Encryption',
+              year: 2009,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'Encryption that lets a computer calculate on data without decrypting it. The problem was posed in 1978, within a year of RSA, and Craig Gentry described the first plausible fully homomorphic scheme in 2009 using lattice-based cryptography.',
+            },
+          ],
         },
         {
           id: 'ecc',
@@ -187,6 +230,17 @@ export const security: ComputerDatum = {
           kind: 'concept',
           summary:
             'Algorithms chosen to survive Shor’s. Being standardised now because traffic recorded today can be decrypted later.',
+          children: [
+            {
+              id: 'ml-kem',
+              name: 'ML-KEM (Kyber)',
+              year: 2024,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A key encapsulation mechanism built on a lattice problem, submitted to NIST as Kyber in 2017. It won the competition for the first post-quantum standard and was published as FIPS 203 in August 2024.',
+            },
+          ],
         },
         {
           id: 'webauthn',
@@ -223,7 +277,7 @@ export const security: ComputerDatum = {
           era: 'modern',
           kind: 'concept',
           summary:
-            'A hash that was everywhere, then shown to allow collisions. Still used for checksums where nobody is attacking, which is a narrower set than people assume.',
+            'Ron Rivest designed it in 1991 to replace MD4, and it was specified in 1992 as RFC 1321. A hash that was everywhere, then shown to allow collisions. Still used for checksums where nobody is attacking, which is a narrower set than people assume.',
         },
         {
           id: 'sha-2',
@@ -264,6 +318,26 @@ export const security: ComputerDatum = {
       summary: 'The failures that keep recurring, and the defences that answer them.',
       children: [
         {
+          id: 'tor',
+          name: 'Tor',
+          year: 2002,
+          era: 'network',
+          kind: 'network',
+          origin: 'USA',
+          summary:
+            'Onion routing came from the US Naval Research Laboratory in the mid 1990s. Paul Syverson, Roger Dingledine and Nick Mathewson launched the alpha of Tor in September 2002: traffic crosses volunteer relays in layers of encryption, so no single point sees both ends.',
+        },
+        {
+          id: 'creeper',
+          name: 'Creeper',
+          year: 1971,
+          era: 'network',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'Bob Thomas wrote it at BBN as an experiment that moved between TENEX machines on the ARPANET, and Ray Tomlinson made a later version that copied itself instead. That self copying version is counted as the first worm, and Reaper, written to remove it, as the first antivirus program.',
+        },
+        {
           id: 'morris-worm',
           name: 'Morris Worm',
           year: 1988,
@@ -271,7 +345,62 @@ export const security: ComputerDatum = {
           kind: 'concept',
           origin: 'USA',
           summary:
-            'The first worm to disrupt the internet at large, exploiting a buffer overflow and weak passwords. It created the first coordinated response team.',
+            'One of the first worms spread over the internet and the first to draw wide media attention, exploiting a buffer overflow and weak passwords. It led DARPA to fund the CERT Coordination Center at Carnegie Mellon, the first team to use the name computer emergency response team.',
+        },
+        {
+          id: 'stuxnet',
+          name: 'Stuxnet',
+          year: 2010,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A worm uncovered in June 2010 that reprogrammed Siemens industrial controllers to wreck uranium centrifuges in Iran, using four zero day flaws. It is widely reported to be an American and Israeli weapon, though neither country has admitted it.',
+        },
+        {
+          id: 'wannacry',
+          name: 'WannaCry',
+          year: 2017,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A ransomware worm that encrypted Windows machines in 150 countries in May 2017. It spread through EternalBlue, an NSA exploit leaked a month earlier, mostly on machines missing a patch that already existed.',
+        },
+        {
+          id: 'mirai',
+          name: 'Mirai',
+          year: 2016,
+          era: 'modern',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'Malware that turned IP cameras and home routers running Linux into a botnet. Found in August 2016, it drove some of the largest denial of service attacks seen, including the October 2016 attack on Dyn, and its source was then published for anyone to reuse.',
+        },
+        {
+          id: 'notpetya',
+          name: 'NotPetya',
+          year: 2017,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'Destructive malware disguised as ransomware, spread on 27 June 2017 through an update of the Ukrainian accounting program M.E.Doc. Most infections were in Ukraine, and the US and UK governments blamed the Russian military intelligence agency, the GRU.',
+        },
+        {
+          id: 'solarwinds-hack',
+          name: 'SolarWinds Supply Chain Attack',
+          year: 2020,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'Attackers suspected of working for the Russian government planted code in updates of SolarWinds Orion, network monitoring software, from March 2020, reaching US federal agencies and thousands of other organisations. FireEye found it in December 2020 while investigating the theft of its own tools.',
+        },
+        {
+          id: 'xz-utils-backdoor',
+          name: 'XZ Utils Backdoor',
+          year: 2024,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A backdoor planted in the XZ Utils compression library in February 2024 by "Jia Tan", a contributor who had spent over two years gaining maintainer trust. Andres Freund found it on 29 March 2024, before the affected versions reached most production systems.',
         },
         {
           id: 'buffer-overflow',
@@ -316,7 +445,7 @@ export const security: ComputerDatum = {
           era: 'modern',
           kind: 'concept',
           summary:
-            'Stop treating the internal network as safe and authenticate every request. An admission that the perimeter model had failed.',
+            'Stop treating the internal network as safe and authenticate every request. The term first appeared in a 1994 thesis; John Kindervag of Forrester Research gave it this meaning in 2010. An admission that the perimeter model had failed.',
         },
         {
           id: 'spectre',
@@ -325,7 +454,25 @@ export const security: ComputerDatum = {
           era: 'modern',
           kind: 'concept',
           summary:
-            'Speculative execution leaks data through timing. A bug in the performance idea itself rather than in any one chip, and it cost every processor real speed to mitigate.',
+            'Speculative execution leaks data through timing. Made public in January 2018, it is a flaw in a performance technique used across modern processors rather than in any one chip, and the patches cost real speed, 2 to 14 percent in some Intel benchmarks.',
+        },
+        {
+          id: 'log4shell',
+          name: 'Log4Shell',
+          year: 2021,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A flaw in the Java logging library Log4j that let attackers run their own code on a server through its lookups to LDAP and JNDI servers. It had gone unnoticed since 2013 until Chen Zhaojun of Alibaba Cloud reported it on 24 November 2021, and Apache gave it the highest severity score, 10.',
+        },
+        {
+          id: 'tpm',
+          name: 'Trusted Platform Module',
+          year: 2003,
+          era: 'modern',
+          kind: 'component',
+          summary:
+            'A secure cryptoprocessor that checks a computer boots from trusted hardware and software and that stores disk encryption keys. The Trusted Computing Group conceived it, version 1.1b was the first deployed in 2003, and it became ISO/IEC 11889 in 2009.',
         },
       ],
     },

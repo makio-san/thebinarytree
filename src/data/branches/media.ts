@@ -136,7 +136,20 @@ export const media = group(
                 'personal',
                 'concept',
                 'Lossy compression tuned to what the eye does not miss. Digital photography stands on it.',
-                { origin: 'International' },
+                {
+                  origin: 'International',
+                  children: [
+                    item(
+                      'jpeg-xl',
+                      'JPEG XL',
+                      2021,
+                      'modern',
+                      'concept',
+                      'An image format with lossy and lossless modes, built by the Joint Photographic Experts Group with Google and Cloudinary from their PIK and FUIF proposals. It can repack an old JPEG file losslessly into a smaller one. The file format was standardized on 13 October 2021.',
+                      { origin: 'International' },
+                    ),
+                  ],
+                },
               ),
               item(
                 'h261',
@@ -183,6 +196,18 @@ export const media = group(
                                         'modern',
                                         'concept',
                                         'About half the bitrate at the same quality, though patent licensing slowed its adoption.',
+                                        {
+                                          children: [
+                                            item(
+                                              'h266',
+                                              'H.266',
+                                              2020,
+                                              'modern',
+                                              'concept',
+                                              'Versatile Video Coding, finalized on 6 July 2020 by the Joint Video Experts Team of ITU-T and MPEG as the successor to H.265.',
+                                            ),
+                                          ],
+                                        },
                                       ),
                                     ],
                                   },
@@ -342,7 +367,19 @@ export const media = group(
           'modern',
           'network',
           'Bram Cohen’s protocol in which everyone who downloads also uploads, so popular files get faster instead of slower.',
-          { origin: 'USA' },
+          {
+            origin: 'USA',
+            children: [
+              item(
+                'ipfs',
+                'InterPlanetary File System',
+                2015,
+                'modern',
+                'network',
+                'A peer-to-peer network that finds a file by a hash of its content rather than by the server that holds it, using a distributed hash table. Juan Benet created it, founded Protocol Labs to build it, and an alpha launched in February 2015.',
+              ),
+            ],
+          },
         ),
         item(
           'itunes',
@@ -503,6 +540,15 @@ export const media = group(
           { origin: 'USA' },
         ),
         item(
+          'figma',
+          'Figma',
+          2016,
+          'modern',
+          'concept',
+          'An interface design tool that runs in the browser and lets several people edit one design at once, drawing its vectors with WebGL. Its first public release was in September 2016.',
+          { origin: 'USA' },
+        ),
+        item(
           'truetype',
           'TrueType',
           1991,
@@ -546,6 +592,14 @@ export const media = group(
           'concept',
           'The first feature film made entirely with computer animation, from Pixar and director John Lasseter.',
           { origin: 'USA' },
+        ),
+        item(
+          'perlin-noise',
+          'Perlin Noise',
+          1983,
+          'personal',
+          'concept',
+          'A type of gradient noise that Ken Perlin developed in 1983 because computer generated imagery of the time looked machine-like. It is used to generate terrain and natural looking textures by procedure.',
         ),
       ],
     ),

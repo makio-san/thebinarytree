@@ -60,6 +60,28 @@ export const personal: ComputerDatum = {
               summary:
                 'The Alto ideas as a product: desktop metaphor, icons, folders. Too expensive to sell, but the direct model for the Lisa and the Macintosh.',
             },
+            {
+              id: 'bravo',
+              name: 'Bravo',
+              year: 1974,
+              era: 'personal',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'The first WYSIWYG document editor, showing several fonts on the Alto’s bitmap display. Butler Lampson, Charles Simonyi and colleagues at Xerox PARC had it working on 14 September 1974.',
+              children: [
+                {
+                  id: 'microsoft-word',
+                  name: 'Microsoft Word',
+                  year: 1983,
+                  era: 'personal',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'Charles Simonyi, Bravo’s main developer, started it at Microsoft as Multi-Tool Word, first released for Xenix in October 1983. It eclipsed WordPerfect in the 1990s and became the standard word processor.',
+                },
+              ],
+            },
           ],
         },
         {
@@ -143,6 +165,28 @@ export const personal: ComputerDatum = {
                   origin: 'USA',
                   summary:
                     'The first spreadsheet. People bought an Apple II to run it: the first case of software selling hardware.',
+                  children: [
+                    {
+                      id: 'lotus-1-2-3',
+                      name: 'Lotus 1-2-3',
+                      year: 1983,
+                      era: 'personal',
+                      kind: 'concept',
+                      origin: 'USA',
+                      summary:
+                        'The spreadsheet that made the IBM PC a business machine, released on 26 January 1983. Spreadsheet, charts and a simple database in one program, hence the name, and it quickly overtook VisiCalc.',
+                    },
+                    {
+                      id: 'microsoft-excel',
+                      name: 'Microsoft Excel',
+                      year: 1985,
+                      era: 'personal',
+                      kind: 'concept',
+                      origin: 'USA',
+                      summary:
+                        'Microsoft’s spreadsheet, begun in 1983 for the PC and first released for the Macintosh on 30 September 1985. On Windows it overtook Lotus 1-2-3 in the early 1990s, and it is still the standard spreadsheet.',
+                    },
+                  ],
                 },
               ],
             },
@@ -399,6 +443,18 @@ export const personal: ComputerDatum = {
               kind: 'machine',
               origin: 'England',
               summary: 'The first desktop computer with an ARM processor, and the fastest home machine of its day.',
+              children: [
+                {
+                  id: 'risc-os',
+                  name: 'RISC OS',
+                  year: 1987,
+                  era: 'personal',
+                  kind: 'os',
+                  origin: 'England',
+                  summary:
+                    'Acorn’s operating system for its ARM based Archimedes computers, first released as Arthur 1.20 in 1987 and called RISC OS from version 2 in 1989. RISC OS Open still develops it, and version 5 was open sourced in 2018.',
+                },
+              ],
             },
           ],
         },
@@ -500,6 +556,16 @@ export const personal: ComputerDatum = {
               origin: 'USA',
               summary:
                 'IBM’s attempt to take back control with a closed architecture. It failed, but VGA and the PS/2 connectors stayed.',
+            },
+            {
+              id: 'uefi',
+              name: 'UEFI',
+              year: 2005,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'The firmware interface that replaced the PC BIOS. Intel wrote it as EFI for Itanium, whose first machines ran EFI 1.02 in 2000, and in July 2005 handed it to the industry Unified EFI Forum. PCs with UEFI firmware began shipping in 2006.',
             },
           ],
         },

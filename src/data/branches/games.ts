@@ -71,8 +71,40 @@ export const games: ComputerDatum = {
               origin: 'USA',
               summary:
                 'A dungeon generated fresh each time, with permanent death. An entire genre still carries its name.',
+              children: [
+                {
+                  id: 'hack',
+                  name: 'Hack',
+                  year: 1984,
+                  era: 'personal',
+                  kind: 'concept',
+                  summary:
+                    'Begun in 1982 by Jay Fenlason and three friends at Lincoln-Sudbury Regional High School, and released on Usenet in a greatly extended version by Andries Brouwer in 1984. It added shops and many more monsters, items and spells.',
+                  children: [
+                    {
+                      id: 'nethack',
+                      name: 'NetHack',
+                      year: 1987,
+                      era: 'personal',
+                      kind: 'concept',
+                      summary:
+                        'A fork of Hack first released on 28 July 1987 and developed ever since by a team that works together over the internet. One of the oldest games still in active development, and an influence on Diablo.',
+                    },
+                  ],
+                },
+              ],
             },
           ],
+        },
+        {
+          id: 'tetris',
+          name: 'Tetris',
+          year: 1984,
+          era: 'personal',
+          kind: 'concept',
+          origin: 'USSR',
+          summary:
+            'A falling block puzzle Alexey Pajitnov wrote in his spare time at the Dorodnitsyn Computing Center in Moscow, on an Elektronika 60 with pieces drawn in brackets. Around 220 versions have since shipped on at least 70 platforms.',
         },
       ],
     },
@@ -186,6 +218,16 @@ export const games: ComputerDatum = {
             'Rebuilt the market after the crash with a licensing lockout chip and a dedicated graphics processor. 6502 derived, with hardware scrolling and sprites.',
           children: [
             {
+              id: 'super-mario-bros',
+              name: 'Super Mario Bros.',
+              year: 1985,
+              era: 'personal',
+              kind: 'concept',
+              origin: 'Japan',
+              summary:
+                'Nintendo’s side scrolling platformer for the NES, directed by Shigeru Miyamoto. Its first level, World 1-1, was built as a tutorial for platform play, and it started the Super Mario series.',
+            },
+            {
               id: 'game-boy',
               name: 'Game Boy',
               year: 1989,
@@ -235,6 +277,28 @@ export const games: ComputerDatum = {
               origin: 'Japan',
               summary:
                 'The best selling console ever made, and a DVD player, which is how it entered many homes.',
+              children: [
+                {
+                  id: 'playstation-3',
+                  name: 'PlayStation 3',
+                  year: 2006,
+                  era: 'modern',
+                  kind: 'machine',
+                  summary:
+                    'Built around the Cell processor that Sony, Toshiba and IBM designed together. It was the first console to use Blu-ray discs and the first with an HDMI port.',
+                  children: [
+                    {
+                      id: 'playstation-4',
+                      name: 'PlayStation 4',
+                      year: 2013,
+                      era: 'modern',
+                      kind: 'machine',
+                      summary:
+                        'Sony left the Cell behind for an AMD chip with eight x86-64 cores, so the console became close to a PC inside.',
+                    },
+                  ],
+                },
+              ],
             },
           ],
         },
@@ -247,6 +311,30 @@ export const games: ComputerDatum = {
           origin: 'USA',
           summary:
             'Essentially a PC in a box: x86, an NVIDIA chip, and a hard disk. It brought online play with it as standard.',
+          children: [
+            {
+              id: 'kinect',
+              name: 'Kinect',
+              year: 2010,
+              era: 'modern',
+              kind: 'device',
+              origin: 'USA',
+              summary:
+                'A depth-sensing camera for the Xbox 360 that tracked a player’s body with no controller in hand. Built on technology from the Israeli company PrimeSense, shown as Project Natal in 2009 and released on 4 November 2010, it sold eight million units in sixty days.',
+              children: [
+                {
+                  id: 'hololens',
+                  name: 'Microsoft HoloLens',
+                  year: 2016,
+                  era: 'modern',
+                  kind: 'device',
+                  origin: 'USA',
+                  summary:
+                    'A mixed reality headset running Windows that lays images over the room around the wearer, with positional tracking that traces back to Kinect. The Development Edition shipped to developers in the United States and Canada on 30 March 2016 for 3,000 dollars, and HoloLens 2 was announced in February 2019.',
+                },
+              ],
+            },
+          ],
         },
         {
           id: 'switch',
@@ -398,8 +486,48 @@ export const games: ComputerDatum = {
           kind: 'concept',
           summary:
             'Unreal and its successors separated the engine from the game, so most studios stopped writing renderers. Now used for film and architecture too.',
+          children: [
+            {
+              id: 'godot',
+              name: 'Godot',
+              year: 2014,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'Argentina',
+              summary:
+                'An open source game engine under the MIT License. Juan Linietsky and Ariel Manzur developed it in Buenos Aires for several companies in Latin America before its public release in 2014.',
+            },
+            {
+              id: 'roblox',
+              name: 'Roblox',
+              year: 2006,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'An online platform where players make and play each other’s games, scripted in Luau, a dialect of Lua. David Baszucki and Erik Cassel developed it from 2004 and released it in 2006.',
+            },
+            {
+              id: 'fortnite',
+              name: 'Fortnite',
+              year: 2017,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'An online game from Epic Games, released in 2017, whose battle royale mode for up to 100 players drew more than 125 million players in under a year. Its Creative mode, added in 2018, lets players build worlds of their own.',
+            },
+          ],
         },
       ],
+    },
+    {
+      id: 'steam',
+      name: 'Steam',
+      year: 2003,
+      era: 'modern',
+      kind: 'concept',
+      origin: 'USA',
+      summary:
+        'Valve’s game client, launched in September 2003 to update Valve’s own games, which began selling other studios’ games in late 2005. It made digital distribution the normal way to buy PC games.',
     },
   ],
 }

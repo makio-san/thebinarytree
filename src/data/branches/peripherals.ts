@@ -246,6 +246,16 @@ export const peripherals: ComputerDatum = {
             'Cheap removable magnetic media. It made software something you could sell in a box, and it survives as the save icon.',
           children: [
             {
+              id: 'file-allocation-table',
+              name: 'File Allocation Table',
+              year: 1977,
+              era: 'micro',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A simple file system Marc McDonald wrote for floppy disks in a forerunner of Microsoft’s Standalone Disk BASIC. Grown through FAT12, FAT16, FAT32 and exFAT, it still formats most USB drives and SD cards.',
+            },
+            {
               id: 'floppy-3-5',
               name: '3.5 inch Floppy',
               year: 1982,
@@ -293,6 +303,17 @@ export const peripherals: ComputerDatum = {
           kind: 'component',
           summary:
             'Solid state storage with no moving parts. Cutting random access latency a thousandfold changed how fast software feels.',
+          children: [
+            {
+              id: 'nvm-express',
+              name: 'NVM Express',
+              year: 2011,
+              era: 'modern',
+              kind: 'component',
+              summary:
+                'A storage interface designed for flash rather than spinning disks, with many deep command queues over PCI Express. Version 1.0 came out on 1 March 2011, from a working group chaired by Intel’s Amber Huffman.',
+            },
+          ],
         },
         {
           id: 'raid',
@@ -303,6 +324,16 @@ export const peripherals: ComputerDatum = {
           origin: 'USA',
           summary:
             'Combining cheap disks for both speed and durability. The basis of data centre storage.',
+        },
+        {
+          id: 'drum-memory',
+          name: 'Drum Memory',
+          year: 1932,
+          era: 'mechanical',
+          kind: 'component',
+          origin: 'Austria',
+          summary:
+            'A rotating magnetic cylinder, invented by Gustav Tauschek in 1932. It was main memory for the cheaper, slower computers of the 1950s until core memory took over, then secondary storage until hard disks replaced it.',
         },
       ],
     },
@@ -352,6 +383,18 @@ export const peripherals: ComputerDatum = {
           origin: 'USA',
           summary:
             'Ted Nelson’s name for non linear text, and the basic mechanism of the web.',
+          children: [
+            {
+              id: 'hypercard',
+              name: 'HyperCard',
+              year: 1987,
+              era: 'personal',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'An Apple application that joined a flat file database, a graphical interface anyone could modify and the HyperTalk language. Bill Atkinson created it, Dan Winkler wrote HyperTalk, and it was released on 11 August 1987 and included free with new Macs. Among the first successful hypermedia systems before the web.',
+            },
+          ],
         },
         {
           id: 'command-line',
@@ -373,6 +416,87 @@ export const peripherals: ComputerDatum = {
       origin: 'USA',
       summary:
         'PCI Express and DisplayPort on one cable with power, developed by Intel with Apple as Light Peak and first sold in the MacBook Pro on 24 February 2011. From version 3 it uses the USB-C connector.',
+    },
+    {
+      id: 'buses',
+      name: 'Buses and Interconnects',
+      era: 'personal',
+      kind: 'group',
+      summary: 'The slots, lanes and cables that connect a processor to everything else.',
+      children: [
+        {
+          id: 'pci',
+          name: 'PCI',
+          year: 1992,
+          era: 'personal',
+          kind: 'component',
+          origin: 'USA',
+          summary:
+            'Intel’s local bus for expansion cards, independent of any one processor’s own bus. It displaced ISA and VESA Local Bus slots in PCs, replaced NuBus in the Power Macintosh, and stayed the standard card slot until PCI Express.',
+          children: [
+            {
+              id: 'pci-express',
+              name: 'PCI Express',
+              year: 2003,
+              era: 'modern',
+              kind: 'component',
+              summary:
+                'PCI rebuilt as serial point to point lanes instead of a shared parallel bus. PCI-SIG published version 1.0a in 2003; it replaced PCI, PCI-X and AGP and now connects graphics cards, network adapters and SSDs.',
+              children: [
+                {
+                  id: 'cxl',
+                  name: 'Compute Express Link',
+                  year: 2019,
+                  era: 'modern',
+                  kind: 'component',
+                  summary:
+                    'A cache coherent link built on the PCI Express physical layer, so processors can share memory with accelerators and reach memory beyond the DIMM slots. Version 1.0 came out in March 2019, the month nine companies including Intel, Google and Microsoft formed its consortium.',
+                },
+                {
+                  id: 'ucie',
+                  name: 'Universal Chiplet Interconnect Express',
+                  year: 2022,
+                  era: 'modern',
+                  kind: 'component',
+                  origin: 'International',
+                  summary:
+                    'An open standard for connecting chiplets from different makers inside one package, with a protocol layer that carries PCI Express and CXL. Version 1.0 came out on 2 March 2022 from a group that includes AMD, Arm, Intel, Qualcomm, Samsung and TSMC; version 4.0 followed on 12 November 2026.',
+                },
+              ],
+            },
+          ],
+        },
+        {
+          id: 'usb',
+          name: 'USB',
+          year: 1996,
+          era: 'modern',
+          kind: 'component',
+          origin: 'USA',
+          summary:
+            'One plug and one protocol for keyboards, mice, printers and drives, with power on the same cable. USB 1.0 came out in January 1996 from seven companies including Intel, Compaq and Microsoft, and replaced serial, parallel and game ports.',
+          children: [
+            {
+              id: 'usb4',
+              name: 'USB4',
+              year: 2019,
+              era: 'modern',
+              kind: 'component',
+              summary:
+                'The USB specification announced in 2019, based on the Thunderbolt 3 protocol and defined only for USB-C connectors. It shares one link of 20, 40 or 80 Gbit/s by tunnelling USB 3, DisplayPort and PCI Express inside it.',
+            },
+            {
+              id: 'usb-power-delivery',
+              name: 'USB Power Delivery',
+              year: 2012,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'The USB specification that lets a charger and a device agree on a higher voltage and current, finished in July 2012 with up to 100 watts over certified cables. Later revisions raised it to 240 watts.',
+            },
+          ],
+        },
+      ],
     },
   ],
 }

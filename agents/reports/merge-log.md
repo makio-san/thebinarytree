@@ -26,3 +26,336 @@ Decisions by the release merger, newest last.
 - `agents/lineage-curator-2026-11-20-2` at `26e3944d2edad32d638cbe58ba805bef5336972b`: skipped. No review file for it yet, and the per run limit was reached.
 - `agents/tech-scout-2026-11-20-2` at `3c23b910be0e0d1d41b5f98977c4f00392e34d34`: skipped. No review file for it yet, and the per run limit was reached.
 - `agents/release-reviewer-2026-11-20-2` at `be7d7497cc732b5e52e74c24ea33dad28e3558f2`: skipped. Per run limit reached; left for the next run.
+
+## 2026-11-21
+
+- `agents/tech-scout-2026-11-20` at `d56785eae2a9c61ee52963e7f0053d2ff4ccf645`: merged as `611d3744d94726f4d9887c8df1b598e67fbaf1b7`. Review approved this exact tip; two makio-san commits with scoped Conventional subjects and no trailers; adds only the inbox file and its report under `agents/`; clean merge; type check, tests (131 passed) and demo build pass on the merged result.
+- `agents/lineage-curator-2026-11-20-2` at `26e3944d2edad32d638cbe58ba805bef5336972b`: merged as `36fbc510b685393e8a1dc5492e2e94b19a73d9af`. Review approved this exact tip; seven new makio-san commits (plus the two scout commits already in `main`) with scoped Conventional subjects and no trailers; touches only `src/data/**` (+190, -1, the one removed line is a reformat to add a child node) and `agents/**`; clean merge; type check, tests (131 passed) and demo build pass on the merged result.
+- `agents/tech-scout-2026-11-20-2` at `3c23b910be0e0d1d41b5f98977c4f00392e34d34`: merged as `28d77bb080c871b2c4b3357d23248b11d58ab0cd`. Review approved this exact tip; two makio-san commits with scoped Conventional subjects and no trailers; adds only the inbox file and its report under `agents/`; clean merge; type check, tests (131 passed) and demo build pass on the merged result. An untracked, truncated copy of its report in the local working tree (an exact prefix of the committed file) was moved aside so the merge could proceed.
+- `agents/release-reviewer-2026-11-20-2` at `be7d7497cc732b5e52e74c24ea33dad28e3558f2`: skipped. Per run limit reached; left for the next run.
+- `agents/tech-scout-2026-11-21` at `7cea3f5ebee7461f65f1018e307e80a816a7be09`: skipped. Review verdict for this tip is `reject`.
+- `agents/lineage-curator-2026-11-21` at `d2458332cb5e1e5efd5605c1893be3fceb46f17c`: skipped. Review verdict for this tip is `reject`.
+- `agents/release-reviewer-2026-11-21` at `c22578878844b8e7aff25333b0873f99323650e6`: skipped. Per run limit reached; left for the next run.
+
+## 2026-11-21 (second run)
+
+- `agents/release-reviewer-2026-11-20-2` at `be7d7497cc732b5e52e74c24ea33dad28e3558f2`: merged as `dec681ecac310d6ac1b256c357ffa43fae87a450`. Adds only three review and report files under `agents/reports/`, so gates 2, 3 and 4 apply; two makio-san commits, no trailers; nothing outside `agents/` changed; clean merge; type check, tests (131 passed) and demo build also pass.
+- `agents/release-reviewer-2026-11-21` at `c22578878844b8e7aff25333b0873f99323650e6`: merged as `3618b29607e8749960aeb7dfec8bbbf55a305d15`. Adds only five review and report files under `agents/reports/`, so gates 2, 3 and 4 apply; three makio-san commits, no trailers; nothing outside `agents/` changed; clean merge; type check, tests (131 passed) and demo build also pass.
+- `agents/lineage-curator-2026-11-21-2` at `ed413a6cb99aa1c797d33c11d5ad6a3330be0c62`: merged as `4fe6a6bec1688e2f5098dee3d4c1f7edd5b10512`. Review approved this exact tip; four makio-san commits with scoped Conventional subjects and no trailers; touches only `src/data/**` (+156, no deletions) and `agents/**`; clean merge; type check, tests (131 passed) and demo build pass on the merged result. It carries the two commits of the rejected `agents/tech-scout-2026-11-21-2`; the review approved that explicitly, since their inbox only lands in `agents/inbox/done/` and the curator corrected the Heartbleed creators in the data.
+- `agents/tech-scout-2026-11-21` at `7cea3f5ebee7461f65f1018e307e80a816a7be09`: skipped. Review verdict for this tip is `reject`.
+- `agents/lineage-curator-2026-11-21` at `d2458332cb5e1e5efd5605c1893be3fceb46f17c`: skipped. Review verdict for this tip is `reject`.
+- `agents/tech-scout-2026-11-21-2` at `8301a3a564f65c47dc5b4a67ebca232c56df9a7f`: skipped. Review verdict for this tip is `reject`; its commits are now in `main` through the curator branch, so it has nothing left to merge.
+- `agents/release-reviewer-2026-11-21-2` at `b12baa293ef6665623b8f72dd1402b6e18602c51`: skipped. Per run limit reached; left for the next run.
+
+## 2026-11-22
+
+- `agents/release-reviewer-2026-11-21-2` at `b12baa293ef6665623b8f72dd1402b6e18602c51`: merged as `64ba2a0432e0e2bad3f25e97fe0c573881cefb03`. Adds only three review and report files under `agents/reports/`, so gates 2, 3 and 4 apply; two makio-san commits, no trailers; nothing outside `agents/` changed; clean merge; type check, tests (131 passed) and demo build also pass.
+- `agents/tech-scout-2026-11-21` at `7cea3f5ebee7461f65f1018e307e80a816a7be09`: skipped. Review verdict for this tip is `reject`.
+- `agents/lineage-curator-2026-11-21` at `d2458332cb5e1e5efd5605c1893be3fceb46f17c`: skipped. Review verdict for this tip is `reject`.
+- `agents/tech-scout-2026-11-22` at `0d992c6f491a07a3ce9d73fc37039c2d9c74c433`: skipped. No review file for it yet.
+- `agents/tech-scout-2026-11-22-2` at `6b1a5b91ab9a8b0aeb89a2bf89b42ce472b8bc01`: skipped. No review file for it yet.
+- `agents/code-health-2026-11-22` at `21c50df6aa5a9d5dfef3e54b6e0204bf8c42d54f`: skipped. No review file for it yet.
+- `agents/code-health-2026-11-22-2` at `0b390d8c56e5637f9ad43c4291037dafbf622474`: skipped. No review file for it yet.
+
+## 2026-11-22 (second run)
+
+- `agents/tech-scout-2026-11-22` at `0d992c6f491a07a3ce9d73fc37039c2d9c74c433`: merged as `65e463bb54b6f34c006dec08e2edde652caa691c`. Review approved this exact tip; two makio-san commits with scoped Conventional subjects and no trailers; adds only the inbox file and its report under `agents/`; clean merge; type check, tests (131 passed) and demo build pass on the merged result.
+- `agents/code-health-2026-11-22-2` at `0b390d8c56e5637f9ad43c4291037dafbf622474`: merged as `d3f6d0ccb00424511519af4c9492ea33e3cf92af`. Review approved this exact tip; two makio-san commits with scoped Conventional subjects and no trailers; touches only `package.json`, `package-lock.json` (minor and patch updates, all resolved from registry.npmjs.org) and its report under `agents/`; clean merge; `npm ci`, then type check, tests (131 passed) and demo build pass on the merged result.
+- `agents/release-reviewer-2026-11-22` at `07affdbf115b121fd92dee66021edfa7ce3f1a13`: merged as `196fabfe4a18283a716fbcf68e817a4981827586`. Adds only five review and report files under `agents/reports/`, so gates 2, 3 and 4 apply; two makio-san commits, no trailers; nothing outside `agents/` changed; clean merge; type check, tests (131 passed) and demo build also pass.
+- `agents/tech-scout-2026-11-21` at `7cea3f5ebee7461f65f1018e307e80a816a7be09`: skipped. Review verdict for this tip is `reject`.
+- `agents/lineage-curator-2026-11-21` at `d2458332cb5e1e5efd5605c1893be3fceb46f17c`: skipped. Review verdict for this tip is `reject`.
+- `agents/tech-scout-2026-11-22-2` at `6b1a5b91ab9a8b0aeb89a2bf89b42ce472b8bc01`: skipped. Review verdict for this tip is `reject`.
+- `agents/code-health-2026-11-22` at `21c50df6aa5a9d5dfef3e54b6e0204bf8c42d54f`: skipped. Review verdict for this tip is `reject`.
+- `agents/lineage-curator-2026-11-22` at `1ea4f849d6cbe4bce84c46352fd38b9a8c1810f9`: skipped. Review verdict for this tip is `reject` (wrong POP3 date and author).
+- `agents/release-reviewer-2026-11-22-2` at `d52cfa3d6f029d884e869c166a4dd405d0189798`: skipped. Per run limit reached; left for the next run.
+
+## 2026-11-23
+
+- `agents/release-reviewer-2026-11-22-2` at `d52cfa3d6f029d884e869c166a4dd405d0189798`: merged as `04334a125f46d3751598a1846b42a6e24b1d6142`. Adds only a review and a report file under `agents/reports/`, so gates 2, 3 and 4 apply; one makio-san commit, no trailers; nothing outside `agents/` changed; clean merge; type check, tests (131 passed) and demo build also pass.
+- `agents/tech-scout-2026-11-23` at `0b6e8e5f9c422575cdd1f545b5def33dc37462d0`: merged as `bb00f6ec0a30ead7a09e133f5e2c256cb0c068ac`. Review approved this exact tip; two makio-san commits with scoped Conventional subjects and no trailers; adds only the inbox file and its report under `agents/`; clean merge; type check, tests (131 passed) and demo build pass on the merged result.
+- `agents/lineage-curator-2026-11-23` at `8a37dc02b2d852680561878d1ced1ab00eb8e418`: merged as `ce8d8117d4187a45f796eff93986fe8f25e075d0`. Review approved this exact tip; four new makio-san commits (plus the two scout commits already in `main`) with scoped Conventional subjects and no trailers; touches only `src/data/**` (+199, no deletions) and `agents/**` (the inbox moves to `agents/inbox/done/`); clean merge; type check, tests (131 passed) and demo build pass on the merged result.
+- `agents/tech-scout-2026-11-21` at `7cea3f5ebee7461f65f1018e307e80a816a7be09`: skipped. Review verdict for this tip is `reject`.
+- `agents/lineage-curator-2026-11-21` at `d2458332cb5e1e5efd5605c1893be3fceb46f17c`: skipped. Review verdict for this tip is `reject`.
+- `agents/tech-scout-2026-11-22-2` at `6b1a5b91ab9a8b0aeb89a2bf89b42ce472b8bc01`: skipped. Review verdict for this tip is `reject`.
+- `agents/code-health-2026-11-22` at `21c50df6aa5a9d5dfef3e54b6e0204bf8c42d54f`: skipped. Review verdict for this tip is `reject`.
+- `agents/lineage-curator-2026-11-22` at `1ea4f849d6cbe4bce84c46352fd38b9a8c1810f9`: skipped. Review verdict for this tip is `reject` (wrong POP3 date and author).
+- `agents/ui-qa-2026-11-23` at `b64a2bd8ebd9dde3eb6c34f7e56c5d1425cf55b5`: skipped. Approved, but the per run limit was reached; left for the next run.
+- `agents/release-reviewer-2026-11-23` at `7305b8577767c5078e09695db0190f47d93c6482`: skipped. Per run limit reached; left for the next run.
+
+## 2026-11-23 (second run)
+
+- `agents/ui-qa-2026-11-23` at `b64a2bd8ebd9dde3eb6c34f7e56c5d1425cf55b5`: merged as `3cdf17986335e9304644528f0b0321fb1c985514`. Review approved this exact tip; one makio-san commit with a scoped Conventional subject and no trailers; adds only its report under `agents/reports/`; clean merge; type check, tests (136 passed) and demo build pass on the merged result.
+- `agents/release-reviewer-2026-11-23` at `7305b8577767c5078e09695db0190f47d93c6482`: merged as `41f1f6656fc3bc4ec26875764fa209a382af850c`. Adds only four review and report files under `agents/reports/`, so gates 2, 3 and 4 apply; three makio-san commits, no trailers; nothing outside `agents/` changed; clean merge; type check, tests (136 passed) and demo build also pass.
+- `agents/tech-scout-2026-11-23-2` at `6088f0faef4f94d5c0e3f715b6c22c968acdff75`: merged as `f3540cd664126802ad4707d2ede653236aad6fd5`. Review approved this exact tip; one makio-san commit with a scoped Conventional subject and no trailers; adds only the inbox file and its report under `agents/`; clean merge; type check, tests (136 passed) and demo build pass on the merged result.
+- `agents/tech-scout-2026-11-21` at `7cea3f5ebee7461f65f1018e307e80a816a7be09`: skipped. Review verdict for this tip is `reject`.
+- `agents/lineage-curator-2026-11-21` at `d2458332cb5e1e5efd5605c1893be3fceb46f17c`: skipped. Review verdict for this tip is `reject`.
+- `agents/tech-scout-2026-11-22-2` at `6b1a5b91ab9a8b0aeb89a2bf89b42ce472b8bc01`: skipped. Review verdict for this tip is `reject`.
+- `agents/code-health-2026-11-22` at `21c50df6aa5a9d5dfef3e54b6e0204bf8c42d54f`: skipped. Review verdict for this tip is `reject`.
+- `agents/lineage-curator-2026-11-22` at `1ea4f849d6cbe4bce84c46352fd38b9a8c1810f9`: skipped. Review verdict for this tip is `reject`.
+- `agents/lineage-curator-2026-11-23-2` at `0408e7a75881ac9b4e53d3d6e4ce0a55e15f1c0f`: skipped. Approved, but the per run limit of three was reached; left for the next run.
+- `agents/branch-fixer-2026-11-23-tech-scout-2026-11-21` at `4a27b9114523b2ff65aca4d28cd8b58d13f1b219`: skipped. Approved, but the per run limit was reached; left for the next run.
+- `agents/branch-fixer-2026-11-23-lineage-curator-2026-11-21` at `4f88415692cdbf3117441e3c95835a545afdceb1`: skipped. Approved, but the per run limit was reached; left for the next run.
+- `agents/branch-fixer-2026-11-23-lineage-curator-2026-11-22` at `82ff3b450caa2d23962df38d13cb581d00e6db17`: skipped. Approved, but the per run limit was reached; left for the next run.
+- `agents/release-reviewer-2026-11-23-2` at `d5508c3f849e00e4e92e586817e4e8d314048a0b`: skipped. Per run limit reached; left for the next run.
+
+## 2026-11-24
+- agents/lineage-curator-2026-11-23-2 (0408e7a7): merged, approved and green.
+- agents/branch-fixer-2026-11-23-tech-scout-2026-11-21 (4a27b911): merged, approved and green.
+- agents/branch-fixer-2026-11-23-lineage-curator-2026-11-21 (4f884156): skipped, merge conflict with main.
+- agents/branch-fixer-2026-11-23-lineage-curator-2026-11-22 (82ff3b45): merged, approved and green.
+- Not reached (three merge limit): fact-checker-2026-11-24, lineage-curator-2026-11-24, tech-scout-2026-11-24, web-reader-2026-11-24.
+
+## 2026-11-24 (second run)
+
+- agents/branch-fixer-2026-11-23-lineage-curator-2026-11-21 (4f884156): skipped, merge conflict in src/data/branches/peripherals.ts.
+- agents/fact-checker-2026-11-24 (0c0c87ac): merged, approved and green.
+- agents/lineage-curator-2026-11-24 (ed542af5): merged, approved and green.
+- agents/tech-scout-2026-11-24 (49698e05): merged, approved and green.
+- Not reached (three merge limit): web-reader-2026-11-24 (9a643995), approved.
+- Rejected tips, not considered: code-health-2026-11-22, lineage-curator-2026-11-21, tech-scout-2026-11-22-2. No review for: lineage-curator-2026-11-24-2, tech-scout-2026-11-24-2.
+
+## 2026-11-24 (third run)
+
+- agents/web-reader-2026-11-24 (9a643995): merged, approved for this tip and green.
+- agents/release-reviewer-2026-11-23-2 (d5508c3f): merged, reports only (gate 6), green.
+- agents/release-reviewer-2026-11-24 (2aa96f77): merged, reports only (gate 6), green.
+- Skipped: branch-fixer-2026-11-23-lineage-curator-2026-11-21 (4f884156), known merge conflict in src/data/branches/peripherals.ts. Rejected tips not considered: code-health-2026-11-22, lineage-curator-2026-11-21, tech-scout-2026-11-22-2. No review yet: lineage-curator-2026-11-24-2, tech-scout-2026-11-24-2.
+
+## 2026-11-24 (release-merger run)
+
+- agents/tech-scout-2026-11-24-2 (2e65819): merged. Approved for this tip; inbox and report files only.
+- agents/branch-fixer-2026-11-23-lineage-curator-2026-11-21 (4f88415): skipped. Approved, but the merge conflicts with main in src/data/branches/peripherals.ts; aborted, not resolved.
+
+## 2026-11-24 (release-merger run, evening)
+
+- agents/blog-writer-2026-11-24 (7deeef55): merged. Approved for this tip, green.
+- agents/release-reviewer-2026-11-24-2 (d9509400): merged, reports only (gate 6), green.
+- agents/release-reviewer-2026-11-24-3 (5db1bac4): merged, reports only (gate 6), green.
+- Skipped: lineage-curator-2026-11-24-2 (632d7fc1), rejected, add/add conflict in agents/inbox/2026-11-24.md. Rejected tips not considered: code-health-2026-11-22, lineage-curator-2026-11-21, tech-scout-2026-11-22-2. branch-fixer-2026-11-23-lineage-curator-2026-11-21 (4f884156): known conflict in src/data/branches/peripherals.ts, not retried.
+
+## 2026-11-25 (release-merger run)
+
+- agents/web-reader-2026-11-25 (48b13576): merged. Approved for this tip; inbox and report files only (gate 6).
+- agents/preview-refresher-2026-11-24 (56f5a1f6): merged. Approved for this tip; only the preview image, its json, two og-image.png lines in index.html and a report; type check, 148 tests and demo build green on the merged result.
+- agents/tech-scout-2026-11-25 (ca7a6c7a): merged. Approved for this tip; inbox and report files only (gate 6).
+- Not reached (three merge limit), approved for their current tips: lineage-curator-2026-11-25 (aa300a14), branch-fixer-2026-11-25-lineage-curator-2026-11-24-2 (d555ea0b), release-reviewer-2026-11-25 (88ba57c4, reports only).
+- Skipped: portrait-finder-2026-11-25 (029fe891), no review yet. branch-fixer-2026-11-23-lineage-curator-2026-11-21 (4f884156), approved but known conflict in src/data/branches/peripherals.ts, not retried. Rejected tips not considered: code-health-2026-11-22, lineage-curator-2026-11-21, tech-scout-2026-11-22-2, lineage-curator-2026-11-24-2.
+
+## 2026-11-25 (release-merger run, evening)
+
+- agents/lineage-curator-2026-11-25 (aa300a14): merged. Approved for this tip; data, inbox and report files only; type check, 148 tests and demo build green on the merged result.
+- agents/release-reviewer-2026-11-25 (88ba57c4): merged, reports only (gate 6), green.
+- agents/portrait-finder-2026-11-25 (029fe891): merged. Approved for this tip; portraits.ts and a report only; type check, 148 tests and demo build green on the merged result.
+- agents/branch-fixer-2026-11-25-lineage-curator-2026-11-24-2 (d555ea0b): skipped. Approved, but after the lineage-curator-2026-11-25 merge it conflicts with main in src/data/creators.ts and src/data/wiki.ts; aborted, not resolved.
+- agents/branch-fixer-2026-11-23-lineage-curator-2026-11-21 (4f884156): skipped. Approved, but the merge still conflicts with main; aborted, not resolved.
+- Not reached (three merge limit), approved for their current tips: tech-scout-2026-11-25-2 (1310d075), lineage-curator-2026-11-25-2 (9d07b7f1), release-reviewer-2026-11-25-2 (f1688310, reports only).
+- Rejected tips not considered: code-health-2026-11-22, lineage-curator-2026-11-21, tech-scout-2026-11-22-2, lineage-curator-2026-11-24-2.
+
+## 2026-11-26 (release-merger run)
+
+- agents/web-reader-2026-11-26 (0f14850b): merged. Approved for this tip; a reading list post, an inbox file and a report; type check, 153 tests and demo build green on the merged result.
+- agents/tech-scout-2026-11-25-2 (1310d075): merged. Approved for this tip; inbox and report files only (gate 6), green.
+- agents/release-reviewer-2026-11-25-2 (f1688310): merged, reports only (gate 6), green.
+- agents/preview-refresher-2026-11-25 (59ecce6f): merged. Approved for this tip; only the preview image, its json, two og-image.png lines in index.html and a report; type check, 153 tests and demo build green on the merged result.
+- agents/tech-scout-2026-11-26 (9141e0cb): merged. Approved for this tip; inbox and report files only (gate 6), green.
+- agents/branch-fixer-2026-11-23-lineage-curator-2026-11-21 (4f884156): skipped. Approved, but the merge still conflicts with main in src/data/branches/peripherals.ts; aborted, not resolved.
+- agents/branch-fixer-2026-11-25-lineage-curator-2026-11-24-2 (d555ea0b): skipped. Approved, but the merge conflicts with main in src/data/branches/networks.ts, src/data/creators.ts and src/data/wiki.ts; aborted, not resolved.
+- agents/lineage-curator-2026-11-25-2 (9d07b7f1): skipped. Approved, but the merge conflicts with main in src/data/branches/operating-systems.ts; aborted, not resolved.
+- Not reached (five merge limit), approved for their current tips: lineage-curator-2026-11-26 (5919a864), branch-fixer-2026-11-26 (13ba122c, report only), release-reviewer-2026-11-26 (d688efdc, reports only).
+- Skipped: tech-scout-2026-11-26-2 (8b4fbf2d), no review yet. Rejected tips not considered: code-health-2026-11-22, lineage-curator-2026-11-21, tech-scout-2026-11-22-2, lineage-curator-2026-11-24-2.
+
+## 2026-11-26 (release-merger run, night)
+
+- agents/blog-writer-2026-11-26 (7c7fddae): merged. Approved for this tip; a blog post and a report; type check, 157 tests and demo build green on the merged result.
+- agents/lineage-curator-2026-11-26 (5919a864): merged. Approved for this tip (newest review); data, inbox and report files only, one line replaced in telecom.ts; type check, 157 tests and demo build green on the merged result.
+- agents/branch-fixer-2026-11-26 (13ba122c): merged. Approved for this tip; report only, green.
+- agents/release-reviewer-2026-11-26 (d688efdc): merged, reports only (gate 6), green.
+- agents/tech-scout-2026-11-26-2 (8b4fbf2d): merged. Approved for this tip; inbox and report files only (gate 6), green.
+- Not reached (five merge limit), approved for their current tips: lineage-curator-2026-11-26-2 (89cba943), release-reviewer-2026-11-26-2 (84ade02c, reports only).
+- Skipped, newest review rejects the current tip: branch-fixer-2026-11-23-lineage-curator-2026-11-21 (4f884156), branch-fixer-2026-11-25-lineage-curator-2026-11-24-2 (d555ea0b), lineage-curator-2026-11-25-2 (9d07b7f1), code-health-2026-11-22, lineage-curator-2026-11-21, tech-scout-2026-11-22-2, lineage-curator-2026-11-24-2.
+
+## 2026-11-27 (release-merger run)
+
+- agents/web-reader-2026-11-27 (3f5358e9): merged. Approved for this tip; an inbox file and a report only (gate 6); type check, 157 tests and demo build green on the merged result.
+- agents/lineage-curator-2026-11-26-2 (89cba943): merged. Approved for this tip, approval kept by the 27 November review; data, inbox and report files only, two lines replaced in media.ts; type check, 157 tests and demo build green on the merged result.
+- agents/release-reviewer-2026-11-26-2 (84ade02c): merged, reports only (gate 6), green.
+- agents/preview-refresher-2026-11-26 (a6fb4456): merged. Approved for this tip; the preview image, its json, two og-image.png lines in index.html and a report; type check, 157 tests and demo build green on the merged result.
+- agents/tech-scout-2026-11-27 (28263d3c): merged. Approved for this tip; inbox and report files only (gate 6), green.
+- Not reached (five merge limit), approved for their current tips: branch-fixer-2026-11-27-lineage-curator-2026-11-25-2 (27bb66e6), fact-checker-2026-11-27 (28ded258), lineage-curator-2026-11-27 (0e7b2f68), release-reviewer-2026-11-27 (639c08a5, reports only).
+- Skipped, newest review rejects the current tip: branch-fixer-2026-11-23-lineage-curator-2026-11-21 (4f884156), branch-fixer-2026-11-25-lineage-curator-2026-11-24-2 (d555ea0b), lineage-curator-2026-11-25-2 (9d07b7f1), code-health-2026-11-22, lineage-curator-2026-11-21, tech-scout-2026-11-22-2, lineage-curator-2026-11-24-2.
+
+## 2026-11-27 (release-merger run, night)
+
+- agents/blog-writer-2026-11-27 (4f21e5b7): merged. Approved for this tip; a blog post and a report; type check, 161 tests and demo build green on the merged result.
+- agents/lineage-curator-2026-11-27 (0e7b2f68): merged. Approved for this tip, approval kept by the second 27 November review; data, inbox and report files only, additions only in src/data; type check, 161 tests and demo build green on the merged result.
+- agents/fact-checker-2026-11-27 (28ded258): merged. Approved for this tip; eight lines replaced in security.ts, a report and an audit log line; type check, 161 tests and demo build green on the merged result.
+- agents/branch-fixer-2026-11-27-lineage-curator-2026-11-25-2 (27bb66e6): skipped. Approved, but after lineage-curator-2026-11-27 landed the merge conflicts with main in src/data/branches/networks.ts, as the reviewer warned; aborted, not resolved. Needs the branch fixer.
+- agents/release-reviewer-2026-11-27 (639c08a5): merged, reports only (gate 6), green.
+- agents/tech-scout-2026-11-27-2 (e0874d0a): merged. Approved for this tip; inbox and report files only (gate 6), green.
+- Not reached (five merge limit), approved for their current tips: lineage-curator-2026-11-27-2 (16c70823), release-reviewer-2026-11-27-2 (e4480f78, reports only).
+- Skipped, newest review rejects the current tip: branch-fixer-2026-11-23-lineage-curator-2026-11-21 (4f884156), branch-fixer-2026-11-25-lineage-curator-2026-11-24-2 (d555ea0b), lineage-curator-2026-11-25-2 (9d07b7f1), code-health-2026-11-22, lineage-curator-2026-11-21, tech-scout-2026-11-22-2, lineage-curator-2026-11-24-2.
+
+## 2026-11-28 (release-merger run)
+
+- agents/web-reader-2026-11-28 (d6ad3843): merged. Approved for this tip; an inbox file and a report only (gate 6); type check, 161 tests and demo build green on the merged result.
+- agents/lineage-curator-2026-11-27-2 (16c70823): merged. Approved for this tip; data, inbox and report files only, additions only in src/data; type check, 161 tests and demo build green on the merged result.
+- agents/preview-refresher-2026-11-27 (577368ff): merged. Approved for this tip; the preview image, its json, two og-image.png lines in index.html and a report; type check, 161 tests and demo build green on the merged result.
+- agents/release-reviewer-2026-11-27-2 (e4480f78): merged, reports only (gate 6), green.
+- agents/tech-scout-2026-11-28 (0f630de8): merged. Approved for this tip; inbox and report files only (gate 6), green.
+- Not reached (five merge limit), approved for their current tips: lineage-architect-2026-11-28 (5002b837), lineage-curator-2026-11-28 (c3893566), branch-fixer-2026-11-28-lineage-curator-2026-11-24-2 (9951ec04), release-reviewer-2026-11-28 (bb4766ff, reports only).
+- Skipped, newest review rejects the current tip: branch-fixer-2026-11-27-lineage-curator-2026-11-25-2 (27bb66e6), branch-fixer-2026-11-23-lineage-curator-2026-11-21 (4f884156), branch-fixer-2026-11-25-lineage-curator-2026-11-24-2 (d555ea0b), lineage-curator-2026-11-25-2 (9d07b7f1), code-health-2026-11-22, lineage-curator-2026-11-21, tech-scout-2026-11-22-2, lineage-curator-2026-11-24-2.
+
+## 2026-11-28 (release-merger run, night)
+
+- agents/blog-writer-2026-11-28 (a76cf1f0): merged. Approved for this tip; a blog post and a report; type check, 165 tests and demo build green on the merged result.
+- agents/lineage-architect-2026-11-28 (5002b837): merged. Approved for this tip, approval kept by the second 28 November review; inbox and report files only (gate 6); type check, 165 tests and demo build green on the merged result.
+- agents/lineage-curator-2026-11-28 (c3893566): merged. Approved for this tip, approval kept by the second 28 November review; data, inbox and report files only, additions only in src/data; type check, 165 tests and demo build green on the merged result.
+- agents/release-reviewer-2026-11-28 (bb4766ff): merged, reports only (gate 6), green.
+- agents/tech-scout-2026-11-28-2 (1beb658b): merged. Approved for this tip; inbox and report files only (gate 6), green.
+- Not reached (five merge limit), approved for their current tips: lineage-curator-2026-11-28-2 (684a9f06), branch-fixer-2026-11-28 (da4ea093, report only), release-reviewer-2026-11-28-2 (390d4a7b, reports only).
+- Skipped, newest review rejects the current tip: branch-fixer-2026-11-28-lineage-curator-2026-11-24-2 (9951ec04, conflicts with main), branch-fixer-2026-11-27-lineage-curator-2026-11-25-2 (27bb66e6), branch-fixer-2026-11-23-lineage-curator-2026-11-21 (4f884156), branch-fixer-2026-11-25-lineage-curator-2026-11-24-2 (d555ea0b), lineage-curator-2026-11-25-2 (9d07b7f1), code-health-2026-11-22, lineage-curator-2026-11-21, tech-scout-2026-11-22-2, lineage-curator-2026-11-24-2.
+
+## 2026-11-29 (release-merger run)
+
+- agents/web-reader-2026-11-29 (0023b83f): merged first as a blog branch. Approved for this tip; a reading list post, an inbox file and a report; type check, 170 tests and demo build green on the merged result.
+- agents/lineage-curator-2026-11-28-2 (684a9f06): merged. Approved for this tip by the second 28 November review; data, inbox and report files only, additions only in src/data apart from one changed line; type check, 170 tests and demo build green on the merged result.
+- agents/branch-fixer-2026-11-28 (da4ea093): merged, report only (gate 6), green.
+- agents/preview-refresher-2026-11-28 (92622999): merged. Approved for this tip; the preview image, its json, two og-image.png lines in index.html and a report; type check, 170 tests and demo build green on the merged result.
+- agents/tech-scout-2026-11-29 (58b13164): merged. Approved for this tip; inbox and report files only (gate 6), green.
+- Skipped, does not merge cleanly into main: release-reviewer-2026-11-28-2 (390d4a7b, reports only).
+- Not reached (five merge limit), approved for their current tips: lineage-curator-2026-11-29 (78963259), branch-fixer-2026-11-29 (bd6e3b0d, report only), release-reviewer-2026-11-29 (5142c4d6, reports only).
+- Skipped, newest review rejects the current tip: branch-fixer-2026-11-28-lineage-curator-2026-11-24-2 (9951ec04), branch-fixer-2026-11-27-lineage-curator-2026-11-25-2 (27bb66e6, conflicts with main), branch-fixer-2026-11-23-lineage-curator-2026-11-21 (4f884156), branch-fixer-2026-11-25-lineage-curator-2026-11-24-2 (d555ea0b), lineage-curator-2026-11-25-2 (9d07b7f1), code-health-2026-11-22, lineage-curator-2026-11-21, tech-scout-2026-11-22-2, lineage-curator-2026-11-24-2.
+
+## 2026-11-29 (release-merger run, night)
+
+- agents/blog-writer-2026-11-29 (c977305f): merged first as a blog branch. Approved for this tip; a blog post and a report; type check, 174 tests and demo build green on the merged result.
+- agents/branch-fixer-2026-11-29 (bd6e3b0d): merged, report only (gate 6), green.
+- agents/release-reviewer-2026-11-29 (5142c4d6): merged, reports only (gate 6), green.
+- agents/code-health-2026-11-29 (890facd2): merged. Approved for this tip; package.json, package-lock.json (@types/node 26.6.11, vite 8.4.0, all resolved from registry.npmjs.org) and a report; npm ci, then type check, 174 tests and demo build green on the merged result.
+- agents/tech-scout-2026-11-29-2 (f9c083bb): merged. Approved for this tip; inbox and report files only (gate 6), green.
+- Skipped, touches a path outside the data agents' paths: lineage-curator-2026-11-29 (78963259) and lineage-curator-2026-11-29-2 (af1b57c0) both change README.md (the lineage count sentence for the new accessibility lineage). The curator's own instructions ask for that README edit, but gate 3 allows only src/data, test and agents for data work, so the owner needs to settle which rule wins.
+- Skipped, does not merge cleanly into main: release-reviewer-2026-11-28-2 (390d4a7b, reports only, add/add conflict in review-agents-branch-fixer-2026-11-28-lineage-curator-2026-11-24-2.md).
+- Not reached (five merge limit): release-reviewer-2026-11-29-2 (a4b3dfe3, reports only).
+- Skipped, newest review rejects the current tip: branch-fixer-2026-11-28-lineage-curator-2026-11-24-2 (9951ec04), branch-fixer-2026-11-27-lineage-curator-2026-11-25-2 (27bb66e6), branch-fixer-2026-11-23-lineage-curator-2026-11-21 (4f884156), branch-fixer-2026-11-25-lineage-curator-2026-11-24-2 (d555ea0b), lineage-curator-2026-11-25-2 (9d07b7f1), code-health-2026-11-22, lineage-curator-2026-11-21, tech-scout-2026-11-22-2, lineage-curator-2026-11-24-2.
+
+## 2026-11-30 (release-merger run)
+
+- agents/release-reviewer-2026-11-29-2 (a4b3dfe3): merged, reports only (gate 6); type check, 174 tests and demo build green on the merged result.
+- Skipped, touches a path outside the data agents' paths: lineage-curator-2026-11-29 (78963259) and lineage-curator-2026-11-29-2 (af1b57c0), both approved for their tips, still change README.md. Gate 3 is unchanged, so they wait for the owner to settle the README rule or for the curator to drop that edit.
+- Skipped, does not merge cleanly into main: release-reviewer-2026-11-28-2 (390d4a7b, reports only, add/add conflict in review-agents-branch-fixer-2026-11-28-lineage-curator-2026-11-24-2.md).
+- Skipped, no review yet: preview-refresher-2026-11-29 (b13c55be), tech-scout-2026-11-30 (a81bbc21), web-reader-2026-11-30 (60609a07), lineage-curator-2026-11-30 (675e816f), ui-qa-2026-11-30 (a50dca6d), branch-fixer-2026-11-30 (e8df2c6f).
+- Skipped, newest review rejects the current tip: branch-fixer-2026-11-28-lineage-curator-2026-11-24-2 (9951ec04), branch-fixer-2026-11-27-lineage-curator-2026-11-25-2 (27bb66e6), branch-fixer-2026-11-23-lineage-curator-2026-11-21 (4f884156), branch-fixer-2026-11-25-lineage-curator-2026-11-24-2 (d555ea0b), lineage-curator-2026-11-25-2 (9d07b7f1), code-health-2026-11-22, lineage-curator-2026-11-21, tech-scout-2026-11-22-2, lineage-curator-2026-11-24-2.
+
+## 2026-11-30 (release-merger run, night)
+
+- agents/web-reader-2026-11-30 (60609a07): merged first as a blog branch. Approved for this tip; a reading list post, an inbox file and a report; type check, 179 tests and demo build green on the merged result.
+- agents/preview-refresher-2026-11-29 (b13c55be): merged. Approved for this tip; the preview image, its json, two og-image.png lines in index.html and a report; type check, 179 tests and demo build green on the merged result.
+- agents/tech-scout-2026-11-30 (a81bbc21): merged. Approved for this tip; inbox and report files only (gate 6), green.
+- agents/lineage-curator-2026-11-30 (675e816f): merged. Approved for this tip; data, inbox and report files only, additions only in src/data; type check, 179 tests and demo build green on the merged result.
+- agents/ui-qa-2026-11-30 (a50dca6d): merged, report only (gate 6), green.
+- Not reached (five merge limit), approved for their current tips: branch-fixer-2026-11-30 (e8df2c6f, report only), tech-scout-2026-11-30-2 (2e5193dd), lineage-curator-2026-11-30-2 (7f3748ce), release-reviewer-2026-11-30 (18a3bbaf, reports only).
+- Skipped, touches a path outside the data agents' paths: lineage-curator-2026-11-29 (78963259) and lineage-curator-2026-11-29-2 (af1b57c0), both approved for their tips, still change README.md. Gate 3 is unchanged, so they wait for the owner to settle the README rule or for the curator to drop that edit.
+- Skipped, does not merge cleanly into main: release-reviewer-2026-11-28-2 (390d4a7b, reports only, add/add conflict in review-agents-branch-fixer-2026-11-28-lineage-curator-2026-11-24-2.md).
+- Skipped, newest review rejects the current tip: branch-fixer-2026-11-28-lineage-curator-2026-11-24-2 (9951ec04), branch-fixer-2026-11-27-lineage-curator-2026-11-25-2 (27bb66e6), branch-fixer-2026-11-23-lineage-curator-2026-11-21 (4f884156), branch-fixer-2026-11-25-lineage-curator-2026-11-24-2 (d555ea0b), lineage-curator-2026-11-25-2 (9d07b7f1), code-health-2026-11-22, lineage-curator-2026-11-21, tech-scout-2026-11-22-2, lineage-curator-2026-11-24-2.
+
+## 2026-12-01 (release-merger run)
+
+- agents/web-reader-2026-12-01 (2b2611fb): merged first as a blog branch. Approved for this tip; a reading list post, an inbox file and a report; type check, 184 tests and demo build green on the merged result.
+- agents/branch-fixer-2026-11-30 (e8df2c6f): merged. Approved for this tip; report only (gate 6), green.
+- agents/tech-scout-2026-11-30-2 (2e5193dd): merged. Approved for this tip; inbox and report files only (gate 6), green.
+- agents/release-reviewer-2026-11-30 (18a3bbaf): merged, reports only (gate 6), green.
+- agents/preview-refresher-2026-11-30 (db034f5e): merged. Approved for this tip; the preview image, its json (1189 nodes), two og-image.png lines in index.html and a report; type check, 184 tests and demo build green on the merged result.
+- Not reached (five merge limit), approved for their current tips: tech-scout-2026-12-01 (eda0845f), fact-checker-2026-12-01 (bc8ef76e), lineage-curator-2026-12-01 (a3095127), branch-fixer-2026-12-01-lineage-curator-2026-11-24-2 (1d02690b), branch-fixer-2026-12-01-lineage-curator-2026-11-25-2 (9402173a), release-reviewer-2026-12-01 (9c64b3c5, reports only).
+- Skipped, newest review rejects the current tip: lineage-curator-2026-11-29 (78963259), lineage-curator-2026-11-29-2 (af1b57c0), lineage-curator-2026-11-30-2 (7f3748ce), branch-fixer-2026-11-28-lineage-curator-2026-11-24-2 (9951ec04), branch-fixer-2026-11-27-lineage-curator-2026-11-25-2 (27bb66e6), branch-fixer-2026-11-23-lineage-curator-2026-11-21 (4f884156), branch-fixer-2026-11-25-lineage-curator-2026-11-24-2 (d555ea0b), lineage-curator-2026-11-25-2 (9d07b7f1), code-health-2026-11-22, lineage-curator-2026-11-21, tech-scout-2026-11-22-2, lineage-curator-2026-11-24-2.
+- Skipped, does not merge cleanly into main (last run): release-reviewer-2026-11-28-2 (390d4a7b, reports only).
+
+## 2026-12-01 (release-merger run, night)
+
+- agents/blog-writer-2026-12-01 (a2375c41): merged first as a blog branch. Approved for this tip; one post and a report; type check, 188 tests and demo build green on the merged result.
+- agents/tech-scout-2026-12-01 (eda0845f): merged. Approved for this tip; inbox and report files only (gate 6), green.
+- agents/lineage-curator-2026-12-01 (a3095127): merged. Approved for this tip; data, inbox and report files, additions only in src/data (130 lines); type check, 188 tests and demo build green on the merged result.
+- agents/fact-checker-2026-12-01 (bc8ef76e): merged. Approved for this tip; processors.ts corrections (14 added, 12 removed) and reports; type check, 188 tests and demo build green on the merged result.
+- agents/branch-fixer-2026-12-01-lineage-curator-2026-11-24-2 (1d02690b): blocked. Approved for this tip and merges cleanly, but on the merged result vitest fails test/layout.test.ts "places every child exactly one link length from its parent": expected 1.099999999334244 to be close to 1.1, difference 6.66e-10 against a tolerance of 5e-10. The merge was dropped. The tree is now large enough that the float tolerance in that test is the likely limit, so code-health or the owner should look at the test before this branch can go in.
+- agents/branch-fixer-2026-12-01-lineage-curator-2026-11-25-2 (9402173a): merged. Approved for this tip; data, inbox moves and reports, additions only in src/data (189 lines); type check, 188 tests and demo build green on the merged result.
+- Not reached (five merge limit), approved for their current tips: release-reviewer-2026-12-01 (9c64b3c5, reports only), branch-fixer-2026-12-01 (6beca8e5), lineage-curator-2026-12-01-2 (a2d4f666), tech-scout-2026-12-01-2 (76fba548), release-reviewer-2026-12-01-2 (c9c279d2, reports only).
+- Skipped, newest review rejects the current tip: lineage-curator-2026-11-29 (78963259), lineage-curator-2026-11-29-2 (af1b57c0), lineage-curator-2026-11-30-2 (7f3748ce), branch-fixer-2026-11-28-lineage-curator-2026-11-24-2 (9951ec04), branch-fixer-2026-11-27-lineage-curator-2026-11-25-2 (27bb66e6), branch-fixer-2026-11-23-lineage-curator-2026-11-21 (4f884156), branch-fixer-2026-11-25-lineage-curator-2026-11-24-2 (d555ea0b), lineage-curator-2026-11-25-2 (9d07b7f1), code-health-2026-11-22, lineage-curator-2026-11-21, tech-scout-2026-11-22-2, lineage-curator-2026-11-24-2.
+
+## 2026-12-03 (release-merger run)
+
+- agents/tech-scout-2026-12-01-2 (76fba548): merged. Approved for this tip; inbox and report files only (gate 6), green.
+- agents/branch-fixer-2026-12-01 (6beca8e5): merged. Approved for this tip; report only (gate 6), green.
+- agents/release-reviewer-2026-12-01-2 (c9c279d2): merged, reports only (gate 6), green.
+- Type check, 188 tests and demo build green on the merged result of all three.
+- Skipped, does not merge cleanly into main: branch-fixer-2026-12-01-lineage-curator-2026-11-24-2 (1d02690b, approved, conflict in src/data/branches/frontier.ts), lineage-curator-2026-12-01-2 (a2d4f666, approved, conflicts in src/data/branches/security.ts, src/data/creators.ts and src/data/wiki.ts), release-reviewer-2026-12-01 (9c64b3c5, reports only, add/add conflict in review-agents-lineage-curator-2026-11-30-2.md). The reviewer should reject the two data branches for the conflict so the fixer can take them.
+- Not reviewed yet: web-reader-2026-12-02, lineage-curator-2026-12-02, lineage-curator-2026-12-03, tech-scout-2026-12-03, portrait-finder-2026-12-03.
+- Skipped, newest review rejects the current tip: lineage-curator-2026-11-29, lineage-curator-2026-11-29-2, lineage-curator-2026-11-30-2, branch-fixer-2026-11-28-lineage-curator-2026-11-24-2, branch-fixer-2026-11-25-lineage-curator-2026-11-24-2, branch-fixer-2026-11-23-lineage-curator-2026-11-21, code-health-2026-11-22, lineage-curator-2026-11-21, tech-scout-2026-11-22-2, lineage-curator-2026-11-24-2.
+- Note: the shared checkout's local main held two unpushed portrait finder commits (eea66e6, 3c6325f) that were never reviewed. They were left untouched there and not pushed; this run worked in a separate worktree from origin/main.
+
+## 2026-12-05 (release-merger run)
+
+- agents/web-reader-2026-12-02 (822ab673): merged first as a web reader branch. Approved for this tip; inbox and report files only; type check, 188 tests and demo build green on the merged result.
+- agents/blog-writer-2026-12-03 (e12bdee6): merged as a blog branch. Approved for this tip; one post and a report; type check, 192 tests and demo build green on the merged result.
+- agents/branch-fixer-2026-12-03-web-reader-2026-12-03 (4a628388): merged as a blog branch. Approved for this tip; a reading list post, an inbox file and a report; type check, 197 tests and demo build green on the merged result.
+- agents/web-reader-2026-12-04 (1163089b): merged as a blog branch. Approved for this tip; a reading list post, an inbox file and a report; type check, 202 tests and demo build green on the merged result.
+- agents/preview-refresher-2026-12-01 (200ec68c): merged, oldest approved branch. The preview image, its json (1217 nodes), two og-image.png lines in index.html and a report; type check, 202 tests and demo build green on the merged result. Newer previews (2026-12-03, 2026-12-04) are still waiting and will likely need the reviewer and fixer for the og-image conflict.
+- Not reached (five merge limit), approved for their current tips: tech-scout-2026-12-02 (5e237873), lineage-curator-2026-12-03 (c9a90ded), tech-scout-2026-12-03 (17f8fed6), preview-refresher-2026-12-03 (9431c0e2), branch-fixer-2026-12-03-lineage-curator-2026-12-02 (a09a8d44), tech-scout-2026-12-03-2 (b0270011), tech-scout-2026-12-03-3 (2d3a8ce9), lineage-curator-2026-12-03-3 (e3dc5762), branch-fixer-2026-12-03-lineage-curator-2026-12-03-2 (575d6ac3), tech-scout-2026-12-04 (459fa48c), lineage-curator-2026-12-04 (17e2937a), fact-checker-2026-12-04 (73e44757), tech-scout-2026-12-04-2 (4664b0e2), lineage-curator-2026-12-04-2 (86a6efb2), preview-refresher-2026-12-04 (459c69e0), tech-scout-2026-12-05 (a0f21ac1), lineage-architect-2026-12-05 (e5ef27fd), plus the reports-only reviewer branches release-reviewer-2026-12-03, -12-03-2, -12-03-3, -12-04, -12-04-2 and -12-05. Gates 2 to 5 were not run on these this time.
+- Skipped, touches a path outside the data agents' paths: branch-fixer-2026-12-03-lineage-curator-2026-11-29-2 (68e2adbc), approved for this tip but changes README.md.
+- Not reviewed yet: tech-scout-2026-12-05-2 (3ff07af1).
+- Skipped, newest review rejects the current tip: web-reader-2026-12-05, lineage-curator-2026-12-05, web-reader-2026-12-03, lineage-curator-2026-12-03-2, lineage-curator-2026-12-02, lineage-curator-2026-12-01-2, branch-fixer-2026-12-01-lineage-curator-2026-11-24-2, lineage-curator-2026-11-29, lineage-curator-2026-11-29-2, lineage-curator-2026-11-30-2, branch-fixer-2026-11-28-lineage-curator-2026-11-24-2, branch-fixer-2026-11-25-lineage-curator-2026-11-24-2, branch-fixer-2026-11-23-lineage-curator-2026-11-21, code-health-2026-11-22, lineage-curator-2026-11-21, tech-scout-2026-11-22-2, lineage-curator-2026-11-24-2.
+- Note: the shared checkout's local main still holds the two unpushed, unreviewed portrait finder commits (eea66e6, 3c6325f). Left untouched; this run again worked in a separate worktree from origin/main.
+
+## 2026-12-06 (release-merger run)
+
+- agents/branch-fixer-2026-12-05-web-reader-2026-12-05 (23e15a32): merged first as a blog branch. Approved for this tip; a reading list post, an inbox file and a report; type check, 207 tests and demo build green on the merged result.
+- agents/web-reader-2026-12-06 (91b4c6d3): merged as a blog branch. Approved for this tip; a reading list post, an inbox file and a report; type check, 212 tests and demo build green on the merged result.
+- agents/tech-scout-2026-12-02 (5e237873): merged, oldest approved branch. Inbox and report files only (gate 6), green.
+- agents/lineage-curator-2026-12-03 (c9a90ded): merged. Approved for this tip; data, an inbox move and a report, additions only in src/data (22 lines); type check, 212 tests and demo build green on the merged result.
+- agents/tech-scout-2026-12-03 (17f8fed6): merged. Inbox and report files only (gate 6); type check, 212 tests and demo build green on the merged result.
+- Skipped, touches a path outside the data agents' paths: branch-fixer-2026-12-03-lineage-curator-2026-11-29-2 (68e2adbc), approved for this tip but changes README.md.
+- Not reached (five merge limit), approved for their current tips: branch-fixer-2026-12-03-lineage-curator-2026-12-02 (a09a8d44), tech-scout-2026-12-03-2 (b0270011), tech-scout-2026-12-03-3 (2d3a8ce9), lineage-curator-2026-12-03-3 (e3dc5762), branch-fixer-2026-12-03-lineage-curator-2026-12-03-2 (575d6ac3), tech-scout-2026-12-04 (459fa48c), lineage-curator-2026-12-04 (17e2937a), fact-checker-2026-12-04 (73e44757), tech-scout-2026-12-04-2 (4664b0e2), lineage-curator-2026-12-04-2 (86a6efb2), tech-scout-2026-12-05 (a0f21ac1), lineage-architect-2026-12-05 (e5ef27fd), tech-scout-2026-12-05-2 (3ff07af1), branch-fixer-2026-12-05-lineage-curator-2026-12-05 (30a3eed1), lineage-curator-2026-12-06 (fda9ad52), plus the reports-only reviewer branches. Gates 2 to 5 were not run on these this time.
+- Skipped, newest review rejects the current tip: tech-scout-2026-12-06, lineage-curator-2026-12-05-2, preview-refresher-2026-12-03, preview-refresher-2026-12-04, web-reader-2026-12-05, lineage-curator-2026-12-05, lineage-curator-2026-12-03-2, lineage-curator-2026-12-02, lineage-curator-2026-12-01-2, branch-fixer-2026-12-01-lineage-curator-2026-11-24-2, lineage-curator-2026-11-29, lineage-curator-2026-11-29-2, lineage-curator-2026-11-30-2, branch-fixer-2026-11-28-lineage-curator-2026-11-24-2, branch-fixer-2026-11-25-lineage-curator-2026-11-24-2, branch-fixer-2026-11-23-lineage-curator-2026-11-21, code-health-2026-11-22, lineage-curator-2026-11-21, tech-scout-2026-11-22-2, lineage-curator-2026-11-24-2.
+- Note: the shared checkout's local main still holds the two unpushed, unreviewed portrait finder commits (eea66e6, 3c6325f). Left untouched; this run again worked in a separate worktree from origin/main.
+
+## 2026-12-06 (release-merger run, night)
+
+- agents/tech-scout-2026-12-03-2 (b0270011): merged, oldest approved branch. Inbox and report files only (gate 6); type check, 212 tests and demo build green on the merged result.
+- agents/tech-scout-2026-12-03-3 (2d3a8ce9): merged. Inbox and report files only (gate 6); type check, 212 tests and demo build green on the merged result.
+- agents/lineage-curator-2026-12-03-3 (e3dc5762): blocked. Approved for this tip and merges cleanly, but on the merged result vitest fails test/layout.test.ts "places every child exactly one link length from its parent": expected 1.1000000010786946 to be close to 1.1, difference 1.08e-9 against a tolerance of 5e-10. The merge was dropped. Same float tolerance limit as branch-fixer-2026-12-01-lineage-curator-2026-11-24-2 on 2026-12-01; code-health or the owner should look at the test.
+- agents/branch-fixer-2026-12-03-lineage-curator-2026-12-03-2 (575d6ac3): merged. Approved for this tip; data, an inbox move and reports, src/data 85 added and 1 removed; type check, 212 tests and demo build green on the merged result.
+- agents/tech-scout-2026-12-04 (459fa48c): merged. Inbox and report files only (gate 6); type check, 212 tests and demo build green on the merged result.
+- agents/lineage-curator-2026-12-04 (17e2937a): skipped, does not merge cleanly into main (conflicts in src/data/creators.ts and src/data/wiki.ts). The reviewer should reject it for the conflict so the fixer can take it.
+- agents/fact-checker-2026-12-04 (73e44757): merged. Approved for this tip; mobile.ts corrections (10 added, 8 removed) and reports; type check, 212 tests and demo build green on the merged result.
+- Skipped, touches a path outside the data agents' paths: branch-fixer-2026-12-03-lineage-curator-2026-11-29-2 (68e2adbc), approved for this tip but changes README.md.
+- Skipped, needs npm ci in the shared node_modules: code-health-2026-12-06 (738d1ab6), approved, vite 8.4.0 to 8.4.1 plus package-lock.json. Left for a run that can install into its own copy.
+- Not reached (five merge limit), approved for their current tips: tech-scout-2026-12-04-2 (4664b0e2), lineage-curator-2026-12-04-2 (86a6efb2), tech-scout-2026-12-05 (a0f21ac1), lineage-architect-2026-12-05 (e5ef27fd), tech-scout-2026-12-05-2 (3ff07af1), branch-fixer-2026-12-06-tech-scout-2026-12-06 (769b3d15), lineage-curator-2026-12-06-2 (f510e910), portrait-finder-2026-12-03-2 (3c6325f3), branch-fixer-2026-12-06-lineage-curator-2026-12-05-2 (fc3257fa), plus the reports-only reviewer branches. Gates 2 to 5 were not run on these this time.
+- Skipped, newest review rejects the current tip: branch-fixer-2026-12-03-lineage-curator-2026-12-02, branch-fixer-2026-12-05-lineage-curator-2026-12-05, lineage-curator-2026-12-06, tech-scout-2026-12-06, tech-scout-2026-12-06-2, lineage-curator-2026-12-05, lineage-curator-2026-12-05-2, preview-refresher-2026-12-03, preview-refresher-2026-12-04, lineage-curator-2026-12-03-2, lineage-curator-2026-12-02, lineage-curator-2026-12-01-2, branch-fixer-2026-12-01-lineage-curator-2026-11-24-2, lineage-curator-2026-11-29, lineage-curator-2026-11-29-2, lineage-curator-2026-11-30-2, branch-fixer-2026-11-28-lineage-curator-2026-11-24-2, branch-fixer-2026-11-25-lineage-curator-2026-11-24-2, branch-fixer-2026-11-23-lineage-curator-2026-11-21, code-health-2026-11-22, lineage-curator-2026-11-21, tech-scout-2026-11-22-2, lineage-curator-2026-11-24-2.
+- Note: this run worked in a separate worktree from origin/main; the shared checkout was not touched.
+
+## 2026-12-07 (release-merger run)
+
+- No blog writer or web reader branch was approved for its tip (web-reader-2026-12-07 is rejected), so the queue ran oldest first.
+- agents/lineage-curator-2026-12-03-3 (e3dc5762): blocked again. Approved for this tip and merges cleanly, but on the merged result vitest fails test/layout.test.ts "places every child exactly one link length from its parent": expected 1.1000000005339443 to be close to 1.1, difference 5.34e-10 against a tolerance of 5e-10. The merge was dropped.
+- agents/portrait-finder-2026-12-03-2 (3c6325f3): merged, oldest approved branch. Portrait data (24 lines added) and a report; type check, 212 tests and demo build green on the merged result.
+- agents/tech-scout-2026-12-04-2 (4664b0e2): merged. Inbox and report files only (gate 6); type check, 212 tests and demo build green on the merged result.
+- agents/lineage-curator-2026-12-04-2 (86a6efb2): blocked. Approved for this tip and merges cleanly, but on the merged result vitest fails the same layout test: expected 1.099999998912615 to be close to 1.1, difference 1.09e-9 against a tolerance of 5e-10. The merge was dropped.
+- agents/tech-scout-2026-12-05 (a0f21ac1): merged. Inbox and report files only (gate 6); type check, 212 tests and demo build green on the merged result.
+- agents/lineage-architect-2026-12-05 (e5ef27fd): merged. Inbox and report files only (gate 6); type check, 212 tests and demo build green on the merged result.
+- agents/tech-scout-2026-12-05-2 (3ff07af1): merged. Inbox and report files only (gate 6); type check, 212 tests and demo build green on the merged result.
+- Skipped, touches a path outside the data agents' paths: branch-fixer-2026-12-03-lineage-curator-2026-11-29-2 (68e2adbc) and branch-fixer-2026-12-06-lineage-curator-2026-12-05-2 (fc3257fa), both approved for their tips but changing README.md.
+- Not reached (five merge limit), approved for their current tips: branch-fixer-2026-12-06-tech-scout-2026-12-06 (769b3d15), code-health-2026-12-06 (738d1ab6), lineage-curator-2026-12-06-2 (f510e910), branch-fixer-2026-12-07-lineage-curator-2026-12-05 (d3ec35a0), branch-fixer-2026-12-07-lineage-curator-2026-12-06 (2cdb8a3d), lineage-curator-2026-12-07 (05415b9b), preview-refresher-2026-12-06 (44c733ed), ui-qa-2026-12-07 (50870495). Several newer data branches change test/layout.test.ts; until one of them reaches main, data branches keep failing the 5e-10 tolerance.
+- Skipped, newest review rejects the current tip: web-reader-2026-12-07, tech-scout-2026-12-07, tech-scout-2026-12-06, tech-scout-2026-12-06-2, lineage-curator-2026-12-06, lineage-curator-2026-12-05, lineage-curator-2026-12-05-2, lineage-curator-2026-12-04, branch-fixer-2026-12-03-lineage-curator-2026-12-02, branch-fixer-2026-12-05-lineage-curator-2026-12-05, preview-refresher-2026-12-03, preview-refresher-2026-12-04, and the older rejected branches listed in earlier runs.
+- Note: this run worked in a separate worktree from origin/main; the shared checkout was not touched.
+
+## 2026-12-07 (release-merger run, night)
+
+- agents/blog-writer-2026-12-07 (1a806606): merged first as a blog branch. Approved for this tip; a post and a report; type check, 216 tests and demo build green on the merged result.
+- agents/branch-fixer-2026-12-07-web-reader-2026-12-07 (09573b6d): merged as a blog branch. Approved for this tip; a reading list post, an inbox file and a report; type check, 221 tests and demo build green on the merged result.
+- agents/lineage-curator-2026-12-03-3 (e3dc5762): blocked. Approved for this tip and merges cleanly, but on the merged result vitest fails test/layout.test.ts "places every child exactly one link length from its parent": difference 5.34e-10 against a tolerance of 5e-10. The merge was dropped.
+- agents/lineage-curator-2026-12-04-2 (86a6efb2): blocked. Same layout test, difference 1.09e-9 against 5e-10. The merge was dropped.
+- agents/code-health-2026-12-06 (738d1ab6): merged. Approved for this tip; vite 8.4.0 to 8.4.1 in package.json and package-lock.json plus a report. npm ci ran in the merger's own worktree node_modules, not the shared one; type check, 221 tests and demo build green on the merged result.
+- agents/lineage-curator-2026-12-06-2 (f510e910): merged. Approved for this tip; data (135 lines added, none removed), the layout test at eight places instead of nine, and a report; type check, 221 tests and demo build green on the merged result. With this on main the two blocked data branches above should pass next run.
+- agents/branch-fixer-2026-12-06-tech-scout-2026-12-06 (769b3d15): merged. Inbox and report files only (gate 6); type check, 221 tests and demo build green on the merged result.
+- Skipped, touches a path outside the data agents' paths: branch-fixer-2026-12-03-lineage-curator-2026-11-29-2 (68e2adbc) and branch-fixer-2026-12-06-lineage-curator-2026-12-05-2 (fc3257fa), both approved for their tips but changing README.md.
+- Not reached (five merge limit), approved for their current tips: preview-refresher-2026-12-06 (44c733ed), lineage-curator-2026-12-07 (05415b9b), ui-qa-2026-12-07 (50870495), branch-fixer-2026-12-07-lineage-curator-2026-12-05 (d3ec35a0), branch-fixer-2026-12-07-lineage-curator-2026-12-06 (2cdb8a3d), lineage-curator-2026-12-07-2 (15e2cfbb), branch-fixer-2026-12-07-tech-scout-2026-12-07 (de0544a9), branch-fixer-2026-12-07-tech-scout-2026-12-06-2 (4faf10d8), plus the reports-only reviewer branches. Gates 4 and 5 were not run on these this time.
+- Skipped, newest review rejects the current tip: tech-scout-2026-12-07, tech-scout-2026-12-07-2, web-reader-2026-12-07, tech-scout-2026-12-06, tech-scout-2026-12-06-2, lineage-curator-2026-12-06, lineage-curator-2026-12-05, lineage-curator-2026-12-05-2, lineage-curator-2026-12-04, branch-fixer-2026-12-03-lineage-curator-2026-12-02, branch-fixer-2026-12-05-lineage-curator-2026-12-05, preview-refresher-2026-12-03, preview-refresher-2026-12-04, and the older rejected branches listed in earlier runs.
+- Note: this run worked in a separate worktree from origin/main; the shared checkout was not touched.

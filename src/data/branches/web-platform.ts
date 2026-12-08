@@ -38,6 +38,15 @@ export const webPlatform = group(
                   origin: 'Switzerland',
                   children: [
                     item(
+                      'markdown',
+                      'Markdown',
+                      2004,
+                      'modern',
+                      'language',
+                      'John Gruber’s plain text markup, released in March 2004 with Aaron Swartz as his sounding board, meant to read well as is and to convert to HTML. CommonMark gave it an unambiguous specification in 2014; README files, forums and chat are written in it.',
+                      { origin: 'USA' },
+                    ),
+                    item(
                       'html-2',
                       'HTML 2.0',
                       1995,
@@ -441,6 +450,18 @@ export const webPlatform = group(
           'modern',
           'network',
           'Standardised as RFC 6455: a persistent two way connection between a browser and a server.',
+          {
+            children: [
+              item(
+                'webrtc',
+                'WebRTC',
+                2011,
+                'modern',
+                'network',
+                'An open source project that gives browsers real time audio, video and data directly between peers, with no plugin. Google released the source code in 2011, built on technology from Global IP Solutions, which it had bought in 2010, and WebRTC 1.0 became a W3C Recommendation in January 2021.',
+              ),
+            ],
+          },
         ),
         item(
           'pwa',
@@ -662,7 +683,20 @@ export const webPlatform = group(
           'modern',
           'concept',
           'Short public messages, limited to 140 characters to fit an SMS. Renamed X in 2023.',
-          { origin: 'USA' },
+          {
+            origin: 'USA',
+            children: [
+              item(
+                'bluesky',
+                'Bluesky',
+                2023,
+                'modern',
+                'concept',
+                'Began in 2019 as a research project at Twitter and became the reference app for the AT Protocol, which lets users keep their identity and followers when they move between servers. Invite only from February 2023, open to everyone from February 2024.',
+                { origin: 'USA' },
+              ),
+            ],
+          },
         ),
         item(
           'instagram',
@@ -699,6 +733,26 @@ export const webPlatform = group(
           'concept',
           'ByteDance’s short video app, launched in China as Douyin in 2016. Its recommendation feed became the model others copied.',
           { origin: 'China' },
+        ),
+        item(
+          'activitypub',
+          'ActivityPub',
+          2018,
+          'modern',
+          'network',
+          'The W3C standard for federated social networking, a Recommendation since 23 January 2018. Independent servers exchange posts and follows with it, and it is what holds the Fediverse together.',
+          {
+            children: [
+              item(
+                'mastodon',
+                'Mastodon',
+                2016,
+                'modern',
+                'concept',
+                'Eugen Rochko’s free software for running your own microblogging server, first released in March 2016. Its servers now talk to each other over ActivityPub, so people on different servers can follow one another.',
+              ),
+            ],
+          },
         ),
       ],
     ),

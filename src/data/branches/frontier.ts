@@ -107,6 +107,17 @@ export const frontier: ComputerDatum = {
           origin: 'USA',
           summary:
             'Building a supercomputer at NASA out of ordinary PCs on a network. It made high performance computing cheap, and it is the logic of today’s data centres.',
+          children: [
+            {
+              id: 'infiniband',
+              name: 'InfiniBand',
+              year: 1999,
+              era: 'modern',
+              kind: 'network',
+              summary:
+                'A switched fabric networking standard with very high throughput and very low latency, used to connect the nodes of supercomputers and their storage. It came from the 1999 merger of two competing designs, Future I/O and Next Generation I/O, and from 2014 to June 2016 it was the most used interconnect on the TOP500 list.',
+            },
+          ],
         },
         {
           id: 'asci-red',
@@ -200,6 +211,25 @@ export const frontier: ComputerDatum = {
             },
           ],
         },
+        {
+          id: 'jupiter',
+          name: 'JUPITER',
+          year: 2025,
+          era: 'modern',
+          kind: 'machine',
+          origin: 'Germany',
+          summary:
+            'Europe’s first exascale supercomputer, inaugurated at Forschungszentrum Jülich in September 2025. Its booster, built by Eviden, holds about 24,000 NVIDIA GH200 Grace Hopper superchips.',
+        },
+        {
+          id: 'openmp',
+          name: 'OpenMP',
+          year: 1997,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A standard set of compiler directives, library routines and environment variables for shared memory parallel programming in C, C++ and Fortran. Its review board of hardware and software vendors published the first specification, for Fortran, in October 1997. On clusters it is often paired with MPI, OpenMP inside each node and MPI between them.',
+        },
       ],
     },
     {
@@ -237,6 +267,17 @@ export const frontier: ComputerDatum = {
                   kind: 'device',
                   summary:
                     'Palmer Luckey’s low cost virtual reality headset, shipped to developers as DK1 in March 2013, with the consumer version following in 2016. It restarted consumer VR.',
+                  children: [
+                    {
+                      id: 'openxr',
+                      name: 'OpenXR',
+                      year: 2019,
+                      era: 'modern',
+                      kind: 'concept',
+                      summary:
+                        'The Khronos Group’s open, royalty free standard for talking to virtual and augmented reality headsets. Announced in 2017, it reached version 1.0 at SIGGRAPH on 29 July 2019.',
+                    },
+                  ],
                 },
               ],
             },
@@ -327,6 +368,35 @@ export const frontier: ComputerDatum = {
                         },
                       ],
                     },
+                    {
+                      id: 'opencl',
+                      name: 'OpenCL',
+                      year: 2009,
+                      era: 'modern',
+                      kind: 'concept',
+                      summary:
+                        'An open standard for programs that run across CPUs, GPUs and other accelerators from any vendor. Apple wrote the initial proposal, the Khronos Group approved version 1.0 in December 2008, and it first shipped with Mac OS X Snow Leopard in August 2009.',
+                      children: [
+                        {
+                          id: 'sycl',
+                          name: 'SYCL',
+                          year: 2015,
+                          era: 'modern',
+                          kind: 'language',
+                          summary:
+                            'A Khronos standard for writing code for CPUs, GPUs and other accelerators in a single source file of standard C++. Announced in 2014, its final 1.2 specification was released on 11 May 2015.',
+                        },
+                      ],
+                    },
+                    {
+                      id: 'nvlink',
+                      name: 'NVLink',
+                      year: 2016,
+                      era: 'modern',
+                      kind: 'component',
+                      summary:
+                        'Nvidia’s short range link between GPUs, and between GPUs and CPUs. Unlike PCI Express, one device can use several links and form a mesh instead of going through a hub. Announced in March 2014 and first built into the Pascal P100 in 2016; since 2018 a switch lets many GPUs share it.',
+                    },
                   ],
                 },
               ],
@@ -342,6 +412,27 @@ export const frontier: ComputerDatum = {
           origin: 'USA',
           summary:
             'A chip designed for nothing but neural network arithmetic: giving up generality to buy efficiency.',
+          children: [
+            {
+              id: 'cerebras-wse',
+              name: 'Cerebras Wafer Scale Engine',
+              year: 2019,
+              era: 'modern',
+              kind: 'processor',
+              origin: 'USA',
+              summary:
+                'An AI processor that takes up an entire silicon wafer. Cerebras, founded in 2015, announced the first generation and its CS-1 system in August 2019.',
+            },
+          ],
+        },
+        {
+          id: 'ray-tracing',
+          name: 'Ray Tracing',
+          year: 1968,
+          era: 'integrated',
+          kind: 'concept',
+          summary:
+            'Making an image by modelling the paths light takes through a scene. Arthur Appel published the first use of a computer to trace rays for shaded pictures in 1968, and since 2018 graphics cards accelerate it in real time.',
         },
       ],
     },
@@ -404,6 +495,24 @@ export const frontier: ComputerDatum = {
                 'The method that made multilayer networks trainable came into wide use, and put neural networks back on the agenda.',
               children: [
                 {
+                  id: 'mixture-of-experts',
+                  name: 'Mixture of Experts',
+                  year: 1991,
+                  era: 'micro',
+                  kind: 'concept',
+                  summary:
+                    'A network split into expert subnetworks with a gate that learns which experts should handle each input, described by Jacobs, Jordan, Nowlan and Hinton in 1991. Large language models such as DeepSeek’s now use sparse versions of it to run only part of the network per token.',
+                },
+                {
+                  id: 'lstm',
+                  name: 'LSTM',
+                  year: 1997,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'Sepp Hochreiter and Jürgen Schmidhuber’s recurrent network with gated memory cells, published in Neural Computation in 1997. It carries information across thousands of steps, and ran speech recognition and machine translation until transformers took over.',
+                },
+                {
                   id: 'lenet',
                   name: 'LeNet-5',
                   year: 1998,
@@ -434,6 +543,16 @@ export const frontier: ComputerDatum = {
                             'An architecture based only on attention. Dropping sequential processing made it parallelisable, which opened the door to scale.',
                           facts: ['The common basis of today’s large language models'],
                           children: [
+                            {
+                              id: 'mamba',
+                              name: 'Mamba',
+                              year: 2023,
+                              era: 'modern',
+                              kind: 'concept',
+                              origin: 'USA',
+                              summary:
+                                'A sequence model built on selective state spaces by Albert Gu and Tri Dao, posted in December 2023. It drops attention, scales linearly with sequence length, and its 3 billion parameter version matched Transformers twice its size.',
+                            },
                             {
                               id: 'llm',
                               name: 'Large Language Models',
@@ -504,8 +623,96 @@ export const frontier: ComputerDatum = {
                                   origin: 'USA',
                                   summary:
                                     'Meta’s family of large language models with downloadable weights, first offered to researchers in February 2023 and later under licenses that allow commercial use. It started the open weight model ecosystem.',
+                                  children: [
+                                    {
+                                      id: 'llama-cpp',
+                                      name: 'llama.cpp',
+                                      year: 2023,
+                                      era: 'modern',
+                                      kind: 'language',
+                                      summary:
+                                        'An open source library by Georgi Gerganov for running large language models on ordinary hardware, first released on 10 March 2023. Its GGUF file format followed in August 2023, and it is the core of most local inference tools, Ollama and LM Studio among them.',
+                                    },
+                                  ],
+                                },
+                                {
+                                  id: 'claude',
+                                  name: 'Claude',
+                                  year: 2023,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  origin: 'USA',
+                                  summary:
+                                    'Anthropic’s family of large language models, first released on 14 March 2023 and trained against a written constitution. It is also used heavily for writing software, through agentic coding tools.',
+                                },
+                                {
+                                  id: 'gemini',
+                                  name: 'Gemini',
+                                  year: 2023,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  summary:
+                                    'Google DeepMind’s multimodal model family, announced on 6 December 2023 as the successor to PaLM 2. It was built to take text, images, audio and video from the start.',
+                                },
+                                {
+                                  id: 'qwen',
+                                  name: 'Qwen',
+                                  year: 2023,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  origin: 'China',
+                                  summary:
+                                    'Alibaba Cloud’s family of mostly open weight language models, first released as a beta in April 2023. Permissive licences and small sizes made it a common base for fine tuned models.',
+                                },
+                                {
+                                  id: 'rlhf',
+                                  name: 'Reinforcement Learning from Human Feedback',
+                                  year: 2017,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  summary:
+                                    'Train a reward model on what people prefer, then optimise an agent against it. A 2017 paper from OpenAI and DeepMind trained Atari agents from human preferences this way, and the same idea was later used to teach language models to follow instructions.',
+                                },
+                                {
+                                  id: 'gpt-3',
+                                  name: 'GPT-3',
+                                  year: 2020,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  origin: 'USA',
+                                  summary:
+                                    'A 175 billion parameter decoder-only transformer from OpenAI, described in a May 2020 preprint by 31 of its researchers. It showed strong few-shot learning, doing new tasks from a handful of examples in the prompt.',
+                                },
+                                {
+                                  id: 'langchain',
+                                  name: 'LangChain',
+                                  year: 2022,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  summary:
+                                    'A framework for Python and JavaScript that wires large language models into applications, for document analysis, chatbots and code analysis. Harrison Chase launched it as an open source project in October 2022, while working at the startup Robust Intelligence.',
+                                },
+                                {
+                                  id: 'mistral-ai',
+                                  name: 'Mistral AI',
+                                  year: 2023,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  origin: 'France',
+                                  summary:
+                                    'A Paris company founded in April 2023 by Arthur Mensch, formerly of Google DeepMind, and Guillaume Lample and Timothée Lacroix, formerly of Meta. It releases many of its models with open weights and is the main beneficiary of Europe’s push for AI of its own.',
                                 },
                               ],
+                            },
+                            {
+                              id: 'whisper',
+                              name: 'Whisper',
+                              year: 2022,
+                              era: 'modern',
+                              kind: 'concept',
+                              origin: 'USA',
+                              summary:
+                                'OpenAI’s speech recognition and transcription model, released as open source in September 2022. An encoder-decoder transformer that transcribes many languages and translates several of them into English.',
                             },
                           ],
                         },
@@ -518,6 +725,17 @@ export const frontier: ComputerDatum = {
                           origin: 'USA',
                           summary:
                             'Google Brain’s machine learning library, released as open source in November 2015 as the successor to its internal DistBelief system. It put large scale neural network training in everyone’s hands.',
+                          children: [
+                            {
+                              id: 'keras',
+                              name: 'Keras',
+                              year: 2015,
+                              era: 'modern',
+                              kind: 'language',
+                              summary:
+                                'A high level Python interface for neural networks by François Chollet, first released on 27 March 2015. It once ran on Theano and other backends, was then built into TensorFlow, and Keras 3 runs on JAX, TensorFlow or PyTorch.',
+                            },
+                          ],
                         },
                         {
                           id: 'resnet',
@@ -537,6 +755,47 @@ export const frontier: ComputerDatum = {
                           origin: 'USA',
                           summary:
                             'A deep learning library for Python from Facebook’s AI lab, now Meta’s, built around eager tensors and automatic differentiation and first released in September 2016. It became the default framework for research and for most large language models.',
+                          children: [
+                            {
+                              id: 'onnx',
+                              name: 'ONNX',
+                              year: 2017,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'An open format for machine learning models, so a model trained in one framework such as PyTorch or TensorFlow can be exported and run elsewhere. The PyTorch team at Facebook built it as Toffee; it was renamed and announced with Microsoft in September 2017, and joined Linux Foundation AI in November 2019.',
+                            },
+                          ],
+                        },
+                        {
+                          id: 'nerf',
+                          name: 'Neural Radiance Field',
+                          year: 2020,
+                          era: 'modern',
+                          kind: 'concept',
+                          summary:
+                            'A neural network that learns a three-dimensional scene from ordinary two-dimensional photos and can then render it from new viewpoints. The original paper appeared in 2020 and many variants have followed.',
+                          children: [
+                            {
+                              id: 'gaussian-splatting',
+                              name: '3D Gaussian Splatting',
+                              year: 2023,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'A radiance field method that turns a set of photos into a three-dimensional scene and renders it in real time. Splatting dates from Lee Westover’s work in the early 1990s, and Bernhard Kerbl and Georgios Kopanas at Inria proposed the 3D Gaussian version in 2023.',
+                            },
+                          ],
+                        },
+                        {
+                          id: 'caffe',
+                          name: 'Caffe',
+                          year: 2013,
+                          era: 'modern',
+                          kind: 'concept',
+                          origin: 'USA',
+                          summary:
+                            'A deep learning framework in C++ with a Python interface, which Yangqing Jia wrote during his PhD in Trevor Darrell’s lab at UC Berkeley. An early version called DeCAF was used in the ImageNet challenge in spring 2013, and Caffe was released in December 2013. Its successor Caffe2 was merged into PyTorch in 2018.',
                         },
                       ],
                     },
@@ -552,7 +811,27 @@ export const frontier: ComputerDatum = {
                   summary:
                     'Two networks trained against each other, one generating samples and one judging whether they look real. Ian Goodfellow’s group at Montréal proposed it in 2014, and it was the first generative model to produce convincing synthetic photographs.',
                 },
+                {
+                  id: 'word2vec',
+                  name: 'Word2Vec',
+                  year: 2013,
+                  era: 'modern',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'A technique from Google that learns a vector for each word from the words around it, so that words used alike land close together. It was cheap enough to train on very large text corpora, which made word embeddings common in language processing.',
+                },
               ],
+            },
+            {
+              id: 'support-vector-machine',
+              name: 'Support Vector Machine',
+              year: 1992,
+              era: 'micro',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A supervised learning model that separates classes with the widest possible margin, developed at AT&T Bell Laboratories. In 1992 Bernhard Boser, Isabelle Guyon and Vladimir Vapnik applied the kernel trick so it could classify nonlinear data, and Corinna Cortes and Vapnik published the soft margin form in 1995.',
             },
           ],
         },
@@ -596,6 +875,16 @@ export const frontier: ComputerDatum = {
               summary:
                 'DeepMind’s protein structure predictor, which won the CASP14 assessment in 2020 with accuracy far above every other entry. Hassabis and Jumper shared the 2024 Nobel Prize in Chemistry for it.',
             },
+            {
+              id: 'alphazero',
+              name: 'AlphaZero',
+              year: 2017,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'England',
+              summary:
+                'DeepMind’s program that learned chess, shogi and Go by playing only against itself, with no opening books or endgame tables. The preprint of 5 December 2017 reported wins over the engines Stockfish and Elmo.',
+            },
           ],
         },
         {
@@ -606,6 +895,16 @@ export const frontier: ComputerDatum = {
           kind: 'concept',
           summary:
             'A latent diffusion model that draws images from text, released in 2022 with its weights. Because it ran on an ordinary consumer GPU, image generation stopped being something only a few labs could do.',
+        },
+        {
+          id: 'theano',
+          name: 'Theano',
+          year: 2007,
+          era: 'modern',
+          kind: 'language',
+          origin: 'Canada',
+          summary:
+            'A Python library and optimizing compiler for array math that runs on CPU or GPU, developed from 2007 at the Montreal Institute for Learning Algorithms. In September 2017 the lab said major development would end with version 1.0, and the code lives on in the Aesara and PyTensor forks.',
         },
       ],
     },
@@ -664,6 +963,17 @@ export const frontier: ComputerDatum = {
           origin: 'USA',
           summary:
             'Put a quantum processor on the cloud for anyone to use, and took the field out of the academic lab.',
+          children: [
+            {
+              id: 'qiskit',
+              name: 'Qiskit',
+              year: 2017,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'IBM Research’s open source Python toolkit for writing quantum circuits and running them on real quantum processors or on simulators.',
+            },
+          ],
         },
         {
           id: 'sycamore',
@@ -686,6 +996,33 @@ export const frontier: ComputerDatum = {
                 'A 105 qubit superconducting chip announced in December 2024. The first to show error correction improving as it grew: each step from a 3 by 3 to a 5 by 5 to a 7 by 7 grid halved the error rate.',
             },
           ],
+        },
+        {
+          id: 'quantinuum-helios',
+          name: 'Quantinuum Helios',
+          year: 2025,
+          era: 'modern',
+          kind: 'machine',
+          summary:
+            'A trapped-ion quantum computer launched in November 2025, its 98 qubits single barium ions held above a chip. Quantinuum reports the highest gate fidelities of any commercial machine.',
+        },
+        {
+          id: 'quantum-error-correction',
+          name: 'Quantum Error Correction',
+          year: 1995,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'Protecting quantum information from noise by spreading one logical qubit across several physical ones, so errors can be found and undone. Peter Shor’s nine qubit code of 1995 was the first quantum code.',
+        },
+        {
+          id: 'trapped-ion-quantum',
+          name: 'Trapped-Ion Quantum Computer',
+          year: 1995,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'Qubits stored in single charged atoms, held in place by electromagnetic fields and coupled with lasers. Ignacio Cirac and Peter Zoller proposed the first scheme for a controlled-NOT gate with trapped ions in 1995, and the basic operations of a quantum computer have been shown with the highest accuracy on this platform.',
         },
       ],
     },

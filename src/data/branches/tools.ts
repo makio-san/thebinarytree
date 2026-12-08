@@ -54,6 +54,18 @@ export const tools: ComputerDatum = {
           origin: 'USA',
           summary:
             'Generate a parser from a grammar rather than writing one. A domain specific language for making languages.',
+          children: [
+            {
+              id: 'tree-sitter',
+              name: 'Tree-sitter',
+              year: 2018,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A parser generator whose parsers update the syntax tree incrementally while the code is being edited, which is what editors need for highlighting and navigation. Max Brunsfeld wrote it at GitHub for the Atom editor, where it shipped in 2018.',
+            },
+          ],
         },
         {
           id: 'make',
@@ -64,6 +76,46 @@ export const tools: ComputerDatum = {
           origin: 'USA',
           summary:
             'Rebuild only what changed, decided by file timestamps. Nearly fifty years on, most build systems are still arguing with its model rather than replacing it.',
+          children: [
+            {
+              id: 'cmake',
+              name: 'CMake',
+              year: 2000,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A meta build tool that writes the build files for Make, Ninja, Xcode or Visual Studio from one description. Work began at Kitware in 1999 to build the Insight Toolkit, a medical imaging library, on many platforms, and it was first released in 2000.',
+            },
+            {
+              id: 'bazel',
+              name: 'Bazel',
+              year: 2015,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'An open source port of Blaze, the build tool Google began in 2006 for speed and correctness in one very large monorepo. First released in March 2015, with rules written in Starlark, a dialect of Python.',
+            },
+            {
+              id: 'apache-maven',
+              name: 'Apache Maven',
+              year: 2004,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A build tool for Java projects that replaced spelled out build steps with conventions, so only the exceptions need to be written down, and fetches the declared dependencies from shared repositories. Jason van Zyl started it in 2002 as part of Apache Turbine, and version 1.0 came out on 13 July 2004.',
+              children: [
+                {
+                  id: 'gradle',
+                  name: 'Gradle',
+                  year: 2008,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'A build tool that builds on the ideas of Ant and Maven but describes builds in Groovy or Kotlin instead of XML, ordering tasks by a directed acyclic graph and skipping work that is already up to date. First released on 21 April 2008.',
+                },
+              ],
+            },
+          ],
         },
         {
           id: 'gcc',
@@ -102,6 +154,16 @@ export const tools: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A portable, sandboxed binary instruction format. Compiled languages in the browser at near-native speed, and increasingly outside it.',
+            },
+            {
+              id: 'mlir',
+              name: 'MLIR',
+              year: 2019,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A compiler framework with many levels of intermediate representation, begun at Google in 2018 for TensorFlow and released as part of LLVM in 2019. Domain specific compilers define their own dialects in it and lower them step by step toward machine code.',
             },
           ],
         },
@@ -142,6 +204,17 @@ export const tools: ComputerDatum = {
               kind: 'concept',
               origin: 'Netherlands',
               summary: 'vi extended, and the modal editing model that refuses to die.',
+              children: [
+                {
+                  id: 'neovim',
+                  name: 'Neovim',
+                  year: 2014,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'A fork of Vim started in 2014 by Thiago de Arruda to rework its old code. It added Lua scripting, asynchronous I/O, a built in terminal and Language Server Protocol support.',
+                },
+              ],
             },
           ],
         },
@@ -165,6 +238,18 @@ export const tools: ComputerDatum = {
           summary:
             'Donald Knuth wrote it because he could not bear how his own books were being typeset. Still the standard for mathematics, and famously close to bug free.',
           facts: ['Version numbers converge on pi'],
+          children: [
+            {
+              id: 'latex',
+              name: 'LaTeX',
+              year: 1984,
+              era: 'micro',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'Leslie Lamport’s macros on top of TeX, written at SRI International in the early 1980s, so authors mark up structure and TeX handles the layout. Most mathematics and computer science papers are still written in it.',
+            },
+          ],
         },
         {
           id: 'vscode',
@@ -175,6 +260,25 @@ export const tools: ComputerDatum = {
           origin: 'USA',
           summary:
             'A web technology editor that became the default. The Language Server Protocol it introduced decoupled language support from the editor.',
+        },
+        {
+          id: 'wordstar',
+          name: 'WordStar',
+          year: 1978,
+          era: 'personal',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'Rob Barnaby’s word processor for CP/M, published by MicroPro. It dominated microcomputers in the early and mid 1980s until WordPerfect overtook it from 1985.',
+        },
+        {
+          id: 'intellij-idea',
+          name: 'IntelliJ IDEA',
+          year: 2001,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A Java IDE from JetBrains whose first version came out in January 2001, one of the first with deep code navigation and refactoring built in. It is also offered as an Apache licensed community edition.',
         },
       ],
     },
@@ -363,6 +467,36 @@ export const tools: ComputerDatum = {
           origin: 'USA',
           summary:
             'A subset of JavaScript literals used as a data format. It won over XML by being small enough to read and write by hand.',
+        },
+        {
+          id: 'yaml',
+          name: 'YAML',
+          year: 2001,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A data format that marks nesting with indentation instead of brackets, first proposed by Clark Evans in May 2001 and designed with Ingy döt Net and Oren Ben-Kiki. It became the usual format for configuration files, from CI pipelines to Kubernetes.',
+        },
+        {
+          id: 'protocol-buffers',
+          name: 'Protocol Buffers',
+          year: 2001,
+          era: 'modern',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'Google’s compact binary format for structured data, described once in a schema and compiled into code for each language. Used inside Google from early 2001 and released as open source in July 2008.',
+          children: [
+            {
+              id: 'apache-thrift',
+              name: 'Apache Thrift',
+              year: 2007,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'An interface definition language and binary RPC protocol developed at Facebook, described in an April 2007 paper and an Apache project since 2008. It generates client and server code for dozens of languages from one service definition.',
+            },
+          ],
         },
       ],
     },

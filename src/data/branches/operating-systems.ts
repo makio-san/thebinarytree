@@ -51,6 +51,18 @@ export const operatingSystems: ComputerDatum = {
           origin: 'USA',
           summary:
             'The operating system for System/360. Its delays and complexity made Fred Brooks write "The Mythical Man-Month".',
+          children: [
+            {
+              id: 'mvs',
+              name: 'MVS',
+              year: 1974,
+              era: 'micro',
+              kind: 'os',
+              origin: 'USA',
+              summary:
+                'Multiple Virtual Storage, IBM’s successor to OS/360 for the System/370, first released in 1974. It became the most used system on IBM mainframes, and by design its programs still run unchanged on z/OS, its descendant through OS/390.',
+            },
+          ],
         },
         {
           id: 'multics',
@@ -62,6 +74,16 @@ export const operatingSystems: ComputerDatum = {
           summary:
             'A very ambitious joint project of MIT, Bell Labs, and GE. It introduced virtual memory, a hierarchical file system, and dynamic linking, but stayed heavy.',
           facts: ['The first operating system written in a high level language', 'Protection rings'],
+        },
+        {
+          id: 'the-multiprogramming-system',
+          name: 'THE Multiprogramming System',
+          year: 1965,
+          era: 'integrated',
+          kind: 'os',
+          origin: 'Netherlands',
+          summary:
+            'A batch multiprogramming system built at the Technische Hogeschool Eindhoven by a team led by Edsger Dijkstra, described in 1965 and 1966 and published in 1968. It was built in layers that depend only on the ones below, and had an early form of software paged virtual memory.',
         },
       ],
     },
@@ -103,6 +125,38 @@ export const operatingSystems: ComputerDatum = {
               summary:
                 'The first release to spread outside Bell Labs. Universities got it with source and taught from it.',
               children: [
+                {
+                  id: 'bourne-shell',
+                  name: 'Bourne Shell',
+                  year: 1979,
+                  era: 'network',
+                  kind: 'language',
+                  origin: 'USA',
+                  summary:
+                    'Stephen Bourne’s replacement for the Thompson shell, begun at Bell Labs in 1976 and shipped as the default shell of Version 7 Unix. POSIX sh syntax comes from it, and /bin/sh still points to it or a compatible shell.',
+                  children: [
+                    {
+                      id: 'bash',
+                      name: 'Bash',
+                      year: 1989,
+                      era: 'network',
+                      kind: 'language',
+                      origin: 'USA',
+                      summary:
+                        'Brian Fox’s free replacement for the Bourne shell, written for the GNU Project in 1989. Its syntax is a superset of the Bourne shell’s, and it is the default login shell of many Linux distributions.',
+                    },
+                    {
+                      id: 'zsh',
+                      name: 'Z Shell',
+                      year: 1990,
+                      era: 'network',
+                      kind: 'language',
+                      origin: 'USA',
+                      summary:
+                        'A Unix shell that keeps most of the Bourne shell’s syntax and adds features from ksh and tcsh, such as programmable completion and extended globbing. Paul Falstad wrote it in 1990 as a student at Princeton, and it is now the default interactive shell of macOS.',
+                    },
+                  ],
+                },
                 {
                   id: 'bsd',
                   name: 'BSD',
@@ -169,6 +223,29 @@ export const operatingSystems: ComputerDatum = {
                           origin: 'USA',
                           summary:
                             'Sun’s move to a System V base. ZFS, DTrace, and container-like zones came from here.',
+                          children: [
+                            {
+                              id: 'zfs',
+                              name: 'ZFS',
+                              year: 2005,
+                              era: 'modern',
+                              kind: 'concept',
+                              origin: 'USA',
+                              summary:
+                                'A file system and volume manager in one, designed at Sun by a team led by Jeff Bonwick, Bill Moore and Matthew Ahrens. It was published as open source with OpenSolaris in 2005, reached Solaris 10 in 2006, and lives on as OpenZFS.',
+                              children: [
+                                {
+                                  id: 'btrfs',
+                                  name: 'Btrfs',
+                                  year: 2007,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  summary:
+                                    'A copy-on-write file system and volume manager in one, created by Chris Mason in 2007 to give Linux pooling, snapshots and integrity checking. Its on-disk format was declared stable in Linux 3.13 in November 2013.',
+                                },
+                              ],
+                            },
+                          ],
                         },
                       ],
                     },
@@ -199,6 +276,17 @@ export const operatingSystems: ComputerDatum = {
                               era: 'modern',
                               kind: 'os',
                               summary: 'The same system under its current name.',
+                              children: [
+                                {
+                                  id: 'apfs',
+                                  name: 'Apple File System',
+                                  year: 2017,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  summary:
+                                    'Apple’s replacement for HFS+, built for solid state storage with encryption and snapshots. It arrived on iOS 10.3 on 27 March 2017 and on the Mac with macOS 10.13 on 25 September 2017.',
+                                },
+                              ],
                             },
                             {
                               id: 'ios',
@@ -269,6 +357,15 @@ export const operatingSystems: ComputerDatum = {
                       ],
                       children: [
                         {
+                          id: 'rpm',
+                          name: 'RPM Package Manager',
+                          year: 1995,
+                          era: 'modern',
+                          kind: 'concept',
+                          summary:
+                            'The package format and package manager that Erik Troan and Marc Ewing wrote for Red Hat Linux in 1995. It became the baseline package format of the Linux Standard Base and is used by Fedora, openSUSE, CentOS and many other distributions.',
+                        },
+                        {
                           id: 'slackware',
                           name: 'Slackware',
                           year: 1993,
@@ -314,6 +411,27 @@ export const operatingSystems: ComputerDatum = {
                           summary:
                             'A mobile system on the Linux kernel, and now the most used operating system in the world.',
                           facts: ['First device: HTC Dream, 2008'],
+                          children: [
+                            {
+                              id: 'flutter',
+                              name: 'Flutter',
+                              year: 2017,
+                              era: 'modern',
+                              kind: 'concept',
+                              origin: 'USA',
+                              summary:
+                                'Google’s open source toolkit for building apps for Android, iOS, the web and the desktop from one codebase, with apps written in Dart. First described in 2015 and released in May 2017, it draws every pixel with its own rendering engine.',
+                            },
+                            {
+                              id: 'harmonyos',
+                              name: 'HarmonyOS',
+                              year: 2019,
+                              era: 'modern',
+                              kind: 'os',
+                              summary:
+                                'Huawei’s operating system for phones, tablets, watches, televisions and personal computers. From 2019 to 2024 it was built on the Android Open Source Project together with OpenHarmony, and HarmonyOS NEXT then removed all Android code.',
+                            },
+                          ],
                         },
                         {
                           id: 'ebpf',
@@ -324,9 +442,121 @@ export const operatingSystems: ComputerDatum = {
                           summary:
                             'Small programs, checked by a verifier, that run inside the Linux kernel without kernel modules, first exposed through the bpf system call in Linux 3.18. It now underpins networking, tracing and security tools across the cloud.',
                         },
+                        {
+                          id: 'wayland',
+                          name: 'Wayland',
+                          year: 2008,
+                          era: 'modern',
+                          kind: 'os',
+                          summary:
+                            'A display protocol in which the compositor is the display server, started in 2008 as a simpler and more secure replacement for the X Window System. Fedora and other major distributions now use it by default.',
+                        },
+                        {
+                          id: 'systemd',
+                          name: 'systemd',
+                          year: 2010,
+                          era: 'modern',
+                          kind: 'os',
+                          summary:
+                            'The init system and service manager that runs as process 1 on nearly every Linux distribution since about 2015. It replaced shell script startup and brought logging, devices and logins under one suite.',
+                        },
+                        {
+                          id: 'ext4',
+                          name: 'ext4',
+                          year: 2008,
+                          era: 'modern',
+                          kind: 'concept',
+                          summary:
+                            'A journaling file system for Linux, developed as the successor to ext3 after Theodore Ts’o announced the plan in June 2006. It was marked stable in Linux 2.6.28, released on 25 December 2008, and Google chose it for Android 2.3.',
+                        },
+                        {
+                          id: 'cgroups',
+                          name: 'cgroups',
+                          year: 2007,
+                          era: 'modern',
+                          kind: 'component',
+                          origin: 'USA',
+                          summary:
+                            'The Linux kernel feature that limits, accounts for and isolates the CPU, memory and disk I/O of a group of processes. Engineers at Google began it in 2006 as process containers; it was renamed control groups in late 2007 and merged into kernel 2.6.24, released in January 2008.',
+                        },
+                        {
+                          id: 'io-uring',
+                          name: 'io_uring',
+                          year: 2019,
+                          era: 'modern',
+                          kind: 'component',
+                          summary:
+                            'A Linux interface for asynchronous I/O built on two ring buffers shared between the program and the kernel, one for requests and one for completions. Jens Axboe wrote the design, and it was merged in Linux 5.1 in May 2019 after earlier attempts to fix asynchronous I/O had failed.',
+                        },
+                        {
+                          id: 'linux-namespaces',
+                          name: 'Linux Namespaces',
+                          year: 2002,
+                          era: 'modern',
+                          kind: 'component',
+                          summary:
+                            'A kernel feature that gives a group of processes its own view of mounts, process ids, network interfaces and users. Al Viro’s mount namespace came first, in kernel 2.4.19 in 2002, after the per-process namespaces of Plan 9, and with cgroups it is what Docker and other containers are built on.',
+                        },
+                        {
+                          id: 'chromeos',
+                          name: 'ChromeOS',
+                          year: 2011,
+                          era: 'modern',
+                          kind: 'os',
+                          origin: 'USA',
+                          summary:
+                            'Google’s operating system with the Chrome browser as its main interface, derived from ChromiumOS and through it from Gentoo Linux. Announced in July 2009, it first shipped on Chromebooks on 15 June 2011.',
+                        },
+                        {
+                          id: 'webos',
+                          name: 'webOS',
+                          year: 2009,
+                          era: 'mobile',
+                          kind: 'os',
+                          summary:
+                            'A multitasking system on the Linux kernel that Palm launched in 2009 on the Pre smartphone. HP bought Palm and opened the source, and LG has run it on its smart TVs since 2014.',
+                        },
+                        {
+                          id: 'gnome',
+                          name: 'GNOME',
+                          year: 1997,
+                          era: 'modern',
+                          kind: 'os',
+                          summary:
+                            'A free desktop environment for Linux and BSD, started by Miguel de Icaza and Federico Mena on 15 August 1997, partly because KDE relied on a Qt toolkit that was not yet free software. Today it is the GNOME Shell plus a set of core applications, with Red Hat as the largest contributor.',
+                        },
+                        {
+                          id: 'kde',
+                          name: 'KDE',
+                          year: 1996,
+                          era: 'modern',
+                          kind: 'os',
+                          origin: 'Germany',
+                          summary:
+                            'A free software community founded in 1996 by Matthias Ettrich, a student at the University of Tübingen, to build a desktop on Trolltech’s Qt toolkit. Its products include the Plasma desktop and applications such as Krita and Kdenlive.',
+                        },
+                        {
+                          id: 'alpine-linux',
+                          name: 'Alpine Linux',
+                          year: 2005,
+                          era: 'modern',
+                          kind: 'os',
+                          summary:
+                            'A small, security minded Linux distribution first released in August 2005, which uses musl, BusyBox and OpenRC instead of glibc, GNU coreutils and systemd. Its size and quick start made it a common base for containers.',
+                        },
                       ],
                     },
                   ],
+                },
+                {
+                  id: 'chroot',
+                  name: 'chroot',
+                  year: 1979,
+                  era: 'network',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'A Unix system call that changes the apparent root directory of a process, so a program cannot name files outside a chosen directory tree. It was introduced during the development of Version 7 Unix in 1979, and FreeBSD expanded the idea into the jail in 2000.',
                 },
               ],
             },
@@ -366,6 +596,17 @@ export const operatingSystems: ComputerDatum = {
                   kind: 'os',
                   origin: 'USA',
                   summary: 'SGI’s Unix for graphics workstations.',
+                  children: [
+                    {
+                      id: 'xfs',
+                      name: 'XFS',
+                      year: 1994,
+                      era: 'network',
+                      kind: 'concept',
+                      summary:
+                        'A 64-bit journaling file system that Silicon Graphics created in 1993 and introduced with IRIX 5.3 in 1994. It was released under the GPL in 1999, ported to Linux in 2001, and is the default file system of Red Hat Enterprise Linux.',
+                    },
+                  ],
                 },
               ],
             },
@@ -378,6 +619,27 @@ export const operatingSystems: ComputerDatum = {
               origin: 'USA',
               summary:
                 'The people who wrote Unix trying again. Every resource is reached through a file system, and UTF-8 was designed in this project.',
+              children: [
+                {
+                  id: 'inferno',
+                  name: 'Inferno',
+                  year: 1996,
+                  era: 'network',
+                  kind: 'os',
+                  origin: 'USA',
+                  summary:
+                    'A distributed operating system that Bell Labs started in 1995 and released in 1996, to take ideas from Plan 9 to a wider range of devices and networks. Programs are written in Limbo and run on the Dis virtual machine.',
+                },
+              ],
+            },
+            {
+              id: 'roff',
+              name: 'roff',
+              year: 1970,
+              era: 'network',
+              kind: 'concept',
+              summary:
+                'The first Unix text formatter, a descendant of RUNOFF from CTSS and Multics. Ken Thompson brought it to Unix around 1970 and again to the PDP-11 in 1971; it printed the manuals of the first Unix versions and led to nroff and troff.',
             },
           ],
         },
@@ -498,6 +760,16 @@ export const operatingSystems: ComputerDatum = {
           facts: ['32 bit and multiprocessor from the start', 'Protection and file system designed seriously'],
           children: [
             {
+              id: 'ntfs',
+              name: 'NTFS',
+              year: 1993,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'The journaling file system that shipped with Windows NT 3.1 and replaced FAT. Over its versions it added access control lists, encryption, compression and shadow copies.',
+            },
+            {
               id: 'windows-2000',
               name: 'Windows 2000',
               year: 2000,
@@ -614,6 +886,52 @@ export const operatingSystems: ComputerDatum = {
           origin: 'Canada',
           summary:
             'A real time microkernel, widely used in car infotainment systems and medical devices.',
+        },
+        {
+          id: 'fuchsia',
+          name: 'Fuchsia',
+          year: 2016,
+          era: 'modern',
+          kind: 'os',
+          summary:
+            'Google’s open source, capability-based operating system on its own Zircon kernel instead of Linux. The code appeared publicly in August 2016 and it first shipped in 2021 on the first-generation Nest Hub.',
+        },
+        {
+          id: 'tops-20',
+          name: 'TOPS-20',
+          year: 1976,
+          era: 'micro',
+          kind: 'os',
+          origin: 'USA',
+          summary:
+            'DEC’s time sharing system for its 36-bit DECSYSTEM-20 machines, shipped as a product from 1976. It began in 1969 as TENEX at Bolt, Beranek and Newman.',
+        },
+        {
+          id: 'vxworks',
+          name: 'VxWorks',
+          year: 1987,
+          era: 'personal',
+          kind: 'os',
+          summary:
+            'A proprietary real time operating system from Wind River Systems, first released in 1987 and grown out of enhancements to the VRTX kernel. It runs embedded systems in aerospace, defense, medical, industrial and automotive equipment.',
+        },
+        {
+          id: 'gnu-hurd',
+          name: 'GNU Hurd',
+          year: 1990,
+          era: 'personal',
+          kind: 'os',
+          summary:
+            'The GNU Project’s kernel, a set of servers running on the GNU Mach microkernel, in development since 1990 as a replacement for the Unix kernel. Once Linux proved workable, its development slowed.',
+        },
+        {
+          id: 'freertos',
+          name: 'FreeRTOS',
+          year: 2003,
+          era: 'network',
+          kind: 'os',
+          summary:
+            'A small real time kernel for microcontrollers that Richard Barry wrote around 2003. Amazon Web Services took over its stewardship in 2017, it is under the MIT License, and it has been ported to about 40 microcontroller platforms.',
         },
       ],
     },
