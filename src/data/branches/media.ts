@@ -78,7 +78,20 @@ export const media = group(
                 'personal',
                 'concept',
                 'Phil Katz’s PKZIP and its open archive format. The compressed folder most people still use.',
-                { origin: 'USA' },
+                {
+                  origin: 'USA',
+                  children: [
+                    item(
+                      'deflate',
+                      'Deflate',
+                      1993,
+                      'personal',
+                      'concept',
+                      'Phil Katz’s compression method for version 2 of PKZIP in 1993, pairing LZ77 with Huffman coding. It sits inside ZIP, gzip, zlib and PNG, and RFC 1951 specified it in 1996.',
+                      { origin: 'USA' },
+                    ),
+                  ],
+                },
               ),
               item(
                 'gzip',
@@ -358,7 +371,20 @@ export const media = group(
           'network',
           'network',
           'Shawn Fanning’s file sharing service. It was shut down in 2001 and changed how music was distributed.',
-          { origin: 'USA' },
+          {
+            origin: 'USA',
+            children: [
+              item(
+                'gnutella',
+                'Gnutella',
+                2000,
+                'network',
+                'network',
+                'A peer to peer file sharing network with no central server to shut down, the first of its kind. Justin Frankel and Tom Pepper of Nullsoft released it on 14 March 2000, soon after AOL bought the company.',
+                { origin: 'USA' },
+              ),
+            ],
+          },
         ),
         item(
           'bittorrent',
@@ -555,7 +581,20 @@ export const media = group(
           'personal',
           'concept',
           'Apple’s scalable font format, later adopted by Microsoft, which put readable type at any size on screens.',
-          { origin: 'USA' },
+          {
+            origin: 'USA',
+            children: [
+              item(
+                'opentype',
+                'OpenType',
+                1996,
+                'modern',
+                'concept',
+                'A scalable font format derived from TrueType, begun at Microsoft with Adobe joining by its public announcement in 1996. It adds the typographic features needed for the world’s writing systems.',
+                { origin: 'USA' },
+              ),
+            ],
+          },
         ),
         item(
           'pdf',

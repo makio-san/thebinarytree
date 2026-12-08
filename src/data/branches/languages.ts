@@ -814,6 +814,16 @@ export const languages: ComputerDatum = {
           facts: ['Indentation defines blocks', 'Became the default for scientific computing'],
           children: [
             {
+              id: 'matplotlib',
+              name: 'Matplotlib',
+              year: 2003,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'John D. Hunter’s plotting library for Python, modelled on MATLAB’s plotting commands. SciPy and much of scientific Python draw their charts with it.',
+            },
+            {
               id: 'numpy',
               name: 'NumPy',
               year: 2006,

@@ -565,7 +565,20 @@ export const telecom = group(
           'modern',
           'concept',
           'A messaging app that used the data connection instead of SMS charges. Acquired by Facebook in 2014.',
-          { origin: 'USA' },
+          {
+            origin: 'USA',
+            children: [
+              item(
+                'telegram',
+                'Telegram',
+                2013,
+                'modern',
+                'concept',
+                'A cloud based messaging service founded by Pavel and Nikolai Durov, launched for iOS on 14 August 2013 and for Android that October. Public channels and groups of up to 200,000 members make it part messenger, part broadcast medium.',
+                { origin: 'Russia / UAE' },
+              ),
+            ],
+          },
         ),
         item(
           'wechat',

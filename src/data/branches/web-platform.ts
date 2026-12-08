@@ -641,6 +641,24 @@ export const webPlatform = group(
       'Sites that became places, and then infrastructure.',
       [
         item(
+          'slashdot',
+          'Slashdot',
+          1997,
+          'network',
+          'network',
+          'A social news site for technology founded in 1997 by Hope College students Rob Malda and Jeff Bates, billed as "News for Nerds. Stuff that Matters". Readers submit stories and argue about them in moderated comments.',
+          { origin: 'USA' },
+        ),
+        item(
+          'reddit',
+          'Reddit',
+          2005,
+          'modern',
+          'network',
+          'A social news site and forum founded in June 2005. Users vote posts up or down in communities called subreddits, and it is among the ten most visited sites in the world.',
+          { origin: 'USA' },
+        ),
+        item(
           'amazon-com',
           'Amazon',
           1995,

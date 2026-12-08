@@ -201,6 +201,18 @@ export const security: ComputerDatum = {
           kind: 'concept',
           summary:
             'The same guarantees with far smaller keys, which matters when the device is a phone or a smartcard.',
+          children: [
+            {
+              id: 'ecdsa',
+              name: 'ECDSA',
+              year: 1992,
+              era: 'micro',
+              kind: 'concept',
+              origin: 'Canada',
+              summary:
+                'The Digital Signature Algorithm rebuilt on elliptic curves, so a signature needs a much smaller key. Scott Vanstone proposed it in 1992 in answer to NIST’s call for comments on the first Digital Signature Standard, and it became ANSI X9.62 in 1999 and FIPS 186-2 in 2000.',
+            },
+          ],
         },
         {
           id: 'pgp',
