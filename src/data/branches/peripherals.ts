@@ -193,7 +193,7 @@ export const peripherals: ComputerDatum = {
           origin: 'USA',
           summary:
             'IBM 350 RAMAC: the size of two refrigerators, holding 3.75 MB. The start of random access persistent storage.',
-          facts: ['Fifty 24 inch platters for 5 MB', 'Leased for thousands of dollars a month'],
+          facts: ['Fifty 24 inch platters for 5 million characters', 'Leased for thousands of dollars a month'],
           children: [
             {
               id: 'winchester-drive',
