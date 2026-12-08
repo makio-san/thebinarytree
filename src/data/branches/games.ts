@@ -277,6 +277,28 @@ export const games: ComputerDatum = {
               origin: 'Japan',
               summary:
                 'The best selling console ever made, and a DVD player, which is how it entered many homes.',
+              children: [
+                {
+                  id: 'playstation-3',
+                  name: 'PlayStation 3',
+                  year: 2006,
+                  era: 'modern',
+                  kind: 'machine',
+                  summary:
+                    'Built around the Cell processor that Sony, Toshiba and IBM designed together. It was the first console to use Blu-ray discs and the first with an HDMI port.',
+                  children: [
+                    {
+                      id: 'playstation-4',
+                      name: 'PlayStation 4',
+                      year: 2013,
+                      era: 'modern',
+                      kind: 'machine',
+                      summary:
+                        'Sony left the Cell behind for an AMD chip with eight x86-64 cores, so the console became close to a PC inside.',
+                    },
+                  ],
+                },
+              ],
             },
           ],
         },
@@ -475,6 +497,24 @@ export const games: ComputerDatum = {
               summary:
                 'An open source game engine under the MIT License. Juan Linietsky and Ariel Manzur developed it in Buenos Aires for several companies in Latin America before its public release in 2014.',
             },
+            {
+              id: 'roblox',
+              name: 'Roblox',
+              year: 2006,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'An online platform where players make and play each other’s games, scripted in Luau, a dialect of Lua. David Baszucki and Erik Cassel developed it from 2004 and released it in 2006.',
+            },
+            {
+              id: 'fortnite',
+              name: 'Fortnite',
+              year: 2017,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'An online game from Epic Games, released in 2017, whose battle royale mode for up to 100 players drew more than 125 million players in under a year. Its Creative mode, added in 2018, lets players build worlds of their own.',
+            },
           ],
         },
       ],
@@ -488,6 +528,18 @@ export const games: ComputerDatum = {
       origin: 'USA',
       summary:
         'Valve’s game client, launched in September 2003 to update Valve’s own games, which began selling other studios’ games in late 2005. It made digital distribution the normal way to buy PC games.',
+      children: [
+        {
+          id: 'proton',
+          name: 'Proton',
+          year: 2018,
+          era: 'modern',
+          kind: 'component',
+          origin: 'USA',
+          summary:
+            'Valve’s compatibility layer, built with CodeWeavers on a patched Wine, that runs Windows games on Linux through Steam Play. First released on 21 August 2018, it made Linux gaming and the Steam Deck practical.',
+        },
+      ],
     },
   ],
 }

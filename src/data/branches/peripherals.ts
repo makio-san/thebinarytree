@@ -355,6 +355,18 @@ export const peripherals: ComputerDatum = {
           origin: 'USA',
           summary:
             'Ted Nelson’s name for non linear text, and the basic mechanism of the web.',
+          children: [
+            {
+              id: 'hypercard',
+              name: 'HyperCard',
+              year: 1987,
+              era: 'personal',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'An Apple application that joined a flat file database, a graphical interface anyone could modify and the HyperTalk language. Bill Atkinson created it, Dan Winkler wrote HyperTalk, and it was released on 11 August 1987 and included free with new Macs. Among the first successful hypermedia systems before the web.',
+            },
+          ],
         },
         {
           id: 'command-line',
@@ -434,6 +446,15 @@ export const peripherals: ComputerDatum = {
               kind: 'component',
               summary:
                 'The USB specification announced in 2019, based on the Thunderbolt 3 protocol and defined only for USB-C connectors. It shares one link of 20, 40 or 80 Gbit/s by tunnelling USB 3, DisplayPort and PCI Express inside it.',
+            },
+            {
+              id: 'usb-power-delivery',
+              name: 'USB Power Delivery',
+              year: 2012,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'The USB specification that lets a charger and a device agree on a higher voltage and current, finished in July 2012 with up to 100 watts over certified cables. Later revisions raised it to 240 watts.',
             },
           ],
         },
