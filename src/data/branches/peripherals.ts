@@ -234,7 +234,8 @@ export const peripherals: ComputerDatum = {
               era: 'micro',
               kind: 'component',
               origin: 'Japan',
-              summary: 'A hard shell and 1.44 MB. The standard for twenty years.',
+              summary:
+                'A hard shell, holding 720 KB double sided at first and 1.44 MB from 1986. The standard for twenty years.',
             },
           ],
         },
