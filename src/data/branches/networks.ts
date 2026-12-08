@@ -718,6 +718,18 @@ export const networks: ComputerDatum = {
           origin: 'Israel',
           summary:
             'The first widely adopted instant messenger, released in November 1996 by the Israeli company Mirabilis. A central service with personal accounts and one to one chats set the pattern for later messengers. It passed 100 million registered accounts around 2001 and shut down in June 2024.',
+          children: [
+            {
+              id: 'aim',
+              name: 'AOL Instant Messenger',
+              year: 1997,
+              era: 'network',
+              kind: 'network',
+              origin: 'USA',
+              summary:
+                'AOL’s messenger, launched in May 1997 on its OSCAR protocol, whose buddy lists and away messages were how many teenagers kept in touch around 2000. AOL shut it down on 15 December 2017.',
+            },
+          ],
         },
       ],
     },

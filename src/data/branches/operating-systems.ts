@@ -333,6 +333,16 @@ export const operatingSystems: ComputerDatum = {
                     'Andrew Tanenbaum’s small Unix-like system, shipped with his textbook. Because the source was readable, it inspired a student.',
                   children: [
                     {
+                      id: 'l4',
+                      name: 'L4',
+                      year: 1993,
+                      era: 'micro',
+                      kind: 'os',
+                      origin: 'Germany',
+                      summary:
+                        'A second generation microkernel Jochen Liedtke wrote in hand coded i386 assembly in 1993 to show that microkernels need not be slow. It was about twenty times faster than Mach, and its design was reimplemented many times as a family of kernels.',
+                    },
+                    {
                       id: 'linux',
                       name: 'Linux',
                       year: 1991,
@@ -354,6 +364,16 @@ export const operatingSystems: ComputerDatum = {
                           kind: 'concept',
                           summary:
                             'The package format and package manager that Erik Troan and Marc Ewing wrote for Red Hat Linux in 1995. It became the baseline package format of the Linux Standard Base and is used by Fedora, openSUSE, CentOS and many other distributions.',
+                        },
+                        {
+                          id: 'gentoo',
+                          name: 'Gentoo Linux',
+                          year: 2002,
+                          era: 'modern',
+                          kind: 'os',
+                          origin: 'USA',
+                          summary:
+                            'A distribution that compiles its software from source on the user’s own machine, tuned to that hardware, through the Portage package system Daniel Robbins built after borrowing ideas from FreeBSD. Version 1.0 came out on 31 March 2002.',
                         },
                         {
                           id: 'slackware',

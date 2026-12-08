@@ -167,7 +167,20 @@ export const telecom = group(
                       'modern',
                       'network',
                       'Peer to peer calling from Estonian developers that made long distance calls free between computers. Bought by eBay in 2005 and by Microsoft in 2011.',
-                      { origin: 'Estonia / Sweden' },
+                      {
+                        origin: 'Estonia / Sweden',
+                        children: [
+                          item(
+                            'zoom',
+                            'Zoom',
+                            2013,
+                            'modern',
+                            'network',
+                            'Video meeting software whose beta opened in August 2012 for up to 15 people and whose version 1.0 shipped on 25 January 2013. It became, for many, the ordinary word for a video call.',
+                            { origin: 'USA' },
+                          ),
+                        ],
+                      },
                     ),
                     item(
                       'sip',

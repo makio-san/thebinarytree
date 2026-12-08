@@ -179,7 +179,27 @@ export const webPlatform = group(
                       'network',
                       'concept',
                       'Netscape’s feed format, extended by Dave Winer and others, that let people subscribe to sites. The basis of podcasting.',
-                      { origin: 'USA' },
+                      {
+                        origin: 'USA',
+                        children: [
+                          item(
+                            'atom-feed',
+                            'Atom',
+                            2005,
+                            'modern',
+                            'concept',
+                            'An XML feed format designed as a cleaner alternative to RSS, published by the IETF as RFC 4287 in December 2005, with the Atom Publishing Protocol following as RFC 5023 in October 2007.',
+                          ),
+                          item(
+                            'podcast',
+                            'Podcast',
+                            2004,
+                            'modern',
+                            'concept',
+                            'Audio episodes delivered through feeds and downloaded to a player. Ben Hammersley coined the word in February 2004, Adam Curry started Daily Source Code that August, and iTunes 4.9 built podcasts in from June 2005.',
+                          ),
+                        ],
+                      },
                     ),
                     item(
                       'soap',
@@ -666,6 +686,37 @@ export const webPlatform = group(
           'concept',
           'Pyra Labs’ service that made publishing to a web page as easy as writing an email. Bought by Google in 2003.',
           { origin: 'USA' },
+        ),
+        item(
+          'sixdegrees',
+          'SixDegrees.com',
+          1997,
+          'network',
+          'concept',
+          'A site started in 1997 where people listed friends and family and could message anyone within three steps of them. Usually counted as the first social networking service, it closed at the end of 2000.',
+          {
+            origin: 'USA',
+            children: [
+              item(
+                'friendster',
+                'Friendster',
+                2002,
+                'network',
+                'concept',
+                'A social network launched in March 2002 in Mountain View, used for keeping in touch, dating and finding events. One of the original social networks, overtaken by Myspace and Facebook.',
+                { origin: 'USA' },
+              ),
+              item(
+                'myspace',
+                'Myspace',
+                2003,
+                'modern',
+                'concept',
+                'A social network launched on 1 August 2003, the first to reach a global audience and the largest in the world from 2005 to 2009. It shaped online music, and its developer platform launched companies such as Zynga.',
+                { origin: 'USA' },
+              ),
+            ],
+          },
         ),
         item(
           'facebook',

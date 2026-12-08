@@ -474,6 +474,16 @@ export const dataStores: ComputerDatum = {
             'Google’s sparse, sorted, distributed map. It dropped the relational model to get linear scaling and a predictable layout.',
           children: [
             {
+              id: 'spanner',
+              name: 'Spanner',
+              year: 2012,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'Google’s globally distributed SQL database, described in a 2012 paper, that keeps transactions consistent across data centres by bounding clock uncertainty with GPS receivers and atomic clocks. It stores Google Ads, Gmail and Google Photos.',
+            },
+            {
               id: 'hbase',
               name: 'HBase',
               year: 2008,

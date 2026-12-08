@@ -1251,6 +1251,21 @@ export const WIKI_TITLES: Record<string, string> = {
   esim: 'ESIM',
   roblox: 'Roblox',
   fortnite: 'Fortnite',
+  l4: 'L4 microkernel family',
+  gentoo: 'Gentoo Linux',
+  'language-server-protocol': 'Language Server Protocol',
+  v8: 'V8 (JavaScript engine)',
+  spanner: 'Spanner (database)',
+  etcd: 'Etcd',
+  zookeeper: 'Apache ZooKeeper',
+  sixdegrees: 'SixDegrees.com',
+  friendster: 'Friendster',
+  myspace: 'Myspace',
+  'atom-feed': 'Atom (web standard)',
+  podcast: 'Podcast',
+  muzero: 'MuZero',
+  aim: 'AIM (software)',
+  zoom: 'Zoom (software)',
 }
 
 /**

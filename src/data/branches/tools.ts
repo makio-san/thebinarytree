@@ -260,6 +260,18 @@ export const tools: ComputerDatum = {
           origin: 'USA',
           summary:
             'A web technology editor that became the default. The Language Server Protocol it introduced decoupled language support from the editor.',
+          children: [
+            {
+              id: 'language-server-protocol',
+              name: 'Language Server Protocol',
+              year: 2016,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A JSON-RPC protocol between an editor and a language server that supplies completion, errors and refactoring, so one server can serve every editor. It began in Visual Studio Code, and in 2016 Microsoft, Red Hat and Codenvy agreed to standardise it.',
+            },
+          ],
         },
         {
           id: 'wordstar',
