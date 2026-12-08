@@ -166,6 +166,16 @@ export const tools: ComputerDatum = {
                 },
               ],
             },
+            {
+              id: 'mlir',
+              name: 'MLIR',
+              year: 2019,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A compiler framework with many levels of intermediate representation, begun at Google in 2018 for TensorFlow and released as part of LLVM in 2019. Domain specific compilers define their own dialects in it and lower them step by step toward machine code.',
+            },
           ],
         },
       ],

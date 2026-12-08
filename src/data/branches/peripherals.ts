@@ -457,6 +457,15 @@ export const peripherals: ComputerDatum = {
               summary:
                 'The USB specification announced in 2019, based on the Thunderbolt 3 protocol and defined only for USB-C connectors. It shares one link of 20, 40 or 80 Gbit/s by tunnelling USB 3, DisplayPort and PCI Express inside it.',
             },
+            {
+              id: 'usb-power-delivery',
+              name: 'USB Power Delivery',
+              year: 2012,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'The USB specification that lets a charger and a device agree on a higher voltage and current, finished in July 2012 with up to 100 watts over certified cables. Later revisions raised it to 240 watts.',
+            },
           ],
         },
       ],

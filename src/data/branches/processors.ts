@@ -723,7 +723,27 @@ export const processors: ComputerDatum = {
                               summary:
                                 'Qualcomm’s systems on chip, produced from November 2007, with an ARM based CPU, an Adreno GPU, signal processors and often a cellular modem in one package. The first ones used Scorpion, a core Qualcomm designed itself, and later ones mix licensed ARM cores with in house ones.',
                             },
+                            {
+                              id: 'arm-neoverse',
+                              name: 'Arm Neoverse',
+                              year: 2019,
+                              era: 'modern',
+                              kind: 'processor',
+                              origin: 'England',
+                              summary:
+                                'Arm’s cores for servers and data centres. The first, Neoverse N1, announced on 20 February 2019, was derived from the Cortex-A76 and became the core of the 64 core AWS Graviton2 and the Ampere Altra.',
+                            },
                           ],
+                        },
+                        {
+                          id: 'arm-trustzone',
+                          name: 'ARM TrustZone',
+                          year: 2004,
+                          era: 'modern',
+                          kind: 'concept',
+                          origin: 'England',
+                          summary:
+                            'Security extensions that run secure code in a domain of its own beside the normal operating system on the same ARM processor. Announced in 2003, it first came in the ARM1176JZ-S and ARM1176JZF-S cores, released to partners in 2004.',
                         },
                       ],
                     },
@@ -742,6 +762,17 @@ export const processors: ComputerDatum = {
           origin: 'USA',
           summary:
             'A royalty free, open instruction set that started at Berkeley. Spreading fast because you can design a processor without paying for a licence.',
+          children: [
+            {
+              id: 'risc-v-vector',
+              name: 'RISC-V Vector Extension',
+              year: 2021,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'The vector instructions of RISC-V, known as RVV. Version 1.0 was ratified by RISC-V International in 2021.',
+            },
+          ],
         },
       ],
     },
@@ -799,6 +830,16 @@ export const processors: ComputerDatum = {
                       kind: 'processor',
                       summary:
                         'The sixth generation of AMD’s Zen microarchitecture. AMD announced the first chips to use it, the Epyc 9006 server processors codenamed Venice, on 23 July 2026, along with a dense variant of up to 256 cores.',
+                    },
+                    {
+                      id: 'amd-3d-v-cache',
+                      name: 'AMD 3D V-Cache',
+                      year: 2022,
+                      era: 'modern',
+                      kind: 'component',
+                      origin: 'USA',
+                      summary:
+                        'A 64 MB slab of cache bonded copper to copper on top of a Zen 3 compute die. The Ryzen 7 5800X3D of 20 April 2022 was the first PC processor with stacked L3 cache.',
                     },
                   ],
                 },
