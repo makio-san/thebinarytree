@@ -22,11 +22,11 @@ export const peripherals: ComputerDatum = {
         {
           id: 'teletype',
           name: 'Teletype',
-          year: 1930,
+          year: 1908,
           era: 'mechanical',
           kind: 'device',
           summary:
-            'A keyboard and printer pair inherited from telegraphy. The first computer terminals were these, and the name tty comes from them.',
+            'A keyboard and printer pair inherited from telegraphy. The Morkrum Company had a working one in 1908 and ran the first commercial line, Boston to New York, in 1910. The first computer terminals were these, and the name tty comes from them.',
         },
         {
           id: 'light-pen',
@@ -193,7 +193,7 @@ export const peripherals: ComputerDatum = {
           origin: 'USA',
           summary:
             'IBM 350 RAMAC: the size of two refrigerators, holding 3.75 MB. The start of random access persistent storage.',
-          facts: ['Fifty 24 inch platters for 5 MB', 'Leased for thousands of dollars a month'],
+          facts: ['Fifty 24 inch platters for 5 million characters', 'Leased for thousands of dollars a month'],
           children: [
             {
               id: 'winchester-drive',
@@ -234,7 +234,8 @@ export const peripherals: ComputerDatum = {
               era: 'micro',
               kind: 'component',
               origin: 'Japan',
-              summary: 'A hard shell and 1.44 MB. The standard for twenty years.',
+              summary:
+                'A hard shell, holding 720 KB double sided at first and 1.44 MB from 1986. The standard for twenty years.',
             },
           ],
         },
@@ -371,7 +372,7 @@ export const peripherals: ComputerDatum = {
         {
           id: 'command-line',
           name: 'Command Line',
-          year: 1964,
+          year: 1961,
           era: 'integrated',
           kind: 'concept',
           summary:
