@@ -247,6 +247,15 @@ export const games: ComputerDatum = {
               summary:
                 'A 65C816 with hardware sprite rotation and scaling. Cartridges could add chips of their own, including one for 3D.',
             },
+            {
+              id: 'wii',
+              name: 'Wii',
+              year: 2006,
+              era: 'modern',
+              kind: 'device',
+              summary:
+                'Nintendo’s home console, released in North America on 19 November 2006 as the successor to the GameCube. Its Wii Remote tracked motion, and development was led by Shigeru Miyamoto and Genyo Takeda.',
+            },
           ],
         },
         {
@@ -524,6 +533,24 @@ export const games: ComputerDatum = {
               kind: 'concept',
               summary:
                 'An online game from Epic Games, released in 2017, whose battle royale mode for up to 100 players drew more than 125 million players in under a year. Its Creative mode, added in 2018, lets players build worlds of their own.',
+            },
+            {
+              id: 'unreal-engine',
+              name: 'Unreal Engine',
+              year: 1998,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'Epic Games’ engine, first developed by Tim Sweeney from 1995 for the 1998 shooter Unreal. Written in C++, it spread to other genres and to film and television production.',
+            },
+            {
+              id: 'unity-engine',
+              name: 'Unity',
+              year: 2005,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A cross platform game engine from Unity Technologies, announced and released in June 2005 at Apple’s developer conference as a Mac OS X engine.',
             },
           ],
         },

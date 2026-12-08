@@ -327,6 +327,15 @@ export const languages: ComputerDatum = {
                                   summary:
                                     'Ownership and borrowing give memory safety at compile time without a garbage collector. Used in kernels and browser engines.',
                                 },
+                                {
+                                  id: 'cpp11',
+                                  name: 'C++11',
+                                  year: 2011,
+                                  era: 'modern',
+                                  kind: 'language',
+                                  summary:
+                                    'The 2011 revision of the C++ standard, known as C++0x while it was expected before 2010. It brought multithreading support, lambda functions and rvalue references for move semantics, and replaced C++03.',
+                                },
                               ],
                             },
                             {
@@ -978,6 +987,15 @@ export const languages: ComputerDatum = {
               kind: 'language',
               summary:
                 'A language that compiles to JavaScript, adding Ruby and Python style sugar such as comprehensions and destructuring. Brendan Eich cited it in 2011 as an influence on his thinking about the future of JavaScript.',
+            },
+            {
+              id: 'ecmascript-2015',
+              name: 'ECMAScript 2015',
+              year: 2015,
+              era: 'modern',
+              kind: 'language',
+              summary:
+                'The sixth edition of the JavaScript standard, first called ES6 and finalized in June 2015. It added classes, modules, arrow functions and promises, and a new edition has come out every June since.',
             },
           ],
         },

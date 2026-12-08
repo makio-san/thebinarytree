@@ -670,6 +670,17 @@ export const frontier: ComputerDatum = {
                                   origin: 'USA',
                                   summary:
                                     'A 175 billion parameter decoder-only transformer from OpenAI, described in a May 2020 preprint by 31 of its researchers. It showed strong few-shot learning, doing new tasks from a handful of examples in the prompt.',
+                                  children: [
+                                    {
+                                      id: 'dall-e',
+                                      name: 'DALL-E',
+                                      year: 2021,
+                                      era: 'modern',
+                                      kind: 'concept',
+                                      summary:
+                                        'OpenAI’s text to image model, revealed in a blog post on 5 January 2021. It used a version of GPT-3 modified to generate pictures from a written prompt, and was followed by DALL-E 2 a year later.',
+                                    },
+                                  ],
                                 },
                                 {
                                   id: 'langchain',
@@ -701,6 +712,15 @@ export const frontier: ComputerDatum = {
                               origin: 'USA',
                               summary:
                                 'OpenAI’s speech recognition and transcription model, released as open source in September 2022. An encoder-decoder transformer that transcribes many languages and translates several of them into English.',
+                            },
+                            {
+                              id: 'bert',
+                              name: 'BERT',
+                              year: 2018,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'A language model that Google researchers introduced in October 2018. It used only the encoder half of the transformer, learned by predicting masked words, and became the usual starting point for language understanding tasks.',
                             },
                           ],
                         },
