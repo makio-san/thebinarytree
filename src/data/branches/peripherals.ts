@@ -22,11 +22,11 @@ export const peripherals: ComputerDatum = {
         {
           id: 'teletype',
           name: 'Teletype',
-          year: 1930,
+          year: 1908,
           era: 'mechanical',
           kind: 'device',
           summary:
-            'A keyboard and printer pair inherited from telegraphy. The first computer terminals were these, and the name tty comes from them.',
+            'A keyboard and printer pair inherited from telegraphy. The Morkrum Company had a working one in 1908 and ran the first commercial line, Boston to New York, in 1910. The first computer terminals were these, and the name tty comes from them.',
         },
         {
           id: 'light-pen',
@@ -371,7 +371,7 @@ export const peripherals: ComputerDatum = {
         {
           id: 'command-line',
           name: 'Command Line',
-          year: 1964,
+          year: 1961,
           era: 'integrated',
           kind: 'concept',
           summary:
