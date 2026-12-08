@@ -384,6 +384,25 @@ export const networks: ComputerDatum = {
       facts: ['The first server ran on a NeXT machine', 'Placed in the public domain in 1993'],
       children: [
         {
+          id: 'matrix-protocol',
+          name: 'Matrix',
+          year: 2014,
+          era: 'modern',
+          kind: 'network',
+          summary:
+            'An open standard for federated real time chat, voice and video over HTTP APIs, started by Matthew Hodgson and Amandine Le Pape inside Amdocs and public from 2014. Users on different servers reach each other the way email works across providers; it does the job of XMPP without being based on it.',
+        },
+        {
+          id: 'lynx',
+          name: 'Lynx',
+          year: 1992,
+          era: 'modern',
+          kind: 'network',
+          origin: 'USA',
+          summary:
+            'A text based web browser for character terminals, started in 1992 at the University of Kansas to serve a campus information system. It is the oldest web browser still maintained.',
+        },
+        {
           id: 'webkit',
           name: 'WebKit',
           year: 2003,
@@ -466,6 +485,15 @@ export const networks: ComputerDatum = {
               summary:
                 'Netscape’s SSL became a standard, and encrypted connections are now the default.',
               children: [
+                {
+                  id: 'openvpn',
+                  name: 'OpenVPN',
+                  year: 2001,
+                  era: 'modern',
+                  kind: 'network',
+                  summary:
+                    'An open source VPN that James Yonan first released on 13 May 2001. It uses OpenSSL and its own protocol, with keys exchanged over TLS, and can pass through NAT and firewalls.',
+                },
                 {
                   id: 'heartbleed',
                   name: 'Heartbleed',

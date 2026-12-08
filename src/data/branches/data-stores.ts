@@ -454,6 +454,16 @@ export const dataStores: ComputerDatum = {
         'When one machine is not enough, something has to give. These systems chose which guarantee to drop.',
       children: [
         {
+          id: 'couchdb',
+          name: 'Apache CouchDB',
+          year: 2005,
+          era: 'modern',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'A document database written in Erlang that stores JSON, queries with JavaScript MapReduce and is reached over plain HTTP. Damien Katz, a former Lotus Notes developer at IBM, started it in April 2005, and it became an Apache project in 2008.',
+        },
+        {
           id: 'cap-theorem',
           name: 'CAP Theorem',
           year: 2000,
