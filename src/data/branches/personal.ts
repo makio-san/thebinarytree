@@ -556,6 +556,16 @@ export const personal: ComputerDatum = {
               summary:
                 'IBM’s attempt to take back control with a closed architecture. It failed, but VGA and the PS/2 connectors stayed.',
             },
+            {
+              id: 'uefi',
+              name: 'UEFI',
+              year: 2005,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'The firmware interface that replaced the PC BIOS. Intel wrote it as EFI for Itanium, whose first machines ran EFI 1.02 in 2000, and in July 2005 handed it to the industry Unified EFI Forum. PCs with UEFI firmware began shipping in 2006.',
+            },
           ],
         },
       ],

@@ -370,6 +370,25 @@ export const languages: ComputerDatum = {
                               summary:
                                 'Systems programming with no hidden control flow and no hidden allocation. Aimed squarely at replacing C.',
                             },
+                            {
+                              id: 'ansi-c',
+                              name: 'ANSI C (C89)',
+                              year: 1989,
+                              era: 'micro',
+                              kind: 'language',
+                              origin: 'USA',
+                              summary:
+                                'The first standard for C, completed by the ANSI committee in 1989 as X3.159-1989 and adopted by ISO the next year as ISO/IEC 9899:1990. It fixed the language that portable C code still targets.',
+                            },
+                            {
+                              id: 'c99',
+                              name: 'C99',
+                              year: 1999,
+                              era: 'modern',
+                              kind: 'language',
+                              summary:
+                                'The 1999 revision of the C standard, ISO/IEC 9899:1999. It added long long, _Bool, variable length arrays, designated initializers and support for IEEE 754 floating point.',
+                            },
                           ],
                         },
                       ],
@@ -397,6 +416,27 @@ export const languages: ComputerDatum = {
                   origin: 'USA',
                   summary:
                     'Alan Kay’s team at Xerox PARC. Everything is an object and everything is a message. The graphical interface and the integrated development environment came from here.',
+                  children: [
+                    {
+                      id: 'self-language',
+                      name: 'Self',
+                      year: 1987,
+                      era: 'micro',
+                      kind: 'language',
+                      origin: 'USA',
+                      summary:
+                        'A prototype based dialect of Smalltalk designed by David Ungar and Randall Smith at Xerox PARC in 1986. Its just in time compilation work went into the HotSpot virtual machine for Java.',
+                    },
+                  ],
+                },
+                {
+                  id: 'eiffel',
+                  name: 'Eiffel',
+                  year: 1986,
+                  era: 'micro',
+                  kind: 'language',
+                  summary:
+                    'An object oriented language Bertrand Meyer conceived in 1985 and released in 1986, built around design by contract. Many of its ideas were later taken up by Java and C#.',
                 },
               ],
             },
@@ -447,6 +487,15 @@ export const languages: ComputerDatum = {
                       origin: 'Switzerland',
                       summary:
                         'Wirth’s successor to Modula-2, more powerful and at the same time simpler. Its main new idea was extending record types, and it was written together with an operating system of the same name at ETH Zurich.',
+                    },
+                    {
+                      id: 'modula-3',
+                      name: 'Modula-3',
+                      year: 1988,
+                      era: 'micro',
+                      kind: 'language',
+                      summary:
+                        'A safe systems language from the DEC Systems Research Center and Olivetti, successor to Modula-2+. Little used in industry, but it influenced Java, C#, Python and Nim.',
                     },
                   ],
                 },
@@ -611,6 +660,18 @@ export const languages: ComputerDatum = {
               kind: 'language',
               summary:
                 'Purely functional and lazily evaluated, with side effects constrained by the type system.',
+              children: [
+                {
+                  id: 'agda',
+                  name: 'Agda',
+                  year: 2007,
+                  era: 'modern',
+                  kind: 'language',
+                  origin: 'Sweden',
+                  summary:
+                    'A dependently typed functional language and proof assistant from Chalmers, rewritten by Ulf Norell as Agda 2 in 2007 with a Haskell like syntax. Proofs are written as ordinary programs.',
+                },
+              ],
             },
             {
               id: 'fsharp',
@@ -628,6 +689,25 @@ export const languages: ComputerDatum = {
               kind: 'language',
               summary:
                 'A proof assistant and functional programming language, developed mainly by Leonardo de Moura at Microsoft Research from 2013. A proof written in it is checked by the machine, and de Moura and Sebastian Ullrich described Lean 4 in 2021.',
+            },
+            {
+              id: 'standard-ml',
+              name: 'Standard ML',
+              year: 1983,
+              era: 'micro',
+              kind: 'language',
+              summary:
+                'A standardised dialect of ML with a formal specification, written as typing rules and operational semantics in The Definition of Standard ML of 1990 and revised in 1997. Popular for compilers, language research and theorem provers.',
+            },
+            {
+              id: 'miranda',
+              name: 'Miranda',
+              year: 1985,
+              era: 'micro',
+              kind: 'language',
+              origin: 'UK',
+              summary:
+                'A lazy, purely functional language by David Turner, the first purely functional language with commercial support. It strongly influenced Haskell and was released as open source in 2020.',
             },
           ],
         },
@@ -651,6 +731,15 @@ export const languages: ComputerDatum = {
               summary: 'Modern syntax and tooling on the Erlang virtual machine.',
             },
           ],
+        },
+        {
+          id: 'tla-plus',
+          name: 'TLA+',
+          year: 1999,
+          era: 'modern',
+          kind: 'language',
+          summary:
+            'Leslie Lamport’s language for specifying concurrent and distributed systems in logic and set theory. Later that year Yuan Yu wrote the TLC model checker, which searches a specification for design errors before any code exists.',
         },
       ],
     },
@@ -708,6 +797,15 @@ export const languages: ComputerDatum = {
                   kind: 'concept',
                   summary:
                     'The Comprehensive Perl Archive Network, conceived in 1993 and online since October 1995 to unify scattered Perl archives. It was modelled on the CTAN archive for TeX, and later package indexes such as PyPI are described by comparison with it.',
+                },
+                {
+                  id: 'raku',
+                  name: 'Raku',
+                  year: 2015,
+                  era: 'modern',
+                  kind: 'language',
+                  summary:
+                    'The language begun in 2000 as Perl 6 and first released on 25 December 2015, renamed Raku in 2019. It gave up compatibility with Perl to redesign the language.',
                 },
               ],
             },
@@ -783,6 +881,26 @@ export const languages: ComputerDatum = {
               summary:
                 'The official repository of third party Python packages, proposed in PEP 301 in October 2002 and launched in 2003. pip installs from it by default, and it held more than 600,000 packages by March 2025.',
             },
+            {
+              id: 'mypy',
+              name: 'mypy',
+              year: 2012,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A static type checker for Python, begun in 2012 by Jukka Lehtosalo as a PhD student at the University of Cambridge and borrowing heavily from his earlier language Alore. PEP 484, which gave Python 3.5 its type hints, says it was strongly inspired by mypy.',
+              children: [
+                {
+                  id: 'ty',
+                  name: 'ty',
+                  year: 2026,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'A Python type checker and language server from Astral, the makers of uv and Ruff, written in Rust and built around incremental checking for editors. Version 1.0 came out on 1 December 2026 as an alternative to mypy.',
+                },
+              ],
+            },
           ],
         },
         {
@@ -822,6 +940,15 @@ export const languages: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A static analysis tool that flags problem patterns and style issues in JavaScript code, created by Nicholas C. Zakas and first released on 30 June 2013. Its rules can be configured and custom ones loaded, and with a plugin it also reads JSX and TypeScript.',
+            },
+            {
+              id: 'coffeescript',
+              name: 'CoffeeScript',
+              year: 2009,
+              era: 'modern',
+              kind: 'language',
+              summary:
+                'A language that compiles to JavaScript, adding Ruby and Python style sugar such as comprehensions and destructuring. Brendan Eich cited it in 2011 as an influence on his thinking about the future of JavaScript.',
             },
             {
               id: 'ecmascript-2015',

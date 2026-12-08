@@ -267,6 +267,17 @@ export const frontier: ComputerDatum = {
                   kind: 'device',
                   summary:
                     'Palmer Luckey’s low cost virtual reality headset, shipped to developers as DK1 in March 2013, with the consumer version following in 2016. It restarted consumer VR.',
+                  children: [
+                    {
+                      id: 'openxr',
+                      name: 'OpenXR',
+                      year: 2019,
+                      era: 'modern',
+                      kind: 'concept',
+                      summary:
+                        'The Khronos Group’s open, royalty free standard for talking to virtual and augmented reality headsets. Announced in 2017, it reached version 1.0 at SIGGRAPH on 29 July 2019.',
+                    },
+                  ],
                 },
               ],
             },
@@ -365,6 +376,17 @@ export const frontier: ComputerDatum = {
                       kind: 'concept',
                       summary:
                         'An open standard for programs that run across CPUs, GPUs and other accelerators from any vendor. Apple wrote the initial proposal, the Khronos Group approved version 1.0 in December 2008, and it first shipped with Mac OS X Snow Leopard in August 2009.',
+                      children: [
+                        {
+                          id: 'sycl',
+                          name: 'SYCL',
+                          year: 2015,
+                          era: 'modern',
+                          kind: 'language',
+                          summary:
+                            'A Khronos standard for writing code for CPUs, GPUs and other accelerators in a single source file of standard C++. Announced in 2014, its final 1.2 specification was released on 11 May 2015.',
+                        },
+                      ],
                     },
                     {
                       id: 'nvlink',
@@ -939,6 +961,17 @@ export const frontier: ComputerDatum = {
           origin: 'USA',
           summary:
             'Put a quantum processor on the cloud for anyone to use, and took the field out of the academic lab.',
+          children: [
+            {
+              id: 'qiskit',
+              name: 'Qiskit',
+              year: 2017,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'IBM Research’s open source Python toolkit for writing quantum circuits and running them on real quantum processors or on simulators.',
+            },
+          ],
         },
         {
           id: 'sycamore',

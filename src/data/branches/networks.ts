@@ -483,6 +483,17 @@ export const networks: ComputerDatum = {
                   kind: 'concept',
                   summary:
                     'A free, automated certificate authority run by the nonprofit Internet Security Research Group, out of beta in April 2016. It made HTTPS the default on the web and is now the largest certificate authority in the world.',
+                  children: [
+                    {
+                      id: 'acme',
+                      name: 'ACME',
+                      year: 2019,
+                      era: 'modern',
+                      kind: 'network',
+                      summary:
+                        'The protocol that lets a web server prove it controls a domain and get a certificate with no human in the loop. Designed by the Internet Security Research Group for Let’s Encrypt and published as RFC 8555 in March 2019.',
+                    },
+                  ],
                 },
                 {
                   id: 'tls-1-3',
@@ -492,6 +503,17 @@ export const networks: ComputerDatum = {
                   kind: 'network',
                   summary:
                     'The 2018 revision of TLS, RFC 8446, which cut the handshake to one round trip and dropped old, weak ciphers. It is the version QUIC and HTTP/3 are built on.',
+                  children: [
+                    {
+                      id: 'encrypted-client-hello',
+                      name: 'Encrypted Client Hello',
+                      year: 2026,
+                      era: 'modern',
+                      kind: 'network',
+                      summary:
+                        'A TLS extension that encrypts the opening ClientHello, which hides the name of the site being visited from anyone watching the network. Published as RFC 9849 in March 2026, with RFC 9848 for advertising its keys in DNS.',
+                    },
+                  ],
                 },
               ],
             },

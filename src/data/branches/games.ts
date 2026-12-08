@@ -286,6 +286,28 @@ export const games: ComputerDatum = {
               origin: 'Japan',
               summary:
                 'The best selling console ever made, and a DVD player, which is how it entered many homes.',
+              children: [
+                {
+                  id: 'playstation-3',
+                  name: 'PlayStation 3',
+                  year: 2006,
+                  era: 'modern',
+                  kind: 'machine',
+                  summary:
+                    'Built around the Cell processor that Sony, Toshiba and IBM designed together. It was the first console to use Blu-ray discs and the first with an HDMI port.',
+                  children: [
+                    {
+                      id: 'playstation-4',
+                      name: 'PlayStation 4',
+                      year: 2013,
+                      era: 'modern',
+                      kind: 'machine',
+                      summary:
+                        'Sony left the Cell behind for an AMD chip with eight x86-64 cores, so the console became close to a PC inside.',
+                    },
+                  ],
+                },
+              ],
             },
           ],
         },
@@ -533,6 +555,18 @@ export const games: ComputerDatum = {
       origin: 'USA',
       summary:
         'Valve’s game client, launched in September 2003 to update Valve’s own games, which began selling other studios’ games in late 2005. It made digital distribution the normal way to buy PC games.',
+      children: [
+        {
+          id: 'proton',
+          name: 'Proton',
+          year: 2018,
+          era: 'modern',
+          kind: 'component',
+          origin: 'USA',
+          summary:
+            'Valve’s compatibility layer, built with CodeWeavers on a patched Wine, that runs Windows games on Linux through Steam Play. First released on 21 August 2018, it made Linux gaming and the Steam Deck practical.',
+        },
+      ],
     },
   ],
 }
