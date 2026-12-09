@@ -386,6 +386,36 @@ export const tools: ComputerDatum = {
       ],
     },
     {
+      id: 'issue-tracking',
+      name: 'Issue Tracking',
+      era: 'modern',
+      kind: 'group',
+      summary: 'A list of what is broken, who said so, and who is fixing it.',
+      children: [
+        {
+          id: 'bugzilla',
+          name: 'Bugzilla',
+          year: 1998,
+          era: 'modern',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'A web based bug tracker that Terry Weissman wrote in 1998 for the new Mozilla project, released as open source by Netscape that August. Mozilla, the Linux kernel, FreeBSD and many others still use it.',
+          children: [
+            {
+              id: 'jira',
+              name: 'Jira',
+              year: 2002,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'Atlassian’s issue tracker, launched in 2002 for software developers and later widened to agile project management. The name is cut from Gojira, the nickname Atlassian developers gave the Bugzilla they used before it.',
+            },
+          ],
+        },
+      ],
+    },
+    {
       id: 'encoding',
       name: 'Encoding and Standards',
       era: 'transistor',
