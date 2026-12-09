@@ -121,6 +121,16 @@ export const networks: ComputerDatum = {
                 'Multipurpose Internet Mail Extensions, RFC 1341 in June 1992, let an email carry attachments, images and text in any character set, not just ASCII. HTTP later borrowed its content types, so every web response still names its MIME type.',
             },
             {
+              id: 'sendmail',
+              name: 'Sendmail',
+              year: 1983,
+              era: 'network',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A mail routing program Allman derived from his earlier delivermail at UC Berkeley. It shipped with 4.1c BSD in 1983, the first BSD with TCP/IP, and carried much of the early Internet\'s mail.',
+            },
+            {
               id: 'exchange-server',
               name: 'Microsoft Exchange Server',
               year: 1996,
@@ -281,6 +291,15 @@ export const networks: ComputerDatum = {
                 'The successor to IPv4, first specified in RFC 1883 in December 1995 with 128 bit addresses so the internet would not run out. It became a full Internet Standard in 2017.',
             },
             {
+              id: 'ospf',
+              name: 'Open Shortest Path First (OSPF)',
+              year: 1989,
+              era: 'network',
+              kind: 'network',
+              summary:
+                'A link state routing protocol for IP networks inside one autonomous system, first standardised in 1989 as RFC 1131. Each router builds a map of the network and computes shortest paths over it.',
+            },
+            {
               id: 'nat',
               name: 'Network Address Translation',
               year: 1994,
@@ -384,6 +403,25 @@ export const networks: ComputerDatum = {
       facts: ['The first server ran on a NeXT machine', 'Placed in the public domain in 1993'],
       children: [
         {
+          id: 'matrix-protocol',
+          name: 'Matrix',
+          year: 2014,
+          era: 'modern',
+          kind: 'network',
+          summary:
+            'An open standard for federated real time chat, voice and video over HTTP APIs, started by Matthew Hodgson and Amandine Le Pape inside Amdocs and public from 2014. Users on different servers reach each other the way email works across providers; it does the job of XMPP without being based on it.',
+        },
+        {
+          id: 'lynx',
+          name: 'Lynx',
+          year: 1992,
+          era: 'modern',
+          kind: 'network',
+          origin: 'USA',
+          summary:
+            'A text based web browser for character terminals, started in 1992 at the University of Kansas to serve a campus information system. It is the oldest web browser still maintained.',
+        },
+        {
           id: 'webkit',
           name: 'WebKit',
           year: 2003,
@@ -466,6 +504,15 @@ export const networks: ComputerDatum = {
               summary:
                 'Netscape’s SSL became a standard, and encrypted connections are now the default.',
               children: [
+                {
+                  id: 'openvpn',
+                  name: 'OpenVPN',
+                  year: 2001,
+                  era: 'modern',
+                  kind: 'network',
+                  summary:
+                    'An open source VPN that James Yonan first released on 13 May 2001. It uses OpenSSL and its own protocol, with keys exchanged over TLS, and can pass through NAT and firewalls.',
+                },
                 {
                   id: 'heartbleed',
                   name: 'Heartbleed',
@@ -665,6 +712,18 @@ export const networks: ComputerDatum = {
           origin: 'USA',
           summary:
             'Bulletin boards running on a single machine, reached by dialling in. Online life before the internet.',
+          children: [
+            {
+              id: 'irc',
+              name: 'Internet Relay Chat (IRC)',
+              year: 1988,
+              era: 'network',
+              kind: 'network',
+              origin: 'Finland',
+              summary:
+                'A text chat system built around channels, written at the University of Oulu in August 1988 to replace a chat program on a bulletin board system. It spread to other Finnish and then American universities.',
+            },
+          ],
         },
         {
           id: 'aws',

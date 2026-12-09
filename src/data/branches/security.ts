@@ -454,6 +454,15 @@ export const security: ComputerDatum = {
           summary:
             'A secure cryptoprocessor that checks a computer boots from trusted hardware and software and that stores disk encryption keys. The Trusted Computing Group conceived it, version 1.1b was the first deployed in 2003, and it became ISO/IEC 11889 in 2009.',
         },
+        {
+          id: 'crowdstrike-outage',
+          name: 'CrowdStrike Outage',
+          year: 2024,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'On 19 July 2024 a faulty update to CrowdStrike’s Falcon Sensor crashed roughly 8.5 million Windows systems. It has been called the largest outage in the history of information technology.',
+        },
       ],
     },
   ],
