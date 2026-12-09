@@ -913,18 +913,16 @@ export const networks: ComputerDatum = {
           origin: 'Israel',
           summary:
             'The first widely adopted instant messenger, released in November 1996 by the Israeli company Mirabilis. A central service with personal accounts and one to one chats set the pattern for later messengers. It passed 100 million registered accounts around 2001 and shut down in June 2024.',
-          children: [
-            {
-              id: 'xmpp',
-              name: 'XMPP',
-              year: 1999,
-              era: 'network',
-              kind: 'network',
-              origin: 'USA',
-              summary:
-                'An open, federated protocol for instant messaging and presence, first released as Jabber when Jeremie Miller put out the jabberd server on 4 January 1999. As with email, anyone can run a server and talk to the others.',
-            },
-          ],
+        },
+        {
+          id: 'xmpp',
+          name: 'XMPP',
+          year: 1999,
+          era: 'network',
+          kind: 'network',
+          origin: 'USA',
+          summary:
+            'An open, federated protocol for instant messaging and presence, first released as Jabber when Jeremie Miller put out the jabberd server on 4 January 1999. As with email, anyone can run a server and talk to the others.',
         },
         {
           id: 'aim',
