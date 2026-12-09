@@ -165,6 +165,15 @@ export const games: ComputerDatum = {
           origin: 'Japan',
           summary: 'Told a story through screens rather than text, and made the platform game a form.',
         },
+        {
+          id: 'mame',
+          name: 'MAME',
+          year: 1997,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A free and open source emulator that recreates arcade hardware in software so the games are not lost. Nicola Salmoria made the first public release on 5 February 1997, and it now documents over 32,000 systems.',
+        },
       ],
     },
     {
@@ -246,6 +255,15 @@ export const games: ComputerDatum = {
               origin: 'Japan',
               summary:
                 'A 65C816 with hardware sprite rotation and scaling. Cartridges could add chips of their own, including one for 3D.',
+            },
+            {
+              id: 'wii',
+              name: 'Wii',
+              year: 2006,
+              era: 'modern',
+              kind: 'device',
+              summary:
+                'Nintendo’s home console, released in North America on 19 November 2006 as the successor to the GameCube. Its Wii Remote tracked motion, and development was led by Shigeru Miyamoto and Genyo Takeda.',
             },
           ],
         },
@@ -458,6 +476,15 @@ export const games: ComputerDatum = {
                 'OpenGL ES in the browser, with no plugin. It is what draws the tree you are looking at.',
               children: [
                 {
+                  id: 'gltf',
+                  name: 'glTF',
+                  year: 2015,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'A royalty free Khronos format for delivering 3D scenes and models, with geometry, materials, hierarchy and animation laid out so an application can load them with little processing. It began as WebGL Transmission Format, and Khronos finalized version 1.0 on 19 October 2015.',
+                },
+                {
                   id: 'webgpu',
                   name: 'WebGPU',
                   year: 2023,
@@ -476,6 +503,16 @@ export const games: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A deliberately low level replacement: more work for the programmer, in exchange for the driver not guessing.',
+            },
+            {
+              id: 'directx',
+              name: 'DirectX',
+              year: 1995,
+              era: 'network',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'Microsoft\'s set of multimedia and game APIs for Windows, first released in September 1995 as the Windows Game SDK. It gave games direct access to graphics hardware and lent the Xbox its name.',
             },
           ],
         },
@@ -524,6 +561,24 @@ export const games: ComputerDatum = {
               kind: 'concept',
               summary:
                 'An online game from Epic Games, released in 2017, whose battle royale mode for up to 100 players drew more than 125 million players in under a year. Its Creative mode, added in 2018, lets players build worlds of their own.',
+            },
+            {
+              id: 'unreal-engine',
+              name: 'Unreal Engine',
+              year: 1998,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'Epic Games’ engine, first developed by Tim Sweeney from 1995 for the 1998 shooter Unreal. Written in C++, it spread to other genres and to film and television production.',
+            },
+            {
+              id: 'unity-engine',
+              name: 'Unity',
+              year: 2005,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A cross platform game engine from Unity Technologies, announced and released in June 2005 at Apple’s developer conference as a Mac OS X engine.',
             },
           ],
         },

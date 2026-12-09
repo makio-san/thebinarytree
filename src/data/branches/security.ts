@@ -242,6 +242,15 @@ export const security: ComputerDatum = {
               summary:
                 'A key encapsulation mechanism built on a lattice problem, submitted to NIST as Kyber in 2017. It won the competition for the first post-quantum standard and was published as FIPS 203 in August 2024.',
             },
+            {
+              id: 'slh-dsa',
+              name: 'SLH-DSA (SPHINCS+)',
+              year: 2024,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A post-quantum signature scheme whose security rests only on hash functions. NIST standardised it from the SPHINCS+ submission as FIPS 205 on 13 August 2024.',
+            },
           ],
         },
         {
@@ -465,6 +474,15 @@ export const security: ComputerDatum = {
           kind: 'component',
           summary:
             'A secure cryptoprocessor that checks a computer boots from trusted hardware and software and that stores disk encryption keys. The Trusted Computing Group conceived it, version 1.1b was the first deployed in 2003, and it became ISO/IEC 11889 in 2009.',
+        },
+        {
+          id: 'crowdstrike-outage',
+          name: 'CrowdStrike Outage',
+          year: 2024,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'On 19 July 2024 a faulty update to CrowdStrike’s Falcon Sensor crashed roughly 8.5 million Windows systems. It has been called the largest outage in the history of information technology.',
         },
       ],
     },

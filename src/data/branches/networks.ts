@@ -131,6 +131,16 @@ export const networks: ComputerDatum = {
                 'Multipurpose Internet Mail Extensions, RFC 1341 in June 1992, let an email carry attachments, images and text in any character set, not just ASCII. HTTP later borrowed its content types, so every web response still names its MIME type.',
             },
             {
+              id: 'sendmail',
+              name: 'Sendmail',
+              year: 1983,
+              era: 'network',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A mail routing program Allman derived from his earlier delivermail at UC Berkeley. It shipped with 4.1c BSD in 1983, the first BSD with TCP/IP, and carried much of the early Internet\'s mail.',
+            },
+            {
               id: 'exchange-server',
               name: 'Microsoft Exchange Server',
               year: 1996,
@@ -191,6 +201,15 @@ export const networks: ComputerDatum = {
                   origin: 'USA',
                   summary:
                     'Extensions that let a resolver check that a DNS answer was signed by the owner of the zone, since the original DNS had no security. The first specification, RFC 2065, came out in January 1997, and the root zone was signed in July 2010.',
+                },
+                {
+                  id: 'dns-over-https',
+                  name: 'DNS over HTTPS',
+                  year: 2018,
+                  era: 'modern',
+                  kind: 'network',
+                  summary:
+                    'DNS queries sent inside encrypted HTTPS exchanges, so networks along the way can neither read nor alter them. The IETF published it as RFC 8484 in October 2018, and Firefox and Chrome turned it on by default in 2020.',
                 },
               ],
             },
@@ -303,6 +322,15 @@ export const networks: ComputerDatum = {
                 'The successor to IPv4, first specified in RFC 1883 in December 1995 with 128 bit addresses so the internet would not run out. It became a full Internet Standard in 2017.',
             },
             {
+              id: 'ospf',
+              name: 'Open Shortest Path First (OSPF)',
+              year: 1989,
+              era: 'network',
+              kind: 'network',
+              summary:
+                'A link state routing protocol for IP networks inside one autonomous system, first standardised in 1989 as RFC 1131. Each router builds a map of the network and computes shortest paths over it.',
+            },
+            {
               id: 'nat',
               name: 'Network Address Translation',
               year: 1994,
@@ -331,6 +359,18 @@ export const networks: ComputerDatum = {
           origin: 'USA',
           summary:
             'Barry Feigenbaum designed it at IBM in 1983 to share files and printers between PCs running PC DOS. Microsoft and 3Com carried it into LAN Manager in 1987, and it is still how Windows machines share files.',
+          children: [
+            {
+              id: 'samba',
+              name: 'Samba',
+              year: 1992,
+              era: 'network',
+              kind: 'network',
+              origin: 'Australia',
+              summary:
+                'A free implementation of SMB that lets Unix machines serve files and printers to Windows clients. Andrew Tridgell wrote the first version as a PhD student at the Australian National University in December 1991 and January 1992, by watching the protocol on the wire.',
+            },
+          ],
         },
         {
           id: 'ethernet',
@@ -424,6 +464,25 @@ export const networks: ComputerDatum = {
           origin: 'USA',
           summary:
             'A free web hosting service started in November 1994 by David Bohnett and John Rezner, where people listed their pages in themed "cities". Yahoo bought it in 1999, when it was the third most visited site on the web, and closed it in 2009.',
+        },
+        {
+          id: 'matrix-protocol',
+          name: 'Matrix',
+          year: 2014,
+          era: 'modern',
+          kind: 'network',
+          summary:
+            'An open standard for federated real time chat, voice and video over HTTP APIs, started by Matthew Hodgson and Amandine Le Pape inside Amdocs and public from 2014. Users on different servers reach each other the way email works across providers; it does the job of XMPP without being based on it.',
+        },
+        {
+          id: 'lynx',
+          name: 'Lynx',
+          year: 1992,
+          era: 'modern',
+          kind: 'network',
+          origin: 'USA',
+          summary:
+            'A text based web browser for character terminals, started in 1992 at the University of Kansas to serve a campus information system. It is the oldest web browser still maintained.',
         },
         {
           id: 'webkit',
@@ -531,6 +590,15 @@ export const networks: ComputerDatum = {
                 'Netscape’s SSL became a standard, and encrypted connections are now the default.',
               children: [
                 {
+                  id: 'openvpn',
+                  name: 'OpenVPN',
+                  year: 2001,
+                  era: 'modern',
+                  kind: 'network',
+                  summary:
+                    'An open source VPN that James Yonan first released on 13 May 2001. It uses OpenSSL and its own protocol, with keys exchanged over TLS, and can pass through NAT and firewalls.',
+                },
+                {
                   id: 'heartbleed',
                   name: 'Heartbleed',
                   year: 2014,
@@ -538,6 +606,17 @@ export const networks: ComputerDatum = {
                   kind: 'concept',
                   summary:
                     'A missing bounds check in OpenSSL’s TLS heartbeat code that let anyone read a server’s memory, disclosed and fixed on 7 April 2014. Neel Mehta at Google and a team at Codenomicon found it independently.',
+                  children: [
+                    {
+                      id: 'libressl',
+                      name: 'LibreSSL',
+                      year: 2014,
+                      era: 'modern',
+                      kind: 'concept',
+                      summary:
+                        'A TLS library that the OpenBSD project forked from OpenSSL 1.0.1g in April 2014 in response to Heartbleed, to modernise the code and remove what was unsafe.',
+                    },
+                  ],
                 },
                 {
                   id: 'lets-encrypt',
@@ -691,6 +770,36 @@ export const networks: ComputerDatum = {
                 },
               ],
             },
+            {
+              id: 'wais',
+              name: 'WAIS',
+              year: 1990,
+              era: 'network',
+              kind: 'network',
+              origin: 'USA',
+              summary:
+                'Wide Area Information Server, a client and server system for full text search across remote databases. Thinking Machines built it in 1990 with Apple, Dow Jones and KPMG Peat Marwick, and released a free version for Unix in 1991.',
+            },
+            {
+              id: 'altavista',
+              name: 'AltaVista',
+              year: 1995,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A web search engine from Digital Equipment Corporation, launched on 15 December 1995 as the first full text index of the web. Paul Flaherty had the idea, Louis Monier wrote the crawler and Michael Burrows the indexer.',
+            },
+            {
+              id: 'baidu',
+              name: 'Baidu',
+              year: 2000,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'China',
+              summary:
+                'The search engine that leads the Chinese market, founded in January 2000 by Robin Li and Eric Xu. It grew out of RankDex, a search engine Li built in 1996.',
+            },
           ],
         },
         {
@@ -739,6 +848,18 @@ export const networks: ComputerDatum = {
           origin: 'USA',
           summary:
             'Bulletin boards running on a single machine, reached by dialling in. Online life before the internet.',
+          children: [
+            {
+              id: 'irc',
+              name: 'Internet Relay Chat (IRC)',
+              year: 1988,
+              era: 'network',
+              kind: 'network',
+              origin: 'Finland',
+              summary:
+                'A text chat system built around channels, written at the University of Oulu in August 1988 to replace a chat program on a bulletin board system. It spread to other Finnish and then American universities.',
+            },
+          ],
         },
         {
           id: 'aws',
@@ -804,6 +925,16 @@ export const networks: ComputerDatum = {
                 'An open, federated protocol for instant messaging and presence, first released as Jabber when Jeremie Miller put out the jabberd server on 4 January 1999. As with email, anyone can run a server and talk to the others.',
             },
           ],
+        },
+        {
+          id: 'aim',
+          name: 'AOL Instant Messenger',
+          year: 1997,
+          era: 'network',
+          kind: 'network',
+          origin: 'USA',
+          summary:
+            'AOL’s messenger, launched in May 1997 on its OSCAR protocol, whose buddy lists and away messages were how many teenagers kept in touch around 2000. AOL shut it down on 15 December 2017.',
         },
       ],
     },

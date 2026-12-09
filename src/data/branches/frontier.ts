@@ -109,6 +109,16 @@ export const frontier: ComputerDatum = {
             'Building a supercomputer at NASA out of ordinary PCs on a network. It made high performance computing cheap, and it is the logic of today’s data centres.',
           children: [
             {
+              id: 'seti-at-home',
+              name: 'SETI@home',
+              year: 1999,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A volunteer computing project that let home computers analyse radio telescope data in the search for extraterrestrial intelligence, released to the public on 17 May 1999. It made volunteer computing widely known and later ran on BOINC.',
+            },
+            {
               id: 'infiniband',
               name: 'InfiniBand',
               year: 1999,
@@ -433,6 +443,18 @@ export const frontier: ComputerDatum = {
           kind: 'concept',
           summary:
             'Making an image by modelling the paths light takes through a scene. Arthur Appel published the first use of a computer to trace rays for shaded pictures in 1968, and since 2018 graphics cards accelerate it in real time.',
+          children: [
+            {
+              id: 'dlss',
+              name: 'Deep Learning Super Sampling',
+              year: 2019,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'Nvidia renders a game at a lower resolution and lets a neural network on the GPU infer a sharper, larger frame, which bought back the speed that ray tracing costs. It first shipped in early 2019 in Final Fantasy XV, 3DMark Port Royal, Battlefield V and Metro Exodus.',
+            },
+          ],
         },
       ],
     },
@@ -660,6 +682,17 @@ export const frontier: ComputerDatum = {
                                   origin: 'USA',
                                   summary:
                                     'A 175 billion parameter decoder-only transformer from OpenAI, described in a May 2020 preprint by 31 of its researchers. It showed strong few-shot learning, doing new tasks from a handful of examples in the prompt.',
+                                  children: [
+                                    {
+                                      id: 'dall-e',
+                                      name: 'DALL-E',
+                                      year: 2021,
+                                      era: 'modern',
+                                      kind: 'concept',
+                                      summary:
+                                        'OpenAI’s text to image model, revealed in a blog post on 5 January 2021. It used a version of GPT-3 modified to generate pictures from a written prompt, and was followed by DALL-E 2 a year later.',
+                                    },
+                                  ],
                                 },
                                 {
                                   id: 'langchain',
@@ -691,6 +724,15 @@ export const frontier: ComputerDatum = {
                               origin: 'USA',
                               summary:
                                 'OpenAI’s speech recognition and transcription model, released as open source in September 2022. An encoder-decoder transformer that transcribes many languages and translates several of them into English.',
+                            },
+                            {
+                              id: 'bert',
+                              name: 'BERT',
+                              year: 2018,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'A language model that Google researchers introduced in October 2018. It used only the encoder half of the transformer, learned by predicting masked words, and became the usual starting point for language understanding tasks.',
                             },
                           ],
                         },
@@ -832,6 +874,18 @@ export const frontier: ComputerDatum = {
           origin: 'USA',
           summary:
             'The first computer to beat a reigning world chess champion in match conditions, evaluating 200 million positions a second on custom hardware.',
+          children: [
+            {
+              id: 'ibm-watson',
+              name: 'IBM Watson',
+              year: 2011,
+              era: 'modern',
+              kind: 'machine',
+              origin: 'USA',
+              summary:
+                'A question answering system from IBM\'s DeepQA project that beat Jeopardy! champions Ken Jennings and Brad Rutter in 2011. It answered questions posed in natural language.',
+            },
+          ],
         },
         {
           id: 'alphago',
@@ -862,6 +916,18 @@ export const frontier: ComputerDatum = {
               origin: 'England',
               summary:
                 'DeepMind’s program that learned chess, shogi and Go by playing only against itself, with no opening books or endgame tables. The preprint of 5 December 2017 reported wins over the engines Stockfish and Elmo.',
+              children: [
+                {
+                  id: 'muzero',
+                  name: 'MuZero',
+                  year: 2019,
+                  era: 'modern',
+                  kind: 'concept',
+                  origin: 'England',
+                  summary:
+                    'A DeepMind algorithm that learns a model of its environment and plans with it without being given the rules. Introduced in a 2019 preprint and in Nature in 2020, it matched AlphaZero at Go, chess and shogi and also played Atari games.',
+                },
+              ],
             },
           ],
         },
@@ -873,6 +939,26 @@ export const frontier: ComputerDatum = {
           kind: 'concept',
           summary:
             'A latent diffusion model that draws images from text, released in 2022 with its weights. Because it ran on an ordinary consumer GPU, image generation stopped being something only a few labs could do.',
+        },
+        {
+          id: 'shrdlu',
+          name: 'SHRDLU',
+          year: 1968,
+          era: 'integrated',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'An early natural language understanding program written at MIT between 1968 and 1970, in which a user talked to the computer about moving blocks in a simple virtual world. It ran in Micro Planner and Lisp on a PDP-6.',
+        },
+        {
+          id: 'imagenet',
+          name: 'ImageNet',
+          year: 2009,
+          era: 'modern',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'A database of millions of hand labelled images, first shown at CVPR in 2009, whose yearly recognition challenge from 2010 became the benchmark that deep learning broke open.',
         },
         {
           id: 'theano',
