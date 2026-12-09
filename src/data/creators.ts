@@ -918,7 +918,6 @@ export const CREATORS: Record<string, string[]> = {
   l4: ['Jochen Liedtke'],
   gentoo: ['Daniel Robbins'],
   v8: ['Lars Bak'],
-  spanner: ['James C. Corbett', 'Jeffrey Dean', 'Google'],
   etcd: ['CoreOS'],
   zookeeper: ['Yahoo'],
   sixdegrees: ['Andrew Weinreich'],
