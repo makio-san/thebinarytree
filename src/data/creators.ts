@@ -784,6 +784,17 @@ export const CREATORS: Record<string, string[]> = {
   webkit: ['Lisa Melton'],
   tor: ['Paul Syverson', 'Roger Dingledine', 'Nick Mathewson'],
 
+  // Scout inbox 2026-12-09 (second run) and web reader inbox 2026-12-09
+  netfilter: ['Rusty Russell'],
+  lint: ['Stephen C. Johnson'],
+  blas: ['C. L. Lawson', 'R. J. Hanson', 'D. Kincaid', 'F. T. Krogh'],
+  autoconf: ['David MacKenzie'],
+  dpkg: ['Ian Murdock'],
+  launchd: ['Dave Zarzycki'],
+  'http-cookie': ['Lou Montulli', 'John Giannandrea'],
+  captcha: ['Luis von Ahn', 'Manuel Blum', 'Nicholas J. Hopper', 'John Langford'],
+  yubikey: ['Stina Ehrensvärd', 'Jakob Ehrensvärd'],
+
   // Scout inbox 2026-11-25 (second run) and web reader inbox 2026-11-25
   alohanet: ['Norman Abramson', 'Franklin Kuo'],
   'actor-model': ['Carl Hewitt', 'Peter Bishop', 'Richard Steiger'],

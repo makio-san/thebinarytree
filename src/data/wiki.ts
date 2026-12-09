@@ -1075,6 +1075,25 @@ export const WIKI_TITLES: Record<string, string> = {
   webkit: 'WebKit',
   tor: 'Tor (network)',
 
+  // Scout inbox 2026-12-09 (second run) and web reader inbox 2026-12-09
+  netfilter: 'Netfilter',
+  'openoffice-org': 'OpenOffice.org',
+  libreoffice: 'LibreOffice',
+  lint: 'Lint (software)',
+  blas: 'Basic Linear Algebra Subprograms',
+  lapack: 'LAPACK',
+  mpi: 'Message Passing Interface',
+  autoconf: 'Autoconf',
+  pagemaker: 'Aldus PageMaker',
+  dpkg: 'Dpkg',
+  launchd: 'Launchd',
+  'http-cookie': 'HTTP cookie',
+  'servo-engine': 'Servo (software)',
+  flickr: 'Flickr',
+  captcha: 'CAPTCHA',
+  yubikey: 'YubiKey',
+  i2p: 'I2P',
+
   // Scout inbox 2026-11-25 (second run) and web reader inbox 2026-11-25
   alohanet: 'ALOHAnet',
   'x-25': 'X.25',
