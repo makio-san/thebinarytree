@@ -916,6 +916,18 @@ export const frontier: ComputerDatum = {
               origin: 'England',
               summary:
                 'DeepMind’s program that learned chess, shogi and Go by playing only against itself, with no opening books or endgame tables. The preprint of 5 December 2017 reported wins over the engines Stockfish and Elmo.',
+              children: [
+                {
+                  id: 'muzero',
+                  name: 'MuZero',
+                  year: 2019,
+                  era: 'modern',
+                  kind: 'concept',
+                  origin: 'England',
+                  summary:
+                    'A DeepMind algorithm that learns a model of its environment and plans with it without being given the rules. Introduced in a 2019 preprint and in Nature in 2020, it matched AlphaZero at Go, chess and shogi and also played Atari games.',
+                },
+              ],
             },
           ],
         },

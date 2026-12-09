@@ -932,6 +932,16 @@ export const languages: ComputerDatum = {
             'Brendan Eich wrote it at Netscape in ten days. Being the browser’s only language made it the most widely deployed runtime in the world.',
           children: [
             {
+              id: 'v8',
+              name: 'V8',
+              year: 2008,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'Denmark',
+              summary:
+                'The JavaScript engine Google hired Lars Bak to build for Chrome, released as open source on 2 September 2008, the day Chrome launched. It now runs WebAssembly too, and Node.js embeds it outside the browser.',
+            },
+            {
               id: 'dart',
               name: 'Dart',
               year: 2011,

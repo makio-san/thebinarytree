@@ -930,6 +930,17 @@ export const CREATORS: Record<string, string[]> = {
   'windows-phone': ['Joe Belfiore'],
   mypy: ['Jukka Lehtosalo'],
   ty: ['Astral'],
+  l4: ['Jochen Liedtke'],
+  gentoo: ['Daniel Robbins'],
+  v8: ['Lars Bak'],
+  etcd: ['CoreOS'],
+  zookeeper: ['Yahoo'],
+  sixdegrees: ['Andrew Weinreich'],
+  friendster: ['Jonathan Abrams'],
+  podcast: ['Ben Hammersley', 'Adam Curry'],
+  muzero: ['DeepMind'],
+  aim: ['AOL'],
+  'language-server-protocol': ['Microsoft', 'Red Hat', 'Codenvy'],
 }
 
 const NONE: readonly string[] = []
