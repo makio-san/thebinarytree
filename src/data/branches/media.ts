@@ -78,7 +78,19 @@ export const media = group(
                 'personal',
                 'concept',
                 'Phil Katz’s PKZIP and its open archive format. The compressed folder most people still use.',
-                { origin: 'USA' },
+                {
+                  origin: 'USA',
+                  children: [
+                    item(
+                      '7-zip',
+                      '7-Zip',
+                      1999,
+                      'modern',
+                      'concept',
+                      'A free and open source file archiver by Igor Pavlov, first released in 1999. Its own 7z format followed in 2001, and it can read and write many others.',
+                    ),
+                  ],
+                },
               ),
               item(
                 'gzip',
@@ -358,7 +370,20 @@ export const media = group(
           'network',
           'network',
           'Shawn Fanning’s file sharing service. It was shut down in 2001 and changed how music was distributed.',
-          { origin: 'USA' },
+          {
+            origin: 'USA',
+            children: [
+              item(
+                'kazaa',
+                'Kazaa',
+                2001,
+                'modern',
+                'network',
+                'A peer to peer file sharing client on the FastTrack protocol, introduced in March 2001 as Napster was being shut down. Estonian programmers at BlueMoon Interactive, Jaan Tallinn among them, built it and sold it to Niklas Zennström and Janus Friis, who later made Skype.',
+                { origin: 'Netherlands / Estonia' },
+              ),
+            ],
+          },
         ),
         item(
           'bittorrent',

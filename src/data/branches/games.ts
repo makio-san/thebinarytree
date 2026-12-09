@@ -165,6 +165,15 @@ export const games: ComputerDatum = {
           origin: 'Japan',
           summary: 'Told a story through screens rather than text, and made the platform game a form.',
         },
+        {
+          id: 'mame',
+          name: 'MAME',
+          year: 1997,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A free and open source emulator that recreates arcade hardware in software so the games are not lost. Nicola Salmoria made the first public release on 5 February 1997, and it now documents over 32,000 systems.',
+        },
       ],
     },
     {
