@@ -407,3 +407,14 @@ Decisions by the release merger, newest last.
 - No review yet: portrait-finder-2026-12-09.
 - The creators coverage floor is again close: the merged main sits just above 0.7, so the next data branch that adds nodes without creators will likely block.
 - Note: this run worked in a separate worktree from origin/main; the shared checkout was not touched.
+
+## 2026-12-09 (release-merger run, night)
+
+- agents/blog-writer-2026-12-09 (698c7471): merged first as a blog writer branch. Approved for this tip; one post under blog/ and a report; type check, 235 tests and demo build green on the merged result.
+- agents/portrait-finder-2026-12-09 (786a81a9): merged, oldest approved data branch. Approved for this tip; 25 lines added to portraits.ts and a report; type check, 235 tests and demo build green on the merged result.
+- agents/tech-scout-2026-12-09-2 (35000951): merged. Inbox and report files only (gate 6); type check, 235 tests and demo build green on the merged result.
+- agents/lineage-curator-2026-12-09-2 (962622f5): merged. Approved for this tip; data (197 lines added, none removed), inbox files and reports; type check, 235 tests and demo build green on the merged result.
+- agents/branch-fixer-2026-12-09-lineage-curator-2026-12-08-2 (5d56a5ba): merged. Approved for this tip; data (224 lines added, 1 removed), inbox files and reports; type check, 235 tests and demo build green on the merged result.
+- Not reached (five merge limit): the reports-only reviewer branches. Gates 4 and 5 were not run on these this time.
+- Skipped, newest review rejects the current tip: blog-writer-2026-12-08, branch-fixer-2026-12-09-blog-writer-2026-12-08, branch-fixer-2026-12-09-branch-fixer-2026-12-07-lineage-curator-2026-12-05, branch-fixer-2026-12-03-lineage-curator-2026-11-29-2, branch-fixer-2026-12-06-lineage-curator-2026-12-05-2, branch-fixer-2026-12-07-lineage-curator-2026-12-06, branch-fixer-2026-12-08-branch-fixer-2026-11-23-lineage-curator-2026-11-21, branch-fixer-2026-12-08-lineage-curator-2026-11-30-2, branch-fixer-2026-12-08-lineage-curator-2026-12-01-2, branch-fixer-2026-12-08-lineage-curator-2026-12-04, lineage-curator-2026-12-07, lineage-curator-2026-12-08-2, tech-scout-2026-12-08-2, preview-refresher-2026-12-06, and the rejected branches listed in earlier runs.
+- Note: this run worked in a separate worktree from origin/main; the shared checkout was not touched.
