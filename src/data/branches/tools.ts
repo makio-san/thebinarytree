@@ -115,6 +115,15 @@ export const tools: ComputerDatum = {
                 },
               ],
             },
+            {
+              id: 'autoconf',
+              name: 'Autoconf',
+              year: 1991,
+              era: 'micro',
+              kind: 'concept',
+              summary:
+                'Begun by David MacKenzie in 1991 for his work at the Free Software Foundation. It writes the configure script that tests the target system and generates the makefile, hence configure, make, make install.',
+            },
           ],
         },
         {
@@ -166,6 +175,16 @@ export const tools: ComputerDatum = {
                 'A compiler framework with many levels of intermediate representation, begun at Google in 2018 for TensorFlow and released as part of LLVM in 2019. Domain specific compilers define their own dialects in it and lower them step by step toward machine code.',
             },
           ],
+        },
+        {
+          id: 'lint',
+          name: 'Lint',
+          year: 1978,
+          era: 'micro',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'Stephen C. Johnson wrote it at Bell Labs in 1978 to flag suspicious C that the compiler would happily accept, while Unix was being ported to new machines. Every later linter is named after it.',
         },
       ],
     },

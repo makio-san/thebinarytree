@@ -118,6 +118,26 @@ export const languages: ComputerDatum = {
             },
           ],
         },
+        {
+          id: 'blas',
+          name: 'BLAS',
+          year: 1979,
+          era: 'micro',
+          kind: 'concept',
+          summary:
+            'Basic Linear Algebra Subprograms: low level vector routines published as a Fortran library in 1979, later extended to matrices. Its interface became the standard that numerical libraries and GPU vendors still implement.',
+          children: [
+            {
+              id: 'lapack',
+              name: 'LAPACK',
+              year: 1992,
+              era: 'micro',
+              kind: 'concept',
+              summary:
+                'The standard library for linear systems, least squares and eigenvalue problems, built on BLAS. It succeeded LINPACK and EISPACK and was designed around the caches of newer processors.',
+            },
+          ],
+        },
       ],
     },
     {

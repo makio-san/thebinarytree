@@ -240,6 +240,15 @@ export const frontier: ComputerDatum = {
           summary:
             'A standard set of compiler directives, library routines and environment variables for shared memory parallel programming in C, C++ and Fortran. Its review board of hardware and software vendors published the first specification, for Fortran, in October 1997. On clusters it is often paired with MPI, OpenMP inside each node and MPI between them.',
         },
+        {
+          id: 'mpi',
+          name: 'Message Passing Interface',
+          year: 1994,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A portable standard for programs spread over many processors that cooperate by sending each other messages. Version 1.0 came out of the MPI Forum in June 1994, and most supercomputer codes still use it.',
+        },
       ],
     },
     {
