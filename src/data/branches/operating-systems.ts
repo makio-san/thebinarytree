@@ -306,6 +306,15 @@ export const operatingSystems: ComputerDatum = {
                                 },
                               ],
                             },
+                            {
+                              id: 'launchd',
+                              name: 'launchd',
+                              year: 2005,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'Apple\'s service manager, written by Dave Zarzycki, which replaced BSD init and SystemStarter in Mac OS X Tiger on 29 April 2005. It registers daemons at boot and starts them only when they are needed.',
+                            },
                           ],
                         },
                       ],
@@ -390,6 +399,15 @@ export const operatingSystems: ComputerDatum = {
                               kind: 'os',
                               summary:
                                 'The distribution aimed at making Linux usable on the desktop, and very common on cloud servers too.',
+                            },
+                            {
+                              id: 'dpkg',
+                              name: 'dpkg',
+                              year: 1994,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'Debian\'s low level package tool, which installs and removes .deb files. Ian Murdock wrote the first version as a shell script in January 1994, and APT was later built on top of it.',
                             },
                           ],
                         },

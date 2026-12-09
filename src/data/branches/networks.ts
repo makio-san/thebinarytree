@@ -493,7 +493,26 @@ export const networks: ComputerDatum = {
                       summary:
                         'A mobile Linux system for keypad feature phones, forked from Mozilla’s Firefox OS and running web apps on the Gecko engine. KaiOS Technologies of Hong Kong first released it in 2017, and the low cost JioPhone carried much of its growth.',
                     },
+                    {
+                      id: 'servo-engine',
+                      name: 'Servo',
+                      year: 2012,
+                      era: 'modern',
+                      kind: 'concept',
+                      summary:
+                        'An experimental browser engine written in Rust, started at Mozilla in 2012 to run layout and rendering in parallel. Parts of it went into Firefox through Project Quantum, and since 2020 it lives at Linux Foundation Europe.',
+                    },
                   ],
+                },
+                {
+                  id: 'http-cookie',
+                  name: 'HTTP Cookie',
+                  year: 1994,
+                  era: 'modern',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'Lou Montulli had the idea at Netscape in June 1994 and wrote the first specification with John Giannandrea. Mosaic Netscape supported it that October, which gave the stateless web shopping carts and logins.',
                 },
               ],
             },
@@ -738,6 +757,18 @@ export const networks: ComputerDatum = {
           kind: 'concept',
           summary:
             'The name for websites built on what their users contribute. Darcy DiNucci coined it in 1999, and Tim O’Reilly and Dale Dougherty made it common at the first Web 2.0 Conference in 2004.',
+          children: [
+            {
+              id: 'flickr',
+              name: 'Flickr',
+              year: 2004,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'Canada',
+              summary:
+                'A photo sharing site made by Ludicorp in 2004 and bought by Yahoo in 2005. It popularised tagging and holds the largest collection of Creative Commons photos on the web.',
+            },
+          ],
         },
         {
           id: 'ladybird',
