@@ -333,16 +333,6 @@ export const operatingSystems: ComputerDatum = {
                     'Andrew Tanenbaum’s small Unix-like system, shipped with his textbook. Because the source was readable, it inspired a student.',
                   children: [
                     {
-                      id: 'l4',
-                      name: 'L4',
-                      year: 1993,
-                      era: 'micro',
-                      kind: 'os',
-                      origin: 'Germany',
-                      summary:
-                        'A second generation microkernel Jochen Liedtke wrote in hand coded i386 assembly in 1993 to show that microkernels need not be slow. It was about twenty times faster than Mach, and its design was reimplemented many times as a family of kernels.',
-                    },
-                    {
                       id: 'linux',
                       name: 'Linux',
                       year: 1991,
@@ -661,6 +651,16 @@ export const operatingSystems: ComputerDatum = {
               summary:
                 'A kernel built at Carnegie Mellon as a replacement for the BSD Unix kernel, and one of the earliest microkernels. Its descendants sit inside GNU Hurd and the XNU kernel of macOS and iOS.',
               children: [
+                {
+                  id: 'l4',
+                  name: 'L4',
+                  year: 1993,
+                  era: 'micro',
+                  kind: 'os',
+                  origin: 'Germany',
+                  summary:
+                    'A second generation microkernel Jochen Liedtke wrote in hand coded i386 assembly in 1993 to show that microkernels need not be slow. It was about twenty times faster than Mach, and its design was reimplemented many times as a family of kernels.',
+                },
                 {
                   id: 'sel4',
                   name: 'seL4',
