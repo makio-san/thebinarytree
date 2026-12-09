@@ -126,29 +126,15 @@ export const tools: ComputerDatum = {
           origin: 'USA',
           summary:
             'A free compiler good enough to build an operating system, which is what made a free operating system possible at all.',
-          children: [
-            {
-              id: 'gdb',
-              name: 'GDB',
-              year: 1986,
-              era: 'micro',
-              kind: 'concept',
-              origin: 'USA',
-              summary:
-                'The GNU Project’s debugger, written by Richard Stallman in 1986 and modelled on the BSD debugger dbx. It lets a programmer stop a running program and examine its variables and registers, in C and many other languages.',
-              children: [
-                {
-                  id: 'valgrind',
-                  name: 'Valgrind',
-                  year: 2002,
-                  era: 'modern',
-                  kind: 'concept',
-                  summary:
-                    'A tool for finding memory errors and leaks in Linux programs, first released on 27 July 2002. It grew into a general framework for dynamic analysis tools such as checkers and profilers.',
-                },
-              ],
-            },
-          ],
+        },
+        {
+          id: 'valgrind',
+          name: 'Valgrind',
+          year: 2002,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A tool for finding memory errors and leaks in Linux programs, first released on 27 July 2002. It grew into a general framework for dynamic analysis tools such as checkers and profilers.',
         },
         {
           id: 'llvm',
