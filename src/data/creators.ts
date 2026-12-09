@@ -890,6 +890,9 @@ export const CREATORS: Record<string, string[]> = {
   gradle: ['Hans Dockter', 'Adam Murdoch', 'Szczepan Faber', 'Peter Niederwieser', 'Luke Daley', 'Rene Gröschke', 'Daz DeBoer'],
   eslint: ['Nicholas C. Zakas'],
   'gnu-guix': ['Ludovic Courtès'],
+  gltf: ['Khronos Group'],
+  'dns-over-https': ['Paul Hoffman', 'Patrick McManus'],
+  pgvector: ['Andrew Kane'],
 
   // Scout inbox 2026-11-30
   gnome: ['Miguel de Icaza', 'Federico Mena'],

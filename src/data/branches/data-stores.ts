@@ -185,6 +185,17 @@ export const dataStores: ComputerDatum = {
                   origin: 'USA',
                   summary:
                     'The successor to Ingres, extensible by design. Now the default choice for a general purpose relational database.',
+                  children: [
+                    {
+                      id: 'pgvector',
+                      name: 'pgvector',
+                      year: 2021,
+                      era: 'modern',
+                      kind: 'concept',
+                      summary:
+                        'An open source PostgreSQL extension that stores embeddings and runs vector similarity search inside the database. Andrew Kane started it in April 2021, and it became a common way to build retrieval for language model applications without a separate vector store.',
+                    },
+                  ],
                 },
                 {
                   id: 'sybase',
@@ -580,6 +591,15 @@ export const dataStores: ComputerDatum = {
           origin: 'Netherlands',
           summary:
             'A distributed search index built on Lucene. Full text search became something you could add to anything.',
+        },
+        {
+          id: 'foundationdb',
+          name: 'FoundationDB',
+          year: 2013,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A distributed ordered key value store with ACID transactions across the whole cluster, on which other data models are built as layers. Version 1.0 shipped on 20 August 2013, Apple bought the company in 2015, and the core was released as open source on 19 April 2018.',
         },
         {
           id: 'newsql',

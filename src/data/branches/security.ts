@@ -230,6 +230,15 @@ export const security: ComputerDatum = {
               summary:
                 'A key encapsulation mechanism built on a lattice problem, submitted to NIST as Kyber in 2017. It won the competition for the first post-quantum standard and was published as FIPS 203 in August 2024.',
             },
+            {
+              id: 'slh-dsa',
+              name: 'SLH-DSA (SPHINCS+)',
+              year: 2024,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A post-quantum signature scheme whose security rests only on hash functions. NIST standardised it from the SPHINCS+ submission as FIPS 205 on 13 August 2024.',
+            },
           ],
         },
         {
