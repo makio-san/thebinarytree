@@ -148,6 +148,26 @@ export const openSource = group(
           'Lawrence Lessig’s licences for sharing creative work, applying the open licensing idea outside software. Most of the pictures on Wikipedia use them.',
           { origin: 'USA' },
         ),
+        item(
+          'openoffice-org',
+          'OpenOffice.org',
+          2000,
+          'modern',
+          'concept',
+          'Sun bought the proprietary StarOffice suite with Star Division in 1999 and released its source in October 2000. Version 1.0 followed in May 2002, and its file format became OpenDocument.',
+          {
+            children: [
+              item(
+                'libreoffice',
+                'LibreOffice',
+                2010,
+                'modern',
+                'concept',
+                'A fork by members of the OpenOffice.org community, announced on 28 September 2010 together with The Document Foundation. It became the default office suite in many Linux distributions.',
+              ),
+            ],
+          },
+        ),
       ],
     ),
     group(
