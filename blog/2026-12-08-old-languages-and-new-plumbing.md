@@ -19,7 +19,7 @@ The languages lineage filled gaps between its best known names.
 
 ## The layers underneath
 
-The other twelve nodes are parts most people never see.
+The other thirteen nodes are parts most people never see.
 
 - Firmware and power: [UEFI](node:uefi), which replaced the PC BIOS and was handed by Intel to the Unified EFI Forum in July 2005, and [USB Power Delivery](node:usb-power-delivery), finished in July 2012 with up to 100 watts, later 240.
 - Trust on the web: [ACME](node:acme), the protocol behind [Let's Encrypt](node:lets-encrypt) that proves control of a domain with no human involved, published as RFC 8555 in March 2019. [Encrypted Client Hello](node:encrypted-client-hello), published as RFC 9849 in March 2026, hides from the network which site a browser is opening.
