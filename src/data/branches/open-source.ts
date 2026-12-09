@@ -29,6 +29,15 @@ export const openSource = group(
             origin: 'USA',
             children: [
               item(
+                'gimp',
+                'GIMP',
+                1996,
+                'modern',
+                'concept',
+                'The GNU Image Manipulation Program, a free raster image editor. Spencer Kimball and Peter Mattis began it in 1995 as a student project at Berkeley and released version 0.54 in 1996, and the GTK toolkit was first written for it.',
+                { origin: 'USA' },
+              ),
+              item(
                 'fsf',
                 'Free Software Foundation',
                 1985,
@@ -557,6 +566,15 @@ export const openSource = group(
           'modern',
           'network',
           'Run a function without managing a server, and pay only while it runs. It defined what people mean by serverless.',
+          { origin: 'USA' },
+        ),
+        item(
+          'apache-mesos',
+          'Apache Mesos',
+          2009,
+          'modern',
+          'concept',
+          'A cluster manager that lets many frameworks share one pool of machines. It began in the Berkeley RAD Lab, was first presented in 2009 under the name Nexus, ran at Twitter from 2010, and was retired in August 2025.',
           { origin: 'USA' },
         ),
       ],

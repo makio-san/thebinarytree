@@ -339,6 +339,18 @@ export const networks: ComputerDatum = {
           origin: 'USA',
           summary:
             'Barry Feigenbaum designed it at IBM in 1983 to share files and printers between PCs running PC DOS. Microsoft and 3Com carried it into LAN Manager in 1987, and it is still how Windows machines share files.',
+          children: [
+            {
+              id: 'samba',
+              name: 'Samba',
+              year: 1992,
+              era: 'network',
+              kind: 'network',
+              origin: 'Australia',
+              summary:
+                'A free implementation of SMB that lets Unix machines serve files and printers to Windows clients. Andrew Tridgell wrote the first version as a PhD student at the Australian National University in December 1991 and January 1992, by watching the protocol on the wire.',
+            },
+          ],
         },
         {
           id: 'ethernet',
@@ -532,6 +544,17 @@ export const networks: ComputerDatum = {
                   kind: 'concept',
                   summary:
                     'A missing bounds check in OpenSSL’s TLS heartbeat code that let anyone read a server’s memory, disclosed and fixed on 7 April 2014. Neel Mehta at Google and a team at Codenomicon found it independently.',
+                  children: [
+                    {
+                      id: 'libressl',
+                      name: 'LibreSSL',
+                      year: 2014,
+                      era: 'modern',
+                      kind: 'concept',
+                      summary:
+                        'A TLS library that the OpenBSD project forked from OpenSSL 1.0.1g in April 2014 in response to Heartbleed, to modernise the code and remove what was unsafe.',
+                    },
+                  ],
                 },
                 {
                   id: 'lets-encrypt',
@@ -674,6 +697,36 @@ export const networks: ComputerDatum = {
                     'A search server built on Lucene, written by Yonik Seeley at CNET Networks in 2004 to search the company website and donated to Apache in January 2006. It wraps the library in HTTP APIs, faceted search and replication.',
                 },
               ],
+            },
+            {
+              id: 'wais',
+              name: 'WAIS',
+              year: 1990,
+              era: 'network',
+              kind: 'network',
+              origin: 'USA',
+              summary:
+                'Wide Area Information Server, a client and server system for full text search across remote databases. Thinking Machines built it in 1990 with Apple, Dow Jones and KPMG Peat Marwick, and released a free version for Unix in 1991.',
+            },
+            {
+              id: 'altavista',
+              name: 'AltaVista',
+              year: 1995,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A web search engine from Digital Equipment Corporation, launched on 15 December 1995 as the first full text index of the web. Paul Flaherty had the idea, Louis Monier wrote the crawler and Michael Burrows the indexer.',
+            },
+            {
+              id: 'baidu',
+              name: 'Baidu',
+              year: 2000,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'China',
+              summary:
+                'The search engine that leads the Chinese market, founded in January 2000 by Robin Li and Eric Xu. It grew out of RankDex, a search engine Li built in 1996.',
             },
           ],
         },

@@ -556,6 +556,17 @@ export const operatingSystems: ComputerDatum = {
                   origin: 'USA',
                   summary:
                     'A Unix system call that changes the apparent root directory of a process, so a program cannot name files outside a chosen directory tree. It was introduced during the development of Version 7 Unix in 1979, and FreeBSD expanded the idea into the jail in 2000.',
+                  children: [
+                    {
+                      id: 'freebsd-jail',
+                      name: 'FreeBSD jail',
+                      year: 2000,
+                      era: 'modern',
+                      kind: 'concept',
+                      summary:
+                        'Operating system level virtualisation that splits one FreeBSD system into many isolated mini systems sharing one kernel. Poul-Henning Kamp committed it in 1999 after production use at a hosting provider, and it first shipped in FreeBSD 4.0 in 2000.',
+                    },
+                  ],
                 },
               ],
             },
