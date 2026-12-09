@@ -408,6 +408,17 @@ export const security: ComputerDatum = {
           kind: 'concept',
           summary:
             'Filter traffic at the boundary. The first assumption of a hard perimeter, which later turned out to be the wrong shape.',
+          children: [
+            {
+              id: 'netfilter',
+              name: 'Netfilter',
+              year: 1998,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'The packet filtering hooks inside the Linux kernel, driven from user space by iptables. Rusty Russell started it in 1998 to replace his own ipchains, and it was merged into Linux 2.3.15 in August 1999.',
+            },
+          ],
         },
         {
           id: 'sandbox',
@@ -426,6 +437,18 @@ export const security: ComputerDatum = {
           kind: 'concept',
           summary:
             'Something you know plus something you hold. The single most effective defence against stolen passwords.',
+          children: [
+            {
+              id: 'yubikey',
+              name: 'YubiKey',
+              year: 2008,
+              era: 'modern',
+              kind: 'device',
+              origin: 'Sweden',
+              summary:
+                'A USB key from Yubico, the Stockholm company Stina and Jakob Ehrensvärd founded, first shown at the RSA Conference in April 2008. It made a physical second factor cheap, and later models carry FIDO2.',
+            },
+          ],
         },
         {
           id: 'zero-trust',
@@ -471,6 +494,24 @@ export const security: ComputerDatum = {
           kind: 'concept',
           summary:
             'On 19 July 2024 a faulty update to CrowdStrike’s Falcon Sensor crashed roughly 8.5 million Windows systems. It has been called the largest outage in the history of information technology.',
+        },
+        {
+          id: 'i2p',
+          name: 'I2P',
+          year: 2003,
+          era: 'modern',
+          kind: 'network',
+          summary:
+            'An anonymous overlay network that began in 2003 as a fork of Freenet. Like Tor it routes encrypted traffic through volunteer machines, but it is built for services that live inside the network.',
+        },
+        {
+          id: 'captcha',
+          name: 'CAPTCHA',
+          year: 2003,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A test a computer can mark but only a human should pass, used to keep bots out of forms. Distorted text tests appeared in 1997, and Luis von Ahn, Manuel Blum, Nicholas Hopper and John Langford named it in 2003.',
         },
       ],
     },
