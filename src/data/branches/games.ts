@@ -247,6 +247,15 @@ export const games: ComputerDatum = {
               summary:
                 'A 65C816 with hardware sprite rotation and scaling. Cartridges could add chips of their own, including one for 3D.',
             },
+            {
+              id: 'wii',
+              name: 'Wii',
+              year: 2006,
+              era: 'modern',
+              kind: 'device',
+              summary:
+                'Nintendo’s home console, released in North America on 19 November 2006 as the successor to the GameCube. Its Wii Remote tracked motion, and development was led by Shigeru Miyamoto and Genyo Takeda.',
+            },
           ],
         },
         {
@@ -467,6 +476,16 @@ export const games: ComputerDatum = {
               summary:
                 'A deliberately low level replacement: more work for the programmer, in exchange for the driver not guessing.',
             },
+            {
+              id: 'directx',
+              name: 'DirectX',
+              year: 1995,
+              era: 'network',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'Microsoft\'s set of multimedia and game APIs for Windows, first released in September 1995 as the Windows Game SDK. It gave games direct access to graphics hardware and lent the Xbox its name.',
+            },
           ],
         },
         {
@@ -515,6 +534,24 @@ export const games: ComputerDatum = {
               summary:
                 'An online game from Epic Games, released in 2017, whose battle royale mode for up to 100 players drew more than 125 million players in under a year. Its Creative mode, added in 2018, lets players build worlds of their own.',
             },
+            {
+              id: 'unreal-engine',
+              name: 'Unreal Engine',
+              year: 1998,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'Epic Games’ engine, first developed by Tim Sweeney from 1995 for the 1998 shooter Unreal. Written in C++, it spread to other genres and to film and television production.',
+            },
+            {
+              id: 'unity-engine',
+              name: 'Unity',
+              year: 2005,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A cross platform game engine from Unity Technologies, announced and released in June 2005 at Apple’s developer conference as a Mac OS X engine.',
+            },
           ],
         },
       ],
@@ -528,6 +565,18 @@ export const games: ComputerDatum = {
       origin: 'USA',
       summary:
         'Valve’s game client, launched in September 2003 to update Valve’s own games, which began selling other studios’ games in late 2005. It made digital distribution the normal way to buy PC games.',
+      children: [
+        {
+          id: 'proton',
+          name: 'Proton',
+          year: 2018,
+          era: 'modern',
+          kind: 'component',
+          origin: 'USA',
+          summary:
+            'Valve’s compatibility layer, built with CodeWeavers on a patched Wine, that runs Windows games on Linux through Steam Play. First released on 21 August 2018, it made Linux gaming and the Steam Deck practical.',
+        },
+      ],
     },
   ],
 }

@@ -545,6 +545,15 @@ export const operatingSystems: ComputerDatum = {
                           summary:
                             'A small, security minded Linux distribution first released in August 2005, which uses musl, BusyBox and OpenRC instead of glibc, GNU coreutils and systemd. Its size and quick start made it a common base for containers.',
                         },
+                        {
+                          id: 'arch-linux',
+                          name: 'Arch Linux',
+                          year: 2002,
+                          era: 'modern',
+                          kind: 'os',
+                          summary:
+                            'A minimal, rolling release distribution that Judd Vinet began in March 2002, inspired by CRUX. Known for its pacman package manager and the community Arch User Repository.',
+                        },
                       ],
                     },
                   ],
@@ -630,6 +639,28 @@ export const operatingSystems: ComputerDatum = {
                   origin: 'USA',
                   summary:
                     'A distributed operating system that Bell Labs started in 1995 and released in 1996, to take ideas from Plan 9 to a wider range of devices and networks. Programs are written in Limbo and run on the Dis virtual machine.',
+                },
+              ],
+            },
+            {
+              id: 'mach',
+              name: 'Mach',
+              year: 1985,
+              era: 'network',
+              kind: 'os',
+              origin: 'USA',
+              summary:
+                'A kernel built at Carnegie Mellon as a replacement for the BSD Unix kernel, and one of the earliest microkernels. Its descendants sit inside GNU Hurd and the XNU kernel of macOS and iOS.',
+              children: [
+                {
+                  id: 'sel4',
+                  name: 'seL4',
+                  year: 2009,
+                  era: 'modern',
+                  kind: 'os',
+                  origin: 'Australia',
+                  summary:
+                    'A small capability based microkernel of the L4 family whose C implementation was proved correct against its formal specification by machine checked proof in 2009. It was released as open source in 2014.',
                 },
               ],
             },
@@ -814,6 +845,15 @@ export const operatingSystems: ComputerDatum = {
                           ],
                         },
                       ],
+                    },
+                    {
+                      id: 'windows-vista',
+                      name: 'Windows Vista',
+                      year: 2007,
+                      era: 'modern',
+                      kind: 'os',
+                      summary:
+                        'The direct successor to Windows XP, developed from 2001 under the code name Longhorn. It went to manufacturing in November 2006 and on sale on 30 January 2007.',
                     },
                   ],
                 },

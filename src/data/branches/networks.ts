@@ -121,6 +121,16 @@ export const networks: ComputerDatum = {
                 'Multipurpose Internet Mail Extensions, RFC 1341 in June 1992, let an email carry attachments, images and text in any character set, not just ASCII. HTTP later borrowed its content types, so every web response still names its MIME type.',
             },
             {
+              id: 'sendmail',
+              name: 'Sendmail',
+              year: 1983,
+              era: 'network',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A mail routing program Allman derived from his earlier delivermail at UC Berkeley. It shipped with 4.1c BSD in 1983, the first BSD with TCP/IP, and carried much of the early Internet\'s mail.',
+            },
+            {
               id: 'exchange-server',
               name: 'Microsoft Exchange Server',
               year: 1996,
@@ -281,6 +291,15 @@ export const networks: ComputerDatum = {
                 'The successor to IPv4, first specified in RFC 1883 in December 1995 with 128 bit addresses so the internet would not run out. It became a full Internet Standard in 2017.',
             },
             {
+              id: 'ospf',
+              name: 'Open Shortest Path First (OSPF)',
+              year: 1989,
+              era: 'network',
+              kind: 'network',
+              summary:
+                'A link state routing protocol for IP networks inside one autonomous system, first standardised in 1989 as RFC 1131. Each router builds a map of the network and computes shortest paths over it.',
+            },
+            {
               id: 'nat',
               name: 'Network Address Translation',
               year: 1994,
@@ -395,6 +414,25 @@ export const networks: ComputerDatum = {
       facts: ['The first server ran on a NeXT machine', 'Placed in the public domain in 1993'],
       children: [
         {
+          id: 'matrix-protocol',
+          name: 'Matrix',
+          year: 2014,
+          era: 'modern',
+          kind: 'network',
+          summary:
+            'An open standard for federated real time chat, voice and video over HTTP APIs, started by Matthew Hodgson and Amandine Le Pape inside Amdocs and public from 2014. Users on different servers reach each other the way email works across providers; it does the job of XMPP without being based on it.',
+        },
+        {
+          id: 'lynx',
+          name: 'Lynx',
+          year: 1992,
+          era: 'modern',
+          kind: 'network',
+          origin: 'USA',
+          summary:
+            'A text based web browser for character terminals, started in 1992 at the University of Kansas to serve a campus information system. It is the oldest web browser still maintained.',
+        },
+        {
           id: 'webkit',
           name: 'WebKit',
           year: 2003,
@@ -478,6 +516,15 @@ export const networks: ComputerDatum = {
                 'Netscape’s SSL became a standard, and encrypted connections are now the default.',
               children: [
                 {
+                  id: 'openvpn',
+                  name: 'OpenVPN',
+                  year: 2001,
+                  era: 'modern',
+                  kind: 'network',
+                  summary:
+                    'An open source VPN that James Yonan first released on 13 May 2001. It uses OpenSSL and its own protocol, with keys exchanged over TLS, and can pass through NAT and firewalls.',
+                },
+                {
                   id: 'heartbleed',
                   name: 'Heartbleed',
                   year: 2014,
@@ -494,6 +541,17 @@ export const networks: ComputerDatum = {
                   kind: 'concept',
                   summary:
                     'A free, automated certificate authority run by the nonprofit Internet Security Research Group, out of beta in April 2016. It made HTTPS the default on the web and is now the largest certificate authority in the world.',
+                  children: [
+                    {
+                      id: 'acme',
+                      name: 'ACME',
+                      year: 2019,
+                      era: 'modern',
+                      kind: 'network',
+                      summary:
+                        'The protocol that lets a web server prove it controls a domain and get a certificate with no human in the loop. Designed by the Internet Security Research Group for Let’s Encrypt and published as RFC 8555 in March 2019.',
+                    },
+                  ],
                 },
                 {
                   id: 'tls-1-3',
@@ -503,6 +561,17 @@ export const networks: ComputerDatum = {
                   kind: 'network',
                   summary:
                     'The 2018 revision of TLS, RFC 8446, which cut the handshake to one round trip and dropped old, weak ciphers. It is the version QUIC and HTTP/3 are built on.',
+                  children: [
+                    {
+                      id: 'encrypted-client-hello',
+                      name: 'Encrypted Client Hello',
+                      year: 2026,
+                      era: 'modern',
+                      kind: 'network',
+                      summary:
+                        'A TLS extension that encrypts the opening ClientHello, which hides the name of the site being visited from anyone watching the network. Published as RFC 9849 in March 2026, with RFC 9848 for advertising its keys in DNS.',
+                    },
+                  ],
                 },
               ],
             },
@@ -654,6 +723,18 @@ export const networks: ComputerDatum = {
           origin: 'USA',
           summary:
             'Bulletin boards running on a single machine, reached by dialling in. Online life before the internet.',
+          children: [
+            {
+              id: 'irc',
+              name: 'Internet Relay Chat (IRC)',
+              year: 1988,
+              era: 'network',
+              kind: 'network',
+              origin: 'Finland',
+              summary:
+                'A text chat system built around channels, written at the University of Oulu in August 1988 to replace a chat program on a bulletin board system. It spread to other Finnish and then American universities.',
+            },
+          ],
         },
         {
           id: 'aws',

@@ -408,6 +408,18 @@ export const dataStores: ComputerDatum = {
               origin: 'USA',
               summary:
                 'Kept intermediate results in memory instead of writing them to disk between stages, which made iterative work practical.',
+              children: [
+                {
+                  id: 'delta-lake',
+                  name: 'Delta Lake',
+                  year: 2019,
+                  era: 'modern',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'A table format that brings ACID transactions to the files of a data lake. Databricks launched it in October 2017, opened the source in 2019 and gave it to the Linux Foundation that October.',
+                },
+              ],
             },
           ],
         },
@@ -441,6 +453,16 @@ export const dataStores: ComputerDatum = {
       summary:
         'When one machine is not enough, something has to give. These systems chose which guarantee to drop.',
       children: [
+        {
+          id: 'couchdb',
+          name: 'Apache CouchDB',
+          year: 2005,
+          era: 'modern',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'A document database written in Erlang that stores JSON, queries with JavaScript MapReduce and is reached over plain HTTP. Damien Katz, a former Lotus Notes developer at IBM, started it in April 2005, and it became an Apache project in 2008.',
+        },
         {
           id: 'cap-theorem',
           name: 'CAP Theorem',

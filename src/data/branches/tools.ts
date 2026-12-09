@@ -155,6 +155,16 @@ export const tools: ComputerDatum = {
               summary:
                 'A portable, sandboxed binary instruction format. Compiled languages in the browser at near-native speed, and increasingly outside it.',
             },
+            {
+              id: 'mlir',
+              name: 'MLIR',
+              year: 2019,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A compiler framework with many levels of intermediate representation, begun at Google in 2018 for TensorFlow and released as part of LLVM in 2019. Domain specific compilers define their own dialects in it and lower them step by step toward machine code.',
+            },
           ],
         },
       ],
@@ -175,6 +185,18 @@ export const tools: ComputerDatum = {
           origin: 'USA',
           summary:
             'A line editor for a teletype, where showing the file cost paper. Its command language survives in sed, grep and vi.',
+          children: [
+            {
+              id: 'grep',
+              name: 'grep',
+              year: 1973,
+              era: 'network',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A command that prints lines matching a regular expression. Thompson took the regular expression code out of ed to make it, and it first shipped in Version 4 Unix. McIlroy called it the prototypical software tool.',
+            },
+          ],
         },
         {
           id: 'vi',
@@ -475,6 +497,17 @@ export const tools: ComputerDatum = {
           kind: 'concept',
           summary:
             'A data format that marks nesting with indentation instead of brackets, first proposed by Clark Evans in May 2001 and designed with Ingy döt Net and Oren Ben-Kiki. It became the usual format for configuration files, from CI pipelines to Kubernetes.',
+          children: [
+            {
+              id: 'toml',
+              name: 'TOML',
+              year: 2013,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                "A minimal configuration file format that Tom Preston-Werner started in February 2013 to pin down the loose INI style. Rust's Cargo.toml and Python's pyproject.toml are written in it.",
+            },
+          ],
         },
         {
           id: 'protocol-buffers',
