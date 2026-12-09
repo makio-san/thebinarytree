@@ -448,6 +448,16 @@ export const games: ComputerDatum = {
             'A vendor neutral 3D API from SGI’s IRIS GL. It let one program address any graphics card.',
           children: [
             {
+              id: 'metal',
+              name: 'Metal',
+              year: 2014,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'Apple’s low overhead graphics and compute API, available on iOS devices from 2 June 2014 and on Macs from 2015. It combines what OpenGL and OpenCL did in one API, much like Vulkan and DirectX 12.',
+            },
+            {
               id: 'direct3d',
               name: 'Direct3D',
               year: 1996,

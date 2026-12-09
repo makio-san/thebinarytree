@@ -71,6 +71,16 @@ export const networks: ComputerDatum = {
       facts: ['First four nodes: UCLA, SRI, UCSB, Utah', 'Interface Message Processors as the network layer'],
       children: [
         {
+          id: 'project-gutenberg',
+          name: 'Project Gutenberg',
+          year: 1971,
+          era: 'network',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'A volunteer digital library begun in 1971, when Michael S. Hart typed the US Declaration of Independence into a University of Illinois computer on ARPANET and shared it with the network. It is the oldest digital library and offers about 78,000 public domain books.',
+        },
+        {
           id: 'email',
           name: 'Email',
           year: 1971,
@@ -182,6 +192,16 @@ export const networks: ComputerDatum = {
               summary:
                 'A distributed naming system, built once a single hand maintained host list stopped scaling.',
               children: [
+                {
+                  id: 'dnssec',
+                  name: 'DNSSEC',
+                  year: 1997,
+                  era: 'network',
+                  kind: 'network',
+                  origin: 'USA',
+                  summary:
+                    'Extensions that let a resolver check that a DNS answer was signed by the owner of the zone, since the original DNS had no security. The first specification, RFC 2065, came out in January 1997, and the root zone was signed in July 2010.',
+                },
                 {
                   id: 'dns-over-https',
                   name: 'DNS over HTTPS',
@@ -426,6 +446,26 @@ export const networks: ComputerDatum = {
       facts: ['The first server ran on a NeXT machine', 'Placed in the public domain in 1993'],
       children: [
         {
+          id: 'wikiwikiweb',
+          name: 'WikiWikiWeb',
+          year: 1995,
+          era: 'network',
+          kind: 'network',
+          origin: 'USA',
+          summary:
+            'The first wiki, a website any reader could edit, launched by Ward Cunningham on 25 March 1995. It has been a read only archive since 2015.',
+        },
+        {
+          id: 'geocities',
+          name: 'GeoCities',
+          year: 1994,
+          era: 'network',
+          kind: 'network',
+          origin: 'USA',
+          summary:
+            'A free web hosting service started in November 1994 by David Bohnett and John Rezner, where people listed their pages in themed "cities". Yahoo bought it in 1999, when it was the third most visited site on the web, and closed it in 2009.',
+        },
+        {
           id: 'matrix-protocol',
           name: 'Matrix',
           year: 2014,
@@ -453,6 +493,18 @@ export const networks: ComputerDatum = {
           origin: 'USA',
           summary:
             "Lisa Melton started it at Apple in June 2001 as a fork of KDE's KHTML and KJS, and it came out with Safari in January 2003. It runs almost every browser on iOS, and Google forked Blink from it in 2013.",
+          children: [
+            {
+              id: 'safari',
+              name: 'Safari',
+              year: 2003,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'Apple’s web browser, introduced in January 2003 for Mac OS X and built on WebKit. It shipped on the first iPhone in 2007 and is the second most used browser in the world.',
+            },
+          ],
         },
         {
           id: 'mosaic',
@@ -474,6 +526,16 @@ export const networks: ComputerDatum = {
               summary:
                 'The browser that commercialised the web. Cookies, SSL, and JavaScript all came from it.',
               children: [
+                {
+                  id: 'gecko',
+                  name: 'Gecko',
+                  year: 1998,
+                  era: 'modern',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'The layout engine Netscape began in 1997 and released as open source with the Mozilla project in 1998, first under the name NGLayout. It still renders Firefox and Thunderbird.',
+                },
                 {
                   id: 'mozilla-firefox',
                   name: 'Mozilla Firefox',
@@ -666,6 +728,16 @@ export const networks: ComputerDatum = {
           summary:
             'Using link structure as a ranking signal moved the web from browsable to searchable.',
           children: [
+            {
+              id: 'archie',
+              name: 'Archie',
+              year: 1990,
+              era: 'network',
+              kind: 'network',
+              origin: 'Canada',
+              summary:
+                'Alan Emtage’s index of the files on public FTP servers, written at McGill University in 1990 so people could find a file by its name. It is usually called the first Internet search engine.',
+            },
             {
               id: 'pagerank',
               name: 'PageRank',
@@ -872,6 +944,16 @@ export const networks: ComputerDatum = {
           origin: 'Israel',
           summary:
             'The first widely adopted instant messenger, released in November 1996 by the Israeli company Mirabilis. A central service with personal accounts and one to one chats set the pattern for later messengers. It passed 100 million registered accounts around 2001 and shut down in June 2024.',
+        },
+        {
+          id: 'xmpp',
+          name: 'XMPP',
+          year: 1999,
+          era: 'network',
+          kind: 'network',
+          origin: 'USA',
+          summary:
+            'An open, federated protocol for instant messaging and presence, first released as Jabber when Jeremie Miller put out the jabberd server on 4 January 1999. As with email, anyone can run a server and talk to the others.',
         },
         {
           id: 'aim',

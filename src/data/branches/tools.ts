@@ -137,6 +137,15 @@ export const tools: ComputerDatum = {
             'A free compiler good enough to build an operating system, which is what made a free operating system possible at all.',
         },
         {
+          id: 'valgrind',
+          name: 'Valgrind',
+          year: 2002,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A tool for finding memory errors and leaks in Linux programs, first released on 27 July 2002. It grew into a general framework for dynamic analysis tools such as checkers and profilers.',
+        },
+        {
           id: 'llvm',
           name: 'LLVM',
           year: 2003,

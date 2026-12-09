@@ -29,6 +29,15 @@ export const openSource = group(
             origin: 'USA',
             children: [
               item(
+                'gdb',
+                'GDB',
+                1986,
+                'micro',
+                'concept',
+                'The GNU Project’s debugger, written by Richard Stallman in 1986 and modelled on the BSD debugger dbx. It lets a programmer stop a running program and examine its variables and registers, in C and many other languages.',
+                { origin: 'USA' },
+              ),
+              item(
                 'gimp',
                 'GIMP',
                 1996,

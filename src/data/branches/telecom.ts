@@ -568,6 +568,15 @@ export const telecom = group(
           { origin: 'USA' },
         ),
         item(
+          'telegram',
+          'Telegram',
+          2013,
+          'modern',
+          'concept',
+          'A cloud based messaging service founded by Pavel and Nikolai Durov, launched for iOS on 14 August 2013 and for Android that October. Public channels and groups of up to 200,000 members make it part messenger, part broadcast medium.',
+          { origin: 'Russia / UAE' },
+        ),
+        item(
           'wechat',
           'WeChat',
           2011,
