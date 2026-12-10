@@ -612,6 +612,18 @@ export const foundations: ComputerDatum = {
           kind: 'concept',
           summary:
             'A formal language for describing how concurrent processes interact by passing messages over channels, first described by Tony Hoare in a 1978 article. It shaped occam and influenced Erlang and Go.',
+          children: [
+            {
+              id: 'transputer',
+              name: 'Transputer',
+              year: 1984,
+              era: 'micro',
+              kind: 'processor',
+              origin: 'England',
+              summary:
+                'A family of microprocessors from Inmos in Bristol built for parallel computing, each with its own memory and serial links to other transputers. Announced in 1983 and first released in 1984, they were meant to be programmed in occam, which is based on CSP. The 32 bit T414 followed in October 1985.',
+            },
+          ],
         },
         {
           id: 'euclidean-algorithm',

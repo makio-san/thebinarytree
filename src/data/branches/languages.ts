@@ -306,6 +306,15 @@ export const languages: ComputerDatum = {
                                   facts: ['Write once, run anywhere', 'Garbage collection by default'],
                                   children: [
                                     {
+                                      id: 'graalvm',
+                                      name: 'GraalVM',
+                                      year: 2019,
+                                      era: 'modern',
+                                      kind: 'component',
+                                      summary:
+                                        'A Java development kit whose compiler is written in Java, grown from the Maxine virtual machine at Sun Labs, now Oracle Labs. It can also compile Java ahead of time into native executables that start quickly, and its Truffle framework runs other languages. First production release, 19.0, in May 2019.',
+                                    },
+                                    {
                                       id: 'csharp',
                                       name: 'C#',
                                       year: 2000,

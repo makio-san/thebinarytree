@@ -585,6 +585,14 @@ export const webPlatform = group(
           { origin: 'Russia' },
         ),
         item(
+          'haproxy',
+          'HAProxy',
+          2001,
+          'modern',
+          'component',
+          'Willy Tarreau’s free load balancer and proxy for TCP and HTTP, first released on 16 December 2001. Written in C for speed and low memory use, it spreads requests across servers for sites such as GitHub, Stack Overflow and Reddit.',
+        ),
+        item(
           'wordpress',
           'WordPress',
           2003,
