@@ -994,6 +994,24 @@ export const CREATORS: Record<string, string[]> = {
   pandoc: ['John MacFarlane'],
   nostr: ['fiatjaf'],
   cbor: ['Carsten Bormann', 'Paul Hoffman'],
+  'gnu-screen': ['Oliver Laumann', 'Carsten Bormann'],
+  tmux: ['Nicholas Marriott'],
+  'dragonfly-bsd': ['Matthew Dillon'],
+  haproxy: ['Willy Tarreau'],
+  frodokem: [
+    'Erdem Alkim',
+    'Joppe W. Bos',
+    'Léo Ducas',
+    'Lewis Glabush',
+    'Patrick Longa',
+    'Ilya Mironov',
+    'Michael Naehrig',
+    'Valeria Nikolaenko',
+    'Chris Peikert',
+    'Ananth Raghunathan',
+    'Douglas Stebila',
+    'Fernando Virdia',
+  ],
 }
 
 const NONE: readonly string[] = []

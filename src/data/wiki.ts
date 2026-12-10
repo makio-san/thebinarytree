@@ -1406,6 +1406,15 @@ export const WIKI_TITLES: Record<string, string> = {
   nostr: 'Nostr',
   'apache-avro': 'Apache Avro',
   cbor: 'CBOR',
+  'gnu-screen': 'GNU Screen',
+  tmux: 'Tmux',
+  'dragonfly-bsd': 'DragonFly BSD',
+  illumos: 'Illumos',
+  selinux: 'SELinux',
+  graalvm: 'GraalVM',
+  transputer: 'Transputer',
+  haproxy: 'HAProxy',
+  'dual-ec-drbg': 'Dual EC DRBG',
   influxdb: 'InfluxDB',
 }
 
