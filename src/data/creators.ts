@@ -966,6 +966,18 @@ export const CREATORS: Record<string, string[]> = {
   muzero: ['DeepMind'],
   aim: ['AOL'],
   'language-server-protocol': ['Microsoft', 'Red Hat', 'Codenvy'],
+  // Scout inboxes 2026-12-08 (second run, remainder) and 2026-12-10
+  dropout: ['Geoffrey Hinton', 'Nitish Srivastava', 'Alex Krizhevsky', 'Ilya Sutskever', 'Ruslan Salakhutdinov'],
+  'batch-normalization': ['Sergey Ioffe', 'Christian Szegedy'],
+  'u-net': ['Olaf Ronneberger', 'Philipp Fischer', 'Thomas Brox'],
+  yolo: ['Joseph Redmon'],
+  faiss: ['Hervé Jégou', 'Matthijs Douze', 'Jeff Johnson'],
+  winamp: ['Justin Frankel', 'Dmitry Boldyrev'],
+  lz4: ['Yann Collet'],
+  snappy: ['Jeffrey Dean', 'Sanjay Ghemawat', 'Steinar H. Gunderson'],
+  pandoc: ['John MacFarlane'],
+  nostr: ['fiatjaf'],
+  cbor: ['Carsten Bormann', 'Paul Hoffman'],
 }
 
 const NONE: readonly string[] = []
