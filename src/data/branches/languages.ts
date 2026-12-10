@@ -118,6 +118,26 @@ export const languages: ComputerDatum = {
             },
           ],
         },
+        {
+          id: 'blas',
+          name: 'BLAS',
+          year: 1979,
+          era: 'micro',
+          kind: 'concept',
+          summary:
+            'Basic Linear Algebra Subprograms: low level vector routines published as a Fortran library in 1979, later extended to matrices. Its interface became the standard that numerical libraries and GPU vendors still implement.',
+          children: [
+            {
+              id: 'lapack',
+              name: 'LAPACK',
+              year: 1992,
+              era: 'micro',
+              kind: 'concept',
+              summary:
+                'The standard library for linear systems, least squares and eigenvalue problems, built on BLAS. It succeeded LINPACK and EISPACK and was designed around the caches of newer processors.',
+            },
+          ],
+        },
       ],
     },
     {
@@ -266,6 +286,15 @@ export const languages: ComputerDatum = {
                                 'Bjarne Stroustrup added classes and templates to C. Its zero cost abstraction principle made it the language of games, browsers, and financial infrastructure.',
                               children: [
                                 {
+                                  id: 'qt',
+                                  name: 'Qt',
+                                  year: 1995,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  summary:
+                                    'A cross platform C++ framework for graphical applications, first released publicly by Trolltech on 20 May 1995. The same code runs as a native application on Linux, Windows, macOS, Android and embedded systems with little or no change.',
+                                },
+                                {
                                   id: 'java',
                                   name: 'Java',
                                   year: 1995,
@@ -295,6 +324,18 @@ export const languages: ComputerDatum = {
                                       origin: 'Russia / Czechia',
                                       summary:
                                         'Runs alongside Java on the JVM, shorter and null safe. The default for Android development.',
+                                      children: [
+                                        {
+                                          id: 'jetpack-compose',
+                                          name: 'Jetpack Compose',
+                                          year: 2021,
+                                          era: 'modern',
+                                          kind: 'component',
+                                          origin: 'USA',
+                                          summary:
+                                            'Google’s declarative interface toolkit for Kotlin, where screens are written as composable functions. Previewed in May 2019 and ready for production in July 2021, it is the Android counterpart of SwiftUI.',
+                                        },
+                                      ],
                                     },
                                     {
                                       id: 'scala',
@@ -318,6 +359,15 @@ export const languages: ComputerDatum = {
                                   summary:
                                     'Ownership and borrowing give memory safety at compile time without a garbage collector. Used in kernels and browser engines.',
                                 },
+                                {
+                                  id: 'cpp11',
+                                  name: 'C++11',
+                                  year: 2011,
+                                  era: 'modern',
+                                  kind: 'language',
+                                  summary:
+                                    'The 2011 revision of the C++ standard, known as C++0x while it was expected before 2010. It brought multithreading support, lambda functions and rvalue references for move semantics, and replaced C++03.',
+                                },
                               ],
                             },
                             {
@@ -339,6 +389,18 @@ export const languages: ComputerDatum = {
                                   origin: 'USA',
                                   summary:
                                     'Apple’s safe and readable replacement for Objective-C.',
+                                  children: [
+                                    {
+                                      id: 'swiftui',
+                                      name: 'SwiftUI',
+                                      year: 2019,
+                                      era: 'modern',
+                                      kind: 'component',
+                                      origin: 'USA',
+                                      summary:
+                                        'Apple’s declarative framework for building interfaces in Swift, announced at WWDC on 3 June 2019 and shipped in iOS 13 and macOS Catalina. It now covers every Apple platform.',
+                                    },
+                                  ],
                                 },
                               ],
                             },
@@ -662,6 +724,15 @@ export const languages: ComputerDatum = {
                   summary:
                     'A dependently typed functional language and proof assistant from Chalmers, rewritten by Ulf Norell as Agda 2 in 2007 with a Haskell like syntax. Proofs are written as ordinary programs.',
                 },
+                {
+                  id: 'elm',
+                  name: 'Elm',
+                  year: 2012,
+                  era: 'modern',
+                  kind: 'language',
+                  summary:
+                    'A purely functional language for web interfaces that compiles to JavaScript, begun by Evan Czaplicki as his thesis in 2012. Its compiler checks types so closely that it advertises no runtime exceptions in practice.',
+                },
               ],
             },
             {
@@ -836,6 +907,25 @@ export const languages: ComputerDatum = {
           facts: ['Indentation defines blocks', 'Became the default for scientific computing'],
           children: [
             {
+              id: 'matplotlib',
+              name: 'Matplotlib',
+              year: 2003,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'John D. Hunter’s plotting library for Python, modelled on MATLAB’s plotting commands. SciPy and much of scientific Python draw their charts with it.',
+            },
+            {
+              id: 'scipy',
+              name: 'SciPy',
+              year: 2001,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'Travis Oliphant, Eric Jones and Pearu Peterson merged their Python modules into one package in 2001, with optimization, linear algebra, integration, signal processing and differential equation solvers. It is older than NumPy, and now builds on NumPy arrays.',
+            },
+            {
               id: 'numpy',
               name: 'NumPy',
               year: 2006,
@@ -927,6 +1017,36 @@ export const languages: ComputerDatum = {
             'Brendan Eich wrote it at Netscape in ten days. Being the browser’s only language made it the most widely deployed runtime in the world.',
           children: [
             {
+              id: 'v8',
+              name: 'V8',
+              year: 2008,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'Denmark',
+              summary:
+                'The JavaScript engine Google hired Lars Bak to build for Chrome, released as open source on 2 September 2008, the day Chrome launched. It now runs WebAssembly too, and Node.js embeds it outside the browser.',
+            },
+            {
+              id: 'dart',
+              name: 'Dart',
+              year: 2011,
+              era: 'modern',
+              kind: 'language',
+              origin: 'USA',
+              summary:
+                'A class based, garbage collected language designed at Google by Lars Bak and Kasper Lund and announced in October 2011 for structured web programming. It compiles to machine code, JavaScript or WebAssembly, and Flutter apps are written in it.',
+            },
+            {
+              id: 'spidermonkey',
+              name: 'SpiderMonkey',
+              year: 1995,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'The first JavaScript engine, written by Brendan Eich at Netscape and later maintained as open source by Mozilla. It runs JavaScript and WebAssembly in Firefox and is embedded in MongoDB, Adobe Acrobat and GNOME.',
+            },
+            {
               id: 'nodejs',
               name: 'Node.js',
               year: 2009,
@@ -962,6 +1082,15 @@ export const languages: ComputerDatum = {
               kind: 'language',
               summary:
                 'A language that compiles to JavaScript, adding Ruby and Python style sugar such as comprehensions and destructuring. Brendan Eich cited it in 2011 as an influence on his thinking about the future of JavaScript.',
+            },
+            {
+              id: 'ecmascript-2015',
+              name: 'ECMAScript 2015',
+              year: 2015,
+              era: 'modern',
+              kind: 'language',
+              summary:
+                'The sixth edition of the JavaScript standard, first called ES6 and finalized in June 2015. It added classes, modules, arrow functions and promises, and a new edition has come out every June since.',
             },
           ],
         },

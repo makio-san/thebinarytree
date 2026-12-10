@@ -109,6 +109,16 @@ export const frontier: ComputerDatum = {
             'Building a supercomputer at NASA out of ordinary PCs on a network. It made high performance computing cheap, and it is the logic of today’s data centres.',
           children: [
             {
+              id: 'seti-at-home',
+              name: 'SETI@home',
+              year: 1999,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A volunteer computing project that let home computers analyse radio telescope data in the search for extraterrestrial intelligence, released to the public on 17 May 1999. It made volunteer computing widely known and later ran on BOINC.',
+            },
+            {
               id: 'infiniband',
               name: 'InfiniBand',
               year: 1999,
@@ -229,6 +239,15 @@ export const frontier: ComputerDatum = {
           kind: 'concept',
           summary:
             'A standard set of compiler directives, library routines and environment variables for shared memory parallel programming in C, C++ and Fortran. Its review board of hardware and software vendors published the first specification, for Fortran, in October 1997. On clusters it is often paired with MPI, OpenMP inside each node and MPI between them.',
+        },
+        {
+          id: 'mpi',
+          name: 'Message Passing Interface',
+          year: 1994,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A portable standard for programs spread over many processors that cooperate by sending each other messages. Version 1.0 came out of the MPI Forum in June 1994, and most supercomputer codes still use it.',
         },
       ],
     },
@@ -433,6 +452,18 @@ export const frontier: ComputerDatum = {
           kind: 'concept',
           summary:
             'Making an image by modelling the paths light takes through a scene. Arthur Appel published the first use of a computer to trace rays for shaded pictures in 1968, and since 2018 graphics cards accelerate it in real time.',
+          children: [
+            {
+              id: 'dlss',
+              name: 'Deep Learning Super Sampling',
+              year: 2019,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'Nvidia renders a game at a lower resolution and lets a neural network on the GPU infer a sharper, larger frame, which bought back the speed that ray tracing costs. It first shipped in early 2019 in Final Fantasy XV, 3DMark Port Royal, Battlefield V and Metro Exodus.',
+            },
+          ],
         },
       ],
     },
@@ -660,6 +691,39 @@ export const frontier: ComputerDatum = {
                                   origin: 'USA',
                                   summary:
                                     'A 175 billion parameter decoder-only transformer from OpenAI, described in a May 2020 preprint by 31 of its researchers. It showed strong few-shot learning, doing new tasks from a handful of examples in the prompt.',
+                                  children: [
+                                    {
+                                      id: 'gpt-4',
+                                      name: 'GPT-4',
+                                      year: 2023,
+                                      era: 'modern',
+                                      kind: 'concept',
+                                      origin: 'USA',
+                                      summary:
+                                        'OpenAI’s fourth GPT model, released in ChatGPT in March 2023 after an early version went into Bing Chat in February. OpenAI kept its size and technical details to itself, and a version called GPT-4V could also read images.',
+                                      children: [
+                                        {
+                                          id: 'gpt-5',
+                                          name: 'GPT-5',
+                                          year: 2025,
+                                          era: 'modern',
+                                          kind: 'concept',
+                                          origin: 'USA',
+                                          summary:
+                                            'OpenAI’s fifth GPT model, multimodal, launched on 7 August 2025 in ChatGPT, Microsoft Copilot and the OpenAI API.',
+                                        },
+                                      ],
+                                    },
+                                    {
+                                      id: 'dall-e',
+                                      name: 'DALL-E',
+                                      year: 2021,
+                                      era: 'modern',
+                                      kind: 'concept',
+                                      summary:
+                                        'OpenAI’s text to image model, revealed in a blog post on 5 January 2021. It used a version of GPT-3 modified to generate pictures from a written prompt, and was followed by DALL-E 2 a year later.',
+                                    },
+                                  ],
                                 },
                                 {
                                   id: 'langchain',
@@ -680,6 +744,43 @@ export const frontier: ComputerDatum = {
                                   summary:
                                     'A Paris company founded in April 2023 by Arthur Mensch, formerly of Google DeepMind, and Guillaume Lample and Timothée Lacroix, formerly of Meta. It releases many of its models with open weights and is the main beneficiary of Europe’s push for AI of its own.',
                                 },
+                                {
+                                  id: 'retrieval-augmented-generation',
+                                  name: 'Retrieval-Augmented Generation',
+                                  year: 2020,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  summary:
+                                    'A language model first looks up documents and then answers from them, so it can use private or newer facts than it was trained on. The term comes from a May 2020 paper by Patrick Lewis and colleagues at Facebook AI Research.',
+                                },
+                                {
+                                  id: 'chain-of-thought',
+                                  name: 'Chain-of-Thought Prompting',
+                                  year: 2022,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  summary:
+                                    'Asking a large model to write out its intermediate steps before the answer, which made it much better at arithmetic and reasoning problems. Described in a January 2022 paper from Google, the idea was later built into reasoning models.',
+                                },
+                                {
+                                  id: 'vllm',
+                                  name: 'vLLM and PagedAttention',
+                                  year: 2023,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  summary:
+                                    'A serving engine that stores a model’s attention cache in fixed size pages, an idea borrowed from virtual memory in operating systems, so far more requests fit on one GPU. The paper from Berkeley appeared in September 2023.',
+                                },
+                                {
+                                  id: 'agent2agent',
+                                  name: 'Agent2Agent',
+                                  year: 2025,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  origin: 'USA',
+                                  summary:
+                                    'An open protocol for AI agents from different vendors to find each other, exchange messages and share tasks. Google announced it in April 2025 and handed it to the Linux Foundation that June. It complements the Model Context Protocol, which connects an agent to tools rather than to other agents.',
+                                },
                               ],
                             },
                             {
@@ -691,6 +792,25 @@ export const frontier: ComputerDatum = {
                               origin: 'USA',
                               summary:
                                 'OpenAI’s speech recognition and transcription model, released as open source in September 2022. An encoder-decoder transformer that transcribes many languages and translates several of them into English.',
+                            },
+                            {
+                              id: 'flashattention',
+                              name: 'FlashAttention',
+                              year: 2022,
+                              era: 'modern',
+                              kind: 'concept',
+                              origin: 'USA',
+                              summary:
+                                'An exact attention algorithm that works in small tiles held in fast on-chip GPU memory instead of writing the whole attention matrix out. Published by Tri Dao and colleagues at Stanford in May 2022, it made long contexts much cheaper and became standard in training and serving.',
+                            },
+                            {
+                              id: 'bert',
+                              name: 'BERT',
+                              year: 2018,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'A language model that Google researchers introduced in October 2018. It used only the encoder half of the transformer, learned by predicting masked words, and became the usual starting point for language understanding tasks.',
                             },
                           ],
                         },
@@ -832,6 +952,18 @@ export const frontier: ComputerDatum = {
           origin: 'USA',
           summary:
             'The first computer to beat a reigning world chess champion in match conditions, evaluating 200 million positions a second on custom hardware.',
+          children: [
+            {
+              id: 'ibm-watson',
+              name: 'IBM Watson',
+              year: 2011,
+              era: 'modern',
+              kind: 'machine',
+              origin: 'USA',
+              summary:
+                'A question answering system from IBM\'s DeepQA project that beat Jeopardy! champions Ken Jennings and Brad Rutter in 2011. It answered questions posed in natural language.',
+            },
+          ],
         },
         {
           id: 'alphago',
@@ -852,6 +984,18 @@ export const frontier: ComputerDatum = {
               origin: 'England',
               summary:
                 'DeepMind’s protein structure predictor, which won the CASP14 assessment in 2020 with accuracy far above every other entry. Hassabis and Jumper shared the 2024 Nobel Prize in Chemistry for it.',
+              children: [
+                {
+                  id: 'alphafold-3',
+                  name: 'AlphaFold 3',
+                  year: 2024,
+                  era: 'modern',
+                  kind: 'concept',
+                  origin: 'England',
+                  summary:
+                    'Announced on 8 May 2024 by Google DeepMind and Isomorphic Labs, it predicts not only proteins but their complexes with DNA, RNA, ligands and ions. A simpler block called the Pairformer replaces the Evoformer of AlphaFold 2, and a diffusion model refines the atoms into place.',
+                },
+              ],
             },
             {
               id: 'alphazero',
@@ -862,6 +1006,18 @@ export const frontier: ComputerDatum = {
               origin: 'England',
               summary:
                 'DeepMind’s program that learned chess, shogi and Go by playing only against itself, with no opening books or endgame tables. The preprint of 5 December 2017 reported wins over the engines Stockfish and Elmo.',
+              children: [
+                {
+                  id: 'muzero',
+                  name: 'MuZero',
+                  year: 2019,
+                  era: 'modern',
+                  kind: 'concept',
+                  origin: 'England',
+                  summary:
+                    'A DeepMind algorithm that learns a model of its environment and plans with it without being given the rules. Introduced in a 2019 preprint and in Nature in 2020, it matched AlphaZero at Go, chess and shogi and also played Atari games.',
+                },
+              ],
             },
           ],
         },
@@ -875,6 +1031,26 @@ export const frontier: ComputerDatum = {
             'A latent diffusion model that draws images from text, released in 2022 with its weights. Because it ran on an ordinary consumer GPU, image generation stopped being something only a few labs could do.',
         },
         {
+          id: 'shrdlu',
+          name: 'SHRDLU',
+          year: 1968,
+          era: 'integrated',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'An early natural language understanding program written at MIT between 1968 and 1970, in which a user talked to the computer about moving blocks in a simple virtual world. It ran in Micro Planner and Lisp on a PDP-6.',
+        },
+        {
+          id: 'imagenet',
+          name: 'ImageNet',
+          year: 2009,
+          era: 'modern',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'A database of millions of hand labelled images, first shown at CVPR in 2009, whose yearly recognition challenge from 2010 became the benchmark that deep learning broke open.',
+        },
+        {
           id: 'theano',
           name: 'Theano',
           year: 2007,
@@ -883,6 +1059,51 @@ export const frontier: ComputerDatum = {
           origin: 'Canada',
           summary:
             'A Python library and optimizing compiler for array math that runs on CPU or GPU, developed from 2007 at the Montreal Institute for Learning Algorithms. In September 2017 the lab said major development would end with version 1.0, and the code lives on in the Aesara and PyTensor forks.',
+        },
+        {
+          id: 'dropout',
+          name: 'Dropout',
+          year: 2012,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A training technique that switches off a random share of a network’s neurons at each step, so no single neuron can be relied on and the network overfits less. Geoffrey Hinton and colleagues introduced it under that name in 2012.',
+        },
+        {
+          id: 'batch-normalization',
+          name: 'Batch Normalization',
+          year: 2015,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'Re-centres and rescales the inputs to each layer during training, so deep networks train faster and more stably. Sergey Ioffe and Christian Szegedy introduced it in 2015; why it works so well is still argued over.',
+        },
+        {
+          id: 'u-net',
+          name: 'U-Net',
+          year: 2015,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A convolutional network for image segmentation, built in 2015 to learn from few training images. Its shape later became the denoising network inside diffusion models such as Stable Diffusion.',
+        },
+        {
+          id: 'yolo',
+          name: 'YOLO',
+          year: 2015,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'You Only Look Once, a family of real time object detectors first introduced by Joseph Redmon and colleagues in 2015. It finds every object in an image in one pass of a convolutional network, where earlier detectors needed thousands.',
+        },
+        {
+          id: 'faiss',
+          name: 'FAISS',
+          year: 2017,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'Facebook AI Similarity Search, an open source library released in February 2017 for finding the nearest vectors in sets too large for memory, with much of it running on GPUs.',
         },
       ],
     },

@@ -431,6 +431,16 @@ export const processors: ComputerDatum = {
             },
           ],
         },
+        {
+          id: 'itanium',
+          name: 'Itanium',
+          year: 2001,
+          era: 'modern',
+          kind: 'processor',
+          origin: 'USA',
+          summary:
+            'A 64 bit processor family for the IA-64 architecture, which began at HP and was developed jointly with Intel. It launched in June 2001 to replace x86 and RISC in servers but was overtaken by AMD64 and later discontinued.',
+        },
       ],
     },
     {
@@ -711,6 +721,16 @@ export const processors: ComputerDatum = {
                                   summary:
                                     'The chip that moved the Mac from x86 to ARM. Unified memory and low power draw made ARM credible on the desktop.',
                                   facts: ['Memory in the same package as the processor', '5 nanometre process'],
+                                },
+                                {
+                                  id: 'apple-neural-engine',
+                                  name: 'Apple Neural Engine',
+                                  year: 2017,
+                                  era: 'modern',
+                                  kind: 'processor',
+                                  origin: 'USA',
+                                  summary:
+                                    'Apple’s machine learning accelerator, first built into the A11 Bionic chip of the iPhone 8 and iPhone X in 2017. Every A series and M series chip since has one.',
                                 },
                               ],
                             },

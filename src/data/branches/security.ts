@@ -223,6 +223,18 @@ export const security: ComputerDatum = {
           kind: 'concept',
           summary:
             'The same guarantees with far smaller keys, which matters when the device is a phone or a smartcard.',
+          children: [
+            {
+              id: 'ecdsa',
+              name: 'ECDSA',
+              year: 1992,
+              era: 'micro',
+              kind: 'concept',
+              origin: 'Canada',
+              summary:
+                'The Digital Signature Algorithm rebuilt on elliptic curves, so a signature needs a much smaller key. Scott Vanstone proposed it in 1992 in answer to NIST’s call for comments on the first Digital Signature Standard, and it became ANSI X9.62 in 1999 and FIPS 186-2 in 2000.',
+            },
+          ],
         },
         {
           id: 'pgp',
@@ -251,6 +263,24 @@ export const security: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A key encapsulation mechanism built on a lattice problem, submitted to NIST as Kyber in 2017. It won the competition for the first post-quantum standard and was published as FIPS 203 in August 2024.',
+            },
+            {
+              id: 'ml-dsa',
+              name: 'ML-DSA',
+              year: 2024,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'The lattice based signature scheme NIST standardised as FIPS 204 in August 2024, from the Dilithium submission of 2017. It is one of the first signature algorithms meant to survive a quantum computer.',
+            },
+            {
+              id: 'slh-dsa',
+              name: 'SLH-DSA (SPHINCS+)',
+              year: 2024,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A post-quantum signature scheme whose security rests only on hash functions. NIST standardised it from the SPHINCS+ submission as FIPS 205 on 13 August 2024.',
             },
           ],
         },
@@ -309,6 +339,28 @@ export const security: ComputerDatum = {
           kind: 'concept',
           summary:
             'Store a slow, salted hash rather than the password. Unix crypt introduced the salt; bcrypt and its successors added deliberate slowness.',
+          children: [
+            {
+              id: 'argon2',
+              name: 'Argon2',
+              year: 2015,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'Luxembourg',
+              summary:
+                'A memory hard password hashing function from the University of Luxembourg that won the Password Hashing Competition in 2015. It fills a large block of memory so that guessing passwords on GPUs costs more, and RFC 9106 recommends its Argon2id variant.',
+            },
+          ],
+        },
+        {
+          id: 'sha-1',
+          name: 'SHA-1',
+          year: 1995,
+          era: 'network',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'The 160 bit hash designed by the NSA and published by NIST as FIPS 180-1 in 1995, revising a 1993 version the NSA withdrew. It was everywhere for two decades, a practical collision was shown in 2017, and NIST wants it gone by 2030.',
         },
       ],
     },
@@ -433,6 +485,17 @@ export const security: ComputerDatum = {
           kind: 'concept',
           summary:
             'Filter traffic at the boundary. The first assumption of a hard perimeter, which later turned out to be the wrong shape.',
+          children: [
+            {
+              id: 'netfilter',
+              name: 'Netfilter',
+              year: 1998,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'The packet filtering hooks inside the Linux kernel, driven from user space by iptables. Rusty Russell started it in 1998 to replace his own ipchains, and it was merged into Linux 2.3.15 in August 1999.',
+            },
+          ],
         },
         {
           id: 'sandbox',
@@ -451,6 +514,27 @@ export const security: ComputerDatum = {
           kind: 'concept',
           summary:
             'Something you know plus something you hold. The single most effective defence against stolen passwords.',
+          children: [
+            {
+              id: 'yubikey',
+              name: 'YubiKey',
+              year: 2008,
+              era: 'modern',
+              kind: 'device',
+              origin: 'Sweden',
+              summary:
+                'A USB key from Yubico, the Stockholm company Stina and Jakob Ehrensvärd founded, first shown at the RSA Conference in April 2008. It made a physical second factor cheap, and later models carry FIDO2.',
+            },
+            {
+              id: 'totp',
+              name: 'Time-Based One-Time Password',
+              year: 2011,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A code that changes every 30 seconds, computed from a shared secret and the current time. It extends the counter based HOTP algorithm and became RFC 6238 in May 2011. It is what most authenticator apps show.',
+            },
+          ],
         },
         {
           id: 'zero-trust',
@@ -487,6 +571,33 @@ export const security: ComputerDatum = {
           kind: 'component',
           summary:
             'A secure cryptoprocessor that checks a computer boots from trusted hardware and software and that stores disk encryption keys. The Trusted Computing Group conceived it, version 1.1b was the first deployed in 2003, and it became ISO/IEC 11889 in 2009.',
+        },
+        {
+          id: 'crowdstrike-outage',
+          name: 'CrowdStrike Outage',
+          year: 2024,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'On 19 July 2024 a faulty update to CrowdStrike’s Falcon Sensor crashed roughly 8.5 million Windows systems. It has been called the largest outage in the history of information technology.',
+        },
+        {
+          id: 'i2p',
+          name: 'I2P',
+          year: 2003,
+          era: 'modern',
+          kind: 'network',
+          summary:
+            'An anonymous overlay network that began in 2003 as a fork of Freenet. Like Tor it routes encrypted traffic through volunteer machines, but it is built for services that live inside the network.',
+        },
+        {
+          id: 'captcha',
+          name: 'CAPTCHA',
+          year: 2003,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A test a computer can mark but only a human should pass, used to keep bots out of forms. Distorted text tests appeared in 1997, and Luis von Ahn, Manuel Blum, Nicholas Hopper and John Langford named it in 2003.',
         },
       ],
     },
