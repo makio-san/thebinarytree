@@ -211,6 +211,18 @@ export const security: ComputerDatum = {
           kind: 'concept',
           summary:
             'The same guarantees with far smaller keys, which matters when the device is a phone or a smartcard.',
+          children: [
+            {
+              id: 'ecdsa',
+              name: 'ECDSA',
+              year: 1992,
+              era: 'micro',
+              kind: 'concept',
+              origin: 'Canada',
+              summary:
+                'The Digital Signature Algorithm rebuilt on elliptic curves, so a signature needs a much smaller key. Scott Vanstone proposed it in 1992 in answer to NIST’s call for comments on the first Digital Signature Standard, and it became ANSI X9.62 in 1999 and FIPS 186-2 in 2000.',
+            },
+          ],
         },
         {
           id: 'pgp',
@@ -239,6 +251,15 @@ export const security: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A key encapsulation mechanism built on a lattice problem, submitted to NIST as Kyber in 2017. It won the competition for the first post-quantum standard and was published as FIPS 203 in August 2024.',
+            },
+            {
+              id: 'slh-dsa',
+              name: 'SLH-DSA (SPHINCS+)',
+              year: 2024,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A post-quantum signature scheme whose security rests only on hash functions. NIST standardised it from the SPHINCS+ submission as FIPS 205 on 13 August 2024.',
             },
           ],
         },
@@ -419,6 +440,17 @@ export const security: ComputerDatum = {
           kind: 'concept',
           summary:
             'Filter traffic at the boundary. The first assumption of a hard perimeter, which later turned out to be the wrong shape.',
+          children: [
+            {
+              id: 'netfilter',
+              name: 'Netfilter',
+              year: 1998,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'The packet filtering hooks inside the Linux kernel, driven from user space by iptables. Rusty Russell started it in 1998 to replace his own ipchains, and it was merged into Linux 2.3.15 in August 1999.',
+            },
+          ],
         },
         {
           id: 'sandbox',
@@ -437,6 +469,18 @@ export const security: ComputerDatum = {
           kind: 'concept',
           summary:
             'Something you know plus something you hold. The single most effective defence against stolen passwords.',
+          children: [
+            {
+              id: 'yubikey',
+              name: 'YubiKey',
+              year: 2008,
+              era: 'modern',
+              kind: 'device',
+              origin: 'Sweden',
+              summary:
+                'A USB key from Yubico, the Stockholm company Stina and Jakob Ehrensvärd founded, first shown at the RSA Conference in April 2008. It made a physical second factor cheap, and later models carry FIDO2.',
+            },
+          ],
         },
         {
           id: 'zero-trust',
@@ -473,6 +517,33 @@ export const security: ComputerDatum = {
           kind: 'component',
           summary:
             'A secure cryptoprocessor that checks a computer boots from trusted hardware and software and that stores disk encryption keys. The Trusted Computing Group conceived it, version 1.1b was the first deployed in 2003, and it became ISO/IEC 11889 in 2009.',
+        },
+        {
+          id: 'crowdstrike-outage',
+          name: 'CrowdStrike Outage',
+          year: 2024,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'On 19 July 2024 a faulty update to CrowdStrike’s Falcon Sensor crashed roughly 8.5 million Windows systems. It has been called the largest outage in the history of information technology.',
+        },
+        {
+          id: 'i2p',
+          name: 'I2P',
+          year: 2003,
+          era: 'modern',
+          kind: 'network',
+          summary:
+            'An anonymous overlay network that began in 2003 as a fork of Freenet. Like Tor it routes encrypted traffic through volunteer machines, but it is built for services that live inside the network.',
+        },
+        {
+          id: 'captcha',
+          name: 'CAPTCHA',
+          year: 2003,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A test a computer can mark but only a human should pass, used to keep bots out of forms. Distorted text tests appeared in 1997, and Luis von Ahn, Manuel Blum, Nicholas Hopper and John Langford named it in 2003.',
         },
       ],
     },

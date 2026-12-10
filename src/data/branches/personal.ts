@@ -51,6 +51,28 @@ export const personal: ComputerDatum = {
           facts: ['Bitmapped display', 'Mouse and windows', 'Around 2000 built'],
           children: [
             {
+              id: 'lilith',
+              name: 'Lilith',
+              year: 1980,
+              era: 'personal',
+              kind: 'machine',
+              origin: 'Switzerland',
+              summary:
+                "Niklaus Wirth's group at ETH Zurich built it between 1978 and 1980, after Wirth had worked with an Alto on a sabbatical at PARC. It had a full page portrait screen and a mouse, all of its software was written in Modula-2 and ran as M-code on an AMD 2901 bit-slice processor, and several hundred were in use by 1984.",
+              children: [
+                {
+                  id: 'ceres',
+                  name: 'Ceres',
+                  year: 1987,
+                  era: 'personal',
+                  kind: 'machine',
+                  origin: 'Switzerland',
+                  summary:
+                    "The successor to Lilith at ETH Zurich, built around a National Semiconductor NS32000. The Oberon System, written entirely in the Oberon language, was developed on it, and the Ceres-3 revision was made in quantity in 1990 to fill the institute's computer rooms.",
+                },
+              ],
+            },
+            {
               id: 'xerox-star',
               name: 'Xerox Star',
               year: 1981,
@@ -280,9 +302,27 @@ export const personal: ComputerDatum = {
                           summary:
                             'A second large migration, to ARM with the M1. Again a translation layer, again backwards compatibility.',
                         },
+                        {
+                          id: 'macbook-air',
+                          name: 'MacBook Air',
+                          year: 2008,
+                          era: 'modern',
+                          kind: 'machine',
+                          summary:
+                            'Apple’s thin and light notebook, which Steve Jobs introduced at Macworld on 15 January 2008 in a machined aluminium case. The line has been made ever since.',
+                        },
                       ],
                     },
                   ],
+                },
+                {
+                  id: 'pagemaker',
+                  name: 'Aldus PageMaker',
+                  year: 1985,
+                  era: 'personal',
+                  kind: 'concept',
+                  summary:
+                    'Aldus released it for the Macintosh in 1985, and together with the LaserWriter and PostScript it started desktop publishing. Adobe bought Aldus in 1994 and later replaced PageMaker with InDesign.',
                 },
               ],
             },

@@ -287,6 +287,15 @@ export const mobile: ComputerDatum = {
             },
           ],
         },
+        {
+          id: 'windows-phone',
+          name: 'Windows Phone',
+          year: 2010,
+          era: 'mobile',
+          kind: 'os',
+          summary:
+            'Microsoft’s smartphone system, launched in October 2010 with Windows Phone 7 as the successor to Windows Mobile and Zune. Windows Phone 8 swapped its Windows CE based kernel for the Windows NT kernel in 2012.',
+        },
       ],
     },
     {
