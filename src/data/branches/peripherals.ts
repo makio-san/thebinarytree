@@ -22,11 +22,11 @@ export const peripherals: ComputerDatum = {
         {
           id: 'teletype',
           name: 'Teletype',
-          year: 1930,
+          year: 1908,
           era: 'mechanical',
           kind: 'device',
           summary:
-            'A keyboard and printer pair inherited from telegraphy. The first computer terminals were these, and the name tty comes from them.',
+            'A keyboard and printer pair inherited from telegraphy. The Morkrum Company had a working one in 1908 and ran the first commercial line, Boston to New York, in 1910. The first computer terminals were these, and the name tty comes from them.',
         },
         {
           id: 'light-pen',
@@ -99,6 +99,16 @@ export const peripherals: ComputerDatum = {
           summary:
             'The first widespread way of tying a physical object to a database record. The first item scanned was a pack of chewing gum.',
         },
+        {
+          id: 'trackball',
+          name: 'Trackball',
+          year: 1946,
+          era: 'tube',
+          kind: 'device',
+          origin: 'England',
+          summary:
+            'A pointing device that is a ball turned in a socket, invented by Ralph Benjamin in 1946 for a Royal Navy radar plotting system. Ferranti Canada\'s DATAR system used one in 1952, built around a bowling ball.',
+        },
       ],
     },
     {
@@ -158,6 +168,16 @@ export const peripherals: ComputerDatum = {
             },
           ],
         },
+        {
+          id: 'oled',
+          name: 'OLED',
+          year: 1987,
+          era: 'micro',
+          kind: 'component',
+          origin: 'USA',
+          summary:
+            'A light emitting diode whose emissive layer is an organic film, first made practical at Eastman Kodak in 1987. Each pixel makes its own light, so OLED screens need no backlight, unlike LCDs.',
+        },
       ],
     },
     {
@@ -193,7 +213,7 @@ export const peripherals: ComputerDatum = {
           origin: 'USA',
           summary:
             'IBM 350 RAMAC: the size of two refrigerators, holding 3.75 MB. The start of random access persistent storage.',
-          facts: ['Fifty 24 inch platters for 5 MB', 'Leased for thousands of dollars a month'],
+          facts: ['Fifty 24 inch platters for 5 million characters', 'Leased for thousands of dollars a month'],
           children: [
             {
               id: 'winchester-drive',
@@ -234,7 +254,8 @@ export const peripherals: ComputerDatum = {
               era: 'micro',
               kind: 'component',
               origin: 'Japan',
-              summary: 'A hard shell and 1.44 MB. The standard for twenty years.',
+              summary:
+                'A hard shell, holding 720 KB double sided at first and 1.44 MB from 1986. The standard for twenty years.',
             },
           ],
         },
@@ -371,11 +392,22 @@ export const peripherals: ComputerDatum = {
         {
           id: 'command-line',
           name: 'Command Line',
-          year: 1964,
+          year: 1961,
           era: 'integrated',
           kind: 'concept',
           summary:
             'Send text, get text back. Sixty years on it is still one of the most productive interfaces, because it composes.',
+          children: [
+            {
+              id: 'powershell',
+              name: 'PowerShell',
+              year: 2006,
+              era: 'modern',
+              kind: 'language',
+              summary:
+                'Microsoft’s shell and scripting language, released as Windows PowerShell on 14 November 2006 after Jeffrey Snover’s Monad Manifesto. It became open source and cross platform in August 2016.',
+            },
+          ],
         },
       ],
     },
@@ -446,6 +478,15 @@ export const peripherals: ComputerDatum = {
               kind: 'component',
               summary:
                 'The USB specification announced in 2019, based on the Thunderbolt 3 protocol and defined only for USB-C connectors. It shares one link of 20, 40 or 80 Gbit/s by tunnelling USB 3, DisplayPort and PCI Express inside it.',
+            },
+            {
+              id: 'usb-power-delivery',
+              name: 'USB Power Delivery',
+              year: 2012,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'The USB specification that lets a charger and a device agree on a higher voltage and current, finished in July 2012 with up to 100 watts over certified cables. Later revisions raised it to 240 watts.',
             },
           ],
         },

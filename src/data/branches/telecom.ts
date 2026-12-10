@@ -452,7 +452,20 @@ export const telecom = group(
                             'mobile',
                             'concept',
                             'The first text message, "Merry Christmas", was sent in December 1992. It was meant as a service message and became a culture.',
-                            { origin: 'England' },
+                            {
+                              origin: 'England',
+                              children: [
+                                item(
+                                  'm-pesa',
+                                  'M-PESA',
+                                  2007,
+                                  'mobile',
+                                  'concept',
+                                  'Safaricom and Vodafone’s money transfer service, launched in Kenya in March 2007. Balances move by PIN secured text messages, and cash goes in and out at shops acting as agents.',
+                                  { origin: 'Kenya' },
+                                ),
+                              ],
+                            },
                           ),
                           item(
                             'umts',
@@ -554,6 +567,24 @@ export const telecom = group(
           'A messaging app that used the data connection instead of SMS charges. Acquired by Facebook in 2014.',
           { origin: 'USA' },
         ),
+        item(
+          'telegram',
+          'Telegram',
+          2013,
+          'modern',
+          'concept',
+          'A cloud based messaging service founded by Pavel and Nikolai Durov, launched for iOS on 14 August 2013 and for Android that October. Public channels and groups of up to 200,000 members make it part messenger, part broadcast medium.',
+          { origin: 'Russia / UAE' },
+        ),
+        item(
+          'wechat',
+          'WeChat',
+          2011,
+          'modern',
+          'concept',
+          'Tencent’s messaging app, which grew into a super app for payments and almost every daily service in China. It passed one billion monthly users in 2018.',
+          { origin: 'China' },
+        ),
       ],
     ),
     group(
@@ -630,7 +661,20 @@ export const telecom = group(
                 'modern',
                 'network',
                 'Near field communication, from Sony and Philips, is a radio with a range of a few centimetres. It became tap to pay.',
-                { origin: 'Japan / Netherlands' },
+                {
+                  origin: 'Japan / Netherlands',
+                  children: [
+                    item(
+                      'apple-pay',
+                      'Apple Pay',
+                      2014,
+                      'modern',
+                      'concept',
+                      'Apple’s mobile payment service, launched on 20 October 2014. It talks to ordinary contactless terminals over NFC, so a phone or a watch can stand in for a card.',
+                      { origin: 'USA' },
+                    ),
+                  ],
+                },
               ),
             ],
           },
