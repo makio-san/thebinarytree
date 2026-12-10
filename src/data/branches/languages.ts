@@ -771,6 +771,28 @@ export const languages: ComputerDatum = {
               summary:
                 'A lazy, purely functional language by David Turner, the first purely functional language with commercial support. It strongly influenced Haskell and was released as open source in 2020.',
             },
+            {
+              id: 'rocq',
+              name: 'Rocq (Coq)',
+              year: 1989,
+              era: 'micro',
+              kind: 'language',
+              origin: 'France',
+              summary:
+                'An interactive proof assistant begun in 1984 at INRIA Rocquencourt as an implementation of the Calculus of Constructions, first released in 1989 under the name Coq. It was renamed the Rocq Prover in 2025, and its team received the 2013 ACM Software System Award.',
+              children: [
+                {
+                  id: 'compcert',
+                  name: 'CompCert',
+                  year: 2005,
+                  era: 'modern',
+                  kind: 'concept',
+                  origin: 'France',
+                  summary:
+                    'A C compiler whose passes are proven in Rocq to preserve the meaning of the program, the first practically useful optimizing compiler with a complete machine checked proof of correctness. The project began at INRIA in 2005, and AbsInt has sold commercial licences since 2015.',
+                },
+              ],
+            },
           ],
         },
         {

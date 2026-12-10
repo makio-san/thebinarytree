@@ -264,6 +264,18 @@ export const mobile: ComputerDatum = {
               origin: 'Taiwan',
               summary:
                 'The first phone to run Android. The open platform model took most of the market within a few years.',
+              children: [
+                {
+                  id: 'samsung-galaxy-s',
+                  name: 'Samsung Galaxy S',
+                  year: 2010,
+                  era: 'modern',
+                  kind: 'device',
+                  origin: 'South Korea',
+                  summary:
+                    'The first phone of the Galaxy S line, an Android handset with a 4 inch Super AMOLED screen, released on 4 June 2010. The line made Samsung the largest maker of smartphones and the main rival to the iPhone.',
+                },
+              ],
             },
             {
               id: 'ipad',

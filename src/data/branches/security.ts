@@ -158,6 +158,17 @@ export const security: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A cryptographic protocol for end to end encrypted messaging and calls. Trevor Perrin and Moxie Marlinspike started it at Open Whisper Systems in 2013 for the TextSecure app, which became Signal, and WhatsApp later adopted it. Its handshake is built on elliptic curve Diffie-Hellman.',
+              children: [
+                {
+                  id: 'messaging-layer-security',
+                  name: 'Messaging Layer Security',
+                  year: 2023,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'An IETF standard for end to end encrypted group messaging, published as RFC 9420 in July 2023. It is built for groups of tens of thousands of members using many devices each, where pairwise Signal style sessions stop scaling.',
+                },
+              ],
             },
           ],
         },
@@ -189,6 +200,17 @@ export const security: ComputerDatum = {
                   kind: 'concept',
                   summary:
                     'Public append only logs of every certificate a trusted authority issues, so a wrongly issued one can be spotted. Ben Laurie, Adam Langley and Emilia Kasper began the work at Google in 2011 after the DigiNotar compromise, and it was published as RFC 6962 in 2013.',
+                  children: [
+                    {
+                      id: 'sigstore',
+                      name: 'Sigstore',
+                      year: 2021,
+                      era: 'modern',
+                      kind: 'concept',
+                      summary:
+                        'A free signing service for open source software, announced by the Linux Foundation in March 2021 with Red Hat, Google and Purdue University as founding members. It swaps long lived signing keys for short lived certificates tied to an identity and records every signature in a public transparency log.',
+                    },
+                  ],
                 },
               ],
             },
@@ -462,6 +484,18 @@ export const security: ComputerDatum = {
           kind: 'concept',
           summary:
             'Write past the end of an array and you can overwrite the return address. Described in 1972, exploited ever since, and the reason memory safe languages are now a security argument.',
+          children: [
+            {
+              id: 'cheri',
+              name: 'CHERI',
+              year: 2010,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'England',
+              summary:
+                'Capability hardware from the University of Cambridge and SRI International that gives every pointer its own bounds and permissions, so the processor itself stops the memory errors behind most C and C++ vulnerabilities. DARPA has funded it since 2010, and it has been added to MIPS, Arm and RISC-V.',
+            },
+          ],
         },
         {
           id: 'firewall',

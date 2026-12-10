@@ -283,7 +283,19 @@ export const telecom = group(
                 'tube',
                 'concept',
                 'Hedy Lamarr and George Antheil patented a way to switch frequencies to resist jamming. Spread spectrum later sits underneath Wi-Fi, Bluetooth and CDMA.',
-                { origin: 'USA' },
+                {
+                  origin: 'USA',
+                  children: [
+                    item(
+                      'lorawan',
+                      'LoRaWAN',
+                      2015,
+                      'modern',
+                      'network',
+                      'A low power, long range network for sensors that send small amounts of data over many kilometres, built on the LoRa chirp spread spectrum radio from Cycleo, which Semtech bought in 2012. The LoRa Alliance has managed the standard since 2015.',
+                    ),
+                  ],
+                },
               ),
             ],
           },

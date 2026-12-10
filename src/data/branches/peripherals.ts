@@ -109,6 +109,16 @@ export const peripherals: ComputerDatum = {
           summary:
             'A pointing device that is a ball turned in a socket, invented by Ralph Benjamin in 1946 for a Royal Navy radar plotting system. Ferranti Canada\'s DATAR system used one in 1952, built around a bowling ball.',
         },
+        {
+          id: 'braingate',
+          name: 'BrainGate',
+          year: 2004,
+          era: 'modern',
+          kind: 'device',
+          origin: 'USA',
+          summary:
+            'A brain implant from Brown University and Cyberkinetics that turns the firing of neurons into computer commands. In a clinical trial that began in 2004, a man with tetraplegia moved a cursor and opened email just by thinking, as reported in Nature in 2006.',
+        },
       ],
     },
     {
