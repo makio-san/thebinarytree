@@ -408,6 +408,15 @@ export const dataStores: ComputerDatum = {
                   summary:
                     'An open format for large analytic tables, begun at Netflix in 2017 to get past the scaling and consistency limits of Apache Hive tables. Spark, Trino, Flink and other engines can work on the same tables safely at the same time. It became a top level Apache project in 2020.',
                 },
+                {
+                  id: 'apache-avro',
+                  name: 'Apache Avro',
+                  year: 2009,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'A data serialization format from the Hadoop project, first released on 2 November 2009. Schemas are written in JSON and the data travels in a compact binary form, without the code generation step Thrift and Protocol Buffers require.',
+                },
               ],
             },
             {
@@ -620,6 +629,15 @@ export const dataStores: ComputerDatum = {
                 'A distributed SQL database from three former Google engineers who had used Bigtable and Spanner and wanted to build something similar. Spencer Kimball began the open source project in February 2014, the first release came in 2017, and it speaks the PostgreSQL wire protocol.',
             },
           ],
+        },
+        {
+          id: 'influxdb',
+          name: 'InfluxDB',
+          year: 2013,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A time series database begun by the start up Errplane and first released on 24 September 2013, now developed by InfluxData. It stores metrics and sensor readings; versions 1 and 2 are written in Go and version 3 in Rust.',
         },
       ],
     },

@@ -549,6 +549,17 @@ export const tools: ComputerDatum = {
           origin: 'USA',
           summary:
             'A subset of JavaScript literals used as a data format. It won over XML by being small enough to read and write by hand.',
+          children: [
+            {
+              id: 'cbor',
+              name: 'CBOR',
+              year: 2013,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'Concise Binary Object Representation, a binary format loosely based on JSON and published as RFC 7049 in October 2013. It is a data layer of CoAP for small devices and of the protocol FIDO2 security keys speak.',
+            },
+          ],
         },
         {
           id: 'yaml',
