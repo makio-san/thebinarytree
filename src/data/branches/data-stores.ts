@@ -185,6 +185,17 @@ export const dataStores: ComputerDatum = {
                   origin: 'USA',
                   summary:
                     'The successor to Ingres, extensible by design. Now the default choice for a general purpose relational database.',
+                  children: [
+                    {
+                      id: 'pgvector',
+                      name: 'pgvector',
+                      year: 2021,
+                      era: 'modern',
+                      kind: 'concept',
+                      summary:
+                        'An open source PostgreSQL extension that stores embeddings and runs vector similarity search inside the database. Andrew Kane started it in April 2021, and it became a common way to build retrieval for language model applications without a separate vector store.',
+                    },
+                  ],
                 },
                 {
                   id: 'sybase',
@@ -397,6 +408,15 @@ export const dataStores: ComputerDatum = {
                   summary:
                     'An open format for large analytic tables, begun at Netflix in 2017 to get past the scaling and consistency limits of Apache Hive tables. Spark, Trino, Flink and other engines can work on the same tables safely at the same time. It became a top level Apache project in 2020.',
                 },
+                {
+                  id: 'apache-avro',
+                  name: 'Apache Avro',
+                  year: 2009,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'A data serialization format from the Hadoop project, first released on 2 November 2009. Schemas are written in JSON and the data travels in a compact binary form, without the code generation step Thrift and Protocol Buffers require.',
+                },
               ],
             },
             {
@@ -582,6 +602,15 @@ export const dataStores: ComputerDatum = {
             'A distributed search index built on Lucene. Full text search became something you could add to anything.',
         },
         {
+          id: 'foundationdb',
+          name: 'FoundationDB',
+          year: 2013,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A distributed ordered key value store with ACID transactions across the whole cluster, on which other data models are built as layers. Version 1.0 shipped on 20 August 2013, Apple bought the company in 2015, and the core was released as open source on 19 April 2018.',
+        },
+        {
           id: 'newsql',
           name: 'Distributed SQL',
           year: 2012,
@@ -600,6 +629,15 @@ export const dataStores: ComputerDatum = {
                 'A distributed SQL database from three former Google engineers who had used Bigtable and Spanner and wanted to build something similar. Spencer Kimball began the open source project in February 2014, the first release came in 2017, and it speaks the PostgreSQL wire protocol.',
             },
           ],
+        },
+        {
+          id: 'influxdb',
+          name: 'InfluxDB',
+          year: 2013,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A time series database begun by the start up Errplane and first released on 24 September 2013, now developed by InfluxData. It stores metrics and sensor readings; versions 1 and 2 are written in Go and version 3 in Rust.',
         },
       ],
     },

@@ -306,6 +306,15 @@ export const operatingSystems: ComputerDatum = {
                                 },
                               ],
                             },
+                            {
+                              id: 'launchd',
+                              name: 'launchd',
+                              year: 2005,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'Apple\'s service manager, written by Dave Zarzycki, which replaced BSD init and SystemStarter in Mac OS X Tiger on 29 April 2005. It registers daemons at boot and starts them only when they are needed.',
+                            },
                           ],
                         },
                       ],
@@ -356,6 +365,16 @@ export const operatingSystems: ComputerDatum = {
                             'The package format and package manager that Erik Troan and Marc Ewing wrote for Red Hat Linux in 1995. It became the baseline package format of the Linux Standard Base and is used by Fedora, openSUSE, CentOS and many other distributions.',
                         },
                         {
+                          id: 'gentoo',
+                          name: 'Gentoo Linux',
+                          year: 2002,
+                          era: 'modern',
+                          kind: 'os',
+                          origin: 'USA',
+                          summary:
+                            'A distribution that compiles its software from source on the user’s own machine, tuned to that hardware, through the Portage package system Daniel Robbins built after borrowing ideas from FreeBSD. Version 1.0 came out on 31 March 2002.',
+                        },
+                        {
                           id: 'slackware',
                           name: 'Slackware',
                           year: 1993,
@@ -380,6 +399,15 @@ export const operatingSystems: ComputerDatum = {
                               kind: 'os',
                               summary:
                                 'The distribution aimed at making Linux usable on the desktop, and very common on cloud servers too.',
+                            },
+                            {
+                              id: 'dpkg',
+                              name: 'dpkg',
+                              year: 1994,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'Debian\'s low level package tool, which installs and removes .deb files. Ian Murdock wrote the first version as a shell script in January 1994, and APT was later built on top of it.',
                             },
                           ],
                         },
@@ -554,6 +582,15 @@ export const operatingSystems: ComputerDatum = {
                           summary:
                             'A minimal, rolling release distribution that Judd Vinet began in March 2002, inspired by CRUX. Known for its pacman package manager and the community Arch User Repository.',
                         },
+                        {
+                          id: 'rust-for-linux',
+                          name: 'Rust for Linux',
+                          year: 2022,
+                          era: 'modern',
+                          kind: 'concept',
+                          summary:
+                            'The project to let kernel code be written in Rust as well as C. Announced in 2020 and merged by Torvalds in October 2022, it shipped its first Rust drivers in Linux 6.8 and stopped being experimental in December 2025.',
+                        },
                       ],
                     },
                   ],
@@ -567,6 +604,17 @@ export const operatingSystems: ComputerDatum = {
                   origin: 'USA',
                   summary:
                     'A Unix system call that changes the apparent root directory of a process, so a program cannot name files outside a chosen directory tree. It was introduced during the development of Version 7 Unix in 1979, and FreeBSD expanded the idea into the jail in 2000.',
+                  children: [
+                    {
+                      id: 'freebsd-jail',
+                      name: 'FreeBSD jail',
+                      year: 2000,
+                      era: 'modern',
+                      kind: 'concept',
+                      summary:
+                        'Operating system level virtualisation that splits one FreeBSD system into many isolated mini systems sharing one kernel. Poul-Henning Kamp committed it in 1999 after production use at a hosting provider, and it first shipped in FreeBSD 4.0 in 2000.',
+                    },
+                  ],
                 },
               ],
             },
@@ -652,6 +700,16 @@ export const operatingSystems: ComputerDatum = {
               summary:
                 'A kernel built at Carnegie Mellon as a replacement for the BSD Unix kernel, and one of the earliest microkernels. Its descendants sit inside GNU Hurd and the XNU kernel of macOS and iOS.',
               children: [
+                {
+                  id: 'l4',
+                  name: 'L4',
+                  year: 1993,
+                  era: 'micro',
+                  kind: 'os',
+                  origin: 'Germany',
+                  summary:
+                    'A second generation microkernel Jochen Liedtke wrote in hand coded i386 assembly in 1993 to show that microkernels need not be slow. It was about twenty times faster than Mach, and its design was reimplemented many times as a family of kernels.',
+                },
                 {
                   id: 'sel4',
                   name: 'seL4',

@@ -115,6 +115,15 @@ export const tools: ComputerDatum = {
                 },
               ],
             },
+            {
+              id: 'autoconf',
+              name: 'Autoconf',
+              year: 1991,
+              era: 'micro',
+              kind: 'concept',
+              summary:
+                'Begun by David MacKenzie in 1991 for his work at the Free Software Foundation. It writes the configure script that tests the target system and generates the makefile, hence configure, make, make install.',
+            },
           ],
         },
         {
@@ -126,6 +135,15 @@ export const tools: ComputerDatum = {
           origin: 'USA',
           summary:
             'A free compiler good enough to build an operating system, which is what made a free operating system possible at all.',
+        },
+        {
+          id: 'valgrind',
+          name: 'Valgrind',
+          year: 2002,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A tool for finding memory errors and leaks in Linux programs, first released on 27 July 2002. It grew into a general framework for dynamic analysis tools such as checkers and profilers.',
         },
         {
           id: 'llvm',
@@ -166,6 +184,16 @@ export const tools: ComputerDatum = {
                 'A compiler framework with many levels of intermediate representation, begun at Google in 2018 for TensorFlow and released as part of LLVM in 2019. Domain specific compilers define their own dialects in it and lower them step by step toward machine code.',
             },
           ],
+        },
+        {
+          id: 'lint',
+          name: 'Lint',
+          year: 1978,
+          era: 'micro',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'Stephen C. Johnson wrote it at Bell Labs in 1978 to flag suspicious C that the compiler would happily accept, while Unix was being ported to new machines. Every later linter is named after it.',
         },
       ],
     },
@@ -260,6 +288,18 @@ export const tools: ComputerDatum = {
               origin: 'USA',
               summary:
                 'Leslie Lamport’s macros on top of TeX, written at SRI International in the early 1980s, so authors mark up structure and TeX handles the layout. Most mathematics and computer science papers are still written in it.',
+              children: [
+                {
+                  id: 'typst',
+                  name: 'Typst',
+                  year: 2023,
+                  era: 'modern',
+                  kind: 'language',
+                  origin: 'Germany',
+                  summary:
+                    'A markup based typesetting system meant to be as capable as LaTeX and much easier to learn. It began as two master’s theses at TU Berlin, and its compiler was released as open source in March 2023.',
+                },
+              ],
             },
           ],
         },
@@ -272,6 +312,18 @@ export const tools: ComputerDatum = {
           origin: 'USA',
           summary:
             'A web technology editor that became the default. The Language Server Protocol it introduced decoupled language support from the editor.',
+          children: [
+            {
+              id: 'language-server-protocol',
+              name: 'Language Server Protocol',
+              year: 2016,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A JSON-RPC protocol between an editor and a language server that supplies completion, errors and refactoring, so one server can serve every editor. It began in Visual Studio Code, and in 2016 Microsoft, Red Hat and Codenvy agreed to standardise it.',
+            },
+          ],
         },
         {
           id: 'wordstar',
@@ -395,6 +447,36 @@ export const tools: ComputerDatum = {
       ],
     },
     {
+      id: 'issue-tracking',
+      name: 'Issue Tracking',
+      era: 'modern',
+      kind: 'group',
+      summary: 'A list of what is broken, who said so, and who is fixing it.',
+      children: [
+        {
+          id: 'bugzilla',
+          name: 'Bugzilla',
+          year: 1998,
+          era: 'modern',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'A web based bug tracker that Terry Weissman wrote in 1998 for the new Mozilla project, released as open source by Netscape that August. Mozilla, the Linux kernel, FreeBSD and many others still use it.',
+          children: [
+            {
+              id: 'jira',
+              name: 'Jira',
+              year: 2002,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'Atlassian’s issue tracker, launched in 2002 for software developers and later widened to agile project management. The name is cut from Gojira, the nickname Atlassian developers gave the Bugzilla they used before it.',
+            },
+          ],
+        },
+      ],
+    },
+    {
       id: 'encoding',
       name: 'Encoding and Standards',
       era: 'transistor',
@@ -488,6 +570,17 @@ export const tools: ComputerDatum = {
           origin: 'USA',
           summary:
             'A subset of JavaScript literals used as a data format. It won over XML by being small enough to read and write by hand.',
+          children: [
+            {
+              id: 'cbor',
+              name: 'CBOR',
+              year: 2013,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'Concise Binary Object Representation, a binary format loosely based on JSON and published as RFC 7049 in October 2013. It is a data layer of CoAP for small devices and of the protocol FIDO2 security keys speak.',
+            },
+          ],
         },
         {
           id: 'yaml',

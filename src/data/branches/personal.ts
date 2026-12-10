@@ -305,6 +305,15 @@ export const personal: ComputerDatum = {
                     },
                   ],
                 },
+                {
+                  id: 'pagemaker',
+                  name: 'Aldus PageMaker',
+                  year: 1985,
+                  era: 'personal',
+                  kind: 'concept',
+                  summary:
+                    'Aldus released it for the Macintosh in 1985, and together with the LaserWriter and PostScript it started desktop publishing. Adobe bought Aldus in 1994 and later replaced PageMaker with InDesign.',
+                },
               ],
             },
           ],

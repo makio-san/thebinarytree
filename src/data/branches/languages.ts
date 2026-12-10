@@ -118,6 +118,26 @@ export const languages: ComputerDatum = {
             },
           ],
         },
+        {
+          id: 'blas',
+          name: 'BLAS',
+          year: 1979,
+          era: 'micro',
+          kind: 'concept',
+          summary:
+            'Basic Linear Algebra Subprograms: low level vector routines published as a Fortran library in 1979, later extended to matrices. Its interface became the standard that numerical libraries and GPU vendors still implement.',
+          children: [
+            {
+              id: 'lapack',
+              name: 'LAPACK',
+              year: 1992,
+              era: 'micro',
+              kind: 'concept',
+              summary:
+                'The standard library for linear systems, least squares and eigenvalue problems, built on BLAS. It succeeded LINPACK and EISPACK and was designed around the caches of newer processors.',
+            },
+          ],
+        },
       ],
     },
     {
@@ -313,6 +333,18 @@ export const languages: ComputerDatum = {
                                       origin: 'Russia / Czechia',
                                       summary:
                                         'Runs alongside Java on the JVM, shorter and null safe. The default for Android development.',
+                                      children: [
+                                        {
+                                          id: 'jetpack-compose',
+                                          name: 'Jetpack Compose',
+                                          year: 2021,
+                                          era: 'modern',
+                                          kind: 'component',
+                                          origin: 'USA',
+                                          summary:
+                                            'Google’s declarative interface toolkit for Kotlin, where screens are written as composable functions. Previewed in May 2019 and ready for production in July 2021, it is the Android counterpart of SwiftUI.',
+                                        },
+                                      ],
                                     },
                                     {
                                       id: 'scala',
@@ -366,6 +398,18 @@ export const languages: ComputerDatum = {
                                   origin: 'USA',
                                   summary:
                                     'Apple’s safe and readable replacement for Objective-C.',
+                                  children: [
+                                    {
+                                      id: 'swiftui',
+                                      name: 'SwiftUI',
+                                      year: 2019,
+                                      era: 'modern',
+                                      kind: 'component',
+                                      origin: 'USA',
+                                      summary:
+                                        'Apple’s declarative framework for building interfaces in Swift, announced at WWDC on 3 June 2019 and shipped in iOS 13 and macOS Catalina. It now covers every Apple platform.',
+                                    },
+                                  ],
                                 },
                               ],
                             },
@@ -689,6 +733,15 @@ export const languages: ComputerDatum = {
                   summary:
                     'A dependently typed functional language and proof assistant from Chalmers, rewritten by Ulf Norell as Agda 2 in 2007 with a Haskell like syntax. Proofs are written as ordinary programs.',
                 },
+                {
+                  id: 'elm',
+                  name: 'Elm',
+                  year: 2012,
+                  era: 'modern',
+                  kind: 'language',
+                  summary:
+                    'A purely functional language for web interfaces that compiles to JavaScript, begun by Evan Czaplicki as his thesis in 2012. Its compiler checks types so closely that it advertises no runtime exceptions in practice.',
+                },
               ],
             },
             {
@@ -841,6 +894,16 @@ export const languages: ComputerDatum = {
           facts: ['Indentation defines blocks', 'Became the default for scientific computing'],
           children: [
             {
+              id: 'matplotlib',
+              name: 'Matplotlib',
+              year: 2003,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'John D. Hunter’s plotting library for Python, modelled on MATLAB’s plotting commands. SciPy and much of scientific Python draw their charts with it.',
+            },
+            {
               id: 'scipy',
               name: 'SciPy',
               year: 2001,
@@ -940,6 +1003,16 @@ export const languages: ComputerDatum = {
           summary:
             'Brendan Eich wrote it at Netscape in ten days. Being the browser’s only language made it the most widely deployed runtime in the world.',
           children: [
+            {
+              id: 'v8',
+              name: 'V8',
+              year: 2008,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'Denmark',
+              summary:
+                'The JavaScript engine Google hired Lars Bak to build for Chrome, released as open source on 2 September 2008, the day Chrome launched. It now runs WebAssembly too, and Node.js embeds it outside the browser.',
+            },
             {
               id: 'dart',
               name: 'Dart',

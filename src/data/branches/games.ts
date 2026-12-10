@@ -165,6 +165,15 @@ export const games: ComputerDatum = {
           origin: 'Japan',
           summary: 'Told a story through screens rather than text, and made the platform game a form.',
         },
+        {
+          id: 'mame',
+          name: 'MAME',
+          year: 1997,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A free and open source emulator that recreates arcade hardware in software so the games are not lost. Nicola Salmoria made the first public release on 5 February 1997, and it now documents over 32,000 systems.',
+        },
       ],
     },
     {
@@ -439,6 +448,16 @@ export const games: ComputerDatum = {
             'A vendor neutral 3D API from SGI’s IRIS GL. It let one program address any graphics card.',
           children: [
             {
+              id: 'metal',
+              name: 'Metal',
+              year: 2014,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'Apple’s low overhead graphics and compute API, available on iOS devices from 2 June 2014 and on Macs from 2015. It combines what OpenGL and OpenCL did in one API, much like Vulkan and DirectX 12.',
+            },
+            {
               id: 'direct3d',
               name: 'Direct3D',
               year: 1996,
@@ -456,6 +475,15 @@ export const games: ComputerDatum = {
               summary:
                 'OpenGL ES in the browser, with no plugin. It is what draws the tree you are looking at.',
               children: [
+                {
+                  id: 'gltf',
+                  name: 'glTF',
+                  year: 2015,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'A royalty free Khronos format for delivering 3D scenes and models, with geometry, materials, hierarchy and animation laid out so an application can load them with little processing. It began as WebGL Transmission Format, and Khronos finalized version 1.0 on 19 October 2015.',
+                },
                 {
                   id: 'webgpu',
                   name: 'WebGPU',
