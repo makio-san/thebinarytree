@@ -275,6 +275,16 @@ export const mobile: ComputerDatum = {
               summary:
                 'Apple’s 9.7 inch touch screen tablet, announced on 27 January 2010 and on sale from 3 April. Microsoft’s Tablet PC had come nine years earlier; the iPad sold three million in its first 80 days.',
             },
+            {
+              id: 'siri',
+              name: 'Siri',
+              year: 2011,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A voice assistant spun off from SRI International in 2007, sold as a free iPhone app, bought by Apple in April 2010 and built into the iPhone 4S in October 2011. It made talking to a phone ordinary, and Google Now, Cortana and Alexa followed.',
+            },
           ],
         },
         {
