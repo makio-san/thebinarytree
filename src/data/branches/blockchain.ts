@@ -392,6 +392,28 @@ export const blockchain = group(
                 'modern',
                 'concept',
                 'Diego Ongaro and John Ousterhout designed a consensus algorithm to be understandable. It sits inside etcd, Consul and many databases.',
+                {
+                  origin: 'USA',
+                  children: [
+                    item(
+                      'etcd',
+                      'etcd',
+                      2013,
+                      'modern',
+                      'concept',
+                      'A replicated key-value store from the CoreOS project, announced in June 2013, built on Raft and inspired by Google’s Chubby lock service and by ZooKeeper. Kubernetes keeps its cluster state in it.',
+                      { origin: 'USA' },
+                    ),
+                  ],
+                },
+              ),
+              item(
+                'zookeeper',
+                'Apache ZooKeeper',
+                2008,
+                'modern',
+                'concept',
+                'A coordination service developed at Yahoo that gives distributed programs a small replicated tree of data for configuration, locks and naming. Yahoo granted the code to Apache in 2008 as part of Hadoop, and it later became a top level project.',
                 { origin: 'USA' },
               ),
             ],
