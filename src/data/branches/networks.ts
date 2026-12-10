@@ -921,6 +921,16 @@ export const networks: ComputerDatum = {
                   summary:
                     'A container orchestrator derived from Google’s internal systems, and now the standard way to run distributed applications.',
                 },
+                {
+                  id: 'gvisor',
+                  name: 'gVisor',
+                  year: 2018,
+                  era: 'modern',
+                  kind: 'os',
+                  origin: 'USA',
+                  summary:
+                    'Google’s open source container sandbox, released on 2 May 2018. Written in Go, it intercepts a container’s system calls and implements much of the Linux interface itself, so they do not reach the host kernel directly.',
+                },
               ],
             },
           ],
