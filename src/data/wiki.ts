@@ -1372,6 +1372,22 @@ export const WIKI_TITLES: Record<string, string> = {
   'unity-engine': 'Unity (game engine)',
   wii: 'Wii',
   'crowdstrike-outage': '2024 CrowdStrike-related IT outages',
+  dropout: 'Dropout (neural networks)',
+  'batch-normalization': 'Batch normalization',
+  'u-net': 'U-Net',
+  yolo: 'You Only Look Once',
+  faiss: 'FAISS',
+  winamp: 'Winamp',
+  lz4: 'LZ4 (compression algorithm)',
+  snappy: 'Snappy (compression)',
+  'apple-neural-engine': 'Neural Engine',
+  'apple-pay': 'Apple Pay',
+  pandoc: 'Pandoc',
+  gvisor: 'GVisor',
+  nostr: 'Nostr',
+  'apache-avro': 'Apache Avro',
+  cbor: 'CBOR',
+  influxdb: 'InfluxDB',
 }
 
 /**

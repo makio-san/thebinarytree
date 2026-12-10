@@ -44,7 +44,20 @@ export const webPlatform = group(
                       'modern',
                       'language',
                       'John Gruber’s plain text markup, released in March 2004 with Aaron Swartz as his sounding board, meant to read well as is and to convert to HTML. CommonMark gave it an unambiguous specification in 2014; README files, forums and chat are written in it.',
-                      { origin: 'USA' },
+                      {
+                        origin: 'USA',
+                        children: [
+                          item(
+                            'pandoc',
+                            'Pandoc',
+                            2006,
+                            'modern',
+                            'concept',
+                            'John MacFarlane’s free document converter, first released on 10 August 2006. It turns Markdown into almost any other format and became a standard tool for scholars and publishing workflows.',
+                            { origin: 'USA' },
+                          ),
+                        ],
+                      },
                     ),
                     item(
                       'html-2',
@@ -763,6 +776,15 @@ export const webPlatform = group(
                 'concept',
                 'Began in 2019 as a research project at Twitter and became the reference app for the AT Protocol, which lets users keep their identity and followers when they move between servers. Invite only from February 2023, open to everyone from February 2024.',
                 { origin: 'USA' },
+              ),
+              item(
+                'nostr',
+                'Nostr',
+                2020,
+                'modern',
+                'network',
+                'Notes and Other Stuff Transmitted by Relays, an open protocol begun in 2020 by the Brazilian developer fiatjaf in response to moderation on Twitter. Every post is signed with its author’s key and passed through independent relays, so users can switch relays and apps without losing their identity.',
+                { origin: 'Brazil' },
               ),
             ],
           },

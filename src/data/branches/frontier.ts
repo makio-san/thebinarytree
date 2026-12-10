@@ -979,6 +979,51 @@ export const frontier: ComputerDatum = {
           summary:
             'A Python library and optimizing compiler for array math that runs on CPU or GPU, developed from 2007 at the Montreal Institute for Learning Algorithms. In September 2017 the lab said major development would end with version 1.0, and the code lives on in the Aesara and PyTensor forks.',
         },
+        {
+          id: 'dropout',
+          name: 'Dropout',
+          year: 2012,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A training technique that switches off a random share of a network’s neurons at each step, so no single neuron can be relied on and the network overfits less. Geoffrey Hinton and colleagues introduced it under that name in 2012.',
+        },
+        {
+          id: 'batch-normalization',
+          name: 'Batch Normalization',
+          year: 2015,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'Re-centres and rescales the inputs to each layer during training, so deep networks train faster and more stably. Sergey Ioffe and Christian Szegedy introduced it in 2015; why it works so well is still argued over.',
+        },
+        {
+          id: 'u-net',
+          name: 'U-Net',
+          year: 2015,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A convolutional network for image segmentation, built in 2015 to learn from few training images. Its shape later became the denoising network inside diffusion models such as Stable Diffusion.',
+        },
+        {
+          id: 'yolo',
+          name: 'YOLO',
+          year: 2015,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'You Only Look Once, a family of real time object detectors first introduced by Joseph Redmon and colleagues in 2015. It finds every object in an image in one pass of a convolutional network, where earlier detectors needed thousands.',
+        },
+        {
+          id: 'faiss',
+          name: 'FAISS',
+          year: 2017,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'Facebook AI Similarity Search, an open source library released in February 2017 for finding the nearest vectors in sets too large for memory, with much of it running on GPUs.',
+        },
       ],
     },
     {
