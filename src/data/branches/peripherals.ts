@@ -519,6 +519,15 @@ export const peripherals: ComputerDatum = {
             'One plug and one protocol for keyboards, mice, printers and drives, with power on the same cable. USB 1.0 came out in January 1996 from seven companies including Intel, Compaq and Microsoft, and replaced serial, parallel and game ports.',
           children: [
             {
+              id: 'usb-c',
+              name: 'USB-C',
+              year: 2014,
+              era: 'modern',
+              kind: 'component',
+              summary:
+                'A small reversible 24 pin connector whose specification, revision 1.0, was published in August 2014 to replace the Type-A, Mini and Micro plugs. Besides USB data and power it can carry Thunderbolt, DisplayPort and PCI Express, and it became the usual port on phones and laptops.',
+            },
+            {
               id: 'usb4',
               name: 'USB4',
               year: 2019,

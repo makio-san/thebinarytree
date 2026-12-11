@@ -1049,6 +1049,15 @@ export const frontier: ComputerDatum = {
               ],
             },
             {
+              id: 'graphcast',
+              name: 'GraphCast',
+              year: 2023,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A graph neural network from Google DeepMind that makes a ten day global weather forecast in under a minute. Published in November 2023 after a 2022 preprint, it beat the most accurate operational deterministic forecast on 90 percent of 1,380 verification targets.',
+            },
+            {
               id: 'alphazero',
               name: 'AlphaZero',
               year: 2017,
@@ -1080,6 +1089,17 @@ export const frontier: ComputerDatum = {
           kind: 'concept',
           summary:
             'A latent diffusion model that draws images from text, released in 2022 with its weights. Because it ran on an ordinary consumer GPU, image generation stopped being something only a few labs could do.',
+          children: [
+            {
+              id: 'sora',
+              name: 'Sora',
+              year: 2024,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'OpenAI’s text to video model, a diffusion transformer working on patches of video in space and time that could make up to a minute of footage. Shown in February 2024 and opened to paying users in December 2024, it was shut down in 2026, the app in April and the API in September.',
+            },
+          ],
         },
         {
           id: 'shrdlu',

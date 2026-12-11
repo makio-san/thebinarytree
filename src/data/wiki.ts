@@ -322,6 +322,7 @@ export const WIKI_TITLES: Record<string, string> = {
   c23: 'C23 (C standard revision)',
   cpp: 'C++',
   java: "James Gosling",
+  'java-virtual-threads': 'Virtual thread',
   csharp: 'C Sharp (programming language)',
   kotlin: 'Kotlin (programming language)',
   scala: 'Scala (programming language)',
@@ -433,6 +434,7 @@ export const WIKI_TITLES: Record<string, string> = {
   'nokia-3310': 'Nokia 3310',
   blackberry: 'BlackBerry',
   iphone: 'IPhone (1st generation)',
+  qi: 'Qi (standard)',
   'app-store': 'App Store (Apple)',
   'htc-dream': 'HTC Dream',
   'samsung-galaxy-s': 'Samsung Galaxy S (1st generation)',
@@ -440,6 +442,7 @@ export const WIKI_TITLES: Record<string, string> = {
   'ubiquitous-computing': 'Ubiquitous computing',
   'apple-watch': 'Apple Watch',
   'raspberry-pi': 'Raspberry Pi',
+  rp2040: 'RP2040',
   arduino: 'Arduino',
 
   siri: 'Siri',
@@ -491,6 +494,7 @@ export const WIKI_TITLES: Record<string, string> = {
   'model-context-protocol': 'Model Context Protocol',
   'alphafold-2': 'AlphaFold',
   'stable-diffusion': 'Stable Diffusion',
+  sora: 'Sora (text-to-video model)',
   'nvidia-blackwell': 'Blackwell (microarchitecture)',
   'el-capitan': 'El Capitan (supercomputer)',
   'google-willow': 'Willow processor',
@@ -1253,6 +1257,7 @@ export const WIKI_TITLES: Record<string, string> = {
   ladybird: 'Ladybird (web browser)',
   log4shell: 'Log4Shell',
   usb4: 'USB4',
+  'usb-c': 'USB-C',
 
   // Scout inboxes 2026-11-25 (remainder) and 2026-11-26
   rowhammer: 'Row hammer',
@@ -1389,6 +1394,7 @@ export const WIKI_TITLES: Record<string, string> = {
   notpetya: '2017 Ukraine ransomware attacks',
   'solarwinds-hack': '2020 United States federal government data breach',
   'certificate-transparency': 'Certificate Transparency',
+  c2pa: 'Content Credentials',
   'ml-kem': 'ML-KEM',
   'slh-dsa': 'SPHINCS+',
   gltf: 'GlTF',

@@ -212,6 +212,15 @@ export const security: ComputerDatum = {
                     },
                   ],
                 },
+                {
+                  id: 'c2pa',
+                  name: 'C2PA (Content Credentials)',
+                  year: 2022,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'An open standard for attaching signed records to images, video and audio that say who made them and how they were edited. The Coalition for Content Provenance and Authenticity released version 1.0 of the specification on 26 January 2022.',
+                },
               ],
             },
             {
