@@ -138,6 +138,16 @@ export const peripherals: ComputerDatum = {
             'The display technology that arrived with Whirlwind, and stayed the standard for fifty years.',
         },
         {
+          id: 'e-ink',
+          name: 'E Ink',
+          year: 1997,
+          era: 'modern',
+          kind: 'component',
+          origin: 'USA',
+          summary:
+            'Electronic paper made of tiny charged capsules that reflect room light like ink and hold an image without power. It grew out of MIT Media Lab work, the company was founded in 1997, and its screens went into the Sony Reader, the Kindle, the Nook and the Kobo.',
+        },
+        {
           id: 'bitmap-display',
           name: 'Bitmapped Display',
           year: 1973,

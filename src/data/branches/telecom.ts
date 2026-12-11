@@ -700,6 +700,15 @@ export const telecom = group(
           'A low power mesh network for sensors and switches, built on IEEE 802.15.4.',
         ),
         item(
+          'thread-protocol',
+          'Thread',
+          2014,
+          'modern',
+          'network',
+          'A low power mesh network that carries IPv6 over IEEE 802.15.4 radios, so every sensor or bulb has its own address. Nest Labs began it around 2011 for its own products and opened it in July 2014 through the Thread Group with ARM, Samsung and others; it is now the usual transport for Matter.',
+          { origin: 'USA' },
+        ),
+        item(
           'bluetooth-le',
           'Bluetooth Low Energy',
           2010,

@@ -575,6 +575,16 @@ export const frontier: ComputerDatum = {
                           facts: ['The common basis of today’s large language models'],
                           children: [
                             {
+                              id: 'clip',
+                              name: 'CLIP',
+                              year: 2021,
+                              era: 'modern',
+                              kind: 'concept',
+                              origin: 'USA',
+                              summary:
+                                'OpenAI trained an image encoder and a text encoder together on pictures and their captions, so both land in one shared space. Posted in February 2021, it became the piece that lets text steer image generators and lets search match words to pictures.',
+                            },
+                            {
                               id: 'mamba',
                               name: 'Mamba',
                               year: 2023,
@@ -593,6 +603,16 @@ export const frontier: ComputerDatum = {
                               summary:
                                 'Capability rising predictably with model and data size, and text generation becoming an everyday tool.',
                               children: [
+                                {
+                                  id: 'neural-scaling-laws',
+                                  name: 'Neural Scaling Laws',
+                                  year: 2020,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  origin: 'USA',
+                                  summary:
+                                    'The finding, posted in January 2020, that a language model’s loss falls as a smooth power law of its size, its data and its training compute. DeepMind’s 2022 Chinchilla paper revised the recipe toward more data per parameter, and the two shaped how large models since have been budgeted.',
+                                },
                                 {
                                   id: 'chatgpt',
                                   name: 'ChatGPT',
@@ -682,6 +702,18 @@ export const frontier: ComputerDatum = {
                                   year: 2023,
                                   era: 'modern',
                                   kind: 'concept',
+                                  children: [
+                                    {
+                                      id: 'alphaevolve',
+                                      name: 'AlphaEvolve',
+                                      year: 2025,
+                                      era: 'modern',
+                                      kind: 'concept',
+                                      origin: 'England',
+                                      summary:
+                                        'A Google DeepMind coding agent, unveiled in May 2025, that pairs Gemini models with an evolutionary search to write and improve algorithms. Among its results was a way to multiply 4 by 4 complex matrices with 48 scalar multiplications, beating Strassen’s 1969 algorithm in that setting.',
+                                    },
+                                  ],
                                   summary:
                                     'Google DeepMind’s multimodal model family, announced on 6 December 2023 as the successor to PaLM 2. It was built to take text, images, audio and video from the start.',
                                 },
@@ -1015,6 +1047,16 @@ export const frontier: ComputerDatum = {
                 'A question answering system from IBM\'s DeepQA project that beat Jeopardy! champions Ken Jennings and Brad Rutter in 2011. It answered questions posed in natural language.',
             },
           ],
+        },
+        {
+          id: 'diffusion-model',
+          name: 'Diffusion Model',
+          year: 2015,
+          era: 'modern',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'A way to generate data by learning to undo a process that slowly adds noise, set out in a March 2015 paper that borrowed from non-equilibrium thermodynamics. The 2020 denoising diffusion probabilistic model of Jonathan Ho, Ajay Jain and Pieter Abbeel made it practical, and it now sits under most image generators.',
         },
         {
           id: 'alphago',

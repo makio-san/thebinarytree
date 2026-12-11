@@ -485,6 +485,15 @@ export const openSource = group(
                       { origin: 'England' },
                     ),
                     item(
+                      'hyper-v',
+                      'Hyper-V',
+                      2008,
+                      'modern',
+                      'component',
+                      'Microsoft’s native hypervisor, codenamed Viridian, which shipped as a beta inside Windows Server 2008 and in final form on 26 June 2008. From Windows 8 on it is an optional part of the Pro and Enterprise editions.',
+                      { origin: 'USA' },
+                    ),
+                    item(
                       'qemu',
                       'QEMU',
                       2003,

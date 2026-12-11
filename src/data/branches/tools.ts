@@ -182,6 +182,15 @@ export const tools: ComputerDatum = {
                   summary:
                     'The WebAssembly System Interface, a portable set of system calls that lets WebAssembly run outside the browser. Mozilla announced the standardization effort in March 2019.',
                 },
+                {
+                  id: 'wasm-3',
+                  name: 'WebAssembly 3.0',
+                  year: 2025,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'The third version of the standard, declared complete on 17 September 2025. It added a 64 bit address space, several memories per module, garbage collected types, typed references, tail calls and exception handling, which let languages such as Java, Kotlin and Dart compile to it.',
+                },
               ],
             },
             {
