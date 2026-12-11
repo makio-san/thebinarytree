@@ -162,8 +162,10 @@ const tree = new BinaryTree(
         if (sheetEnabled() && node) {
           // A short buzz on selection. The nodes are small and the confirmation
           // that you hit the one you aimed at is worth more on a phone than
-          // anywhere else. Android only; iOS Safari ignores it.
-          navigator.vibrate?.(8)
+          // anywhere else. Android only; iOS Safari ignores it. Only right after
+          // a tap: the root selected on load and the tour's own steps are not
+          // the reader's aim, and Chrome logs an error for a buzz before any tap.
+          if (navigator.userActivation?.isActive ?? true) navigator.vibrate?.(8)
           if (sheet.current === 'peek') sheet.setState('half')
         }
       },
