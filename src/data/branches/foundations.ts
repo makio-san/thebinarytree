@@ -334,6 +334,17 @@ export const foundations: ComputerDatum = {
               origin: 'USA',
               summary:
                 'Alonzo Church’s model of computation, built from function abstraction and application. The root of functional programming.',
+              children: [
+                {
+                  id: 'hindley-milner',
+                  name: 'Hindley-Milner Type System',
+                  year: 1969,
+                  era: 'theory',
+                  kind: 'concept',
+                  summary:
+                    'A type system that infers the most general type of a program with no annotations. Hindley described it in 1969, Milner found it again with Algorithm W in 1978, and Damas proved the algorithm complete in 1982. It was first built into ML.',
+                },
+              ],
             },
             {
               id: 'turing-machine',
@@ -473,6 +484,16 @@ export const foundations: ComputerDatum = {
           origin: 'USA',
           summary:
             'George Dantzig’s method for linear programming: walk the corners of the feasible region until none is better. It grew out of his planning work for the US Army Air Force and took shape in mid-1947, once he added an objective function to the problem.',
+        },
+        {
+          id: 'regular-expression',
+          name: 'Regular Expression',
+          year: 1951,
+          era: 'theory',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'A notation for patterns in text. Stephen Cole Kleene introduced it in 1951 to describe regular languages, and it came into everyday use from 1968, when Ken Thompson built it into the QED editor.',
         },
         {
           id: 'hash-table',

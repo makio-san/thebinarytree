@@ -27,7 +27,7 @@ export const personal: ComputerDatum = {
           kind: 'machine',
           origin: 'USA',
           summary:
-            'It had no microprocessor; its logic was discrete. Generally counted as the first personal computer, with around 40 sold.',
+            'It had no microprocessor; its logic was discrete. Generally counted as the first personal computer; only 44 were sold.',
         },
         {
           id: 'micral-n',
@@ -50,6 +50,28 @@ export const personal: ComputerDatum = {
             'Built at PARC, never sold, and decisive anyway. A windowed graphical interface, a mouse, Ethernet, a WYSIWYG editor, and a laser printer, all in one place.',
           facts: ['Bitmapped display', 'Mouse and windows', 'Around 2000 built'],
           children: [
+            {
+              id: 'lilith',
+              name: 'Lilith',
+              year: 1980,
+              era: 'personal',
+              kind: 'machine',
+              origin: 'Switzerland',
+              summary:
+                "Niklaus Wirth's group at ETH Zurich built it between 1978 and 1980, after Wirth had worked with an Alto on a sabbatical at PARC. It had a full page portrait screen and a mouse, all of its software was written in Modula-2 and ran as M-code on an AMD 2901 bit-slice processor, and several hundred were in use by 1984.",
+              children: [
+                {
+                  id: 'ceres',
+                  name: 'Ceres',
+                  year: 1987,
+                  era: 'personal',
+                  kind: 'machine',
+                  origin: 'Switzerland',
+                  summary:
+                    "The successor to Lilith at ETH Zurich, built around a National Semiconductor NS32000. The Oberon System, written entirely in the Oberon language, was developed on it, and the Ceres-3 revision was made in quantity in 1990 to fill the institute's computer rooms.",
+                },
+              ],
+            },
             {
               id: 'xerox-star',
               name: 'Xerox Star',
@@ -164,7 +186,7 @@ export const personal: ComputerDatum = {
                   kind: 'concept',
                   origin: 'USA',
                   summary:
-                    'The first spreadsheet. People bought an Apple II to run it: the first case of software selling hardware.',
+                    'The first spreadsheet program for personal computers. People bought an Apple II to run it: the first case of software selling hardware.',
                   children: [
                     {
                       id: 'lotus-1-2-3',
@@ -222,6 +244,16 @@ export const personal: ComputerDatum = {
               facts: ['9 inch monochrome display', 'The mouse came in the box'],
               children: [
                 {
+                  id: 'firewire',
+                  name: 'FireWire (IEEE 1394)',
+                  year: 1995,
+                  era: 'personal',
+                  kind: 'component',
+                  origin: 'USA',
+                  summary:
+                    'A fast serial bus Apple began in 1986 and finished with Sony and Panasonic as IEEE 1394-1995. It carried camcorder video in real time with no host controller, but USB, which came later, won the mass market.',
+                },
+                {
                   id: 'mac-ii',
                   name: 'Macintosh II',
                   year: 1987,
@@ -270,9 +302,27 @@ export const personal: ComputerDatum = {
                           summary:
                             'A second large migration, to ARM with the M1. Again a translation layer, again backwards compatibility.',
                         },
+                        {
+                          id: 'macbook-air',
+                          name: 'MacBook Air',
+                          year: 2008,
+                          era: 'modern',
+                          kind: 'machine',
+                          summary:
+                            'Apple’s thin and light notebook, which Steve Jobs introduced at Macworld on 15 January 2008 in a machined aluminium case. The line has been made ever since.',
+                        },
                       ],
                     },
                   ],
+                },
+                {
+                  id: 'pagemaker',
+                  name: 'Aldus PageMaker',
+                  year: 1985,
+                  era: 'personal',
+                  kind: 'concept',
+                  summary:
+                    'Aldus released it for the Macintosh in 1985, and together with the LaserWriter and PostScript it started desktop publishing. Adobe bought Aldus in 1994 and later replaced PageMaker with InDesign.',
                 },
               ],
             },
@@ -324,8 +374,8 @@ export const personal: ComputerDatum = {
                   kind: 'machine',
                   origin: 'USA',
                   summary:
-                    'The best selling single computer model in history. Its SID sound chip and hardware sprites produced a whole game and demo culture.',
-                  facts: ['Estimates run from 12 to 17 million units', '64 KB of memory, 6510 processor'],
+                    'Listed by Guinness World Records as the best selling desktop computer model of all time. Its SID sound chip and hardware sprites produced a whole game and demo culture.',
+                  facts: ['Estimates run from 12.5 to 17 million units', '64 KB of memory, 6510 processor'],
                 },
                 {
                   id: 'amiga-1000',
@@ -390,7 +440,7 @@ export const personal: ComputerDatum = {
           era: 'personal',
           kind: 'machine',
           origin: 'England',
-          summary: 'The first computer sold under 100 pounds. It put computing into British homes.',
+          summary: 'Advertised as the first personal computer under 100 pounds: 79.95 as a kit, 99.95 assembled. It put computing into British homes.',
           children: [
             {
               id: 'zx81',
@@ -432,7 +482,7 @@ export const personal: ComputerDatum = {
               era: 'personal',
               kind: 'machine',
               origin: 'England',
-              summary: 'The first desktop computer with an ARM processor, and the fastest home machine of its day.',
+              summary: 'Acorn’s 32-bit ARM2 machine of June 1987, described at launch as the first RISC computer cheap enough for home use.',
               children: [
                 {
                   id: 'risc-os',
@@ -524,7 +574,7 @@ export const personal: ComputerDatum = {
               kind: 'machine',
               origin: 'USA',
               summary:
-                'Clean room reimplementation of the BIOS produced the first legal clone, and opened the door to the clone industry.',
+                'A clean room rewrite of the BIOS made it one of the first IBM compatible PCs, after the Columbia Data Products MPC 1600 of 1982, and IBM never challenged it in court. Its success opened the door to the clone industry.',
               children: [
                 {
                   id: 'pc-clone',
@@ -546,6 +596,16 @@ export const personal: ComputerDatum = {
               origin: 'USA',
               summary:
                 'IBM’s attempt to take back control with a closed architecture. It failed, but VGA and the PS/2 connectors stayed.',
+            },
+            {
+              id: 'uefi',
+              name: 'UEFI',
+              year: 2005,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'The firmware interface that replaced the PC BIOS. Intel wrote it as EFI for Itanium, whose first machines ran EFI 1.02 in 2000, and in July 2005 handed it to the industry Unified EFI Forum. PCs with UEFI firmware began shipping in 2006.',
             },
           ],
         },

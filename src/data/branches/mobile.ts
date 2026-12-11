@@ -66,7 +66,7 @@ export const mobile: ComputerDatum = {
               kind: 'machine',
               origin: 'Japan',
               summary:
-                'The first mass produced, battery powered, PC compatible laptop, and the start of today’s laptop market.',
+                'Described by Toshiba as the world’s first mass-market laptop. It matched the original IBM PC desktop: a 4.77 MHz 80C88, 256 KB of memory, floppy disks and no hard drive, for 1,899 dollars. Named an IEEE Milestone in 2009.',
             },
             {
               id: 'thinkpad-700c',
@@ -106,7 +106,8 @@ export const mobile: ComputerDatum = {
           era: 'mobile',
           kind: 'device',
           origin: 'England',
-          summary: 'Counted as the first commercial handheld computer: a programmable diary.',
+          summary:
+            'Billed as the world’s first practical pocket computer: an 8-bit Hitachi processor, a one line display and an alphabetical keypad under a sliding cover. Its 1986 successor, the Organiser II, combined a diary and an address book and is counted as the first usable PDA.',
           children: [
             {
               id: 'psion-series-5',
@@ -116,7 +117,7 @@ export const mobile: ComputerDatum = {
               kind: 'device',
               origin: 'England',
               summary:
-                'A sliding real keyboard and the EPOC operating system made it the best handheld of its time.',
+                'A clamshell whose keyboard slides forward as it opens, to brace the touch screen, running Psion’s EPOC operating system, later renamed Symbian OS. An 18 MHz ARM710 processor ran for 10 to 20 hours on two AA batteries.',
               children: [
                 {
                   id: 'symbian',
@@ -189,7 +190,8 @@ export const mobile: ComputerDatum = {
           era: 'mobile',
           kind: 'device',
           origin: 'USA',
-          summary: 'The first handheld mobile phone sold: a kilogram, and 30 minutes of talk time.',
+          summary:
+            'The first commercially available handheld cellular phone: unveiled in March 1983, approved by the FCC that September, and on sale from 1984 for 3,995 dollars. About a kilogram, with 30 minutes of talk time.',
         },
         {
           id: 'ibm-simon',
@@ -209,7 +211,7 @@ export const mobile: ComputerDatum = {
           kind: 'device',
           origin: 'Finland',
           summary:
-            'A phone that opened to a keyboard and a wide screen. The first serious attempt at the internet in a pocket.',
+            'A phone that opened to a keyboard and a wide screen, on sale from August 1996. One of the earliest smartphones, after the IBM Simon, with email, fax and a web browser over a 9.6 kbit/s GSM data link.',
           children: [
             {
               id: 'nokia-3310',
@@ -218,7 +220,7 @@ export const mobile: ComputerDatum = {
               era: 'mobile',
               kind: 'device',
               origin: 'Finland',
-              summary: 'Became an icon for durability and battery life, with over 100 million sold.',
+              summary: 'Became an icon for durability and battery life, with 126 million sold.',
             },
           ],
         },
@@ -262,6 +264,18 @@ export const mobile: ComputerDatum = {
               origin: 'Taiwan',
               summary:
                 'The first phone to run Android. The open platform model took most of the market within a few years.',
+              children: [
+                {
+                  id: 'samsung-galaxy-s',
+                  name: 'Samsung Galaxy S',
+                  year: 2010,
+                  era: 'modern',
+                  kind: 'device',
+                  origin: 'South Korea',
+                  summary:
+                    'The first phone of the Galaxy S line, an Android handset with a 4 inch Super AMOLED screen, released on 4 June 2010. The line made Samsung the largest maker of smartphones and the main rival to the iPhone.',
+                },
+              ],
             },
             {
               id: 'ipad',
@@ -271,9 +285,28 @@ export const mobile: ComputerDatum = {
               kind: 'device',
               origin: 'USA',
               summary:
-                'The closest anyone came to the Dynabook, and the device that actually created the tablet category.',
+                'Apple’s 9.7 inch touch screen tablet, announced on 27 January 2010 and on sale from 3 April. Microsoft’s Tablet PC had come nine years earlier; the iPad sold three million in its first 80 days.',
+            },
+            {
+              id: 'siri',
+              name: 'Siri',
+              year: 2011,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A voice assistant spun off from SRI International in 2007, sold as a free iPhone app, bought by Apple in April 2010 and built into the iPhone 4S in October 2011. It made talking to a phone ordinary, and Google Now, Cortana and Alexa followed.',
             },
           ],
+        },
+        {
+          id: 'windows-phone',
+          name: 'Windows Phone',
+          year: 2010,
+          era: 'mobile',
+          kind: 'os',
+          summary:
+            'Microsoft’s smartphone system, launched in October 2010 with Windows Phone 7 as the successor to Windows Mobile and Zune. Windows Phone 8 swapped its Windows CE based kernel for the Windows NT kernel in 2012.',
         },
       ],
     },
@@ -342,7 +375,7 @@ export const mobile: ComputerDatum = {
           origin: 'England',
           summary:
             'A 35 dollar single board computer built to revive programming in schools. The spirit of the BBC Micro, on an ARM processor.',
-          facts: ['Over forty million sold'],
+          facts: ['Over 75 million sold by March 2026', 'The best-selling British computer since 2015'],
         },
         {
           id: 'arduino',
