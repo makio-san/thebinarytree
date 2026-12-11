@@ -118,6 +118,26 @@ export const languages: ComputerDatum = {
             },
           ],
         },
+        {
+          id: 'blas',
+          name: 'BLAS',
+          year: 1979,
+          era: 'micro',
+          kind: 'concept',
+          summary:
+            'Basic Linear Algebra Subprograms: low level vector routines published as a Fortran library in 1979, later extended to matrices. Its interface became the standard that numerical libraries and GPU vendors still implement.',
+          children: [
+            {
+              id: 'lapack',
+              name: 'LAPACK',
+              year: 1992,
+              era: 'micro',
+              kind: 'concept',
+              summary:
+                'The standard library for linear systems, least squares and eigenvalue problems, built on BLAS. It succeeded LINPACK and EISPACK and was designed around the caches of newer processors.',
+            },
+          ],
+        },
       ],
     },
     {
@@ -266,6 +286,15 @@ export const languages: ComputerDatum = {
                                 'Bjarne Stroustrup added classes and templates to C. Its zero cost abstraction principle made it the language of games, browsers, and financial infrastructure.',
                               children: [
                                 {
+                                  id: 'qt',
+                                  name: 'Qt',
+                                  year: 1995,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  summary:
+                                    'A cross platform C++ framework for graphical applications, first released publicly by Trolltech on 20 May 1995. The same code runs as a native application on Linux, Windows, macOS, Android and embedded systems with little or no change.',
+                                },
+                                {
                                   id: 'java',
                                   name: 'Java',
                                   year: 1995,
@@ -295,6 +324,18 @@ export const languages: ComputerDatum = {
                                       origin: 'Russia / Czechia',
                                       summary:
                                         'Runs alongside Java on the JVM, shorter and null safe. The default for Android development.',
+                                      children: [
+                                        {
+                                          id: 'jetpack-compose',
+                                          name: 'Jetpack Compose',
+                                          year: 2021,
+                                          era: 'modern',
+                                          kind: 'component',
+                                          origin: 'USA',
+                                          summary:
+                                            'Google’s declarative interface toolkit for Kotlin, where screens are written as composable functions. Previewed in May 2019 and ready for production in July 2021, it is the Android counterpart of SwiftUI.',
+                                        },
+                                      ],
                                     },
                                     {
                                       id: 'scala',
@@ -327,6 +368,15 @@ export const languages: ComputerDatum = {
                                   summary:
                                     'Ownership and borrowing give memory safety at compile time without a garbage collector. Used in kernels and browser engines.',
                                 },
+                                {
+                                  id: 'cpp11',
+                                  name: 'C++11',
+                                  year: 2011,
+                                  era: 'modern',
+                                  kind: 'language',
+                                  summary:
+                                    'The 2011 revision of the C++ standard, known as C++0x while it was expected before 2010. It brought multithreading support, lambda functions and rvalue references for move semantics, and replaced C++03.',
+                                },
                               ],
                             },
                             {
@@ -348,6 +398,18 @@ export const languages: ComputerDatum = {
                                   origin: 'USA',
                                   summary:
                                     'Apple’s safe and readable replacement for Objective-C.',
+                                  children: [
+                                    {
+                                      id: 'swiftui',
+                                      name: 'SwiftUI',
+                                      year: 2019,
+                                      era: 'modern',
+                                      kind: 'component',
+                                      origin: 'USA',
+                                      summary:
+                                        'Apple’s declarative framework for building interfaces in Swift, announced at WWDC on 3 June 2019 and shipped in iOS 13 and macOS Catalina. It now covers every Apple platform.',
+                                    },
+                                  ],
                                 },
                               ],
                             },
@@ -369,6 +431,25 @@ export const languages: ComputerDatum = {
                               kind: 'language',
                               summary:
                                 'Systems programming with no hidden control flow and no hidden allocation. Aimed squarely at replacing C.',
+                            },
+                            {
+                              id: 'ansi-c',
+                              name: 'ANSI C (C89)',
+                              year: 1989,
+                              era: 'micro',
+                              kind: 'language',
+                              origin: 'USA',
+                              summary:
+                                'The first standard for C, completed by the ANSI committee in 1989 as X3.159-1989 and adopted by ISO the next year as ISO/IEC 9899:1990. It fixed the language that portable C code still targets.',
+                            },
+                            {
+                              id: 'c99',
+                              name: 'C99',
+                              year: 1999,
+                              era: 'modern',
+                              kind: 'language',
+                              summary:
+                                'The 1999 revision of the C standard, ISO/IEC 9899:1999. It added long long, _Bool, variable length arrays, designated initializers and support for IEEE 754 floating point.',
                             },
                           ],
                         },
@@ -397,6 +478,27 @@ export const languages: ComputerDatum = {
                   origin: 'USA',
                   summary:
                     'Alan Kay’s team at Xerox PARC. Everything is an object and everything is a message. The graphical interface and the integrated development environment came from here.',
+                  children: [
+                    {
+                      id: 'self-language',
+                      name: 'Self',
+                      year: 1987,
+                      era: 'micro',
+                      kind: 'language',
+                      origin: 'USA',
+                      summary:
+                        'A prototype based dialect of Smalltalk designed by David Ungar and Randall Smith at Xerox PARC in 1986. Its just in time compilation work went into the HotSpot virtual machine for Java.',
+                    },
+                  ],
+                },
+                {
+                  id: 'eiffel',
+                  name: 'Eiffel',
+                  year: 1986,
+                  era: 'micro',
+                  kind: 'language',
+                  summary:
+                    'An object oriented language Bertrand Meyer conceived in 1985 and released in 1986, built around design by contract. Many of its ideas were later taken up by Java and C#.',
                 },
               ],
             },
@@ -447,6 +549,15 @@ export const languages: ComputerDatum = {
                       origin: 'Switzerland',
                       summary:
                         'Wirth’s successor to Modula-2, more powerful and at the same time simpler. Its main new idea was extending record types, and it was written together with an operating system of the same name at ETH Zurich.',
+                    },
+                    {
+                      id: 'modula-3',
+                      name: 'Modula-3',
+                      year: 1988,
+                      era: 'micro',
+                      kind: 'language',
+                      summary:
+                        'A safe systems language from the DEC Systems Research Center and Olivetti, successor to Modula-2+. Little used in industry, but it influenced Java, C#, Python and Nim.',
                     },
                   ],
                 },
@@ -611,6 +722,27 @@ export const languages: ComputerDatum = {
               kind: 'language',
               summary:
                 'Purely functional and lazily evaluated, with side effects constrained by the type system.',
+              children: [
+                {
+                  id: 'agda',
+                  name: 'Agda',
+                  year: 2007,
+                  era: 'modern',
+                  kind: 'language',
+                  origin: 'Sweden',
+                  summary:
+                    'A dependently typed functional language and proof assistant from Chalmers, rewritten by Ulf Norell as Agda 2 in 2007 with a Haskell like syntax. Proofs are written as ordinary programs.',
+                },
+                {
+                  id: 'elm',
+                  name: 'Elm',
+                  year: 2012,
+                  era: 'modern',
+                  kind: 'language',
+                  summary:
+                    'A purely functional language for web interfaces that compiles to JavaScript, begun by Evan Czaplicki as his thesis in 2012. Its compiler checks types so closely that it advertises no runtime exceptions in practice.',
+                },
+              ],
             },
             {
               id: 'fsharp',
@@ -628,6 +760,47 @@ export const languages: ComputerDatum = {
               kind: 'language',
               summary:
                 'A proof assistant and functional programming language, developed mainly by Leonardo de Moura at Microsoft Research from 2013. A proof written in it is checked by the machine, and de Moura and Sebastian Ullrich described Lean 4 in 2021.',
+            },
+            {
+              id: 'standard-ml',
+              name: 'Standard ML',
+              year: 1983,
+              era: 'micro',
+              kind: 'language',
+              summary:
+                'A standardised dialect of ML with a formal specification, written as typing rules and operational semantics in The Definition of Standard ML of 1990 and revised in 1997. Popular for compilers, language research and theorem provers.',
+            },
+            {
+              id: 'miranda',
+              name: 'Miranda',
+              year: 1985,
+              era: 'micro',
+              kind: 'language',
+              origin: 'UK',
+              summary:
+                'A lazy, purely functional language by David Turner, the first purely functional language with commercial support. It strongly influenced Haskell and was released as open source in 2020.',
+            },
+            {
+              id: 'rocq',
+              name: 'Rocq (Coq)',
+              year: 1989,
+              era: 'micro',
+              kind: 'language',
+              origin: 'France',
+              summary:
+                'An interactive proof assistant begun in 1984 at INRIA Rocquencourt as an implementation of the Calculus of Constructions, first released in 1989 under the name Coq. It was renamed the Rocq Prover in 2025, and its team received the 2013 ACM Software System Award.',
+              children: [
+                {
+                  id: 'compcert',
+                  name: 'CompCert',
+                  year: 2005,
+                  era: 'modern',
+                  kind: 'concept',
+                  origin: 'France',
+                  summary:
+                    'A C compiler whose passes are proven in Rocq to preserve the meaning of the program, the first practically useful optimizing compiler with a complete machine checked proof of correctness. The project began at INRIA in 2005, and AbsInt has sold commercial licences since 2015.',
+                },
+              ],
             },
           ],
         },
@@ -718,6 +891,15 @@ export const languages: ComputerDatum = {
                   summary:
                     'The Comprehensive Perl Archive Network, conceived in 1993 and online since October 1995 to unify scattered Perl archives. It was modelled on the CTAN archive for TeX, and later package indexes such as PyPI are described by comparison with it.',
                 },
+                {
+                  id: 'raku',
+                  name: 'Raku',
+                  year: 2015,
+                  era: 'modern',
+                  kind: 'language',
+                  summary:
+                    'The language begun in 2000 as Perl 6 and first released on 25 December 2015, renamed Raku in 2019. It gave up compatibility with Perl to redesign the language.',
+                },
               ],
             },
           ],
@@ -733,6 +915,25 @@ export const languages: ComputerDatum = {
             'Guido van Rossum’s language, putting readability first. Indentation is part of the syntax; today it is the common language of data and machine learning.',
           facts: ['Indentation defines blocks', 'Became the default for scientific computing'],
           children: [
+            {
+              id: 'matplotlib',
+              name: 'Matplotlib',
+              year: 2003,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'John D. Hunter’s plotting library for Python, modelled on MATLAB’s plotting commands. SciPy and much of scientific Python draw their charts with it.',
+            },
+            {
+              id: 'scipy',
+              name: 'SciPy',
+              year: 2001,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'Travis Oliphant, Eric Jones and Pearu Peterson merged their Python modules into one package in 2001, with optimization, linear algebra, integration, signal processing and differential equation solvers. It is older than NumPy, and now builds on NumPy arrays.',
+            },
             {
               id: 'numpy',
               name: 'NumPy',
@@ -834,6 +1035,36 @@ export const languages: ComputerDatum = {
             'Brendan Eich wrote it at Netscape in ten days. Being the browser’s only language made it the most widely deployed runtime in the world.',
           children: [
             {
+              id: 'v8',
+              name: 'V8',
+              year: 2008,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'Denmark',
+              summary:
+                'The JavaScript engine Google hired Lars Bak to build for Chrome, released as open source on 2 September 2008, the day Chrome launched. It now runs WebAssembly too, and Node.js embeds it outside the browser.',
+            },
+            {
+              id: 'dart',
+              name: 'Dart',
+              year: 2011,
+              era: 'modern',
+              kind: 'language',
+              origin: 'USA',
+              summary:
+                'A class based, garbage collected language designed at Google by Lars Bak and Kasper Lund and announced in October 2011 for structured web programming. It compiles to machine code, JavaScript or WebAssembly, and Flutter apps are written in it.',
+            },
+            {
+              id: 'spidermonkey',
+              name: 'SpiderMonkey',
+              year: 1995,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'The first JavaScript engine, written by Brendan Eich at Netscape and later maintained as open source by Mozilla. It runs JavaScript and WebAssembly in Firefox and is embedded in MongoDB, Adobe Acrobat and GNOME.',
+            },
+            {
               id: 'nodejs',
               name: 'Node.js',
               year: 2009,
@@ -860,6 +1091,24 @@ export const languages: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A static analysis tool that flags problem patterns and style issues in JavaScript code, created by Nicholas C. Zakas and first released on 30 June 2013. Its rules can be configured and custom ones loaded, and with a plugin it also reads JSX and TypeScript.',
+            },
+            {
+              id: 'coffeescript',
+              name: 'CoffeeScript',
+              year: 2009,
+              era: 'modern',
+              kind: 'language',
+              summary:
+                'A language that compiles to JavaScript, adding Ruby and Python style sugar such as comprehensions and destructuring. Brendan Eich cited it in 2011 as an influence on his thinking about the future of JavaScript.',
+            },
+            {
+              id: 'ecmascript-2015',
+              name: 'ECMAScript 2015',
+              year: 2015,
+              era: 'modern',
+              kind: 'language',
+              summary:
+                'The sixth edition of the JavaScript standard, first called ES6 and finalized in June 2015. It added classes, modules, arrow functions and promises, and a new edition has come out every June since.',
             },
           ],
         },

@@ -283,7 +283,19 @@ export const telecom = group(
                 'tube',
                 'concept',
                 'Hedy Lamarr and George Antheil patented a way to switch frequencies to resist jamming. Spread spectrum later sits underneath Wi-Fi, Bluetooth and CDMA.',
-                { origin: 'USA' },
+                {
+                  origin: 'USA',
+                  children: [
+                    item(
+                      'lorawan',
+                      'LoRaWAN',
+                      2015,
+                      'modern',
+                      'network',
+                      'A low power, long range network for sensors that send small amounts of data over many kilometres, built on the LoRa chirp spread spectrum radio from Cycleo, which Semtech bought in 2012. The LoRa Alliance has managed the standard since 2015.',
+                    ),
+                  ],
+                },
               ),
             ],
           },
@@ -568,6 +580,15 @@ export const telecom = group(
           { origin: 'USA' },
         ),
         item(
+          'telegram',
+          'Telegram',
+          2013,
+          'modern',
+          'concept',
+          'A cloud based messaging service founded by Pavel and Nikolai Durov, launched for iOS on 14 August 2013 and for Android that October. Public channels and groups of up to 200,000 members make it part messenger, part broadcast medium.',
+          { origin: 'Russia / UAE' },
+        ),
+        item(
           'wechat',
           'WeChat',
           2011,
@@ -652,7 +673,20 @@ export const telecom = group(
                 'modern',
                 'network',
                 'Near field communication, from Sony and Philips, is a radio with a range of a few centimetres. It became tap to pay.',
-                { origin: 'Japan / Netherlands' },
+                {
+                  origin: 'Japan / Netherlands',
+                  children: [
+                    item(
+                      'apple-pay',
+                      'Apple Pay',
+                      2014,
+                      'modern',
+                      'concept',
+                      'Apple’s mobile payment service, launched on 20 October 2014. It talks to ordinary contactless terminals over NFC, so a phone or a watch can stand in for a card.',
+                      { origin: 'USA' },
+                    ),
+                  ],
+                },
               ),
             ],
           },

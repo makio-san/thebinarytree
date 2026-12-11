@@ -106,6 +106,16 @@ export const operatingSystems: ComputerDatum = {
           facts: ['Rewritten in C in 1973, making it portable', 'Pipes, a shell, a hierarchical file system'],
           children: [
             {
+              id: 'x-window-system',
+              name: 'X Window System',
+              year: 1984,
+              era: 'personal',
+              kind: 'os',
+              origin: 'USA',
+              summary:
+                "A network transparent windowing system from MIT's Project Athena, grown out of Stanford's W. The protocol has been at version 11 since September 1987, which is why most people call it X11.",
+            },
+            {
               id: 'research-unix-v6',
               name: 'Research Unix V6',
               year: 1975,
@@ -306,6 +316,15 @@ export const operatingSystems: ComputerDatum = {
                                 },
                               ],
                             },
+                            {
+                              id: 'launchd',
+                              name: 'launchd',
+                              year: 2005,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'Apple\'s service manager, written by Dave Zarzycki, which replaced BSD init and SystemStarter in Mac OS X Tiger on 29 April 2005. It registers daemons at boot and starts them only when they are needed.',
+                            },
                           ],
                         },
                       ],
@@ -356,6 +375,16 @@ export const operatingSystems: ComputerDatum = {
                             'The package format and package manager that Erik Troan and Marc Ewing wrote for Red Hat Linux in 1995. It became the baseline package format of the Linux Standard Base and is used by Fedora, openSUSE, CentOS and many other distributions.',
                         },
                         {
+                          id: 'gentoo',
+                          name: 'Gentoo Linux',
+                          year: 2002,
+                          era: 'modern',
+                          kind: 'os',
+                          origin: 'USA',
+                          summary:
+                            'A distribution that compiles its software from source on the user’s own machine, tuned to that hardware, through the Portage package system Daniel Robbins built after borrowing ideas from FreeBSD. Version 1.0 came out on 31 March 2002.',
+                        },
+                        {
                           id: 'slackware',
                           name: 'Slackware',
                           year: 1993,
@@ -380,6 +409,15 @@ export const operatingSystems: ComputerDatum = {
                               kind: 'os',
                               summary:
                                 'The distribution aimed at making Linux usable on the desktop, and very common on cloud servers too.',
+                            },
+                            {
+                              id: 'dpkg',
+                              name: 'dpkg',
+                              year: 1994,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'Debian\'s low level package tool, which installs and removes .deb files. Ian Murdock wrote the first version as a shell script in January 1994, and APT was later built on top of it.',
                             },
                           ],
                         },
@@ -534,6 +572,24 @@ export const operatingSystems: ComputerDatum = {
                           summary:
                             'A small, security minded Linux distribution first released in August 2005, which uses musl, BusyBox and OpenRC instead of glibc, GNU coreutils and systemd. Its size and quick start made it a common base for containers.',
                         },
+                        {
+                          id: 'arch-linux',
+                          name: 'Arch Linux',
+                          year: 2002,
+                          era: 'modern',
+                          kind: 'os',
+                          summary:
+                            'A minimal, rolling release distribution that Judd Vinet began in March 2002, inspired by CRUX. Known for its pacman package manager and the community Arch User Repository.',
+                        },
+                        {
+                          id: 'rust-for-linux',
+                          name: 'Rust for Linux',
+                          year: 2022,
+                          era: 'modern',
+                          kind: 'concept',
+                          summary:
+                            'The project to let kernel code be written in Rust as well as C. Announced in 2020 and merged by Torvalds in October 2022, it shipped its first Rust drivers in Linux 6.8 and stopped being experimental in December 2025.',
+                        },
                       ],
                     },
                   ],
@@ -547,6 +603,17 @@ export const operatingSystems: ComputerDatum = {
                   origin: 'USA',
                   summary:
                     'A Unix system call that changes the apparent root directory of a process, so a program cannot name files outside a chosen directory tree. It was introduced during the development of Version 7 Unix in 1979, and FreeBSD expanded the idea into the jail in 2000.',
+                  children: [
+                    {
+                      id: 'freebsd-jail',
+                      name: 'FreeBSD jail',
+                      year: 2000,
+                      era: 'modern',
+                      kind: 'concept',
+                      summary:
+                        'Operating system level virtualisation that splits one FreeBSD system into many isolated mini systems sharing one kernel. Poul-Henning Kamp committed it in 1999 after production use at a hosting provider, and it first shipped in FreeBSD 4.0 in 2000.',
+                    },
+                  ],
                 },
               ],
             },
@@ -619,6 +686,38 @@ export const operatingSystems: ComputerDatum = {
                   origin: 'USA',
                   summary:
                     'A distributed operating system that Bell Labs started in 1995 and released in 1996, to take ideas from Plan 9 to a wider range of devices and networks. Programs are written in Limbo and run on the Dis virtual machine.',
+                },
+              ],
+            },
+            {
+              id: 'mach',
+              name: 'Mach',
+              year: 1985,
+              era: 'network',
+              kind: 'os',
+              origin: 'USA',
+              summary:
+                'A kernel built at Carnegie Mellon as a replacement for the BSD Unix kernel, and one of the earliest microkernels. Its descendants sit inside GNU Hurd and the XNU kernel of macOS and iOS.',
+              children: [
+                {
+                  id: 'l4',
+                  name: 'L4',
+                  year: 1993,
+                  era: 'micro',
+                  kind: 'os',
+                  origin: 'Germany',
+                  summary:
+                    'A second generation microkernel Jochen Liedtke wrote in hand coded i386 assembly in 1993 to show that microkernels need not be slow. It was about twenty times faster than Mach, and its design was reimplemented many times as a family of kernels.',
+                },
+                {
+                  id: 'sel4',
+                  name: 'seL4',
+                  year: 2009,
+                  era: 'modern',
+                  kind: 'os',
+                  origin: 'Australia',
+                  summary:
+                    'A small capability based microkernel of the L4 family whose C implementation was proved correct against its formal specification by machine checked proof in 2009. It was released as open source in 2014.',
                 },
               ],
             },
@@ -803,6 +902,15 @@ export const operatingSystems: ComputerDatum = {
                           ],
                         },
                       ],
+                    },
+                    {
+                      id: 'windows-vista',
+                      name: 'Windows Vista',
+                      year: 2007,
+                      era: 'modern',
+                      kind: 'os',
+                      summary:
+                        'The direct successor to Windows XP, developed from 2001 under the code name Longhorn. It went to manufacturing in November 2006 and on sale on 30 January 2007.',
                     },
                   ],
                 },

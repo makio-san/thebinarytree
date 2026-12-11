@@ -264,6 +264,18 @@ export const mobile: ComputerDatum = {
               origin: 'Taiwan',
               summary:
                 'The first phone to run Android. The open platform model took most of the market within a few years.',
+              children: [
+                {
+                  id: 'samsung-galaxy-s',
+                  name: 'Samsung Galaxy S',
+                  year: 2010,
+                  era: 'modern',
+                  kind: 'device',
+                  origin: 'South Korea',
+                  summary:
+                    'The first phone of the Galaxy S line, an Android handset with a 4 inch Super AMOLED screen, released on 4 June 2010. The line made Samsung the largest maker of smartphones and the main rival to the iPhone.',
+                },
+              ],
             },
             {
               id: 'ipad',
@@ -275,6 +287,16 @@ export const mobile: ComputerDatum = {
               summary:
                 'Apple’s 9.7 inch touch screen tablet, announced on 27 January 2010 and on sale from 3 April. Microsoft’s Tablet PC had come nine years earlier; the iPad sold three million in its first 80 days.',
             },
+            {
+              id: 'siri',
+              name: 'Siri',
+              year: 2011,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A voice assistant spun off from SRI International in 2007, sold as a free iPhone app, bought by Apple in April 2010 and built into the iPhone 4S in October 2011. It made talking to a phone ordinary, and Google Now, Cortana and Alexa followed.',
+            },
           ],
         },
         {
@@ -285,6 +307,15 @@ export const mobile: ComputerDatum = {
           kind: 'component',
           summary:
             'An open standard for charging a phone by laying it on a pad, using magnetic induction. The Wireless Power Consortium launched Qi 1.0 in September 2010 with the first certified products, and by 2023 more than 350 manufacturers, Apple and Samsung among them, worked with it.',
+        },
+        {
+          id: 'windows-phone',
+          name: 'Windows Phone',
+          year: 2010,
+          era: 'mobile',
+          kind: 'os',
+          summary:
+            'Microsoft’s smartphone system, launched in October 2010 with Windows Phone 7 as the successor to Windows Mobile and Zune. Windows Phone 8 swapped its Windows CE based kernel for the Windows NT kernel in 2012.',
         },
       ],
     },
