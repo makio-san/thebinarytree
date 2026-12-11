@@ -451,6 +451,15 @@ export const languages: ComputerDatum = {
                               summary:
                                 'The 1999 revision of the C standard, ISO/IEC 9899:1999. It added long long, _Bool, variable length arrays, designated initializers and support for IEEE 754 floating point.',
                             },
+                            {
+                              id: 'c23',
+                              name: 'C23',
+                              year: 2024,
+                              era: 'modern',
+                              kind: 'language',
+                              summary:
+                                'The current C standard, ISO/IEC 9899:2024, published on 31 October 2024 after work that began in 2016 as C2x. It supersedes C17, and GCC supports it fully.',
+                            },
                           ],
                         },
                       ],
@@ -779,6 +788,28 @@ export const languages: ComputerDatum = {
               origin: 'UK',
               summary:
                 'A lazy, purely functional language by David Turner, the first purely functional language with commercial support. It strongly influenced Haskell and was released as open source in 2020.',
+            },
+            {
+              id: 'rocq',
+              name: 'Rocq (Coq)',
+              year: 1989,
+              era: 'micro',
+              kind: 'language',
+              origin: 'France',
+              summary:
+                'An interactive proof assistant begun in 1984 at INRIA Rocquencourt as an implementation of the Calculus of Constructions, first released in 1989 under the name Coq. It was renamed the Rocq Prover in 2025, and its team received the 2013 ACM Software System Award.',
+              children: [
+                {
+                  id: 'compcert',
+                  name: 'CompCert',
+                  year: 2005,
+                  era: 'modern',
+                  kind: 'concept',
+                  origin: 'France',
+                  summary:
+                    'A C compiler whose passes are proven in Rocq to preserve the meaning of the program, the first practically useful optimizing compiler with a complete machine checked proof of correctness. The project began at INRIA in 2005, and AbsInt has sold commercial licences since 2015.',
+                },
+              ],
             },
           ],
         },

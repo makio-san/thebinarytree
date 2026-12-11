@@ -486,6 +486,16 @@ export const foundations: ComputerDatum = {
             'George Dantzig’s method for linear programming: walk the corners of the feasible region until none is better. It grew out of his planning work for the US Army Air Force and took shape in mid-1947, once he added an objective function to the problem.',
         },
         {
+          id: 'regular-expression',
+          name: 'Regular Expression',
+          year: 1951,
+          era: 'theory',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'A notation for patterns in text. Stephen Cole Kleene introduced it in 1951 to describe regular languages, and it came into everyday use from 1968, when Ken Thompson built it into the QED editor.',
+        },
+        {
           id: 'hash-table',
           name: 'Hash Table',
           year: 1953,

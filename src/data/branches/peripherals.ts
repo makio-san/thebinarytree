@@ -109,6 +109,16 @@ export const peripherals: ComputerDatum = {
           summary:
             'A pointing device that is a ball turned in a socket, invented by Ralph Benjamin in 1946 for a Royal Navy radar plotting system. Ferranti Canada\'s DATAR system used one in 1952, built around a bowling ball.',
         },
+        {
+          id: 'braingate',
+          name: 'BrainGate',
+          year: 2004,
+          era: 'modern',
+          kind: 'device',
+          origin: 'USA',
+          summary:
+            'A brain implant from Brown University and Cyberkinetics that turns the firing of neurons into computer commands. In a clinical trial that began in 2004, a man with tetraplegia moved a cursor and opened email just by thinking, as reported in Nature in 2006.',
+        },
       ],
     },
     {
@@ -178,6 +188,15 @@ export const peripherals: ComputerDatum = {
           summary:
             'A light emitting diode whose emissive layer is an organic film, first made practical at Eastman Kodak in 1987. Each pixel makes its own light, so OLED screens need no backlight, unlike LCDs.',
         },
+        {
+          id: 'hdmi',
+          name: 'HDMI',
+          year: 2003,
+          era: 'modern',
+          kind: 'component',
+          summary:
+            'One digital cable for picture and sound between players, consoles, computers and screens, kept electrically compatible with DVI. Work on 1.0 began in April 2002, and it went on to replace composite, S-Video and VGA.',
+        },
       ],
     },
     {
@@ -215,6 +234,25 @@ export const peripherals: ComputerDatum = {
             'IBM 350 RAMAC: the size of two refrigerators, holding 3.75 MB. The start of random access persistent storage.',
           facts: ['Fifty 24 inch platters for 5 million characters', 'Leased for thousands of dollars a month'],
           children: [
+            {
+              id: 'scsi',
+              name: 'SCSI',
+              year: 1986,
+              era: 'personal',
+              kind: 'component',
+              origin: 'USA',
+              summary:
+                "A bus and command set for disks, tapes and scanners, standardised by ANSI as SCSI-1 in 1986 from Shugart's SASI of 1981. It ran servers and workstations for twenty years, and its commands live on in SAS and USB storage.",
+            },
+            {
+              id: 'serial-ata',
+              name: 'Serial ATA',
+              year: 2003,
+              era: 'modern',
+              kind: 'component',
+              summary:
+                "A thin seven wire serial link that replaced the wide parallel ATA ribbon for disks and optical drives. Announced in 2000; revision 1.0 and the first drive, Seagate's Barracuda SATA V, came in January 2003.",
+            },
             {
               id: 'winchester-drive',
               name: 'Winchester Drive',
@@ -410,6 +448,16 @@ export const peripherals: ComputerDatum = {
           ],
         },
       ],
+    },
+    {
+      id: 'thunderbolt',
+      name: 'Thunderbolt',
+      year: 2011,
+      era: 'modern',
+      kind: 'component',
+      origin: 'USA',
+      summary:
+        'PCI Express and DisplayPort on one cable with power, developed by Intel with Apple as Light Peak and first sold in the MacBook Pro on 24 February 2011. From version 3 it uses the USB-C connector.',
     },
     {
       id: 'buses',

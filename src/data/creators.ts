@@ -155,6 +155,8 @@ export const CREATORS: Record<string, string[]> = {
   wimp: ['Alan Kay', 'Larry Tesler', 'Dan Ingalls'],
   hypertext: ['Ted Nelson'],
 
+  scsi: ['Larry Boucher'],
+  hdmi: ['Hitachi', 'Panasonic', 'Sanyo', 'Philips', 'Silicon Image', 'Sony', 'Thomson', 'Toshiba'],
   // Personal computers
   'kenbak-1': ['John Blankenbaker'],
   'micral-n': ['François Gernelle', 'André Truong Trong Thi'],
@@ -231,6 +233,7 @@ export const CREATORS: Record<string, string[]> = {
   'mac-system-1': ['Andy Hertzfeld', 'Bill Atkinson', 'Bruce Horn', 'Steve Capps'],
   'amiga-os': ['Carl Sassenrath', 'R. J. Mical'],
   beos: ['Jean-Louis Gassée'],
+  'x-window-system': ['Bob Scheifler', 'Jim Gettys'],
   // Not the Gordon Bell of the PDP line: a namesake, hence the qualifier.
   qnx: ['Gordon Bell (QNX)', 'Dan Dodge'],
 
@@ -412,6 +415,7 @@ export const CREATORS: Record<string, string[]> = {
   docker: ['Solomon Hykes'],
   kubernetes: ['Joe Beda', 'Brendan Burns', 'Craig McLuckie'],
 
+  ftp: ['Abhay Bhushan'],
   // Cryptography and security
   vigenere: ['Giovan Battista Bellaso'],
   'one-time-pad': ['Gilbert Vernam', 'Joseph Mauborgne'],
@@ -429,10 +433,13 @@ export const CREATORS: Record<string, string[]> = {
   'password-hashing': ['Robert Morris', 'Ken Thompson'],
   'morris-worm': ['Robert Tappan Morris'],
   'buffer-overflow': ['James P. Anderson'],
+  cheri: ['Robert N. M. Watson', 'Simon W. Moore', 'Peter G. Neumann'],
   'two-factor': ['Kenneth Weiss'],
   'zero-trust': ['John Kindervag'],
   spectre: ['Jann Horn', 'Paul Kocher', 'Daniel Gruss', 'Moritz Lipp'],
 
+  kerberos: ['Steve Miller', 'Clifford Neuman'],
+  ssh: ['Tatu Ylönen'],
   // Games and consoles
   nimrod: ['John Makepeace Bennett', 'Raymond Stuart-Williams'],
   'tennis-for-two': ['William Higinbotham'],
@@ -541,6 +548,8 @@ export const CREATORS: Record<string, string[]> = {
   ebpf: ['Alexei Starovoitov', 'Daniel Borkmann'],
   finfet: ['Digh Hisamoto', 'Chenming Hu'],
 
+  'turing-test': ['Alan Turing'],
+  eliza: ['Joseph Weizenbaum'],
   // Open source, cloud and DevOps
   'gnu-project': ['Richard Stallman'],
   lilith: ['Niklaus Wirth', 'Richard Ohran'],
@@ -638,6 +647,8 @@ export const CREATORS: Record<string, string[]> = {
   svelte: ['Rich Harris'],
   ember: ['Yehuda Katz', 'Tom Dale'],
   webpack: ['Tobias Koppers'],
+  esbuild: ['Evan Wallace'],
+  'regular-expression': ['Stephen Cole Kleene'],
   vite: ['Evan You'],
   npm: ['Isaac Schlueter'],
   babel: ['Sebastian McKenzie'],
@@ -897,6 +908,12 @@ export const CREATORS: Record<string, string[]> = {
   cockroachdb: ['Spencer Kimball', 'Peter Mattis', 'Ben Darnell'],
   icq: ['Yair Goldfinger', 'Sefi Vigiser', 'Amnon Amir', 'Arik Vardi', 'Yossi Vardi'],
   lean: ['Leonardo de Moura'],
+  rocq: ['Thierry Coquand', 'Gérard Huet'],
+  compcert: ['Xavier Leroy'],
+  // Credited by the branch fixer, 2026-12-08, for nodes the run above added
+  'messaging-layer-security': ['Richard Barnes', 'Benjamin Beurdouche', 'Raphael Robert', 'Jon Millican', 'Emad Omara', 'Katriel Cohn-Gordon'],
+  wasi: ['Mozilla'],
+  braingate: ['Brown University', 'Cyberkinetics'],
   'tla-plus': ['Leslie Lamport'],
   'strassen-algorithm': ['Volker Strassen'],
   'kolmogorov-complexity': ['Andrey Kolmogorov'],
@@ -998,6 +1015,7 @@ export const CREATORS: Record<string, string[]> = {
   tmux: ['Nicholas Marriott'],
   'dragonfly-bsd': ['Matthew Dillon'],
   haproxy: ['Willy Tarreau'],
+  graalvm: ['Oracle'],
   frodokem: [
     'Erdem Alkim',
     'Joppe W. Bos',
