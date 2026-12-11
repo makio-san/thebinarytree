@@ -247,6 +247,15 @@ export const operatingSystems: ComputerDatum = {
                             },
                           ],
                         },
+                        {
+                          id: 'strace',
+                          name: 'strace',
+                          year: 1991,
+                          era: 'network',
+                          kind: 'concept',
+                          summary:
+                            'A utility that shows every system call and signal a running program makes, written for SunOS by Paul Kranenburg in 1991 and published early in 1992. It now lives on Linux, built on the kernel’s ptrace facility.',
+                        },
                       ],
                     },
                     {

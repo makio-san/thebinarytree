@@ -1011,6 +1011,19 @@ export const CREATORS: Record<string, string[]> = {
   pandoc: ['John MacFarlane'],
   nostr: ['fiatjaf'],
   cbor: ['Carsten Bormann', 'Paul Hoffman'],
+  powerpoint: ['Robert Gaskins', 'Tom Rudkin', 'Dennis Austin'],
+  'gnu-octave': ['John W. Eaton'],
+  'mesa-3d': ['Brian Paul'],
+  squeak: ['Alan Kay', 'Dan Ingalls', 'Adele Goldberg'],
+  jwt: ['Michael B. Jones', 'John Bradley', 'Nat Sakimura'],
+  tcpdump: ['Van Jacobson', 'Sally Floyd', 'Vern Paxson', 'Steven McCanne'],
+  strace: ['Paul Kranenburg'],
+  snort: ['Martin Roesch'],
+  nagios: ['Ethan Galstad'],
+  'varnish-cache': ['Poul-Henning Kamp'],
+  zeromq: ['Pieter Hintjens', 'Martin Sustrik'],
+  idris: ['Edwin Brady'],
+  lustre: ['Peter Braam'],
 }
 
 const NONE: readonly string[] = []

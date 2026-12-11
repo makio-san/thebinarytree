@@ -127,6 +127,15 @@ export const frontier: ComputerDatum = {
               summary:
                 'A switched fabric networking standard with very high throughput and very low latency, used to connect the nodes of supercomputers and their storage. It came from the 1999 merger of two competing designs, Future I/O and Next Generation I/O, and from 2014 to June 2016 it was the most used interconnect on the TOP500 list.',
             },
+            {
+              id: 'lustre',
+              name: 'Lustre',
+              year: 2003,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A parallel distributed file system for Linux clusters, begun by Peter Braam at Carnegie Mellon in 1999 and first used in production in March 2003 at Lawrence Livermore. Since 2005 at least half of the ten fastest supercomputers have run it.',
+            },
           ],
         },
         {
