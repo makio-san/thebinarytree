@@ -106,6 +106,16 @@ export const operatingSystems: ComputerDatum = {
           facts: ['Rewritten in C in 1973, making it portable', 'Pipes, a shell, a hierarchical file system'],
           children: [
             {
+              id: 'x-window-system',
+              name: 'X Window System',
+              year: 1984,
+              era: 'personal',
+              kind: 'os',
+              origin: 'USA',
+              summary:
+                "A network transparent windowing system from MIT's Project Athena, grown out of Stanford's W. The protocol has been at version 11 since September 1987, which is why most people call it X11.",
+            },
+            {
               id: 'research-unix-v6',
               name: 'Research Unix V6',
               year: 1975,
@@ -588,6 +598,15 @@ export const operatingSystems: ComputerDatum = {
                           kind: 'os',
                           summary:
                             'A minimal, rolling release distribution that Judd Vinet began in March 2002, inspired by CRUX. Known for its pacman package manager and the community Arch User Repository.',
+                        },
+                        {
+                          id: 'rust-for-linux',
+                          name: 'Rust for Linux',
+                          year: 2022,
+                          era: 'modern',
+                          kind: 'concept',
+                          summary:
+                            'The project to let kernel code be written in Rust as well as C. Announced in 2020 and merged by Torvalds in October 2022, it shipped its first Rust drivers in Linux 6.8 and stopped being experimental in December 2025.',
                         },
                       ],
                     },

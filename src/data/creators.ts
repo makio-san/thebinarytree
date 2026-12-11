@@ -155,6 +155,8 @@ export const CREATORS: Record<string, string[]> = {
   wimp: ['Alan Kay', 'Larry Tesler', 'Dan Ingalls'],
   hypertext: ['Ted Nelson'],
 
+  scsi: ['Larry Boucher'],
+  hdmi: ['Hitachi', 'Panasonic', 'Sanyo', 'Philips', 'Silicon Image', 'Sony', 'Thomson', 'Toshiba'],
   // Personal computers
   'kenbak-1': ['John Blankenbaker'],
   'micral-n': ['François Gernelle', 'André Truong Trong Thi'],
@@ -231,6 +233,7 @@ export const CREATORS: Record<string, string[]> = {
   'mac-system-1': ['Andy Hertzfeld', 'Bill Atkinson', 'Bruce Horn', 'Steve Capps'],
   'amiga-os': ['Carl Sassenrath', 'R. J. Mical'],
   beos: ['Jean-Louis Gassée'],
+  'x-window-system': ['Bob Scheifler', 'Jim Gettys'],
   // Not the Gordon Bell of the PDP line: a namesake, hence the qualifier.
   qnx: ['Gordon Bell (QNX)', 'Dan Dodge'],
 
@@ -412,6 +415,7 @@ export const CREATORS: Record<string, string[]> = {
   docker: ['Solomon Hykes'],
   kubernetes: ['Joe Beda', 'Brendan Burns', 'Craig McLuckie'],
 
+  ftp: ['Abhay Bhushan'],
   // Cryptography and security
   vigenere: ['Giovan Battista Bellaso'],
   'one-time-pad': ['Gilbert Vernam', 'Joseph Mauborgne'],
@@ -429,10 +433,13 @@ export const CREATORS: Record<string, string[]> = {
   'password-hashing': ['Robert Morris', 'Ken Thompson'],
   'morris-worm': ['Robert Tappan Morris'],
   'buffer-overflow': ['James P. Anderson'],
+  cheri: ['Robert N. M. Watson', 'Simon W. Moore', 'Peter G. Neumann'],
   'two-factor': ['Kenneth Weiss'],
   'zero-trust': ['John Kindervag'],
   spectre: ['Jann Horn', 'Paul Kocher', 'Daniel Gruss', 'Moritz Lipp'],
 
+  kerberos: ['Steve Miller', 'Clifford Neuman'],
+  ssh: ['Tatu Ylönen'],
   // Games and consoles
   nimrod: ['John Makepeace Bennett', 'Raymond Stuart-Williams'],
   'tennis-for-two': ['William Higinbotham'],
@@ -541,6 +548,8 @@ export const CREATORS: Record<string, string[]> = {
   ebpf: ['Alexei Starovoitov', 'Daniel Borkmann'],
   finfet: ['Digh Hisamoto', 'Chenming Hu'],
 
+  'turing-test': ['Alan Turing'],
+  eliza: ['Joseph Weizenbaum'],
   // Open source, cloud and DevOps
   'gnu-project': ['Richard Stallman'],
   lilith: ['Niklaus Wirth', 'Richard Ohran'],
@@ -897,6 +906,12 @@ export const CREATORS: Record<string, string[]> = {
   cockroachdb: ['Spencer Kimball', 'Peter Mattis', 'Ben Darnell'],
   icq: ['Yair Goldfinger', 'Sefi Vigiser', 'Amnon Amir', 'Arik Vardi', 'Yossi Vardi'],
   lean: ['Leonardo de Moura'],
+  rocq: ['Thierry Coquand', 'Gérard Huet'],
+  compcert: ['Xavier Leroy'],
+  // Credited by the branch fixer, 2026-12-08, for nodes the run above added
+  'messaging-layer-security': ['Richard Barnes', 'Benjamin Beurdouche', 'Raphael Robert', 'Jon Millican', 'Emad Omara', 'Katriel Cohn-Gordon'],
+  wasi: ['Mozilla'],
+  braingate: ['Brown University', 'Cyberkinetics'],
   'tla-plus': ['Leslie Lamport'],
   'strassen-algorithm': ['Volker Strassen'],
   'kolmogorov-complexity': ['Andrey Kolmogorov'],
@@ -949,6 +964,22 @@ export const CREATORS: Record<string, string[]> = {
   'apache-solr': ['Yonik Seeley'],
   openid: ['Brad Fitzpatrick'],
   'mistral-ai': ['Arthur Mensch', 'Guillaume Lample', 'Timothée Lacroix'],
+  // Added by the lineage curator, 2026-12-01 (second run)
+  'retrieval-augmented-generation': ['Patrick Lewis', 'Ethan Perez', 'Aleksandra Piktus', 'Fabio Petroni', 'Vladimir Karpukhin', 'Naman Goyal', 'Heinrich Küttler', 'Mike Lewis', 'Wen-tau Yih', 'Tim Rocktäschel', 'Sebastian Riedel', 'Douwe Kiela'],
+  'chain-of-thought': ['Jason Wei', 'Xuezhi Wang', 'Dale Schuurmans', 'Maarten Bosma', 'Brian Ichter', 'Fei Xia', 'Ed Chi', 'Quoc Le', 'Denny Zhou'],
+  flashattention: ['Tri Dao', 'Daniel Y. Fu', 'Stefano Ermon', 'Atri Rudra', 'Christopher Ré'],
+  vllm: ['Woosuk Kwon', 'Zhuohan Li', 'Siyuan Zhuang', 'Ying Sheng', 'Lianmin Zheng', 'Cody Hao Yu', 'Joseph E. Gonzalez', 'Hao Zhang', 'Ion Stoica'],
+  argon2: ['Alex Biryukov', 'Daniel Dinu', 'Dmitry Khovratovich'],
+  elm: ['Evan Czaplicki'],
+  typst: ['Laurenz Mädje', 'Martin Haug'],
+  'hindley-milner': ['J. Roger Hindley', 'Robin Milner', 'Luis Damas'],
+  // Credited by the branch fixer, 2026-12-08, for nodes the run above added
+  'sha-1': ['National Security Agency'],
+  totp: ["David M'Raihi", 'Salah Machani', 'Mingliang Pei', 'Johan Rydell'],
+  'ml-dsa': ['Léo Ducas', 'Tancrède Lepoint', 'Vadim Lyubashevsky', 'Peter Schwabe', 'Gregor Seiler', 'Damien Stehlé'],
+  'rust-for-linux': ['Miguel Ojeda'],
+  'gpt-4': ['OpenAI'],
+  'gpt-5': ['OpenAI'],
   mirai: ['Paras Jha', 'Josiah White', 'Dalton Norman'],
   'certificate-transparency': ['Ben Laurie', 'Adam Langley', 'Emilia Kasper'],
   'mixture-of-experts': ['Robert A. Jacobs', 'Michael I. Jordan', 'Steven J. Nowlan', 'Geoffrey Hinton'],
@@ -977,6 +1008,18 @@ export const CREATORS: Record<string, string[]> = {
   muzero: ['DeepMind'],
   aim: ['AOL'],
   'language-server-protocol': ['Microsoft', 'Red Hat', 'Codenvy'],
+  // Scout inboxes 2026-12-08 (second run, remainder) and 2026-12-10
+  dropout: ['Geoffrey Hinton', 'Nitish Srivastava', 'Alex Krizhevsky', 'Ilya Sutskever', 'Ruslan Salakhutdinov'],
+  'batch-normalization': ['Sergey Ioffe', 'Christian Szegedy'],
+  'u-net': ['Olaf Ronneberger', 'Philipp Fischer', 'Thomas Brox'],
+  yolo: ['Joseph Redmon'],
+  faiss: ['Hervé Jégou', 'Matthijs Douze', 'Jeff Johnson'],
+  winamp: ['Justin Frankel', 'Dmitry Boldyrev'],
+  lz4: ['Yann Collet'],
+  snappy: ['Jeffrey Dean', 'Sanjay Ghemawat', 'Steinar H. Gunderson'],
+  pandoc: ['John MacFarlane'],
+  nostr: ['fiatjaf'],
+  cbor: ['Carsten Bormann', 'Paul Hoffman'],
 }
 
 const NONE: readonly string[] = []

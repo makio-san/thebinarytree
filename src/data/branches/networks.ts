@@ -71,6 +71,16 @@ export const networks: ComputerDatum = {
       facts: ['First four nodes: UCLA, SRI, UCSB, Utah', 'Interface Message Processors as the network layer'],
       children: [
         {
+          id: 'ftp',
+          name: 'File Transfer Protocol',
+          year: 1971,
+          era: 'network',
+          kind: 'network',
+          origin: 'USA',
+          summary:
+            'Abhay Bhushan specified it in RFC 114 in April 1971, which makes it one of the oldest application protocols still in use. It moved to TCP/IP in 1980, and its current form, RFC 959, dates from 1985.',
+        },
+        {
           id: 'project-gutenberg',
           name: 'Project Gutenberg',
           year: 1971,
@@ -269,6 +279,15 @@ export const networks: ComputerDatum = {
                   kind: 'network',
                   summary:
                     'A decentralized login standard that Brad Fitzpatrick, creator of LiveJournal, developed in May 2005, letting one identity provider sign a user in to many unrelated sites. OpenID Connect later rebuilt it as a layer on top of OAuth 2.0.',
+                },
+                {
+                  id: 'saml',
+                  name: 'SAML',
+                  year: 2002,
+                  era: 'modern',
+                  kind: 'network',
+                  summary:
+                    'The Security Assertion Markup Language, an XML standard for an identity provider to tell a service who a user is. SAML 1.0 became an OASIS Standard in November 2002, and version 2.0 in 2005 made it the usual way to sign in to business software in the cloud.',
                 },
               ],
             },
@@ -939,6 +958,16 @@ export const networks: ComputerDatum = {
                   origin: 'USA',
                   summary:
                     'A container orchestrator derived from Google’s internal systems, and now the standard way to run distributed applications.',
+                },
+                {
+                  id: 'gvisor',
+                  name: 'gVisor',
+                  year: 2018,
+                  era: 'modern',
+                  kind: 'os',
+                  origin: 'USA',
+                  summary:
+                    'Google’s open source container sandbox, released on 2 May 2018. Written in Go, it intercepts a container’s system calls and implements much of the Linux interface itself, so they do not reach the host kernel directly.',
                 },
               ],
             },

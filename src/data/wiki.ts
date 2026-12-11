@@ -166,6 +166,7 @@ export const WIKI_TITLES: Record<string, string> = {
   touchscreen: 'Touchscreen',
   'multi-touch': 'Multi-touch',
   barcode: 'Barcode',
+  braingate: 'BrainGate',
   'crt-display': 'Cathode-ray tube',
   'bitmap-display': 'Framebuffer',
   'lcd-display': 'Liquid-crystal display',
@@ -188,6 +189,10 @@ export const WIKI_TITLES: Record<string, string> = {
   hypertext: 'Hypertext',
   'command-line': 'Command-line interface',
 
+  scsi: 'SCSI',
+  'serial-ata': 'SATA',
+  hdmi: 'HDMI',
+  thunderbolt: 'Thunderbolt (interface)',
   // Personal computers
   'kenbak-1': 'Kenbak-1',
   'micral-n': "Intel 8008",
@@ -238,6 +243,7 @@ export const WIKI_TITLES: Record<string, string> = {
   'sgi-iris': 'Silicon Graphics',
   'symbolics-lisp-machine': "Lisp machine",
 
+  firewire: 'FireWire',
   // Operating systems
   'gm-naa-io': "IBM 704",
   ctss: 'Compatible Time-Sharing System',
@@ -293,6 +299,7 @@ export const WIKI_TITLES: Record<string, string> = {
   beos: 'BeOS',
   qnx: 'QNX',
 
+  'x-window-system': 'X Window System',
   // Programming languages
   assembly: 'Assembly language',
   'a-0': "Grace Hopper",
@@ -405,6 +412,7 @@ export const WIKI_TITLES: Record<string, string> = {
   docker: 'Docker (software)',
   kubernetes: 'Kubernetes',
 
+  ftp: 'File Transfer Protocol',
   // Portable and mobile
   dynabook: "Alan Kay",
   'ibm-5100': 'IBM 5100',
@@ -426,12 +434,14 @@ export const WIKI_TITLES: Record<string, string> = {
   iphone: 'IPhone (1st generation)',
   'app-store': 'App Store (Apple)',
   'htc-dream': 'HTC Dream',
+  'samsung-galaxy-s': 'Samsung Galaxy S (1st generation)',
   ipad: 'IPad (1st generation)',
   'ubiquitous-computing': 'Ubiquitous computing',
   'apple-watch': 'Apple Watch',
   'raspberry-pi': 'Raspberry Pi',
   arduino: 'Arduino',
 
+  siri: 'Siri',
   // Supercomputing, graphics, and AI
   'cdc-6600': 'CDC 6600',
   'cdc-7600': 'CDC 7600',
@@ -508,6 +518,8 @@ export const WIKI_TITLES: Record<string, string> = {
   finfet: 'Fin field-effect transistor',
   'euv-lithography': 'EUV lithography',
 
+  'turing-test': 'Turing test',
+  eliza: 'ELIZA',
   // Data and databases
   isam: "IBM 305 RAMAC",
   ims: 'IBM Information Management System',
@@ -620,12 +632,15 @@ export const WIKI_TITLES: Record<string, string> = {
   'morris-worm': "Robert Tappan Morris",
   stuxnet: 'Stuxnet',
   'buffer-overflow': 'Buffer overflow',
+  cheri: 'Capability Hardware Enhanced RISC Instructions',
   firewall: 'Firewall (computing)',
   sandbox: 'Sandbox (computer security)',
   'two-factor': 'Multi-factor authentication',
   'zero-trust': 'Zero trust architecture',
   spectre: 'Spectre (security vulnerability)',
 
+  kerberos: 'Kerberos (protocol)',
+  ssh: 'SSH',
   // Games and consoles
   nimrod: 'Nimrod (computer)',
   'tennis-for-two': 'Tennis for Two',
@@ -822,6 +837,7 @@ export const WIKI_TITLES: Record<string, string> = {
   'color-television': 'Color television',
   radar: 'Radar',
   'frequency-hopping': 'Frequency-hopping spread spectrum',
+  lorawan: 'LoRaWAN',
   sputnik: 'Sputnik 1',
   telstar: 'Telstar',
   'early-bird': 'Intelsat I',
@@ -1143,6 +1159,7 @@ export const WIKI_TITLES: Record<string, string> = {
   'support-vector-machine': 'Support vector machine',
   webrtc: 'WebRTC',
   'signal-protocol': 'Signal Protocol',
+  'messaging-layer-security': 'Messaging Layer Security',
   ext4: 'Ext4',
   tsmc: 'TSMC',
 
@@ -1262,6 +1279,8 @@ export const WIKI_TITLES: Record<string, string> = {
   icq: 'ICQ',
   nat: 'Network address translation',
   lean: 'Lean (proof assistant)',
+  rocq: 'Rocq',
+  compcert: 'CompCert',
   'tla-plus': 'TLA+',
   cpan: 'CPAN',
   'strassen-algorithm': 'Strassen algorithm',
@@ -1342,6 +1361,25 @@ export const WIKI_TITLES: Record<string, string> = {
   loongson: 'Loongson',
   'mistral-ai': 'Mistral AI',
   'intellij-idea': 'IntelliJ IDEA',
+  // Added by the lineage curator, 2026-12-01 (second run)
+  'gpt-4': 'GPT-4',
+  'gpt-5': 'GPT-5',
+  'retrieval-augmented-generation': 'Retrieval-augmented generation',
+  'chain-of-thought': 'Prompt engineering',
+  agent2agent: 'Agent2Agent',
+  'alphafold-3': 'AlphaFold',
+  'sha-1': 'SHA-1',
+  argon2: 'Argon2',
+  totp: 'Time-based one-time password',
+  'ml-dsa': 'ML-DSA',
+  saml: 'Security Assertion Markup Language',
+  swiftui: 'SwiftUI',
+  'jetpack-compose': 'Jetpack Compose',
+  elm: 'Elm (programming language)',
+  typst: 'Typst',
+  'hindley-milner': 'Hindley-Milner type system',
+  'rust-for-linux': 'Rust for Linux',
+  'open-source-ai-definition': 'Open Source Initiative',
   'xz-utils-backdoor': 'XZ Utils backdoor',
   mirai: 'Mirai (malware)',
   notpetya: '2017 Ukraine ransomware attacks',
@@ -1386,6 +1424,22 @@ export const WIKI_TITLES: Record<string, string> = {
   'unity-engine': 'Unity (game engine)',
   wii: 'Wii',
   'crowdstrike-outage': '2024 CrowdStrike-related IT outages',
+  dropout: 'Dropout (neural networks)',
+  'batch-normalization': 'Batch normalization',
+  'u-net': 'U-Net',
+  yolo: 'You Only Look Once',
+  faiss: 'FAISS',
+  winamp: 'Winamp',
+  lz4: 'LZ4 (compression algorithm)',
+  snappy: 'Snappy (compression)',
+  'apple-neural-engine': 'Neural Engine',
+  'apple-pay': 'Apple Pay',
+  pandoc: 'Pandoc',
+  gvisor: 'GVisor',
+  nostr: 'Nostr',
+  'apache-avro': 'Apache Avro',
+  cbor: 'CBOR',
+  influxdb: 'InfluxDB',
 }
 
 /**

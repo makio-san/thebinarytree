@@ -120,6 +120,16 @@ export const security: ComputerDatum = {
             },
           ],
         },
+        {
+          id: 'kerberos',
+          name: 'Kerberos',
+          year: 1989,
+          era: 'network',
+          kind: 'network',
+          origin: 'USA',
+          summary:
+            'Ticket based network login built at MIT for Project Athena on the Needham and Schroeder protocol. Version 4, the first public one, came out in January 1989; version 5 is the default sign in for Windows domains.',
+        },
       ],
     },
     {
@@ -148,6 +158,17 @@ export const security: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A cryptographic protocol for end to end encrypted messaging and calls. Trevor Perrin and Moxie Marlinspike started it at Open Whisper Systems in 2013 for the TextSecure app, which became Signal, and WhatsApp later adopted it. Its handshake is built on elliptic curve Diffie-Hellman.',
+              children: [
+                {
+                  id: 'messaging-layer-security',
+                  name: 'Messaging Layer Security',
+                  year: 2023,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'An IETF standard for end to end encrypted group messaging, published as RFC 9420 in July 2023. It is built for groups of tens of thousands of members using many devices each, where pairwise Signal style sessions stop scaling.',
+                },
+              ],
             },
           ],
         },
@@ -179,6 +200,17 @@ export const security: ComputerDatum = {
                   kind: 'concept',
                   summary:
                     'Public append only logs of every certificate a trusted authority issues, so a wrongly issued one can be spotted. Ben Laurie, Adam Langley and Emilia Kasper began the work at Google in 2011 after the DigiNotar compromise, and it was published as RFC 6962 in 2013.',
+                  children: [
+                    {
+                      id: 'sigstore',
+                      name: 'Sigstore',
+                      year: 2021,
+                      era: 'modern',
+                      kind: 'concept',
+                      summary:
+                        'A free signing service for open source software, announced by the Linux Foundation in March 2021 with Red Hat, Google and Purdue University as founding members. It swaps long lived signing keys for short lived certificates tied to an identity and records every signature in a public transparency log.',
+                    },
+                  ],
                 },
               ],
             },
@@ -254,6 +286,15 @@ export const security: ComputerDatum = {
                 'A key encapsulation mechanism built on a lattice problem, submitted to NIST as Kyber in 2017. It won the competition for the first post-quantum standard and was published as FIPS 203 in August 2024.',
             },
             {
+              id: 'ml-dsa',
+              name: 'ML-DSA',
+              year: 2024,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'The lattice based signature scheme NIST standardised as FIPS 204 in August 2024, from the Dilithium submission of 2017. It is one of the first signature algorithms meant to survive a quantum computer.',
+            },
+            {
               id: 'slh-dsa',
               name: 'SLH-DSA (SPHINCS+)',
               year: 2024,
@@ -272,6 +313,16 @@ export const security: ComputerDatum = {
           kind: 'concept',
           summary:
             'A W3C Recommendation since March 2019 for signing in to websites with a public key credential held by the device instead of a password. The credentials came to be called passkeys.',
+        },
+        {
+          id: 'ssh',
+          name: 'Secure Shell (SSH)',
+          year: 1995,
+          era: 'network',
+          kind: 'network',
+          origin: 'Finland',
+          summary:
+            'Encrypted remote login that Tatu Ylönen designed in 1995 to replace Telnet, rsh and rlogin, which sent passwords in the clear. SSH-2 became an IETF standard in 2006, and it is now the default way to reach a remote machine.',
         },
       ],
     },
@@ -319,6 +370,28 @@ export const security: ComputerDatum = {
           kind: 'concept',
           summary:
             'Store a slow, salted hash rather than the password. Unix crypt introduced the salt; bcrypt and its successors added deliberate slowness.',
+          children: [
+            {
+              id: 'argon2',
+              name: 'Argon2',
+              year: 2015,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'Luxembourg',
+              summary:
+                'A memory hard password hashing function from the University of Luxembourg that won the Password Hashing Competition in 2015. It fills a large block of memory so that guessing passwords on GPUs costs more, and RFC 9106 recommends its Argon2id variant.',
+            },
+          ],
+        },
+        {
+          id: 'sha-1',
+          name: 'SHA-1',
+          year: 1995,
+          era: 'network',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'The 160 bit hash designed by the NSA and published by NIST as FIPS 180-1 in 1995, revising a 1993 version the NSA withdrew. It was everywhere for two decades, a practical collision was shown in 2017, and NIST wants it gone by 2030.',
         },
       ],
     },
@@ -444,6 +517,16 @@ export const security: ComputerDatum = {
               summary:
                 'A framework for developing and running exploit code against a remote machine, started by H. D. Moore in 2003 as a portable network tool in Perl and later rewritten in Ruby. Now owned by Rapid7, it is used for penetration testing and for writing intrusion detection signatures.',
             },
+            {
+              id: 'cheri',
+              name: 'CHERI',
+              year: 2010,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'England',
+              summary:
+                'Capability hardware from the University of Cambridge and SRI International that gives every pointer its own bounds and permissions, so the processor itself stops the memory errors behind most C and C++ vulnerabilities. DARPA has funded it since 2010, and it has been added to MIPS, Arm and RISC-V.',
+            },
           ],
         },
         {
@@ -502,6 +585,15 @@ export const security: ComputerDatum = {
               origin: 'Sweden',
               summary:
                 'A USB key from Yubico, the Stockholm company Stina and Jakob Ehrensvärd founded, first shown at the RSA Conference in April 2008. It made a physical second factor cheap, and later models carry FIDO2.',
+            },
+            {
+              id: 'totp',
+              name: 'Time-Based One-Time Password',
+              year: 2011,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A code that changes every 30 seconds, computed from a shared secret and the current time. It extends the counter based HOTP algorithm and became RFC 6238 in May 2011. It is what most authenticator apps show.',
             },
           ],
         },

@@ -172,6 +172,17 @@ export const tools: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A portable, sandboxed binary instruction format. Compiled languages in the browser at near-native speed, and increasingly outside it.',
+              children: [
+                {
+                  id: 'wasi',
+                  name: 'WASI',
+                  year: 2019,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'The WebAssembly System Interface, a portable set of system calls that lets WebAssembly run outside the browser. Mozilla announced the standardization effort in March 2019.',
+                },
+              ],
             },
             {
               id: 'mlir',
@@ -288,6 +299,18 @@ export const tools: ComputerDatum = {
               origin: 'USA',
               summary:
                 'Leslie Lamport’s macros on top of TeX, written at SRI International in the early 1980s, so authors mark up structure and TeX handles the layout. Most mathematics and computer science papers are still written in it.',
+              children: [
+                {
+                  id: 'typst',
+                  name: 'Typst',
+                  year: 2023,
+                  era: 'modern',
+                  kind: 'language',
+                  origin: 'Germany',
+                  summary:
+                    'A markup based typesetting system meant to be as capable as LaTeX and much easier to learn. It began as two master’s theses at TU Berlin, and its compiler was released as open source in March 2023.',
+                },
+              ],
             },
           ],
         },
@@ -549,6 +572,17 @@ export const tools: ComputerDatum = {
           origin: 'USA',
           summary:
             'A subset of JavaScript literals used as a data format. It won over XML by being small enough to read and write by hand.',
+          children: [
+            {
+              id: 'cbor',
+              name: 'CBOR',
+              year: 2013,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'Concise Binary Object Representation, a binary format loosely based on JSON and published as RFC 7049 in October 2013. It is a data layer of CoAP for small devices and of the protocol FIDO2 security keys speak.',
+            },
+          ],
         },
         {
           id: 'yaml',
