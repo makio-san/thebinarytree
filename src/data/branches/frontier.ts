@@ -757,6 +757,16 @@ export const frontier: ComputerDatum = {
                                     'A framework for Python and JavaScript that wires large language models into applications, for document analysis, chatbots and code analysis. Harrison Chase launched it as an open source project in October 2022, while working at the startup Robust Intelligence.',
                                 },
                                 {
+                                  id: 'gpt-2',
+                                  name: 'GPT-2',
+                                  year: 2019,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  origin: 'USA',
+                                  summary:
+                                    'OpenAI’s second GPT model, a direct scale up of the first with ten times the parameters and data, trained on 8 million web pages. It was released in stages through 2019, ending with the full 1.5 billion parameter model in November.',
+                                },
+                                {
                                   id: 'mistral-ai',
                                   name: 'Mistral AI',
                                   year: 2023,
@@ -941,7 +951,26 @@ export const frontier: ComputerDatum = {
                   summary:
                     'A technique from Google that learns a vector for each word from the words around it, so that words used alike land close together. It was cheap enough to train on very large text corpora, which made word embeddings common in language processing.',
                 },
+                {
+                  id: 'variational-autoencoder',
+                  name: 'Variational Autoencoder',
+                  year: 2013,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'Diederik Kingma and Max Welling’s network that encodes each input as a probability distribution rather than a single point, and decodes samples drawn from it. That turned the autoencoder into a generative model.',
+                },
               ],
+            },
+            {
+              id: 'hopfield-network',
+              name: 'Hopfield Network',
+              year: 1982,
+              era: 'micro',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A recurrent network in which every neuron connects to every other, and stored patterns are recalled by settling into low points of an energy function. John Hopfield’s 1982 paper borrowed the method from the physics of spin glasses.',
             },
             {
               id: 'support-vector-machine',
@@ -1081,6 +1110,15 @@ export const frontier: ComputerDatum = {
           origin: 'Canada',
           summary:
             'A Python library and optimizing compiler for array math that runs on CPU or GPU, developed from 2007 at the Montreal Institute for Learning Algorithms. In September 2017 the lab said major development would end with version 1.0, and the code lives on in the Aesara and PyTensor forks.',
+        },
+        {
+          id: 'xgboost',
+          name: 'XGBoost',
+          year: 2014,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'An open source gradient boosting library that began as a research project by Tianqi Chen. In the mid 2010s it was the method behind many winning entries in machine learning competitions.',
         },
         {
           id: 'dropout',
