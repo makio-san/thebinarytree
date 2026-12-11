@@ -604,6 +604,16 @@ export const games: ComputerDatum = {
           summary:
             'Valve’s compatibility layer, built with CodeWeavers on a patched Wine, that runs Windows games on Linux through Steam Play. First released on 21 August 2018, it made Linux gaming and the Steam Deck practical.',
         },
+        {
+          id: 'steam-deck',
+          name: 'Steam Deck',
+          year: 2022,
+          era: 'modern',
+          kind: 'device',
+          origin: 'USA',
+          summary:
+            'Valve’s handheld gaming computer, released in February 2022, with a custom AMD chip and the Linux based SteamOS. Proton lets it play Windows games from the Steam store.',
+        },
       ],
     },
   ],

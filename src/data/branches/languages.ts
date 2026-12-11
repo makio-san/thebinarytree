@@ -442,6 +442,15 @@ export const languages: ComputerDatum = {
                               summary:
                                 'The 1999 revision of the C standard, ISO/IEC 9899:1999. It added long long, _Bool, variable length arrays, designated initializers and support for IEEE 754 floating point.',
                             },
+                            {
+                              id: 'c23',
+                              name: 'C23',
+                              year: 2024,
+                              era: 'modern',
+                              kind: 'language',
+                              summary:
+                                'The current C standard, ISO/IEC 9899:2024, published on 31 October 2024 after work that began in 2016 as C2x. It supersedes C17, and GCC supports it fully.',
+                            },
                           ],
                         },
                       ],

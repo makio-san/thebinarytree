@@ -647,6 +647,8 @@ export const CREATORS: Record<string, string[]> = {
   svelte: ['Rich Harris'],
   ember: ['Yehuda Katz', 'Tom Dale'],
   webpack: ['Tobias Koppers'],
+  esbuild: ['Evan Wallace'],
+  'regular-expression': ['Stephen Cole Kleene'],
   vite: ['Evan You'],
   npm: ['Isaac Schlueter'],
   babel: ['Sebastian McKenzie'],
