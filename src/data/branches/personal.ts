@@ -27,7 +27,7 @@ export const personal: ComputerDatum = {
           kind: 'machine',
           origin: 'USA',
           summary:
-            'It had no microprocessor; its logic was discrete. Generally counted as the first personal computer, with around 40 sold.',
+            'It had no microprocessor; its logic was discrete. Generally counted as the first personal computer; only 44 were sold.',
         },
         {
           id: 'micral-n',
@@ -375,7 +375,7 @@ export const personal: ComputerDatum = {
                   origin: 'USA',
                   summary:
                     'The best selling single computer model in history. Its SID sound chip and hardware sprites produced a whole game and demo culture.',
-                  facts: ['Estimates run from 12 to 17 million units', '64 KB of memory, 6510 processor'],
+                  facts: ['Estimates run from 12.5 to 17 million units', '64 KB of memory, 6510 processor'],
                 },
                 {
                   id: 'amiga-1000',
