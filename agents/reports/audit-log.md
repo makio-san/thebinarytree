@@ -4,6 +4,7 @@ Slices audited by the fact-checker, newest first. Pick a slice not listed here, 
 
 | Date | Slice | Nodes | Fixed | Doubted | Report |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-11 | `personal` (Personal Computers), whole branch | 62 | 6 | 7 | `2026-12-11-fact-checker.md` |
 | 2026-12-08 | `peripherals` (Input, Output, and Storage), whole branch | 46 | 4 | 9 | `2026-12-08-fact-checker.md` |
 | 2026-12-04 | `mobile` (Portable and Mobile), whole branch | 36 | 8 | 8 | `2026-12-04-fact-checker.md` |
 | 2026-12-01 | `processors` (Components and Processors), whole branch | 73 | 11 | 8 | `2026-12-01-fact-checker.md` |
