@@ -1256,6 +1256,8 @@ export const WIKI_TITLES: Record<string, string> = {
   godot: 'Godot (game engine)',
   kinect: 'Kinect',
   'cerebras-wse': 'Cerebras Systems',
+  'macintosh-plus': 'Macintosh Plus',
+  uclinux: 'UClinux',
   bioinformatics: 'Bioinformatics',
   'dayhoff-atlas': 'Margaret Oakley Dayhoff',
   'pam-matrix': 'Point accepted mutation',

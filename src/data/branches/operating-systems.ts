@@ -366,6 +366,15 @@ export const operatingSystems: ComputerDatum = {
                       ],
                       children: [
                         {
+                          id: 'uclinux',
+                          name: 'μClinux',
+                          year: 1998,
+                          era: 'modern',
+                          kind: 'os',
+                          summary:
+                            'Linux for microcontrollers without a memory management unit. D. Jeff Dionne and Kenneth Albanowski first ran it on the DragonBall processors of the PalmPilot, and from kernel 2.5.46 in 2002 its core lives in the mainline kernel as the NOMMU option.',
+                        },
+                        {
                           id: 'rpm',
                           name: 'RPM Package Manager',
                           year: 1995,

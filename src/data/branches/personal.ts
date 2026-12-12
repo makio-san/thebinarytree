@@ -254,6 +254,16 @@ export const personal: ComputerDatum = {
                     'A fast serial bus Apple began in 1986 and finished with Sony and Panasonic as IEEE 1394-1995. It carried camcorder video in real time with no host controller, but USB, which came later, won the mass market.',
                 },
                 {
+                  id: 'macintosh-plus',
+                  name: 'Macintosh Plus',
+                  year: 1986,
+                  era: 'personal',
+                  kind: 'machine',
+                  origin: 'USA',
+                  summary:
+                    'The third compact Macintosh, introduced on 16 January 1986 at 2,599 dollars, with 1 MB of memory and the first SCSI port on a Mac. It stayed in production until October 1990, long after the Macintosh SE, as a cheaper model for schools.',
+                },
+                {
                   id: 'mac-ii',
                   name: 'Macintosh II',
                   year: 1987,

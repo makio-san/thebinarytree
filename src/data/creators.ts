@@ -899,6 +899,7 @@ export const CREATORS: Record<string, string[]> = {
   'io-uring': ['Jens Axboe'],
   godot: ['Juan Linietsky', 'Ariel Manzur'],
   'cerebras-wse': ['Andrew Feldman', 'Gary Lauterbach', 'Michael James', 'Sean Lie', 'Jean-Philippe Fricker'],
+  uclinux: ['D. Jeff Dionne', 'Kenneth Albanowski'],
   'dayhoff-atlas': ['Margaret Oakley Dayhoff'],
   'pam-matrix': ['Margaret Oakley Dayhoff'],
   blosum: ['Steven Henikoff', 'Jorja Henikoff'],
