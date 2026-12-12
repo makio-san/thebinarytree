@@ -423,6 +423,16 @@ export const tools: ComputerDatum = {
             'Distributed version control, used by the Linux kernel until its licence became a problem. That problem produced Git.',
           children: [
             {
+              id: 'fossil-scm',
+              name: 'Fossil',
+              year: 2007,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A distributed version control system with a bug tracker, wiki and web interface built in, all kept in one SQLite database. D. Richard Hipp began it in 2007 to manage SQLite, which moved to it from CVS in August 2009.',
+            },
+            {
               id: 'git',
               name: 'Git',
               year: 2005,

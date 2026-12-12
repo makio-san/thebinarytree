@@ -126,6 +126,17 @@ export const frontier: ComputerDatum = {
               kind: 'network',
               summary:
                 'A switched fabric networking standard with very high throughput and very low latency, used to connect the nodes of supercomputers and their storage. It came from the 1999 merger of two competing designs, Future I/O and Next Generation I/O, and from 2014 to June 2016 it was the most used interconnect on the TOP500 list.',
+              children: [
+                {
+                  id: 'co-packaged-optics',
+                  name: 'Co-Packaged Optics',
+                  year: 2026,
+                  era: 'modern',
+                  kind: 'component',
+                  summary:
+                    'Putting optical engines in the same package as a switch chip, so data leaves as light beside the silicon instead of through pluggable modules at the board edge, for half the energy per bit or less. Intel showed a prototype in 2020 and Broadcom the Bailly switch in 2024; Nvidia announced InfiniBand and Ethernet photonics switches in March 2025, and both companies began shipping in 2026.',
+                },
+              ],
             },
           ],
         },
@@ -432,6 +443,26 @@ export const frontier: ComputerDatum = {
           summary:
             'A chip designed for nothing but neural network arithmetic: giving up generality to buy efficiency.',
           children: [
+            {
+              id: 'aws-trainium',
+              name: 'AWS Trainium',
+              year: 2020,
+              era: 'modern',
+              kind: 'processor',
+              origin: 'USA',
+              summary:
+                'Amazon’s own chip for training machine learning models, designed by its Annapurna Labs division and announced in December 2020. EC2 Trn1 instances with up to 16 of the chips followed in October 2022.',
+            },
+            {
+              id: 'groq-lpu',
+              name: 'Groq LPU',
+              year: 2016,
+              era: 'modern',
+              kind: 'processor',
+              origin: 'USA',
+              summary:
+                'An inference chip from Groq, which former Google engineers led by Jonathan Ross, one of the TPU’s designers, founded in 2016. It began as the Tensor Streaming Processor and was renamed the Language Processing Unit; in December 2025 Nvidia agreed to license the technology.',
+            },
             {
               id: 'cerebras-wse',
               name: 'Cerebras Wafer Scale Engine',

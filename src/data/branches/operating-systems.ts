@@ -352,6 +352,15 @@ export const operatingSystems: ComputerDatum = {
                     'Andrew Tanenbaum’s small Unix-like system, shipped with his textbook. Because the source was readable, it inspired a student.',
                   children: [
                     {
+                      id: 'redox-os',
+                      name: 'Redox',
+                      year: 2015,
+                      era: 'modern',
+                      kind: 'os',
+                      summary:
+                        'A Unix-like microkernel operating system written in Rust, first published on GitHub by Jeremy Soller on 20 April 2015. It draws on seL4, MINIX, Plan 9, BSD and Linux, and is still pre-stable.',
+                    },
+                    {
                       id: 'linux',
                       name: 'Linux',
                       year: 1991,
@@ -401,6 +410,15 @@ export const operatingSystems: ComputerDatum = {
                           summary:
                             'Community governed and known for its package manager. The ancestor of hundreds of distributions.',
                           children: [
+                            {
+                              id: 'reproducible-builds',
+                              name: 'Reproducible Builds',
+                              year: 2013,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'Building software so that the same source always gives bit for bit identical binaries, which lets anyone check a binary against its published source. GNU tried it in the early 1990s; Tor adopted it in 2013, Debian began across its whole archive that July, and by July 2017 over 90 percent of its packages built reproducibly.',
+                            },
                             {
                               id: 'ubuntu',
                               name: 'Ubuntu',

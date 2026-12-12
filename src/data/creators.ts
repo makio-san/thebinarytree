@@ -904,6 +904,10 @@ export const CREATORS: Record<string, string[]> = {
   flickr: ['Stewart Butterfield', 'Caterina Fake'],
   'lets-encrypt': ['Josh Aas', 'Eric Rescorla', 'Peter Eckersley', 'J. Alex Halderman'],
   clickhouse: ['Alexey Milovidov'],
+  // Scout inbox 2026-12-12
+  'groq-lpu': ['Jonathan Ross', 'Douglas Wightman'],
+  'fossil-scm': ['D. Richard Hipp'],
+  'redox-os': ['Jeremy Soller'],
   word2vec: ['Tomáš Mikolov', 'Kai Chen', 'Greg Corrado', 'Ilya Sutskever', 'Jeff Dean'],
   'web-2-0': ['Darcy DiNucci', 'Tim O’Reilly', 'Dale Dougherty'],
   ladybird: ['Andreas Kling'],
