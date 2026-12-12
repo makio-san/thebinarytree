@@ -250,6 +250,17 @@ export const dataStores: ComputerDatum = {
           origin: 'Sweden',
           summary:
             'Fast, simple and free. It carried the first generation of database-backed websites.',
+          children: [
+            {
+              id: 'mariadb',
+              name: 'MariaDB',
+              year: 2009,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A fork of MySQL started in 2009 by original MySQL developers after Oracle bought Sun Microsystems, to keep the database under the GPL. It began as a drop in replacement and has since diverged.',
+            },
+          ],
         },
         {
           id: 'sqlite',

@@ -212,6 +212,15 @@ export const security: ComputerDatum = {
                     },
                   ],
                 },
+                {
+                  id: 'c2pa',
+                  name: 'C2PA (Content Credentials)',
+                  year: 2022,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'An open standard for attaching signed records to images, video and audio that say who made them and how they were edited. The Coalition for Content Provenance and Authenticity released version 1.0 of the specification on 26 January 2022.',
+                },
               ],
             },
             {
@@ -255,6 +264,17 @@ export const security: ComputerDatum = {
           origin: 'USA',
           summary:
             'Strong encryption as a program anyone could download, which led to a criminal investigation of its author for arms export. Publishing the source as a book made the point.',
+          children: [
+            {
+              id: 'gnupg',
+              name: 'GNU Privacy Guard',
+              year: 1999,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A free replacement for PGP that follows the OpenPGP standard, written by Werner Koch and first released on 7 September 1999 as part of the GNU Project. Modern PGP versions interoperate with it.',
+            },
+          ],
         },
         {
           id: 'post-quantum',
@@ -420,6 +440,18 @@ export const security: ComputerDatum = {
           origin: 'USA',
           summary:
             'One of the first worms spread over the internet and the first to draw wide media attention, exploiting a buffer overflow and weak passwords. It led DARPA to fund the CERT Coordination Center at Carnegie Mellon, the first team to use the name computer emergency response team.',
+          children: [
+            {
+              id: 'iloveyou',
+              name: 'ILOVEYOU',
+              year: 2000,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'Philippines',
+              summary:
+                'An email worm released on 4 May 2000 that infected tens of millions of Windows computers by getting people to open an attachment from someone in their address book. Charges against its author were dropped because the Philippines had no law against hacking.',
+            },
+          ],
         },
         {
           id: 'stuxnet',
@@ -486,6 +518,15 @@ export const security: ComputerDatum = {
             'Write past the end of an array and you can overwrite the return address. Described in 1972, exploited ever since, and the reason memory safe languages are now a security argument.',
           children: [
             {
+              id: 'metasploit',
+              name: 'Metasploit',
+              year: 2003,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A framework for developing and running exploit code against a remote machine, started by H. D. Moore in 2003 as a portable network tool in Perl and later rewritten in Ruby. Now owned by Rapid7, it is used for penetration testing and for writing intrusion detection signatures.',
+            },
+            {
               id: 'cheri',
               name: 'CHERI',
               year: 2010,
@@ -506,6 +547,15 @@ export const security: ComputerDatum = {
           summary:
             'Filter traffic at the boundary. The first assumption of a hard perimeter, which later turned out to be the wrong shape.',
           children: [
+            {
+              id: 'nmap',
+              name: 'Nmap',
+              year: 1997,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A network scanner Gordon Lyon first published in Phrack magazine in September 1997. It finds hosts, services and operating systems on a network by sending packets and reading the replies.',
+            },
             {
               id: 'netfilter',
               name: 'Netfilter',

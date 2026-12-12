@@ -545,6 +545,24 @@ export const operatingSystems: ComputerDatum = {
                             'Google’s operating system with the Chrome browser as its main interface, derived from ChromiumOS and through it from Gentoo Linux. Announced in July 2009, it first shipped on Chromebooks on 15 June 2011.',
                         },
                         {
+                          id: 'tizen',
+                          name: 'Tizen',
+                          year: 2012,
+                          era: 'modern',
+                          kind: 'os',
+                          summary:
+                            'A Linux based operating system from Samsung and the Linux Foundation, conceived as the successor to MeeGo and first released in April 2012. Samsung used it mainly on smart TVs and, until 2021, on its watches.',
+                        },
+                        {
+                          id: 'nix',
+                          name: 'Nix',
+                          year: 2003,
+                          era: 'modern',
+                          kind: 'concept',
+                          summary:
+                            'Eelco Dolstra’s package manager from 2003, with its own functional programming language for configuring Unix and Unix-like systems.',
+                        },
+                        {
                           id: 'webos',
                           name: 'webOS',
                           year: 2009,

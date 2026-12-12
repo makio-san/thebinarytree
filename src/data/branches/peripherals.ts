@@ -138,6 +138,16 @@ export const peripherals: ComputerDatum = {
             'The display technology that arrived with Whirlwind, and stayed the standard for fifty years.',
         },
         {
+          id: 'e-ink',
+          name: 'E Ink',
+          year: 1997,
+          era: 'modern',
+          kind: 'component',
+          origin: 'USA',
+          summary:
+            'Electronic paper made of tiny charged capsules that reflect room light like ink and hold an image without power. It grew out of MIT Media Lab work, the company was founded in 1997, and its screens went into the Sony Reader, the Kindle, the Nook and the Kobo.',
+        },
+        {
           id: 'bitmap-display',
           name: 'Bitmapped Display',
           year: 1973,
@@ -518,6 +528,15 @@ export const peripherals: ComputerDatum = {
           summary:
             'One plug and one protocol for keyboards, mice, printers and drives, with power on the same cable. USB 1.0 came out in January 1996 from seven companies including Intel, Compaq and Microsoft, and replaced serial, parallel and game ports.',
           children: [
+            {
+              id: 'usb-c',
+              name: 'USB-C',
+              year: 2014,
+              era: 'modern',
+              kind: 'component',
+              summary:
+                'A small reversible 24 pin connector whose specification, revision 1.0, was published in August 2014 to replace the Type-A, Mini and Micro plugs. Besides USB data and power it can carry Thunderbolt, DisplayPort and PCI Express, and it became the usual port on phones and laptops.',
+            },
             {
               id: 'usb4',
               name: 'USB4',

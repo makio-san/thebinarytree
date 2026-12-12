@@ -584,6 +584,16 @@ export const frontier: ComputerDatum = {
                           facts: ['The common basis of today’s large language models'],
                           children: [
                             {
+                              id: 'clip',
+                              name: 'CLIP',
+                              year: 2021,
+                              era: 'modern',
+                              kind: 'concept',
+                              origin: 'USA',
+                              summary:
+                                'OpenAI trained an image encoder and a text encoder together on pictures and their captions, so both land in one shared space. Posted in February 2021, it became the piece that lets text steer image generators and lets search match words to pictures.',
+                            },
+                            {
                               id: 'mamba',
                               name: 'Mamba',
                               year: 2023,
@@ -602,6 +612,16 @@ export const frontier: ComputerDatum = {
                               summary:
                                 'Capability rising predictably with model and data size, and text generation becoming an everyday tool.',
                               children: [
+                                {
+                                  id: 'neural-scaling-laws',
+                                  name: 'Neural Scaling Laws',
+                                  year: 2020,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  origin: 'USA',
+                                  summary:
+                                    'The finding, posted in January 2020, that a language model’s loss falls as a smooth power law of its size, its data and its training compute. DeepMind’s 2022 Chinchilla paper revised the recipe toward more data per parameter, and the two shaped how large models since have been budgeted.',
+                                },
                                 {
                                   id: 'chatgpt',
                                   name: 'ChatGPT',
@@ -691,6 +711,18 @@ export const frontier: ComputerDatum = {
                                   year: 2023,
                                   era: 'modern',
                                   kind: 'concept',
+                                  children: [
+                                    {
+                                      id: 'alphaevolve',
+                                      name: 'AlphaEvolve',
+                                      year: 2025,
+                                      era: 'modern',
+                                      kind: 'concept',
+                                      origin: 'England',
+                                      summary:
+                                        'A Google DeepMind coding agent, unveiled in May 2025, that pairs Gemini models with an evolutionary search to write and improve algorithms. Among its results was a way to multiply 4 by 4 complex matrices with 48 scalar multiplications, beating Strassen’s 1969 algorithm in that setting.',
+                                    },
+                                  ],
                                   summary:
                                     'Google DeepMind’s multimodal model family, announced on 6 December 2023 as the successor to PaLM 2. It was built to take text, images, audio and video from the start.',
                                 },
@@ -764,6 +796,16 @@ export const frontier: ComputerDatum = {
                                   kind: 'concept',
                                   summary:
                                     'A framework for Python and JavaScript that wires large language models into applications, for document analysis, chatbots and code analysis. Harrison Chase launched it as an open source project in October 2022, while working at the startup Robust Intelligence.',
+                                },
+                                {
+                                  id: 'gpt-2',
+                                  name: 'GPT-2',
+                                  year: 2019,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  origin: 'USA',
+                                  summary:
+                                    'OpenAI’s second GPT model, a direct scale up of the first with ten times the parameters and data, trained on 8 million web pages. It was released in stages through 2019, ending with the full 1.5 billion parameter model in November.',
                                 },
                                 {
                                   id: 'mistral-ai',
@@ -950,7 +992,26 @@ export const frontier: ComputerDatum = {
                   summary:
                     'A technique from Google that learns a vector for each word from the words around it, so that words used alike land close together. It was cheap enough to train on very large text corpora, which made word embeddings common in language processing.',
                 },
+                {
+                  id: 'variational-autoencoder',
+                  name: 'Variational Autoencoder',
+                  year: 2013,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'Diederik Kingma and Max Welling’s network that encodes each input as a probability distribution rather than a single point, and decodes samples drawn from it. That turned the autoencoder into a generative model.',
+                },
               ],
+            },
+            {
+              id: 'hopfield-network',
+              name: 'Hopfield Network',
+              year: 1982,
+              era: 'micro',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A recurrent network in which every neuron connects to every other, and stored patterns are recalled by settling into low points of an energy function. John Hopfield’s 1982 paper borrowed the method from the physics of spin glasses.',
             },
             {
               id: 'support-vector-machine',
@@ -997,6 +1058,16 @@ export const frontier: ComputerDatum = {
           ],
         },
         {
+          id: 'diffusion-model',
+          name: 'Diffusion Model',
+          year: 2015,
+          era: 'modern',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'A way to generate data by learning to undo a process that slowly adds noise, set out in a March 2015 paper that borrowed from non-equilibrium thermodynamics. The 2020 denoising diffusion probabilistic model of Jonathan Ho, Ajay Jain and Pieter Abbeel made it practical, and it now sits under most image generators.',
+        },
+        {
           id: 'alphago',
           name: 'AlphaGo',
           year: 2016,
@@ -1027,6 +1098,15 @@ export const frontier: ComputerDatum = {
                     'Announced on 8 May 2024 by Google DeepMind and Isomorphic Labs, it predicts not only proteins but their complexes with DNA, RNA, ligands and ions. A simpler block called the Pairformer replaces the Evoformer of AlphaFold 2, and a diffusion model refines the atoms into place.',
                 },
               ],
+            },
+            {
+              id: 'graphcast',
+              name: 'GraphCast',
+              year: 2023,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A graph neural network from Google DeepMind that makes a ten day global weather forecast in under a minute. Published in November 2023 after a 2022 preprint, it beat the most accurate operational deterministic forecast on 90 percent of 1,380 verification targets.',
             },
             {
               id: 'alphazero',
@@ -1060,6 +1140,17 @@ export const frontier: ComputerDatum = {
           kind: 'concept',
           summary:
             'A latent diffusion model that draws images from text, released in 2022 with its weights. Because it ran on an ordinary consumer GPU, image generation stopped being something only a few labs could do.',
+          children: [
+            {
+              id: 'sora',
+              name: 'Sora',
+              year: 2024,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'OpenAI’s text to video model, a diffusion transformer working on patches of video in space and time that could make up to a minute of footage. Shown in February 2024 and opened to paying users in December 2024, it was shut down in 2026, the app in April and the API in September.',
+            },
+          ],
         },
         {
           id: 'shrdlu',
@@ -1090,6 +1181,15 @@ export const frontier: ComputerDatum = {
           origin: 'Canada',
           summary:
             'A Python library and optimizing compiler for array math that runs on CPU or GPU, developed from 2007 at the Montreal Institute for Learning Algorithms. In September 2017 the lab said major development would end with version 1.0, and the code lives on in the Aesara and PyTensor forks.',
+        },
+        {
+          id: 'xgboost',
+          name: 'XGBoost',
+          year: 2014,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'An open source gradient boosting library that began as a research project by Tianqi Chen. In the mid 2010s it was the method behind many winning entries in machine learning competitions.',
         },
         {
           id: 'dropout',
