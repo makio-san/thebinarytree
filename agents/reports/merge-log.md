@@ -481,3 +481,16 @@ Decisions by the release merger, newest last.
 - Not reached (five merge limit): agents/lineage-curator-2026-12-12 (b811ad77), approved for its tip, and the reports-only reviewer branches.
 - Every other agents/* branch is already in main, has no approval for its current tip, or its newest review rejects it.
 - Note: this run worked in a separate worktree from origin/main; the shared checkout was not touched.
+
+## 2026-12-12 (release-merger run 2)
+
+- No blog writer or web reader branch waiting with an approval: agents/blog-writer-2026-12-12 (a41da1f9) is rejected by its newest review, so it was skipped.
+- agents/branch-fixer-2026-12-10-lineage-curator-2026-12-05 (3980b5a0): blocked again. Approved for this tip and merged cleanly, but test/creators.test.ts "credits most of what is not a group heading" failed (creators coverage 0.6979, floor 0.7). The merge was dropped; the branch needs creators for its new nodes.
+- agents/branch-fixer-2026-12-11-lineage-curator-2026-12-10-2 (6c4b88b8): blocked again. Approved for this tip and merged cleanly, but the same creators test failed (coverage 0.6994, floor 0.7). The merge was dropped.
+- agents/lineage-curator-2026-12-12 (b811ad77): merged. Approved for this tip; data (121 lines added, none removed), an inbox file and a report; type check, 253 tests and demo build green on the merged result.
+- agents/tech-scout-2026-12-12-2 (d1e1ad89): merged. Approved for this tip; inbox and report files only; type check, 253 tests and demo build green on the merged result.
+- agents/branch-fixer-2026-12-12-lineage-curator-2026-12-11-2 (f04166f2): merged. Approved for this tip; data (211 lines added, none removed), inbox files and reports; type check, 253 tests and demo build green on the merged result.
+- Skipped (gate 3, diff changes README.md, outside the paths a data branch may touch), all approved for their tips: agents/branch-fixer-2026-12-10-lineage-curator-2026-11-29-2 (95617c33), agents/branch-fixer-2026-12-11-lineage-curator-2026-12-05-2 (e06d291a), agents/lineage-curator-2026-12-12-2 (79e96b60).
+- Not merged: the reports-only reviewer branches release-reviewer-2026-12-10-2, -12-11, -12-11-2, -12-12 and -12-12-2, which carry no approval of their own.
+- Every other agents/* branch is already in main, has no approval for its current tip, or its newest review rejects it.
+- Note: this run worked in a separate worktree from origin/main; the shared checkout was not touched.
