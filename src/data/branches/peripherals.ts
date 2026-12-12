@@ -557,6 +557,25 @@ export const peripherals: ComputerDatum = {
             },
           ],
         },
+        {
+          id: 'modbus',
+          name: 'Modbus',
+          year: 1979,
+          era: 'micro',
+          kind: 'network',
+          summary:
+            'A simple, openly published protocol that Modicon wrote in 1979 for its programmable logic controllers. Being royalty free made it the common tongue of factory equipment, first on serial lines and later over TCP/IP.',
+        },
+        {
+          id: 'can-bus',
+          name: 'CAN bus',
+          year: 1986,
+          era: 'micro',
+          kind: 'network',
+          origin: 'Germany',
+          summary:
+            'Bosch’s message based bus for letting the microcontrollers in a car share one pair of wires, begun in 1983 and released at the SAE conference in 1986. When two devices transmit at once the higher priority frame wins, and it spread well beyond cars.',
+        },
       ],
     },
   ],

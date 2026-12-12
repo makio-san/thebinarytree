@@ -282,6 +282,16 @@ export const dataStores: ComputerDatum = {
           summary:
             'One of the first database management systems for microcomputers and the most successful of its day. Wayne Ratliff released it as Vulcan in 1978, and Ashton-Tate licensed it in 1980 and sold it as dBASE II.',
         },
+        {
+          id: 'filemaker',
+          name: 'FileMaker',
+          year: 1985,
+          era: 'personal',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'A desktop database that grew out of Nutshell, a DOS program by Nashoba Systems, and was released for the Macintosh in April 1985 with a forms based interface. It reached Windows in 1992 and is still sold by Claris, a subsidiary of Apple.',
+        },
       ],
     },
     {

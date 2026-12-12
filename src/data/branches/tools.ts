@@ -601,6 +601,15 @@ export const tools: ComputerDatum = {
               summary:
                 'Concise Binary Object Representation, a binary format loosely based on JSON and published as RFC 7049 in October 2013. It is a data layer of CoAP for small devices and of the protocol FIDO2 security keys speak.',
             },
+            {
+              id: 'jwt',
+              name: 'JSON Web Token',
+              year: 2010,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A compact, URL safe format for claims carried as JSON and signed or encrypted, so a server can hand a client proof that something is true. First published as a draft in December 2010, it became RFC 7519 in May 2015.',
+            },
           ],
         },
         {

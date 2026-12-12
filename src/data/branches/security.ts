@@ -565,6 +565,16 @@ export const security: ComputerDatum = {
               summary:
                 'The packet filtering hooks inside the Linux kernel, driven from user space by iptables. Rusty Russell started it in 1998 to replace his own ipchains, and it was merged into Linux 2.3.15 in August 1999.',
             },
+            {
+              id: 'snort',
+              name: 'Snort',
+              year: 1998,
+              era: 'network',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A free network intrusion detection and prevention system that Martin Roesch created in 1998, matching traffic against a library of rules. Roesch founded Sourcefire on it, and Cisco has developed it since buying Sourcefire in 2013.',
+            },
           ],
         },
         {
