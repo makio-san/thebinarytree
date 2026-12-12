@@ -11,6 +11,7 @@
  * sources agree on more clearly. Where the two differ the summary says so.
  */
 
+import { bioinformatics } from './branches/bioinformatics'
 import { blockchain } from './branches/blockchain'
 import { dataStores } from './branches/data-stores'
 import { foundations } from './branches/foundations'
@@ -42,7 +43,7 @@ export const computerHistory: ComputerDatum = {
   kind: 'group',
   summary:
     'The family tree of computing, from the abacus to the quantum processor. Click a branch to bring it to the centre.',
-  facts: ['Twenty main lineages', 'Around 5000 years'],
+  facts: ['Twenty-one main lineages', 'Around 5000 years'],
   children: [
     foundations,
     machines,
@@ -63,6 +64,7 @@ export const computerHistory: ComputerDatum = {
     media,
     mobile,
     robotics,
+    bioinformatics,
     frontier,
   ],
 }
