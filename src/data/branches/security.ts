@@ -641,6 +641,17 @@ export const security: ComputerDatum = {
           kind: 'component',
           summary:
             'A secure cryptoprocessor that checks a computer boots from trusted hardware and software and that stores disk encryption keys. The Trusted Computing Group conceived it, version 1.1b was the first deployed in 2003, and it became ISO/IEC 11889 in 2009.',
+          children: [
+            {
+              id: 'confidential-computing',
+              name: 'Confidential Computing',
+              year: 2017,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'Protecting data while it is being processed, by running code inside a hardware trusted execution environment, to go with encryption at rest and in transit. Microsoft announced Azure confidential computing on Intel SGX in September 2017, and the Confidential Computing Consortium formed under the Linux Foundation in 2019.',
+            },
+          ],
         },
         {
           id: 'crowdstrike-outage',

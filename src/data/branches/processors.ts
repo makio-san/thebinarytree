@@ -81,6 +81,18 @@ export const processors: ComputerDatum = {
                       origin: 'South Korea',
                       summary:
                         'The gate wraps the channel on every side, using stacked nanosheets instead of a single fin. Samsung started initial production of its 3 nm node with it, under the name MBCFET, in June 2022.',
+                      children: [
+                        {
+                          id: 'backside-power-delivery',
+                          name: 'Backside Power Delivery',
+                          year: 2026,
+                          era: 'modern',
+                          kind: 'component',
+                          origin: 'USA',
+                          summary:
+                            'Moving a chip’s power wiring to the back of the wafer so the front carries only signals, which cuts power loss and leaves room for denser, faster logic. Intel shipped it first as PowerVia on its 18A process, in the Panther Lake laptop chips launched in January 2026; TSMC and Samsung plan their own later.',
+                        },
+                      ],
                     },
                   ],
                 },
@@ -159,6 +171,25 @@ export const processors: ComputerDatum = {
           summary:
             'Memory that keeps each bit as a charge on a capacitor and must refresh it. Robert Dennard invented the one transistor cell at IBM in 1966; the first commercial DRAM, Intel’s 1103 of October 1970, still used a three transistor cell from Honeywell. It replaced core memory in many machines and is still main memory today.',
           children: [
+            {
+              id: 'lpddr',
+              name: 'LPDDR',
+              year: 2006,
+              era: 'mobile',
+              kind: 'component',
+              summary:
+                'Low power DDR memory for phones, tablets and thin laptops, usually soldered beside the processor rather than fitted in modules. The first version came in 2006 and went into the iPhone 3GS and the first iPad; JEDEC published LPDDR2 in 2009.',
+            },
+            {
+              id: 'gddr-sdram',
+              name: 'GDDR SDRAM',
+              year: 1998,
+              era: 'micro',
+              kind: 'component',
+              origin: 'South Korea',
+              summary:
+                'Double data rate memory built for graphics chips, where bandwidth matters more than anything else. Samsung introduced it as a 16 Mbit DDR SGRAM chip in 1998, and generations up to GDDR7 have sat beside graphics processors since.',
+            },
             {
               id: 'high-bandwidth-memory',
               name: 'High Bandwidth Memory',
