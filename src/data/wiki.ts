@@ -1502,6 +1502,13 @@ export const WIKI_TITLES: Record<string, string> = {
   idris: 'Idris (programming language)',
   lustre: 'Lustre (file system)',
   filemaker: 'FileMaker',
+
+  // Inboxes 2026-12-13 (scout) and 2026-12-13 (web reader)
+  'folding-at-home': 'Folding@home',
+  htcondor: 'HTCondor',
+  pvm: 'Parallel Virtual Machine',
+  glove: 'GloVe',
+  milvus: 'Milvus (vector database)',
 }
 
 /**

@@ -1071,6 +1071,10 @@ export const CREATORS: Record<string, string[]> = {
   nerf: ['Ben Mildenhall', 'Pratul P. Srinivasan', 'Matthew Tancik', 'Jonathan T. Barron', 'Ravi Ramamoorthi', 'Ren Ng'],
   ur5: ['Esben Østergaard', 'Kasper Støy', 'Kristian Kassow'],
   alphazero: ['David Silver', 'Thomas Hubert', 'Julian Schrittwieser', 'Demis Hassabis'],
+
+  // Inboxes 2026-12-13 (scout) and 2026-12-13 (web reader)
+  'folding-at-home': ['Vijay Pande'],
+  glove: ['Jeffrey Pennington', 'Richard Socher', 'Christopher D. Manning'],
 }
 
 const NONE: readonly string[] = []
