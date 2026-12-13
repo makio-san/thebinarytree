@@ -336,6 +336,16 @@ export const operatingSystems: ComputerDatum = {
                             },
                           ],
                         },
+                        {
+                          id: 'xcode',
+                          name: 'Xcode',
+                          year: 2003,
+                          era: 'modern',
+                          kind: 'concept',
+                          origin: 'USA',
+                          summary:
+                            'Apple’s development environment for macOS, iOS and its other platforms, first released in late 2003. It grew out of Project Builder and Interface Builder, tools Apple inherited from NeXT.',
+                        },
                       ],
                     },
                   ],

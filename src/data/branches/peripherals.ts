@@ -206,6 +206,17 @@ export const peripherals: ComputerDatum = {
           kind: 'component',
           summary:
             'One digital cable for picture and sound between players, consoles, computers and screens, kept electrically compatible with DVI. Work on 1.0 began in April 2002, and it went on to replace composite, S-Video and VGA.',
+          children: [
+            {
+              id: 'displayport',
+              name: 'DisplayPort',
+              year: 2008,
+              era: 'modern',
+              kind: 'component',
+              summary:
+                'A packet based digital display interface from VESA that can also carry audio and USB data, meant to replace VGA, DVI and FPD-Link. Version 1.0 was approved in May 2006 and products arrived in 2008, the year Apple introduced Mini DisplayPort.',
+            },
+          ],
         },
       ],
     },

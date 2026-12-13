@@ -117,6 +117,18 @@ export const frontier: ComputerDatum = {
               origin: 'USA',
               summary:
                 'A volunteer computing project that let home computers analyse radio telescope data in the search for extraterrestrial intelligence, released to the public on 17 May 1999. It made volunteer computing widely known and later ran on BOINC.',
+              children: [
+                {
+                  id: 'boinc',
+                  name: 'BOINC',
+                  year: 2002,
+                  era: 'modern',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'Open source software for volunteer computing, built at UC Berkeley’s Space Sciences Laboratory by a team led by David P. Anderson to run SETI@home. Its first version came out on 10 April 2002, and it was reused by projects in medicine, mathematics and climate science.',
+                },
+              ],
             },
             {
               id: 'infiniband',
@@ -146,6 +158,16 @@ export const frontier: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A parallel distributed file system for Linux clusters, begun by Peter Braam at Carnegie Mellon in 1999 and first used in production in March 2003 at Lawrence Livermore. Since 2005 at least half of the ten fastest supercomputers have run it.',
+            },
+            {
+              id: 'slurm',
+              name: 'Slurm',
+              year: 2002,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A free job scheduler for Linux clusters that hands out nodes, starts parallel jobs and queues the rest, first released in 2002 and developed mainly at Lawrence Livermore National Laboratory. By November 2021 it ran about 60 percent of the TOP500 supercomputers.',
             },
           ],
         },
@@ -545,6 +567,17 @@ export const frontier: ComputerDatum = {
           origin: 'USA',
           summary:
             'The meeting where the term "artificial intelligence" appeared. The field was planned as a summer project.',
+          children: [
+            {
+              id: 'q-learning',
+              name: 'Q-learning',
+              year: 1989,
+              era: 'micro',
+              kind: 'concept',
+              summary:
+                'A reinforcement learning method in which an agent learns the value of each action in each state from trial and reward, with no model of its world. Chris Watkins introduced it in 1989, and in 2014 DeepMind combined it with deep networks to play Atari games.',
+            },
+          ],
         },
         {
           id: 'perceptron',
@@ -557,6 +590,15 @@ export const frontier: ComputerDatum = {
             'Frank Rosenblatt’s single layer network that learned its weights from data. Demonstrating its limits stalled the field for years.',
           children: [
             {
+              id: 'neocognitron',
+              name: 'Neocognitron',
+              year: 1979,
+              era: 'micro',
+              kind: 'concept',
+              summary:
+                'A layered neural network that Kunihiko Fukushima proposed in 1979 as an improvement on his 1975 Cognitron, with alternating layers of simple and complex cells modelled on Hubel and Wiesel’s visual cortex. It learned its filters without a teacher, and its layout prefigured convolutional networks such as LeNet.',
+            },
+            {
               id: 'backpropagation',
               name: 'Backpropagation',
               year: 1986,
@@ -565,6 +607,16 @@ export const frontier: ComputerDatum = {
               summary:
                 'The method that made multilayer networks trainable came into wide use, and put neural networks back on the agenda.',
               children: [
+                {
+                  id: 'td-gammon',
+                  name: 'TD-Gammon',
+                  year: 1991,
+                  era: 'micro',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'A backgammon program by Gerald Tesauro at IBM Research, a neural network trained by temporal difference learning on games against itself. Version 1.0 played experts in late 1991; by 1993 it played just below the best humans, and experts adopted some of its unusual opening moves.',
+                },
                 {
                   id: 'mixture-of-experts',
                   name: 'Mixture of Experts',
@@ -582,6 +634,17 @@ export const frontier: ComputerDatum = {
                   kind: 'concept',
                   summary:
                     'Sepp Hochreiter and Jürgen Schmidhuber’s recurrent network with gated memory cells, published in Neural Computation in 1997. It carries information across thousands of steps, and ran speech recognition and machine translation until transformers took over.',
+                  children: [
+                    {
+                      id: 'seq2seq',
+                      name: 'Seq2seq',
+                      year: 2014,
+                      era: 'modern',
+                      kind: 'concept',
+                      summary:
+                        'An encoder and decoder pair of recurrent networks that turns one sequence into another, posted by Ilya Sutskever, Oriol Vinyals and Quoc Le of Google in September 2014. It let Google rebuild Translate around neural networks in 2016, and the attention added to it led to the Transformer.',
+                    },
+                  ],
                 },
                 {
                   id: 'lenet',
@@ -614,6 +677,15 @@ export const frontier: ComputerDatum = {
                             'An architecture based only on attention. Dropping sequential processing made it parallelisable, which opened the door to scale.',
                           facts: ['The common basis of today’s large language models'],
                           children: [
+                            {
+                              id: 'vision-transformer',
+                              name: 'Vision Transformer',
+                              year: 2020,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'A Transformer that reads an image as a sequence of 16 by 16 pixel patches instead of words, introduced by a Google team in the October 2020 paper An Image is Worth 16x16 Words. It ended the dominance of convolutional networks in image classification.',
+                            },
                             {
                               id: 'clip',
                               name: 'CLIP',
@@ -1065,6 +1137,18 @@ export const frontier: ComputerDatum = {
           origin: 'USA',
           summary:
             'Encoding a specialist’s knowledge as rules. Commercially successful in the 1980s, then buried under maintenance cost.',
+          children: [
+            {
+              id: 'cyc',
+              name: 'Cyc',
+              year: 1984,
+              era: 'personal',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'An attempt to write down common sense as logic, begun by Douglas Lenat in July 1984 at the MCC research consortium and run by Cycorp from 1995. Its hand built ontology grew from about 100,000 terms in 1994 to about 1.5 million in 2017.',
+            },
+          ],
         },
         {
           id: 'deep-blue',
@@ -1085,6 +1169,15 @@ export const frontier: ComputerDatum = {
               origin: 'USA',
               summary:
                 'A question answering system from IBM\'s DeepQA project that beat Jeopardy! champions Ken Jennings and Brad Rutter in 2011. It answered questions posed in natural language.',
+            },
+            {
+              id: 'monte-carlo-tree-search',
+              name: 'Monte Carlo Tree Search',
+              year: 2006,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A way to search game trees by playing many random games to the end and growing the tree toward the moves that win most. Rémi Coulom named it in 2006, Levente Kocsis and Csaba Szepesvári added the UCT rule for choosing moves, and combined with neural networks it became the search inside AlphaGo.',
             },
           ],
         },

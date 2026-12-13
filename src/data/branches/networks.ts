@@ -300,6 +300,16 @@ export const networks: ComputerDatum = {
                   summary:
                     'The Security Assertion Markup Language, an XML standard for an identity provider to tell a service who a user is. SAML 1.0 became an OASIS Standard in November 2002, and version 2.0 in 2005 made it the usual way to sign in to business software in the cloud.',
                 },
+                {
+                  id: 'active-directory',
+                  name: 'Active Directory',
+                  year: 2000,
+                  era: 'modern',
+                  kind: 'network',
+                  origin: 'USA',
+                  summary:
+                    'Microsoft’s directory service for Windows networks, which signs in users and computers and applies policy across a domain. Previewed in 1999 and first shipped with Windows 2000 Server, it is built on LDAP, Kerberos and DNS.',
+                },
               ],
             },
             {

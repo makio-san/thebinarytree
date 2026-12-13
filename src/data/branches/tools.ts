@@ -124,6 +124,15 @@ export const tools: ComputerDatum = {
               summary:
                 'Begun by David MacKenzie in 1991 for his work at the Free Software Foundation. It writes the configure script that tests the target system and generates the makefile, hence configure, make, make install.',
             },
+            {
+              id: 'ninja',
+              name: 'Ninja',
+              year: 2011,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A small, fast build system Evan Martin wrote at Google for Chrome and released in 2011. Its files are meant to be generated rather than written by hand, and CMake, Meson and GN all emit them.',
+            },
           ],
         },
         {

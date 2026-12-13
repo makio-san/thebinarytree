@@ -690,6 +690,15 @@ export const security: ComputerDatum = {
           summary:
             'A test a computer can mark but only a human should pass, used to keep bots out of forms. Distorted text tests appeared in 1997, and Luis von Ahn, Manuel Blum, Nicholas Hopper and John Langford named it in 2003.',
         },
+        {
+          id: 'differential-privacy',
+          name: 'Differential Privacy',
+          year: 2006,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A mathematical definition of privacy for published statistics: noise sized so the result barely changes whether or not any one person is in the data. Cynthia Dwork, Frank McSherry, Kobbi Nissim and Adam Smith set it out in 2006; Apple used it from iOS 10, and the US Census Bureau for its 2020 census data.',
+        },
       ],
     },
   ],
