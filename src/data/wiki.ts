@@ -1509,6 +1509,9 @@ export const WIKI_TITLES: Record<string, string> = {
   pvm: 'Parallel Virtual Machine',
   glove: 'GloVe',
   milvus: 'Milvus (vector database)',
+  'interface-builder': 'Interface Builder',
+  openwrt: 'OpenWrt',
+  cups: 'CUPS',
 }
 
 /**

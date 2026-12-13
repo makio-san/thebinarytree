@@ -1075,6 +1075,8 @@ export const CREATORS: Record<string, string[]> = {
   // Inboxes 2026-12-13 (scout) and 2026-12-13 (web reader)
   'folding-at-home': ['Vijay Pande'],
   glove: ['Jeffrey Pennington', 'Richard Socher', 'Christopher D. Manning'],
+  'interface-builder': ['Jean-Marie Hullot'],
+  cups: ['Michael Sweet'],
 }
 
 const NONE: readonly string[] = []
