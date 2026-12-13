@@ -911,6 +911,16 @@ export const CREATORS: Record<string, string[]> = {
   word2vec: ['Tomáš Mikolov', 'Kai Chen', 'Greg Corrado', 'Ilya Sutskever', 'Jeff Dean'],
   'web-2-0': ['Darcy DiNucci', 'Tim O’Reilly', 'Dale Dougherty'],
   ladybird: ['Andreas Kling'],
+  neocognitron: ['Kunihiko Fukushima'],
+  cyc: ['Douglas Lenat'],
+  'q-learning': ['Chris Watkins'],
+  'td-gammon': ['Gerald Tesauro'],
+  'monte-carlo-tree-search': ['Rémi Coulom', 'Levente Kocsis', 'Csaba Szepesvári'],
+  seq2seq: ['Ilya Sutskever', 'Oriol Vinyals', 'Quoc Le'],
+  'vision-transformer': ['Alexey Dosovitskiy', 'Lucas Beyer', 'Alexander Kolesnikov', 'Dirk Weissenborn', 'Xiaohua Zhai'],
+  'differential-privacy': ['Cynthia Dwork', 'Frank McSherry', 'Kobbi Nissim', 'Adam D. Smith'],
+  ninja: ['Evan Martin'],
+  boinc: ['David P. Anderson'],
   log4shell: ['Chen Zhaojun'],
 
   // Scout inboxes 2026-11-25 (remainder) and 2026-11-26

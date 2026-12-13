@@ -616,6 +616,18 @@ export const personal: ComputerDatum = {
               origin: 'USA',
               summary:
                 'IBM’s attempt to take back control with a closed architecture. It failed, but VGA and the PS/2 connectors stayed.',
+              children: [
+                {
+                  id: 'vga',
+                  name: 'VGA',
+                  year: 1987,
+                  era: 'personal',
+                  kind: 'component',
+                  origin: 'USA',
+                  summary:
+                    'The Video Graphics Array, IBM’s display standard built into the PS/2 in 1987, with its 640 by 480 mode and 15 pin connector. It was the last IBM graphics standard that nearly every PC maker followed, so almost all later PC graphics hardware supports its modes.',
+                },
+              ],
             },
             {
               id: 'uefi',
