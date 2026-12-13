@@ -1512,6 +1512,10 @@ export const WIKI_TITLES: Record<string, string> = {
   'interface-builder': 'Interface Builder',
   openwrt: 'OpenWrt',
   cups: 'CUPS',
+  dvi: 'Digital Visual Interface',
+  mantle: 'Mantle (API)',
+  'spir-v': 'Standard Portable Intermediate Representation',
+  wpa: 'Wi-Fi Protected Access',
 }
 
 /**
