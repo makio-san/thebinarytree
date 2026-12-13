@@ -115,6 +115,17 @@ export const languages: ComputerDatum = {
               origin: 'USA',
               summary:
                 'Cleve Moler wrote the first MATLAB in the late 1970s as an interactive matrix calculator for his students. Jack Little and Steve Bangert rewrote it in C, and MathWorks released it commercially in 1984.',
+              children: [
+                {
+                  id: 'gnu-octave',
+                  name: 'GNU Octave',
+                  year: 1993,
+                  era: 'personal',
+                  kind: 'language',
+                  summary:
+                    'A free numerical computing language, mostly compatible with MATLAB, written by John W. Eaton as part of the GNU Project. The first alpha came out in January 1993 and version 1.0 in February 1994; it is named after the chemical engineer Octave Levenspiel.',
+                },
+              ],
             },
           ],
         },
@@ -356,6 +367,15 @@ export const languages: ComputerDatum = {
                                       summary:
                                         'Combined object oriented and functional styles on the JVM.',
                                     },
+                                    {
+                                      id: 'java-virtual-threads',
+                                      name: 'Virtual Threads (Project Loom)',
+                                      year: 2023,
+                                      era: 'modern',
+                                      kind: 'concept',
+                                      summary:
+                                        'Lightweight threads scheduled by the Java runtime instead of the operating system, so one server can keep millions of them. Final in JDK 21 on 19 September 2023 through JEP 444, they brought back the plain thread per request style for busy servers.',
+                                    },
                                   ],
                                 },
                                 {
@@ -451,6 +471,15 @@ export const languages: ComputerDatum = {
                               summary:
                                 'The 1999 revision of the C standard, ISO/IEC 9899:1999. It added long long, _Bool, variable length arrays, designated initializers and support for IEEE 754 floating point.',
                             },
+                            {
+                              id: 'c23',
+                              name: 'C23',
+                              year: 2024,
+                              era: 'modern',
+                              kind: 'language',
+                              summary:
+                                'The current C standard, ISO/IEC 9899:2024, published on 31 October 2024 after work that began in 2016 as C2x. It supersedes C17, and GCC supports it fully.',
+                            },
                           ],
                         },
                       ],
@@ -488,6 +517,16 @@ export const languages: ComputerDatum = {
                       origin: 'USA',
                       summary:
                         'A prototype based dialect of Smalltalk designed by David Ungar and Randall Smith at Xerox PARC in 1986. Its just in time compilation work went into the HotSpot virtual machine for Java.',
+                    },
+                    {
+                      id: 'squeak',
+                      name: 'Squeak',
+                      year: 1996,
+                      era: 'modern',
+                      kind: 'language',
+                      origin: 'USA',
+                      summary:
+                        'A portable Smalltalk derived from Smalltalk-80 by a group that included Alan Kay, Dan Ingalls and Adele Goldberg, first at Apple and then at Walt Disney Imagineering, released in 1996. Its virtual machine is generated from code written in Squeak itself.',
                     },
                   ],
                 },
@@ -732,6 +771,18 @@ export const languages: ComputerDatum = {
                   origin: 'Sweden',
                   summary:
                     'A dependently typed functional language and proof assistant from Chalmers, rewritten by Ulf Norell as Agda 2 in 2007 with a Haskell like syntax. Proofs are written as ordinary programs.',
+                  children: [
+                    {
+                      id: 'idris',
+                      name: 'Idris',
+                      year: 2007,
+                      era: 'modern',
+                      kind: 'language',
+                      origin: 'UK',
+                      summary:
+                        'A purely functional language with dependent types, started by Edwin Brady at the University of St Andrews in 2007. Its type system is close to Agda’s, but it puts more weight on side effects and ordinary programs, and it doubles as a proof assistant.',
+                    },
+                  ],
                 },
                 {
                   id: 'elm',
@@ -779,6 +830,28 @@ export const languages: ComputerDatum = {
               origin: 'UK',
               summary:
                 'A lazy, purely functional language by David Turner, the first purely functional language with commercial support. It strongly influenced Haskell and was released as open source in 2020.',
+            },
+            {
+              id: 'rocq',
+              name: 'Rocq (Coq)',
+              year: 1989,
+              era: 'micro',
+              kind: 'language',
+              origin: 'France',
+              summary:
+                'An interactive proof assistant begun in 1984 at INRIA Rocquencourt as an implementation of the Calculus of Constructions, first released in 1989 under the name Coq. It was renamed the Rocq Prover in 2025, and its team received the 2013 ACM Software System Award.',
+              children: [
+                {
+                  id: 'compcert',
+                  name: 'CompCert',
+                  year: 2005,
+                  era: 'modern',
+                  kind: 'concept',
+                  origin: 'France',
+                  summary:
+                    'A C compiler whose passes are proven in Rocq to preserve the meaning of the program, the first practically useful optimizing compiler with a complete machine checked proof of correctness. The project began at INRIA in 2005, and AbsInt has sold commercial licences since 2015.',
+                },
+              ],
             },
           ],
         },
@@ -972,6 +1045,15 @@ export const languages: ComputerDatum = {
                 'The official repository of third party Python packages, proposed in PEP 301 in October 2002 and launched in 2003. pip installs from it by default, and it held more than 600,000 packages by March 2025.',
             },
             {
+              id: 'ruff',
+              name: 'Ruff',
+              year: 2022,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A Python linter and code formatter written in Rust, which its README puts at 10 to 100 times faster than Flake8 and Black. First published on PyPI in August 2022, it is now released by Astral, the company of its author Charlie Marsh.',
+            },
+            {
               id: 'mypy',
               name: 'mypy',
               year: 2012,
@@ -1032,6 +1114,15 @@ export const languages: ComputerDatum = {
               origin: 'USA',
               summary:
                 'The first JavaScript engine, written by Brendan Eich at Netscape and later maintained as open source by Mozilla. It runs JavaScript and WebAssembly in Firefox and is embedded in MongoDB, Adobe Acrobat and GNOME.',
+            },
+            {
+              id: 'temporal-js',
+              name: 'Temporal',
+              year: 2025,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'The modern date and time API for JavaScript, with time zones, calendars and exact instants, replacing the Date object copied from Java in 1995. It first shipped in Firefox 139 in May 2025, then in Chrome 144 in January 2026 and Node.js 26 in May 2026.',
             },
             {
               id: 'nodejs',

@@ -283,7 +283,19 @@ export const telecom = group(
                 'tube',
                 'concept',
                 'Hedy Lamarr and George Antheil patented a way to switch frequencies to resist jamming. Spread spectrum later sits underneath Wi-Fi, Bluetooth and CDMA.',
-                { origin: 'USA' },
+                {
+                  origin: 'USA',
+                  children: [
+                    item(
+                      'lorawan',
+                      'LoRaWAN',
+                      2015,
+                      'modern',
+                      'network',
+                      'A low power, long range network for sensors that send small amounts of data over many kilometres, built on the LoRa chirp spread spectrum radio from Cycleo, which Semtech bought in 2012. The LoRa Alliance has managed the standard since 2015.',
+                    ),
+                  ],
+                },
               ),
             ],
           },
@@ -686,6 +698,15 @@ export const telecom = group(
           'modern',
           'network',
           'A low power mesh network for sensors and switches, built on IEEE 802.15.4.',
+        ),
+        item(
+          'thread-protocol',
+          'Thread',
+          2014,
+          'modern',
+          'network',
+          'A low power mesh network that carries IPv6 over IEEE 802.15.4 radios, so every sensor or bulb has its own address. Nest Labs began it around 2011 for its own products and opened it in July 2014 through the Thread Group with ARM, Samsung and others; it is now the usual transport for Matter.',
+          { origin: 'USA' },
         ),
         item(
           'bluetooth-le',

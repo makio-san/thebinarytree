@@ -90,6 +90,19 @@ export const webPlatform = group(
                       'modern',
                       'language',
                       'First public draft in 2008, finalised in 2014, driven by the browser makers’ WHATWG. It added video and canvas, and specified how to parse broken markup.',
+                      {
+                        children: [
+                          item(
+                            'web-components',
+                            'Web Components',
+                            2011,
+                            'modern',
+                            'concept',
+                            'Browser standards (custom elements, shadow DOM and HTML templates) that let developers define their own encapsulated HTML elements without a framework. Alex Russell introduced them at the Fronteers conference in 2011, and Google’s Polymer library built on them from 2013.',
+                            { origin: 'USA' },
+                          ),
+                        ],
+                      },
                     ),
                     item(
                       'css',
@@ -396,6 +409,14 @@ export const webPlatform = group(
                 'component',
                 'Evan You’s dev server and bundler, built on the browser’s native modules, which made start up nearly instant.',
                 { origin: 'China / USA' },
+              ),
+              item(
+                'esbuild',
+                'esbuild',
+                2020,
+                'modern',
+                'component',
+                'Evan Wallace’s bundler and minifier for JavaScript and CSS, written in Go rather than JavaScript and claimed to be 10 to 100 times faster than the bundlers before it. Version 0.1.0 reached npm in April 2020.',
               ),
             ],
           },

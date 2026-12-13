@@ -124,6 +124,15 @@ export const tools: ComputerDatum = {
               summary:
                 'Begun by David MacKenzie in 1991 for his work at the Free Software Foundation. It writes the configure script that tests the target system and generates the makefile, hence configure, make, make install.',
             },
+            {
+              id: 'ninja',
+              name: 'Ninja',
+              year: 2011,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A small, fast build system Evan Martin wrote at Google for Chrome and released in 2011. Its files are meant to be generated rather than written by hand, and CMake, Meson and GN all emit them.',
+            },
           ],
         },
         {
@@ -172,6 +181,26 @@ export const tools: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A portable, sandboxed binary instruction format. Compiled languages in the browser at near-native speed, and increasingly outside it.',
+              children: [
+                {
+                  id: 'wasi',
+                  name: 'WASI',
+                  year: 2019,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'The WebAssembly System Interface, a portable set of system calls that lets WebAssembly run outside the browser. Mozilla announced the standardization effort in March 2019.',
+                },
+                {
+                  id: 'wasm-3',
+                  name: 'WebAssembly 3.0',
+                  year: 2025,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'The third version of the standard, declared complete on 17 September 2025. It added a 64 bit address space, several memories per module, garbage collected types, typed references, tail calls and exception handling, which let languages such as Java, Kotlin and Dart compile to it.',
+                },
+              ],
             },
             {
               id: 'mlir',
@@ -403,6 +432,16 @@ export const tools: ComputerDatum = {
             'Distributed version control, used by the Linux kernel until its licence became a problem. That problem produced Git.',
           children: [
             {
+              id: 'fossil-scm',
+              name: 'Fossil',
+              year: 2007,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A distributed version control system with a bug tracker, wiki and web interface built in, all kept in one SQLite database. D. Richard Hipp began it in 2007 to manage SQLite, which moved to it from CVS in August 2009.',
+            },
+            {
               id: 'git',
               name: 'Git',
               year: 2005,
@@ -579,6 +618,15 @@ export const tools: ComputerDatum = {
               kind: 'concept',
               summary:
                 'Concise Binary Object Representation, a binary format loosely based on JSON and published as RFC 7049 in October 2013. It is a data layer of CoAP for small devices and of the protocol FIDO2 security keys speak.',
+            },
+            {
+              id: 'jwt',
+              name: 'JSON Web Token',
+              year: 2010,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A compact, URL safe format for claims carried as JSON and signed or encrypted, so a server can hand a client proof that something is true. First published as a draft in December 2010, it became RFC 7519 in May 2015.',
             },
           ],
         },
