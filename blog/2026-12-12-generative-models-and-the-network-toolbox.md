@@ -4,7 +4,7 @@ date: 2026-12-12
 summary: Since 11 December the tree grew from 1,419 to 1,451 nodes, with the ideas behind today's image and video generators, the tools people use to look inside a network, and the connectors and standards in everyday devices.
 ---
 
-Since the last tree update, on 11 December, 32 nodes have reached the tree, and it now has 1,451 across 20 lineages. Most of them fill gaps in two places: the frontier lineage, where machine learning lives, and security.
+Since the last tree update, on 11 December, 32 nodes have reached the tree, and it now has 1,451 across 20 lineages. Almost half of them fill gaps in two places: the frontier lineage, where machine learning lives, and security.
 
 ## How machines learned to generate
 
@@ -16,7 +16,7 @@ Around these sit [GPT-2](node:gpt-2), released in stages through 2019, and the [
 
 ## Looking inside the network
 
-The security lineage gained the standard toolbox. [Nmap](node:nmap) appeared in Phrack in September 1997 and finds hosts and services by reading replies to its packets. [Wireshark](node:wireshark), announced as Ethereal in 1998, decodes every protocol layer it captures. [Metasploit](node:metasploit), started by H. D. Moore in 2003, runs exploit code for penetration testers. [GNU Privacy Guard](node:gnupg) has followed OpenPGP since 1999, and [C2PA](node:c2pa) signs records of how an image or video was made. On the other side is [ILOVEYOU](node:iloveyou), the May 2000 email worm whose author was never charged, because the Philippines had no law against hacking.
+The security and network lineages gained the standard toolbox. [Nmap](node:nmap) appeared in Phrack in September 1997 and finds hosts and services by reading replies to its packets. [Wireshark](node:wireshark), announced as Ethereal in 1998, decodes every protocol layer it captures. [Metasploit](node:metasploit), started by H. D. Moore in 2003, runs exploit code for penetration testers. [GNU Privacy Guard](node:gnupg) has followed OpenPGP since 1999, and [C2PA](node:c2pa) signs records of how an image or video was made. On the other side is [ILOVEYOU](node:iloveyou), the May 2000 email worm whose author saw the charges against him dropped, because the Philippines had no law against hacking.
 
 ## Plugs and standards
 
