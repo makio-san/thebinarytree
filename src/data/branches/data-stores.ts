@@ -250,6 +250,17 @@ export const dataStores: ComputerDatum = {
           origin: 'Sweden',
           summary:
             'Fast, simple and free. It carried the first generation of database-backed websites.',
+          children: [
+            {
+              id: 'mariadb',
+              name: 'MariaDB',
+              year: 2009,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A fork of MySQL started in 2009 by original MySQL developers after Oracle bought Sun Microsystems, to keep the database under the GPL. It began as a drop in replacement and has since diverged.',
+            },
+          ],
         },
         {
           id: 'sqlite',
@@ -270,6 +281,16 @@ export const dataStores: ComputerDatum = {
           kind: 'concept',
           summary:
             'One of the first database management systems for microcomputers and the most successful of its day. Wayne Ratliff released it as Vulcan in 1978, and Ashton-Tate licensed it in 1980 and sold it as dBASE II.',
+        },
+        {
+          id: 'filemaker',
+          name: 'FileMaker',
+          year: 1985,
+          era: 'personal',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'A desktop database that grew out of Nutshell, a DOS program by Nashoba Systems, and was released for the Macintosh in April 1985 with a forms based interface. It reached Windows in 1992 and is still sold by Claris, a subsidiary of Apple.',
         },
       ],
     },

@@ -27,7 +27,7 @@ export const personal: ComputerDatum = {
           kind: 'machine',
           origin: 'USA',
           summary:
-            'It had no microprocessor; its logic was discrete. Generally counted as the first personal computer, with around 40 sold.',
+            'It had no microprocessor; its logic was discrete. Generally counted as the first personal computer; only 44 were sold.',
         },
         {
           id: 'micral-n',
@@ -186,7 +186,7 @@ export const personal: ComputerDatum = {
                   kind: 'concept',
                   origin: 'USA',
                   summary:
-                    'The first spreadsheet. People bought an Apple II to run it: the first case of software selling hardware.',
+                    'The first spreadsheet program for personal computers. People bought an Apple II to run it: the first case of software selling hardware.',
                   children: [
                     {
                       id: 'lotus-1-2-3',
@@ -324,6 +324,26 @@ export const personal: ComputerDatum = {
                   summary:
                     'Aldus released it for the Macintosh in 1985, and together with the LaserWriter and PostScript it started desktop publishing. Adobe bought Aldus in 1994 and later replaced PageMaker with InDesign.',
                 },
+                {
+                  id: 'powerpoint',
+                  name: 'Microsoft PowerPoint',
+                  year: 1987,
+                  era: 'personal',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'A presentation program written at Forethought and released for the Macintosh on April 20, 1987. Microsoft bought it three months later for about $14 million, its first significant acquisition.',
+                },
+                {
+                  id: 'labview',
+                  name: 'LabVIEW',
+                  year: 1986,
+                  era: 'personal',
+                  kind: 'language',
+                  origin: 'USA',
+                  summary:
+                    'A graphical programming environment from National Instruments in which programs are drawn as dataflow diagrams in a language called G. Version 1.0 came out in October 1986 for the Macintosh only, and it became a standard tool for data acquisition and instrument control.',
+                },
               ],
             },
           ],
@@ -374,8 +394,8 @@ export const personal: ComputerDatum = {
                   kind: 'machine',
                   origin: 'USA',
                   summary:
-                    'The best selling single computer model in history. Its SID sound chip and hardware sprites produced a whole game and demo culture.',
-                  facts: ['Estimates run from 12 to 17 million units', '64 KB of memory, 6510 processor'],
+                    'Listed by Guinness World Records as the best selling desktop computer model of all time. Its SID sound chip and hardware sprites produced a whole game and demo culture.',
+                  facts: ['Estimates run from 12.5 to 17 million units', '64 KB of memory, 6510 processor'],
                 },
                 {
                   id: 'amiga-1000',
@@ -440,7 +460,7 @@ export const personal: ComputerDatum = {
           era: 'personal',
           kind: 'machine',
           origin: 'England',
-          summary: 'The first computer sold under 100 pounds. It put computing into British homes.',
+          summary: 'Advertised as the first personal computer under 100 pounds: 79.95 as a kit, 99.95 assembled. It put computing into British homes.',
           children: [
             {
               id: 'zx81',
@@ -482,7 +502,7 @@ export const personal: ComputerDatum = {
               era: 'personal',
               kind: 'machine',
               origin: 'England',
-              summary: 'The first desktop computer with an ARM processor, and the fastest home machine of its day.',
+              summary: 'Acorn’s 32-bit ARM2 machine of June 1987, described at launch as the first RISC computer cheap enough for home use.',
               children: [
                 {
                   id: 'risc-os',
@@ -574,7 +594,7 @@ export const personal: ComputerDatum = {
               kind: 'machine',
               origin: 'USA',
               summary:
-                'Clean room reimplementation of the BIOS produced the first legal clone, and opened the door to the clone industry.',
+                'A clean room rewrite of the BIOS made it one of the first IBM compatible PCs, after the Columbia Data Products MPC 1600 of 1982, and IBM never challenged it in court. Its success opened the door to the clone industry.',
               children: [
                 {
                   id: 'pc-clone',
@@ -596,6 +616,18 @@ export const personal: ComputerDatum = {
               origin: 'USA',
               summary:
                 'IBM’s attempt to take back control with a closed architecture. It failed, but VGA and the PS/2 connectors stayed.',
+              children: [
+                {
+                  id: 'vga',
+                  name: 'VGA',
+                  year: 1987,
+                  era: 'personal',
+                  kind: 'component',
+                  origin: 'USA',
+                  summary:
+                    'The Video Graphics Array, IBM’s display standard built into the PS/2 in 1987, with its 640 by 480 mode and 15 pin connector. It was the last IBM graphics standard that nearly every PC maker followed, so almost all later PC graphics hardware supports its modes.',
+                },
+              ],
             },
             {
               id: 'uefi',

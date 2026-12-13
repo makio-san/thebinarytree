@@ -261,6 +261,17 @@ export const networks: ComputerDatum = {
               origin: 'USA',
               summary:
                 'A standard way to ask routers, switches and printers how they are doing and to change their settings remotely. Published as RFC 1067 in August 1988, it became the base of network monitoring.',
+              children: [
+                {
+                  id: 'nagios',
+                  name: 'Nagios',
+                  year: 1999,
+                  era: 'network',
+                  kind: 'concept',
+                  summary:
+                    'An open source monitoring system that Ethan Galstad released as NetSaint in March 1999 and renamed in 2002 after a trademark dispute. It checks hosts and services through small plugins and raises an alert when one fails and again when it recovers.',
+                },
+              ],
             },
             {
               id: 'ldap',
@@ -288,6 +299,16 @@ export const networks: ComputerDatum = {
                   kind: 'network',
                   summary:
                     'The Security Assertion Markup Language, an XML standard for an identity provider to tell a service who a user is. SAML 1.0 became an OASIS Standard in November 2002, and version 2.0 in 2005 made it the usual way to sign in to business software in the cloud.',
+                },
+                {
+                  id: 'active-directory',
+                  name: 'Active Directory',
+                  year: 2000,
+                  era: 'modern',
+                  kind: 'network',
+                  origin: 'USA',
+                  summary:
+                    'Microsoft’s directory service for Windows networks, which signs in users and computers and applies policy across a domain. Previewed in 1999 and first shipped with Windows 2000 Server, it is built on LDAP, Kerberos and DNS.',
                 },
               ],
             },
@@ -318,6 +339,17 @@ export const networks: ComputerDatum = {
                   kind: 'component',
                   summary:
                     'An open source message broker written in Erlang that originally implemented AMQP, begun in 2007 by Rabbit Technologies, a joint venture of LShift and CohesiveFT. It later added MQTT and STOMP, and passed through SpringSource, VMware and Pivotal.',
+                  children: [
+                    {
+                      id: 'zeromq',
+                      name: 'ZeroMQ',
+                      year: 2007,
+                      era: 'modern',
+                      kind: 'network',
+                      summary:
+                        'A messaging library with an interface like Berkeley sockets that needs no central broker, the zero in its name. Pieter Hintjens of iMatix started it with Martin Sustrik in 2007, and in 2010 iMatix, the original designer of AMQP, left the AMQP workgroup in its favour.',
+                    },
+                  ],
                 },
               ],
             },
@@ -357,6 +389,25 @@ export const networks: ComputerDatum = {
               kind: 'concept',
               summary:
                 'Rewriting the addresses in packets as they pass a router, so a whole private network can share one public IPv4 address. RFC 1631 called it a short-term solution to address depletion in 1994, and by 2004 it was widespread.',
+            },
+            {
+              id: 'tcpdump',
+              name: 'tcpdump',
+              year: 1988,
+              era: 'network',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A command line packet analyzer written in 1988 at the Lawrence Berkeley Laboratory Network Research Group that prints the packets crossing a network interface. It captures through the libpcap library, filters with BPF expressions and runs on nearly every Unix-like system.',
+            },
+            {
+              id: 'wireshark',
+              name: 'Wireshark',
+              year: 1998,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A free packet analyzer that Gerald Combs announced as Ethereal in July 1998, renamed Wireshark in 2006 over a trademark. It captures traffic and decodes each protocol layer, for troubleshooting and for teaching.',
             },
           ],
         },
@@ -736,6 +787,26 @@ export const networks: ComputerDatum = {
               summary:
                 'A way to let one site act on your account at another without handing over your password. It began at Twitter in November 2006, OAuth Core 1.0 came out in October 2007, and OAuth 2.0 became RFC 6749 in 2012.',
             },
+            {
+              id: 'spdy',
+              name: 'SPDY',
+              year: 2009,
+              era: 'modern',
+              kind: 'network',
+              origin: 'USA',
+              summary:
+                'Google’s experimental web protocol, announced in November 2009 and shipped in Chrome 6 in 2010, which cut page load times with compression, multiplexing and prioritization. It became the starting point for HTTP/2 and was retired once that was standardized.',
+            },
+            {
+              id: 'varnish-cache',
+              name: 'Varnish Cache',
+              year: 2006,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'Norway',
+              summary:
+                'A reverse caching proxy built only to speed up HTTP, started for the website of the Norwegian newspaper Verdens Gang with Poul-Henning Kamp as architect, and released as 1.0 in 2006. It has since been renamed Vinyl Cache.',
+            },
           ],
         },
         {
@@ -899,6 +970,16 @@ export const networks: ComputerDatum = {
           summary:
             'Bulletin boards running on a single machine, reached by dialling in. Online life before the internet.',
           children: [
+            {
+              id: 'fidonet',
+              name: 'FidoNet',
+              year: 1984,
+              era: 'network',
+              kind: 'network',
+              origin: 'USA',
+              summary:
+                'A store and forward network that passed mail and forum messages between bulletin board systems over phone lines. Tom Jennings released the first FidoNet software in June 1984, and almost every BBS package came to support it.',
+            },
             {
               id: 'irc',
               name: 'Internet Relay Chat (IRC)',

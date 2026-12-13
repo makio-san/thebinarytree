@@ -514,6 +514,15 @@ export const games: ComputerDatum = {
               summary:
                 'Microsoft\'s set of multimedia and game APIs for Windows, first released in September 1995 as the Windows Game SDK. It gave games direct access to graphics hardware and lent the Xbox its name.',
             },
+            {
+              id: 'mesa-3d',
+              name: 'Mesa 3D',
+              year: 1993,
+              era: 'network',
+              kind: 'component',
+              summary:
+                'An open source implementation of OpenGL that Brian Paul began in August 1993 and put on the Internet in February 1995. It grew into the home of most GPU drivers on Linux, with Vulkan and OpenCL beside OpenGL, and AMD and Intel ship their official Linux drivers through it.',
+            },
           ],
         },
         {
@@ -603,6 +612,16 @@ export const games: ComputerDatum = {
           origin: 'USA',
           summary:
             'Valve’s compatibility layer, built with CodeWeavers on a patched Wine, that runs Windows games on Linux through Steam Play. First released on 21 August 2018, it made Linux gaming and the Steam Deck practical.',
+        },
+        {
+          id: 'steam-deck',
+          name: 'Steam Deck',
+          year: 2022,
+          era: 'modern',
+          kind: 'device',
+          origin: 'USA',
+          summary:
+            'Valve’s handheld gaming computer, released in February 2022, with a custom AMD chip and the Linux based SteamOS. Proton lets it play Windows games from the Steam store.',
         },
       ],
     },
