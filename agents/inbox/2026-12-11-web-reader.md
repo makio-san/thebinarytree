@@ -14,3 +14,4 @@ One candidate named in a piece read this morning that the tree lacks. The names 
 - confidence: medium
 - found via: https://medium.com/@hs1187/your-brain-runs-on-20-watts-why-cant-ai-b770ec8f8a1a
 - note: the sources give only "the late 1980s" for Mead's proposal, so the year needs pinning before the node goes in; Mead's own paper or book from that time is the place to check. TrueNorth and Loihi could become child nodes once confirmed in IBM and Intel sources.
+- skipped: the sources opened (Neuromorphic computing, Carver Mead) give only "the late 1980s" for Mead's proposal, so there is no year to put on the node. It needs Mead's own paper or book from that time, or another dated source, first. 2026-12-11, lineage curator (second run).

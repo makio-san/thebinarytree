@@ -287,6 +287,15 @@ export const operatingSystems: ComputerDatum = {
                             },
                           ],
                         },
+                        {
+                          id: 'strace',
+                          name: 'strace',
+                          year: 1991,
+                          era: 'network',
+                          kind: 'concept',
+                          summary:
+                            'A utility that shows every system call and signal a running program makes, written for SunOS by Paul Kranenburg in 1991 and published early in 1992. It now lives on Linux, built on the kernel’s ptrace facility.',
+                        },
                       ],
                     },
                     {
@@ -367,6 +376,16 @@ export const operatingSystems: ComputerDatum = {
                             },
                           ],
                         },
+                        {
+                          id: 'xcode',
+                          name: 'Xcode',
+                          year: 2003,
+                          era: 'modern',
+                          kind: 'concept',
+                          origin: 'USA',
+                          summary:
+                            'Apple’s development environment for macOS, iOS and its other platforms, first released in late 2003. It grew out of Project Builder and Interface Builder, tools Apple inherited from NeXT.',
+                        },
                       ],
                     },
                   ],
@@ -391,6 +410,15 @@ export const operatingSystems: ComputerDatum = {
                   summary:
                     'Andrew Tanenbaum’s small Unix-like system, shipped with his textbook. Because the source was readable, it inspired a student.',
                   children: [
+                    {
+                      id: 'redox-os',
+                      name: 'Redox',
+                      year: 2015,
+                      era: 'modern',
+                      kind: 'os',
+                      summary:
+                        'A Unix-like microkernel operating system written in Rust, first published on GitHub by Jeremy Soller on 20 April 2015. It draws on seL4, MINIX, Plan 9, BSD and Linux, and is still pre-stable.',
+                    },
                     {
                       id: 'linux',
                       name: 'Linux',
@@ -451,6 +479,15 @@ export const operatingSystems: ComputerDatum = {
                           summary:
                             'Community governed and known for its package manager. The ancestor of hundreds of distributions.',
                           children: [
+                            {
+                              id: 'reproducible-builds',
+                              name: 'Reproducible Builds',
+                              year: 2013,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'Building software so that the same source always gives bit for bit identical binaries, which lets anyone check a binary against its published source. GNU tried it in the early 1990s; Tor adopted it in 2013, Debian began across its whole archive that July, and by July 2017 over 90 percent of its packages built reproducibly.',
+                            },
                             {
                               id: 'ubuntu',
                               name: 'Ubuntu',
@@ -584,6 +621,24 @@ export const operatingSystems: ComputerDatum = {
                           origin: 'USA',
                           summary:
                             'Google’s operating system with the Chrome browser as its main interface, derived from ChromiumOS and through it from Gentoo Linux. Announced in July 2009, it first shipped on Chromebooks on 15 June 2011.',
+                        },
+                        {
+                          id: 'tizen',
+                          name: 'Tizen',
+                          year: 2012,
+                          era: 'modern',
+                          kind: 'os',
+                          summary:
+                            'A Linux based operating system from Samsung and the Linux Foundation, conceived as the successor to MeeGo and first released in April 2012. Samsung used it mainly on smart TVs and, until 2021, on its watches.',
+                        },
+                        {
+                          id: 'nix',
+                          name: 'Nix',
+                          year: 2003,
+                          era: 'modern',
+                          kind: 'concept',
+                          summary:
+                            'Eelco Dolstra’s package manager from 2003, with its own functional programming language for configuring Unix and Unix-like systems.',
                         },
                         {
                           id: 'webos',
