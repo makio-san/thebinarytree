@@ -1064,6 +1064,13 @@ export const CREATORS: Record<string, string[]> = {
   zeromq: ['Pieter Hintjens', 'Martin Sustrik'],
   idris: ['Edwin Brady'],
   lustre: ['Peter Braam'],
+
+  // Existing nodes, credited from sources opened 2026-12-13
+  mpi: ['Jack Dongarra', 'Tony Hey', 'David W. Walker'],
+  'palm-os': ['Jeff Hawkins'],
+  nerf: ['Ben Mildenhall', 'Pratul P. Srinivasan', 'Matthew Tancik', 'Jonathan T. Barron', 'Ravi Ramamoorthi', 'Ren Ng'],
+  ur5: ['Esben Østergaard', 'Kasper Støy', 'Kristian Kassow'],
+  alphazero: ['David Silver', 'Thomas Hubert', 'Julian Schrittwieser', 'Demis Hassabis'],
 }
 
 const NONE: readonly string[] = []
