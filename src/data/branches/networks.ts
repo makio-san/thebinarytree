@@ -481,6 +481,15 @@ export const networks: ComputerDatum = {
               summary:
                 'IEEE 802.11be, built upon Wi-Fi 6 and working in the 2.4, 5 and 6 GHz bands. The Wi-Fi Alliance opened its Wi-Fi Certified 7 program on 8 January 2024, after draft based products had reached shops in early 2023.',
             },
+            {
+              id: 'wpa',
+              name: 'Wi-Fi Protected Access',
+              year: 2003,
+              era: 'modern',
+              kind: 'network',
+              summary:
+                'The Wi-Fi Alliance’s security programs, written after researchers found serious weaknesses in WEP. WPA arrived in 2003 as a stopgap, WPA2 in 2004 as the full IEEE 802.11i standard, and WPA3 was announced in January 2018.',
+            },
           ],
         },
         {

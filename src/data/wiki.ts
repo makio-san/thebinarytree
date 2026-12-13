@@ -1502,6 +1502,20 @@ export const WIKI_TITLES: Record<string, string> = {
   idris: 'Idris (programming language)',
   lustre: 'Lustre (file system)',
   filemaker: 'FileMaker',
+
+  // Inboxes 2026-12-13 (scout) and 2026-12-13 (web reader)
+  'folding-at-home': 'Folding@home',
+  htcondor: 'HTCondor',
+  pvm: 'Parallel Virtual Machine',
+  glove: 'GloVe',
+  milvus: 'Milvus (vector database)',
+  'interface-builder': 'Interface Builder',
+  openwrt: 'OpenWrt',
+  cups: 'CUPS',
+  dvi: 'Digital Visual Interface',
+  mantle: 'Mantle (API)',
+  'spir-v': 'Standard Portable Intermediate Representation',
+  wpa: 'Wi-Fi Protected Access',
 }
 
 /**

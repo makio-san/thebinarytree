@@ -218,6 +218,15 @@ export const peripherals: ComputerDatum = {
             },
           ],
         },
+        {
+          id: 'dvi',
+          name: 'Digital Visual Interface',
+          year: 1999,
+          era: 'modern',
+          kind: 'component',
+          summary:
+            'A video interface from the Digital Display Working Group for sending a digital picture from a computer to a monitor. It reached products in 1999, Apple’s original Cinema Display among the first, and its TMDS signalling carried on into HDMI.',
+        },
       ],
     },
     {
