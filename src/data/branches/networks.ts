@@ -971,6 +971,16 @@ export const networks: ComputerDatum = {
       summary: 'Computation moving off your own machine and onto rented ones.',
       children: [
         {
+          id: 'bitnet',
+          name: 'BITNET',
+          year: 1981,
+          era: 'network',
+          kind: 'network',
+          origin: 'USA',
+          summary:
+            'A cooperative university network founded in 1981 by Ira Fuchs at CUNY and Greydon Freeman at Yale, whose first link joined the two. It brought email and file transfer to thousands of academics outside the ARPANET.',
+        },
+        {
           id: 'usenet',
           name: 'Usenet',
           year: 1980,
