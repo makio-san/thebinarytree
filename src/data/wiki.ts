@@ -1521,6 +1521,19 @@ export const WIKI_TITLES: Record<string, string> = {
   mantle: 'Mantle (API)',
   'spir-v': 'Standard Portable Intermediate Representation',
   wpa: 'Wi-Fi Protected Access',
+  dendral: 'Dendral',
+  xcon: 'Xcon',
+  'systolic-array': 'Systolic array',
+  bitnet: 'BITNET',
+  'isa-bus': 'Industry Standard Architecture',
+  'fibre-channel': 'Fibre Channel',
+  'zip-drive': 'Zip drive',
+  kademlia: 'Kademlia',
+  'mix-network': 'Mix network',
+  'pa-risc': 'PA-RISC',
+  'transmeta-crusoe': 'Transmeta Crusoe',
+  vliw: 'Very long instruction word',
+  radius: 'RADIUS',
 }
 
 /**

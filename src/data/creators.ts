@@ -1087,6 +1087,25 @@ export const CREATORS: Record<string, string[]> = {
   glove: ['Jeffrey Pennington', 'Richard Socher', 'Christopher D. Manning'],
   'interface-builder': ['Jean-Marie Hullot'],
   cups: ['Michael Sweet'],
+  dendral: ['Edward Feigenbaum', 'Bruce Buchanan', 'Joshua Lederberg', 'Carl Djerassi'],
+  xcon: ['John P. McDermott'],
+  'systolic-array': ['H. T. Kung', 'Charles Leiserson'],
+  bitnet: ['Ira Fuchs', 'Greydon Freeman'],
+  kademlia: ['Petar Maymounkov', 'David Mazières'],
+  'mix-network': ['David Chaum'],
+  vliw: ['Josh Fisher'],
+  itanium: ['Bob Rau', 'Josh Fisher'],
+  'pa-risc': [
+    'Allen Baum',
+    'Hans Jeans',
+    'Michael J. Mahon',
+    'Ruby Bei-Loh Lee',
+    'Russel Kao',
+    'Steve Muchnick',
+    'Terrence C. Miller',
+    'David Fotland',
+    'William S. Worley',
+  ],
 }
 
 const NONE: readonly string[] = []
