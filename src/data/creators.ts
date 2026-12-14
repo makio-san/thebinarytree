@@ -1106,6 +1106,11 @@ export const CREATORS: Record<string, string[]> = {
     'David Fotland',
     'William S. Worley',
   ],
+  'server-sent-events': ['Ian Hickson'],
+  dalvik: ['Dan Bornstein'],
+  websocket: ['Ian Hickson', 'Michael Carter'],
+  html5: ['Ian Hickson', 'Dave Hyatt'],
+  'atom-feed': ['Sam Ruby'],
 }
 
 const NONE: readonly string[] = []
