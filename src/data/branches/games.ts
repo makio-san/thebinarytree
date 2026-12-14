@@ -503,6 +503,17 @@ export const games: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A deliberately low level replacement: more work for the programmer, in exchange for the driver not guessing.',
+              children: [
+                {
+                  id: 'spir-v',
+                  name: 'SPIR-V',
+                  year: 2015,
+                  era: 'modern',
+                  kind: 'language',
+                  summary:
+                    'The Khronos Group’s intermediate language for shaders and compute kernels, so that drivers no longer need a full compiler. Version 1.0 was released on 16 November 2015, and in September 2024 Microsoft said Direct3D would adopt it in place of DXIL.',
+                },
+              ],
             },
             {
               id: 'directx',
@@ -513,6 +524,24 @@ export const games: ComputerDatum = {
               origin: 'USA',
               summary:
                 'Microsoft\'s set of multimedia and game APIs for Windows, first released in September 1995 as the Windows Game SDK. It gave games direct access to graphics hardware and lent the Xbox its name.',
+            },
+            {
+              id: 'mesa-3d',
+              name: 'Mesa 3D',
+              year: 1993,
+              era: 'network',
+              kind: 'component',
+              summary:
+                'An open source implementation of OpenGL that Brian Paul began in August 1993 and put on the Internet in February 1995. It grew into the home of most GPU drivers on Linux, with Vulkan and OpenCL beside OpenGL, and AMD and Intel ship their official Linux drivers through it.',
+            },
+            {
+              id: 'mantle',
+              name: 'Mantle',
+              year: 2013,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A low overhead rendering API for 3D games that AMD began developing with DICE in 2013, as an alternative to Direct3D and OpenGL. AMD suspended its public development in 2015, and Vulkan was derived from it.',
             },
           ],
         },

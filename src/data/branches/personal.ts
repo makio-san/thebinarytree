@@ -334,6 +334,26 @@ export const personal: ComputerDatum = {
                   summary:
                     'Aldus released it for the Macintosh in 1985, and together with the LaserWriter and PostScript it started desktop publishing. Adobe bought Aldus in 1994 and later replaced PageMaker with InDesign.',
                 },
+                {
+                  id: 'powerpoint',
+                  name: 'Microsoft PowerPoint',
+                  year: 1987,
+                  era: 'personal',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'A presentation program written at Forethought and released for the Macintosh on April 20, 1987. Microsoft bought it three months later for about $14 million, its first significant acquisition.',
+                },
+                {
+                  id: 'labview',
+                  name: 'LabVIEW',
+                  year: 1986,
+                  era: 'personal',
+                  kind: 'language',
+                  origin: 'USA',
+                  summary:
+                    'A graphical programming environment from National Instruments in which programs are drawn as dataflow diagrams in a language called G. Version 1.0 came out in October 1986 for the Macintosh only, and it became a standard tool for data acquisition and instrument control.',
+                },
               ],
             },
           ],
@@ -606,6 +626,18 @@ export const personal: ComputerDatum = {
               origin: 'USA',
               summary:
                 'IBM’s attempt to take back control with a closed architecture. It failed, but VGA and the PS/2 connectors stayed.',
+              children: [
+                {
+                  id: 'vga',
+                  name: 'VGA',
+                  year: 1987,
+                  era: 'personal',
+                  kind: 'component',
+                  origin: 'USA',
+                  summary:
+                    'The Video Graphics Array, IBM’s display standard built into the PS/2 in 1987, with its 640 by 480 mode and 15 pin connector. It was the last IBM graphics standard that nearly every PC maker followed, so almost all later PC graphics hardware supports its modes.',
+                },
+              ],
             },
             {
               id: 'uefi',

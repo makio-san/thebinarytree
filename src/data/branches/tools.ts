@@ -124,6 +124,15 @@ export const tools: ComputerDatum = {
               summary:
                 'Begun by David MacKenzie in 1991 for his work at the Free Software Foundation. It writes the configure script that tests the target system and generates the makefile, hence configure, make, make install.',
             },
+            {
+              id: 'ninja',
+              name: 'Ninja',
+              year: 2011,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A small, fast build system Evan Martin wrote at Google for Chrome and released in 2011. Its files are meant to be generated rather than written by hand, and CMake, Meson and GN all emit them.',
+            },
           ],
         },
         {
@@ -423,6 +432,16 @@ export const tools: ComputerDatum = {
             'Distributed version control, used by the Linux kernel until its licence became a problem. That problem produced Git.',
           children: [
             {
+              id: 'fossil-scm',
+              name: 'Fossil',
+              year: 2007,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A distributed version control system with a bug tracker, wiki and web interface built in, all kept in one SQLite database. D. Richard Hipp began it in 2007 to manage SQLite, which moved to it from CVS in August 2009.',
+            },
+            {
               id: 'git',
               name: 'Git',
               year: 2005,
@@ -433,6 +452,15 @@ export const tools: ComputerDatum = {
                 'Written in ten days when the kernel lost BitKeeper. A content-addressed object store with history as a graph, which made branching cheap and therefore normal.',
               facts: ['Every commit is named by the hash of its content', 'Branching costs nothing'],
               children: [
+                {
+                  id: 'jujutsu',
+                  name: 'Jujutsu',
+                  year: 2019,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'A version control system that keeps its commits in Git repositories but treats the working copy as a real commit and records every operation, so any mistake can be undone. Martin von Zweigbergk started it as a hobby project in late 2019, and it grew into a full time project at Google.',
+                },
                 {
                   id: 'github',
                   name: 'GitHub',
@@ -590,6 +618,15 @@ export const tools: ComputerDatum = {
               kind: 'concept',
               summary:
                 'Concise Binary Object Representation, a binary format loosely based on JSON and published as RFC 7049 in October 2013. It is a data layer of CoAP for small devices and of the protocol FIDO2 security keys speak.',
+            },
+            {
+              id: 'jwt',
+              name: 'JSON Web Token',
+              year: 2010,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A compact, URL safe format for claims carried as JSON and signed or encrypted, so a server can hand a client proof that something is true. First published as a draft in December 2010, it became RFC 7519 in May 2015.',
             },
           ],
         },

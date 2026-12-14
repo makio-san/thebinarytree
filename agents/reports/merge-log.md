@@ -481,3 +481,38 @@ Decisions by the release merger, newest last.
 - Not reached (five merge limit): agents/lineage-curator-2026-12-12 (b811ad77), approved for its tip, and the reports-only reviewer branches.
 - Every other agents/* branch is already in main, has no approval for its current tip, or its newest review rejects it.
 - Note: this run worked in a separate worktree from origin/main; the shared checkout was not touched.
+
+## 2026-12-12 (release-merger run 2)
+
+- No blog writer or web reader branch waiting with an approval: agents/blog-writer-2026-12-12 (a41da1f9) is rejected by its newest review, so it was skipped.
+- agents/branch-fixer-2026-12-10-lineage-curator-2026-12-05 (3980b5a0): blocked again. Approved for this tip and merged cleanly, but test/creators.test.ts "credits most of what is not a group heading" failed (creators coverage 0.6979, floor 0.7). The merge was dropped; the branch needs creators for its new nodes.
+- agents/branch-fixer-2026-12-11-lineage-curator-2026-12-10-2 (6c4b88b8): blocked again. Approved for this tip and merged cleanly, but the same creators test failed (coverage 0.6994, floor 0.7). The merge was dropped.
+- agents/lineage-curator-2026-12-12 (b811ad77): merged. Approved for this tip; data (121 lines added, none removed), an inbox file and a report; type check, 253 tests and demo build green on the merged result.
+- agents/tech-scout-2026-12-12-2 (d1e1ad89): merged. Approved for this tip; inbox and report files only; type check, 253 tests and demo build green on the merged result.
+- agents/branch-fixer-2026-12-12-lineage-curator-2026-12-11-2 (f04166f2): merged. Approved for this tip; data (211 lines added, none removed), inbox files and reports; type check, 253 tests and demo build green on the merged result.
+- Skipped (gate 3, diff changes README.md, outside the paths a data branch may touch), all approved for their tips: agents/branch-fixer-2026-12-10-lineage-curator-2026-11-29-2 (95617c33), agents/branch-fixer-2026-12-11-lineage-curator-2026-12-05-2 (e06d291a), agents/lineage-curator-2026-12-12-2 (79e96b60).
+- Not merged: the reports-only reviewer branches release-reviewer-2026-12-10-2, -12-11, -12-11-2, -12-12 and -12-12-2, which carry no approval of their own.
+- Every other agents/* branch is already in main, has no approval for its current tip, or its newest review rejects it.
+- Note: this run worked in a separate worktree from origin/main; the shared checkout was not touched.
+
+## 2026-12-13 (release-merger)
+
+- agents/branch-fixer-2026-12-13-blog-writer-2026-12-12 (8bb5c83f): merged first as a blog branch. Approved for this tip; blog post and reports only; type check, 257 tests and demo build green on the merged result.
+- agents/web-reader-2026-12-13 (679ac526): merged. Approved for this tip; reading list, inbox and report; type check, 262 tests and demo build green on the merged result.
+- agents/preview-refresher-2026-12-12 (fcd70261): merged. Approved for this tip; og-image files, report, and only the og-image.png lines in index.html; type check, 262 tests and demo build green on the merged result.
+- agents/tech-scout-2026-12-13 (404bf8f6): merged. Approved for this tip; inbox and report only; type check, 262 tests and demo build green on the merged result.
+- agents/lineage-curator-2026-12-13 (66f1c775): merged. Approved for this tip; data (additions only), inbox and report; type check, 262 tests and demo build green on the merged result.
+- agents/branch-fixer-2026-12-10-lineage-curator-2026-11-29-2 (95617c33): skipped again (gate 3, diff changes README.md, outside the paths a data branch may touch), though approved for this tip.
+- Every other agents/* branch is already in main, has no approval for its current tip, or its newest review rejects it. The run limit of five merges was reached with nothing else eligible.
+
+## 2026-12-13 (release-merger run 2)
+
+- agents/blog-writer-2026-12-13 (ff03eb87): merged first as a blog branch. Approved for this tip; one post under blog/ and a report; type check, 266 tests and demo build green on the merged result.
+- agents/code-health-2026-12-13 (a6489087): merged. Approved for this tip; package.json, package-lock.json and a report (vite, vitest, tsx and @types/node updates); npm ci, then type check, 266 tests and demo build green on the merged result.
+- agents/tech-scout-2026-12-13-2 (2b4654cd): merged. Approved for this tip; inbox and report only; type check, 266 tests and demo build green on the merged result.
+- agents/lineage-curator-2026-12-13-2 (7f3a9bc3): merged. Approved for this tip; data (145 lines added, none removed), inbox and reports; type check, 266 tests and demo build green on the merged result.
+- agents/branch-fixer-2026-12-13-branch-fixer-2026-12-10-lineage-curator-2026-12-05 (5fcd1dc5): merged. Approved for this tip; data (116 added, 1 removed), inbox and reports; type check, 266 tests and demo build green on the merged result.
+- agents/branch-fixer-2026-12-10-lineage-curator-2026-11-29-2 (95617c33) and agents/branch-fixer-2026-12-13-branch-fixer-2026-12-11-lineage-curator-2026-12-05-2 (958d3918): skipped. Approved for their tips, but both diffs change README.md, outside the paths a data branch may touch (gate 3).
+- Not reached (five merge limit): agents/branch-fixer-2026-12-13-branch-fixer-2026-12-11-lineage-curator-2026-12-10-2 (ef81842a), approved for its tip.
+- Every other agents/* branch is already in main, has no approval for its current tip, or its newest review rejects it.
+- Note: this run worked in a separate worktree from origin/main; the shared checkout was not touched.

@@ -565,6 +565,16 @@ export const security: ComputerDatum = {
               summary:
                 'The packet filtering hooks inside the Linux kernel, driven from user space by iptables. Rusty Russell started it in 1998 to replace his own ipchains, and it was merged into Linux 2.3.15 in August 1999.',
             },
+            {
+              id: 'snort',
+              name: 'Snort',
+              year: 1998,
+              era: 'network',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A free network intrusion detection and prevention system that Martin Roesch created in 1998, matching traffic against a library of rules. Roesch founded Sourcefire on it, and Cisco has developed it since buying Sourcefire in 2013.',
+            },
           ],
         },
         {
@@ -641,6 +651,17 @@ export const security: ComputerDatum = {
           kind: 'component',
           summary:
             'A secure cryptoprocessor that checks a computer boots from trusted hardware and software and that stores disk encryption keys. The Trusted Computing Group conceived it, version 1.1b was the first deployed in 2003, and it became ISO/IEC 11889 in 2009.',
+          children: [
+            {
+              id: 'confidential-computing',
+              name: 'Confidential Computing',
+              year: 2017,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'Protecting data while it is being processed, by running code inside a hardware trusted execution environment, to go with encryption at rest and in transit. Microsoft announced Azure confidential computing on Intel SGX in September 2017, and the Confidential Computing Consortium formed under the Linux Foundation in 2019.',
+            },
+          ],
         },
         {
           id: 'crowdstrike-outage',
@@ -668,6 +689,15 @@ export const security: ComputerDatum = {
           kind: 'concept',
           summary:
             'A test a computer can mark but only a human should pass, used to keep bots out of forms. Distorted text tests appeared in 1997, and Luis von Ahn, Manuel Blum, Nicholas Hopper and John Langford named it in 2003.',
+        },
+        {
+          id: 'differential-privacy',
+          name: 'Differential Privacy',
+          year: 2006,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A mathematical definition of privacy for published statistics: noise sized so the result barely changes whether or not any one person is in the data. Cynthia Dwork, Frank McSherry, Kobbi Nissim and Adam Smith set it out in 2006; Apple used it from iOS 10, and the US Census Bureau for its 2020 census data.',
         },
       ],
     },

@@ -115,6 +115,17 @@ export const languages: ComputerDatum = {
               origin: 'USA',
               summary:
                 'Cleve Moler wrote the first MATLAB in the late 1970s as an interactive matrix calculator for his students. Jack Little and Steve Bangert rewrote it in C, and MathWorks released it commercially in 1984.',
+              children: [
+                {
+                  id: 'gnu-octave',
+                  name: 'GNU Octave',
+                  year: 1993,
+                  era: 'personal',
+                  kind: 'language',
+                  summary:
+                    'A free numerical computing language, mostly compatible with MATLAB, written by John W. Eaton as part of the GNU Project. The first alpha came out in January 1993 and version 1.0 in February 1994; it is named after the chemical engineer Octave Levenspiel.',
+                },
+              ],
             },
           ],
         },
@@ -285,6 +296,15 @@ export const languages: ComputerDatum = {
                               summary:
                                 'Bjarne Stroustrup added classes and templates to C. Its zero cost abstraction principle made it the language of games, browsers, and financial infrastructure.',
                               children: [
+                                {
+                                  id: 'cpp20',
+                                  name: 'C++20',
+                                  year: 2020,
+                                  era: 'modern',
+                                  kind: 'language',
+                                  summary:
+                                    'The revision of C++ that added concepts, modules, coroutines and ranges. ISO approved it on 4 September 2020 and published it as ISO/IEC 14882:2020 that December.',
+                                },
                                 {
                                   id: 'qt',
                                   name: 'Qt',
@@ -497,6 +517,16 @@ export const languages: ComputerDatum = {
                       origin: 'USA',
                       summary:
                         'A prototype based dialect of Smalltalk designed by David Ungar and Randall Smith at Xerox PARC in 1986. Its just in time compilation work went into the HotSpot virtual machine for Java.',
+                    },
+                    {
+                      id: 'squeak',
+                      name: 'Squeak',
+                      year: 1996,
+                      era: 'modern',
+                      kind: 'language',
+                      origin: 'USA',
+                      summary:
+                        'A portable Smalltalk derived from Smalltalk-80 by a group that included Alan Kay, Dan Ingalls and Adele Goldberg, first at Apple and then at Walt Disney Imagineering, released in 1996. Its virtual machine is generated from code written in Squeak itself.',
                     },
                   ],
                 },
@@ -741,6 +771,18 @@ export const languages: ComputerDatum = {
                   origin: 'Sweden',
                   summary:
                     'A dependently typed functional language and proof assistant from Chalmers, rewritten by Ulf Norell as Agda 2 in 2007 with a Haskell like syntax. Proofs are written as ordinary programs.',
+                  children: [
+                    {
+                      id: 'idris',
+                      name: 'Idris',
+                      year: 2007,
+                      era: 'modern',
+                      kind: 'language',
+                      origin: 'UK',
+                      summary:
+                        'A purely functional language with dependent types, started by Edwin Brady at the University of St Andrews in 2007. Its type system is close to Agda’s, but it puts more weight on side effects and ordinary programs, and it doubles as a proof assistant.',
+                    },
+                  ],
                 },
                 {
                   id: 'elm',

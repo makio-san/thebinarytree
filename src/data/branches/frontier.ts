@@ -117,6 +117,28 @@ export const frontier: ComputerDatum = {
               origin: 'USA',
               summary:
                 'A volunteer computing project that let home computers analyse radio telescope data in the search for extraterrestrial intelligence, released to the public on 17 May 1999. It made volunteer computing widely known and later ran on BOINC.',
+              children: [
+                {
+                  id: 'boinc',
+                  name: 'BOINC',
+                  year: 2002,
+                  era: 'modern',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'Open source software for volunteer computing, built at UC Berkeley’s Space Sciences Laboratory by a team led by David P. Anderson to run SETI@home. Its first version came out on 10 April 2002, and it was reused by projects in medicine, mathematics and climate science.',
+                },
+                {
+                  id: 'folding-at-home',
+                  name: 'Folding@home',
+                  year: 2000,
+                  era: 'modern',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'A volunteer computing project that simulates how proteins fold and move, launched on 1 October 2000 by Vijay Pande’s lab at Stanford. Interest during the COVID-19 pandemic took it past one exaflop in March 2020, making it the first exaflop computing system.',
+                },
+              ],
             },
             {
               id: 'infiniband',
@@ -126,6 +148,36 @@ export const frontier: ComputerDatum = {
               kind: 'network',
               summary:
                 'A switched fabric networking standard with very high throughput and very low latency, used to connect the nodes of supercomputers and their storage. It came from the 1999 merger of two competing designs, Future I/O and Next Generation I/O, and from 2014 to June 2016 it was the most used interconnect on the TOP500 list.',
+              children: [
+                {
+                  id: 'co-packaged-optics',
+                  name: 'Co-Packaged Optics',
+                  year: 2026,
+                  era: 'modern',
+                  kind: 'component',
+                  summary:
+                    'Putting optical engines in the same package as a switch chip, so data leaves as light beside the silicon instead of through pluggable modules at the board edge, for half the energy per bit or less. Intel showed a prototype in 2020 and Broadcom the Bailly switch in 2024; Nvidia announced InfiniBand and Ethernet photonics switches in March 2025, and both companies began shipping in 2026.',
+                },
+              ],
+            },
+            {
+              id: 'lustre',
+              name: 'Lustre',
+              year: 2003,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A parallel distributed file system for Linux clusters, begun by Peter Braam at Carnegie Mellon in 1999 and first used in production in March 2003 at Lawrence Livermore. Since 2005 at least half of the ten fastest supercomputers have run it.',
+            },
+            {
+              id: 'slurm',
+              name: 'Slurm',
+              year: 2002,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A free job scheduler for Linux clusters that hands out nodes, starts parallel jobs and queues the rest, first released in 2002 and developed mainly at Lawrence Livermore National Laboratory. By November 2021 it ran about 60 percent of the TOP500 supercomputers.',
             },
           ],
         },
@@ -248,6 +300,26 @@ export const frontier: ComputerDatum = {
           kind: 'concept',
           summary:
             'A portable standard for programs spread over many processors that cooperate by sending each other messages. Version 1.0 came out of the MPI Forum in June 1994, and most supercomputer codes still use it.',
+        },
+        {
+          id: 'htcondor',
+          name: 'HTCondor',
+          year: 1988,
+          era: 'micro',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'Software for high throughput computing from the University of Wisconsin-Madison that runs batch jobs on dedicated clusters and on idle desktop computers, a practice called cycle scavenging. Development began in 1988 under the name Condor, renamed in 2012 after a trademark lawsuit.',
+        },
+        {
+          id: 'pvm',
+          name: 'Parallel Virtual Machine',
+          year: 1989,
+          era: 'micro',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'Software that lets a network of different computers act as one parallel machine. The first version was written at Oak Ridge National Laboratory in 1989 and the University of Tennessee released version 2 in March 1991; from the mid-1990s MPI largely replaced it.',
         },
       ],
     },
@@ -433,6 +505,26 @@ export const frontier: ComputerDatum = {
             'A chip designed for nothing but neural network arithmetic: giving up generality to buy efficiency.',
           children: [
             {
+              id: 'aws-trainium',
+              name: 'AWS Trainium',
+              year: 2020,
+              era: 'modern',
+              kind: 'processor',
+              origin: 'USA',
+              summary:
+                'Amazon’s own chip for training machine learning models, designed by its Annapurna Labs division and announced in December 2020. EC2 Trn1 instances with up to 16 of the chips followed in October 2022.',
+            },
+            {
+              id: 'groq-lpu',
+              name: 'Groq LPU',
+              year: 2016,
+              era: 'modern',
+              kind: 'processor',
+              origin: 'USA',
+              summary:
+                'An inference chip from Groq, which former Google engineers led by Jonathan Ross, one of the TPU’s designers, founded in 2016. It began as the Tensor Streaming Processor and was renamed the Language Processing Unit; in December 2025 Nvidia agreed to license the technology.',
+            },
+            {
               id: 'cerebras-wse',
               name: 'Cerebras Wafer Scale Engine',
               year: 2019,
@@ -505,6 +597,17 @@ export const frontier: ComputerDatum = {
           origin: 'USA',
           summary:
             'The meeting where the term "artificial intelligence" appeared. The field was planned as a summer project.',
+          children: [
+            {
+              id: 'q-learning',
+              name: 'Q-learning',
+              year: 1989,
+              era: 'micro',
+              kind: 'concept',
+              summary:
+                'A reinforcement learning method in which an agent learns the value of each action in each state from trial and reward, with no model of its world. Chris Watkins introduced it in 1989, and in 2014 DeepMind combined it with deep networks to play Atari games.',
+            },
+          ],
         },
         {
           id: 'perceptron',
@@ -517,6 +620,15 @@ export const frontier: ComputerDatum = {
             'Frank Rosenblatt’s single layer network that learned its weights from data. Demonstrating its limits stalled the field for years.',
           children: [
             {
+              id: 'neocognitron',
+              name: 'Neocognitron',
+              year: 1979,
+              era: 'micro',
+              kind: 'concept',
+              summary:
+                'A layered neural network that Kunihiko Fukushima proposed in 1979 as an improvement on his 1975 Cognitron, with alternating layers of simple and complex cells modelled on Hubel and Wiesel’s visual cortex. It learned its filters without a teacher, and its layout prefigured convolutional networks such as LeNet.',
+            },
+            {
               id: 'backpropagation',
               name: 'Backpropagation',
               year: 1986,
@@ -525,6 +637,16 @@ export const frontier: ComputerDatum = {
               summary:
                 'The method that made multilayer networks trainable came into wide use, and put neural networks back on the agenda.',
               children: [
+                {
+                  id: 'td-gammon',
+                  name: 'TD-Gammon',
+                  year: 1991,
+                  era: 'micro',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'A backgammon program by Gerald Tesauro at IBM Research, a neural network trained by temporal difference learning on games against itself. Version 1.0 played experts in late 1991; by 1993 it played just below the best humans, and experts adopted some of its unusual opening moves.',
+                },
                 {
                   id: 'mixture-of-experts',
                   name: 'Mixture of Experts',
@@ -542,6 +664,17 @@ export const frontier: ComputerDatum = {
                   kind: 'concept',
                   summary:
                     'Sepp Hochreiter and Jürgen Schmidhuber’s recurrent network with gated memory cells, published in Neural Computation in 1997. It carries information across thousands of steps, and ran speech recognition and machine translation until transformers took over.',
+                  children: [
+                    {
+                      id: 'seq2seq',
+                      name: 'Seq2seq',
+                      year: 2014,
+                      era: 'modern',
+                      kind: 'concept',
+                      summary:
+                        'An encoder and decoder pair of recurrent networks that turns one sequence into another, posted by Ilya Sutskever, Oriol Vinyals and Quoc Le of Google in September 2014. It let Google rebuild Translate around neural networks in 2016, and the attention added to it led to the Transformer.',
+                    },
+                  ],
                 },
                 {
                   id: 'lenet',
@@ -574,6 +707,15 @@ export const frontier: ComputerDatum = {
                             'An architecture based only on attention. Dropping sequential processing made it parallelisable, which opened the door to scale.',
                           facts: ['The common basis of today’s large language models'],
                           children: [
+                            {
+                              id: 'vision-transformer',
+                              name: 'Vision Transformer',
+                              year: 2020,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'A Transformer that reads an image as a sequence of 16 by 16 pixel patches instead of words, introduced by a Google team in the October 2020 paper An Image is Worth 16x16 Words. It ended the dominance of convolutional networks in image classification.',
+                            },
                             {
                               id: 'clip',
                               name: 'CLIP',
@@ -982,6 +1124,18 @@ export const frontier: ComputerDatum = {
                   origin: 'USA',
                   summary:
                     'A technique from Google that learns a vector for each word from the words around it, so that words used alike land close together. It was cheap enough to train on very large text corpora, which made word embeddings common in language processing.',
+                  children: [
+                    {
+                      id: 'glove',
+                      name: 'GloVe',
+                      year: 2014,
+                      era: 'modern',
+                      kind: 'concept',
+                      origin: 'USA',
+                      summary:
+                        'A Stanford method for learning word vectors from how often words occur together across a whole corpus, developed as an open source project and published in 2014 as a competitor to word2vec.',
+                    },
+                  ],
                 },
                 {
                   id: 'variational-autoencoder',
@@ -1025,6 +1179,18 @@ export const frontier: ComputerDatum = {
           origin: 'USA',
           summary:
             'Encoding a specialist’s knowledge as rules. Commercially successful in the 1980s, then buried under maintenance cost.',
+          children: [
+            {
+              id: 'cyc',
+              name: 'Cyc',
+              year: 1984,
+              era: 'personal',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'An attempt to write down common sense as logic, begun by Douglas Lenat in July 1984 at the MCC research consortium and run by Cycorp from 1995. Its hand built ontology grew from about 100,000 terms in 1994 to about 1.5 million in 2017.',
+            },
+          ],
         },
         {
           id: 'deep-blue',
@@ -1045,6 +1211,15 @@ export const frontier: ComputerDatum = {
               origin: 'USA',
               summary:
                 'A question answering system from IBM\'s DeepQA project that beat Jeopardy! champions Ken Jennings and Brad Rutter in 2011. It answered questions posed in natural language.',
+            },
+            {
+              id: 'monte-carlo-tree-search',
+              name: 'Monte Carlo Tree Search',
+              year: 2006,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A way to search game trees by playing many random games to the end and growing the tree toward the moves that win most. Rémi Coulom named it in 2006, Levente Kocsis and Csaba Szepesvári added the UCT rule for choosing moves, and combined with neural networks it became the search inside AlphaGo.',
             },
           ],
         },
@@ -1226,6 +1401,17 @@ export const frontier: ComputerDatum = {
           kind: 'concept',
           summary:
             'Facebook AI Similarity Search, an open source library released in February 2017 for finding the nearest vectors in sets too large for memory, with much of it running on GPUs.',
+          children: [
+            {
+              id: 'milvus',
+              name: 'Milvus',
+              year: 2019,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'An open source distributed vector database from Zilliz for similarity search over very large sets of embeddings. Zilliz has developed it since 2017 and opened its code in 2019, and it graduated from the Linux Foundation’s LF AI and Data incubation in June 2021.',
+            },
+          ],
         },
       ],
     },
