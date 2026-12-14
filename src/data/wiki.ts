@@ -1534,6 +1534,13 @@ export const WIKI_TITLES: Record<string, string> = {
   'transmeta-crusoe': 'Transmeta Crusoe',
   vliw: 'Very long instruction word',
   radius: 'RADIUS',
+  'java-applet': 'Java applet',
+  activex: 'ActiveX',
+  shockwave: 'Adobe Shockwave',
+  silverlight: 'Microsoft Silverlight',
+  'server-sent-events': 'Server-sent events',
+  dalvik: 'Dalvik (software)',
+  'android-runtime': 'Android Runtime',
 }
 
 /**

@@ -336,6 +336,15 @@ export const languages: ComputerDatum = {
                                         'Microsoft’s language for .NET. It started close to Java and then went its own way.',
                                     },
                                     {
+                                      id: 'java-applet',
+                                      name: 'Java applet',
+                                      year: 1995,
+                                      era: 'modern',
+                                      kind: 'concept',
+                                      summary:
+                                        'Small Java programs delivered from a web page and run in a Java virtual machine beside the browser, introduced with the first Java release in 1995. Browsers began dropping the NPAPI plug-ins they needed in 2013, and Java 26 removed the applet API in 2026.',
+                                    },
+                                    {
                                       id: 'kotlin',
                                       name: 'Kotlin',
                                       year: 2011,

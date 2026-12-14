@@ -536,6 +536,24 @@ export const networks: ComputerDatum = {
       facts: ['The first server ran on a NeXT machine', 'Placed in the public domain in 1993'],
       children: [
         {
+          id: 'shockwave',
+          name: 'Shockwave',
+          year: 1995,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'Multimedia platform that played content made in Director inside a browser plug-in. MacroMind originated it and Macromedia released Shockwave Player around 1995 with Director 4.0; Adobe discontinued it in April 2019.',
+        },
+        {
+          id: 'server-sent-events',
+          name: 'Server-Sent Events',
+          year: 2006,
+          era: 'modern',
+          kind: 'network',
+          summary:
+            'A server keeps one HTTP connection open and pushes a stream of events to the page, which reads them through the EventSource API. Ian Hickson specified it in WHATWG Web Applications 1.0 from 2004, and Opera shipped it first in September 2006.',
+        },
+        {
           id: 'wikiwikiweb',
           name: 'WikiWikiWeb',
           year: 1995,
@@ -677,6 +695,26 @@ export const networks: ComputerDatum = {
               origin: 'USA',
               summary:
                 'Bundling it with Windows took nearly the whole market, and led to a major antitrust case.',
+              children: [
+                  {
+                    id: 'activex',
+                    name: 'ActiveX',
+                    year: 1996,
+                    era: 'modern',
+                    kind: 'concept',
+                    summary:
+                      'Microsoft adapted its COM and OLE component technology in 1996 so compiled controls could be downloaded from the web, and Internet Explorer 3.0 hosted them inside pages. Most controls ran only on x86 Windows, and Edge keeps them only in its Internet Explorer mode.',
+                  },
+                  {
+                    id: 'silverlight',
+                    name: 'Microsoft Silverlight',
+                    year: 2007,
+                    era: 'modern',
+                    kind: 'concept',
+                    summary:
+                      'Microsoft framework for rich internet applications, launched in 2007 and compared with Adobe Flash from the start. It streamed NBC coverage of the 2008 Beijing Olympics, and support on Internet Explorer 11, its last browser, ended on 12 October 2021.',
+                  },
+              ],
             },
           ],
         },
