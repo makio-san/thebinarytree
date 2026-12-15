@@ -83,6 +83,16 @@ export const processors: ComputerDatum = {
                         'The gate wraps the channel on every side, using stacked nanosheets instead of a single fin. Samsung started initial production of its 3 nm node with it, under the name MBCFET, in June 2022.',
                       children: [
                         {
+                          id: 'intel-18a',
+                          name: 'Intel 18A',
+                          year: 2025,
+                          era: 'modern',
+                          kind: 'component',
+                          origin: 'USA',
+                          summary:
+                            'Intel’s 1.8 nm class process, which pairs its RibbonFET gate all around transistors with PowerVia, power delivered from the back of the wafer so the front is left for signals. It entered high volume manufacturing in late 2025, and Panther Lake laptop chips, launched in January 2026, were its first product.',
+                        },
+                        {
                           id: 'backside-power-delivery',
                           name: 'Backside Power Delivery',
                           year: 2026,
@@ -189,6 +199,15 @@ export const processors: ComputerDatum = {
               origin: 'South Korea',
               summary:
                 'Double data rate memory built for graphics chips, where bandwidth matters more than anything else. Samsung introduced it as a 16 Mbit DDR SGRAM chip in 1998, and generations up to GDDR7 have sat beside graphics processors since.',
+            },
+            {
+              id: 'ddr5',
+              name: 'DDR5 SDRAM',
+              year: 2020,
+              era: 'modern',
+              kind: 'component',
+              summary:
+                'The fifth generation of double data rate memory, meant to double the bandwidth of DDR4 at lower power, with modules of up to 512 GB. JEDEC released the standard on 14 July 2020.',
             },
             {
               id: 'high-bandwidth-memory',
@@ -814,6 +833,15 @@ export const processors: ComputerDatum = {
           summary:
             'A royalty free, open instruction set that started at Berkeley. Spreading fast because you can design a processor without paying for a licence.',
           children: [
+            {
+              id: 'rva23',
+              name: 'RVA23 Profile',
+              year: 2024,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'The RISC-V profile that fixes which extensions a general purpose application processor must have, with the vector and hypervisor extensions mandatory so operating systems have one target. RISC-V International ratified it on 21 October 2024, and Google made it the baseline for Android on RISC-V.',
+            },
             {
               id: 'risc-v-vector',
               name: 'RISC-V Vector Extension',

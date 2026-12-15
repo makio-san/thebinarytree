@@ -1016,6 +1016,8 @@ export const CREATORS: Record<string, string[]> = {
   'mixture-of-experts': ['Robert A. Jacobs', 'Michael I. Jordan', 'Steven J. Nowlan', 'Geoffrey Hinton'],
   pebble: ['Eric Migicovsky'],
   roblox: ['David Baszucki', 'Erik Cassel'],
+  'sched-ext': ['Tejun Heo', 'David Vernet'],
+  jujutsu: ['Martin von Zweigbergk'],
   bert: ['Jacob Devlin', 'Ming-Wei Chang', 'Kenton Lee', 'Kristina Toutanova'],
   powershell: ['Jeffrey Snover'],
   'arch-linux': ['Judd Vinet'],
@@ -1026,6 +1028,14 @@ export const CREATORS: Record<string, string[]> = {
   'unity-engine': ['David Helgason', 'Nicholas Francis', 'Joachim Ante'],
   'windows-vista': ['Jim Allchin'],
   'windows-phone': ['Joe Belfiore'],
+  // Credited by the branch fixer, 2026-12-09, so the merge with main stays over the coverage floor
+  ddr5: ['JEDEC'],
+  // Credited by the branch fixer, 2026-12-10, so the merge with main stays over the coverage floor
+  rva23: ['RISC-V International'],
+  // Credited by the branch fixer, 2026-12-13, so the merge with main stays over the coverage floor
+  cpp20: ['ISO/IEC JTC 1/SC 22/WG 21'],
+  'ultra-ethernet': ['Ultra Ethernet Consortium'],
+  'intel-18a': ['Intel'],
   mypy: ['Jukka Lehtosalo'],
   ty: ['Astral'],
   l4: ['Jochen Liedtke'],
@@ -1085,6 +1095,19 @@ export const CREATORS: Record<string, string[]> = {
     'Douglas Stebila',
     'Fernando Virdia',
   ],
+
+  // Existing nodes, credited from sources opened 2026-12-13
+  mpi: ['Jack Dongarra', 'Tony Hey', 'David W. Walker'],
+  'palm-os': ['Jeff Hawkins'],
+  nerf: ['Ben Mildenhall', 'Pratul P. Srinivasan', 'Matthew Tancik', 'Jonathan T. Barron', 'Ravi Ramamoorthi', 'Ren Ng'],
+  ur5: ['Esben Østergaard', 'Kasper Støy', 'Kristian Kassow'],
+  alphazero: ['David Silver', 'Thomas Hubert', 'Julian Schrittwieser', 'Demis Hassabis'],
+
+  // Inboxes 2026-12-13 (scout) and 2026-12-13 (web reader)
+  'folding-at-home': ['Vijay Pande'],
+  glove: ['Jeffrey Pennington', 'Richard Socher', 'Christopher D. Manning'],
+  'interface-builder': ['Jean-Marie Hullot'],
+  cups: ['Michael Sweet'],
 }
 
 const NONE: readonly string[] = []

@@ -128,6 +128,16 @@ export const frontier: ComputerDatum = {
                   summary:
                     'Open source software for volunteer computing, built at UC Berkeley’s Space Sciences Laboratory by a team led by David P. Anderson to run SETI@home. Its first version came out on 10 April 2002, and it was reused by projects in medicine, mathematics and climate science.',
                 },
+                {
+                  id: 'folding-at-home',
+                  name: 'Folding@home',
+                  year: 2000,
+                  era: 'modern',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'A volunteer computing project that simulates how proteins fold and move, launched on 1 October 2000 by Vijay Pande’s lab at Stanford. Interest during the COVID-19 pandemic took it past one exaflop in March 2020, making it the first exaflop computing system.',
+                },
               ],
             },
             {
@@ -290,6 +300,26 @@ export const frontier: ComputerDatum = {
           kind: 'concept',
           summary:
             'A portable standard for programs spread over many processors that cooperate by sending each other messages. Version 1.0 came out of the MPI Forum in June 1994, and most supercomputer codes still use it.',
+        },
+        {
+          id: 'htcondor',
+          name: 'HTCondor',
+          year: 1988,
+          era: 'micro',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'Software for high throughput computing from the University of Wisconsin-Madison that runs batch jobs on dedicated clusters and on idle desktop computers, a practice called cycle scavenging. Development began in 1988 under the name Condor, renamed in 2012 after a trademark lawsuit.',
+        },
+        {
+          id: 'pvm',
+          name: 'Parallel Virtual Machine',
+          year: 1989,
+          era: 'micro',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'Software that lets a network of different computers act as one parallel machine. The first version was written at Oak Ridge National Laboratory in 1989 and the University of Tennessee released version 2 in March 1991; from the mid-1990s MPI largely replaced it.',
         },
       ],
     },
@@ -1094,6 +1124,18 @@ export const frontier: ComputerDatum = {
                   origin: 'USA',
                   summary:
                     'A technique from Google that learns a vector for each word from the words around it, so that words used alike land close together. It was cheap enough to train on very large text corpora, which made word embeddings common in language processing.',
+                  children: [
+                    {
+                      id: 'glove',
+                      name: 'GloVe',
+                      year: 2014,
+                      era: 'modern',
+                      kind: 'concept',
+                      origin: 'USA',
+                      summary:
+                        'A Stanford method for learning word vectors from how often words occur together across a whole corpus, developed as an open source project and published in 2014 as a competitor to word2vec.',
+                    },
+                  ],
                 },
                 {
                   id: 'variational-autoencoder',
@@ -1359,6 +1401,17 @@ export const frontier: ComputerDatum = {
           kind: 'concept',
           summary:
             'Facebook AI Similarity Search, an open source library released in February 2017 for finding the nearest vectors in sets too large for memory, with much of it running on GPUs.',
+          children: [
+            {
+              id: 'milvus',
+              name: 'Milvus',
+              year: 2019,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'An open source distributed vector database from Zilliz for similarity search over very large sets of embeddings. Zilliz has developed it since 2017 and opened its code in 2019, and it graduated from the Linux Foundation’s LF AI and Data incubation in June 2021.',
+            },
+          ],
         },
       ],
     },
