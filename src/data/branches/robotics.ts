@@ -207,7 +207,7 @@ export const robotics = group(
                       2000,
                       'modern',
                       'machine',
-                      'Honda’s humanoid walked, ran and climbed stairs. It was the public face of robotics until it retired in 2018.',
+                      'Honda’s humanoid walked, ran and climbed stairs. It was the public face of robotics for two decades; Honda stopped developing it in 2018 and retired it in 2022.',
                       { origin: 'Japan' },
                     ),
                   ],
@@ -294,7 +294,7 @@ export const robotics = group(
                 2004,
                 'modern',
                 'machine',
-                'Two rovers designed to last ninety days. Opportunity worked until 2018.',
+                'Two rovers designed to last ninety Martian days. Spirit worked until 2010 and Opportunity until 2018.',
                 {
                   origin: 'USA',
                   children: [

@@ -786,7 +786,7 @@ export const CREATORS: Record<string, string[]> = {
   'wabot-1': ['Ichiro Kato'],
   stanley: ['Sebastian Thrun'],
   roomba: ['Colin Angle', 'Helen Greiner', 'Rodney Brooks'],
-  kiva: ['Mick Mountz'],
+  kiva: ['Mick Mountz', 'Raffaello D’Andrea', 'Peter Wurman'],
   bigdog: ['Marc Raibert'],
   'da-vinci-surgical': ['Frederic Moll'],
   'pid-controller': ['Nicolas Minorsky'],
