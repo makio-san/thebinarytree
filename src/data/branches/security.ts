@@ -141,6 +141,16 @@ export const security: ComputerDatum = {
         'Two different keys, one publishable. It solved the problem of talking privately to someone you have never met, which is the problem the internet has.',
       children: [
         {
+          id: 'mix-network',
+          name: 'Mix Network',
+          year: 1981,
+          era: 'network',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'Chains of servers that each strip one layer of public key encryption and shuffle the messages before passing them on, so no one can link sender to receiver. David Chaum described it in 1981, and onion routing and Tor grew from it.',
+        },
+        {
           id: 'diffie-hellman',
           name: 'Diffie-Hellman Key Exchange',
           year: 1976,

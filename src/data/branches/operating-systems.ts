@@ -486,6 +486,26 @@ export const operatingSystems: ComputerDatum = {
                             'A mobile system on the Linux kernel, and now the most used operating system in the world.',
                           facts: ['First device: HTC Dream, 2008'],
                           children: [
+                              {
+                                id: 'dalvik',
+                                name: 'Dalvik',
+                                year: 2008,
+                                era: 'mobile',
+                                kind: 'concept',
+                                summary:
+                                  'The process virtual machine that ran Android apps up to Android 4.4, executing Java bytecode translated into compact .dex files. Dan Bornstein wrote it for devices with little memory and named it after a fishing village in Iceland; it was open sourced with Android in 2008.',
+                                children: [
+                                  {
+                                    id: 'android-runtime',
+                                    name: 'Android Runtime',
+                                    year: 2013,
+                                    era: 'mobile',
+                                    kind: 'concept',
+                                    summary:
+                                      'Replaced Dalvik, compiling the performance critical parts of an app to native code ahead of time at install. It arrived as a preview in Android 4.4 KitKat, unveiled in September 2013, and became the only runtime in Android 5.0 Lollipop.',
+                                  },
+                                ],
+                              },
                             {
                               id: 'flutter',
                               name: 'Flutter',

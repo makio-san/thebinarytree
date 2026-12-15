@@ -124,6 +124,15 @@ export const telecom = group(
                   origin: 'USA',
                   children: [
                     item(
+                      'radius',
+                      'RADIUS',
+                      1991,
+                      'network',
+                      'network',
+                      'A protocol for central authentication and accounting of users who dial in to a network, built by Livingston Enterprises in 1991 and later standardised by the IETF. It is still the usual back end for 802.1X.',
+                      { origin: 'USA' },
+                    ),
+                    item(
                       'docsis',
                       'DOCSIS',
                       1997,

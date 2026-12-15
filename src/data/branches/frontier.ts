@@ -20,6 +20,16 @@ export const frontier: ComputerDatum = {
       summary: 'The fastest machine of each era, almost always for scientific work.',
       children: [
         {
+          id: 'systolic-array',
+          name: 'Systolic Array',
+          year: 1979,
+          era: 'micro',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'A grid of simple cells that each compute a partial result and pass data to their neighbours in step. H. T. Kung and Charles Leiserson published it in 1979, and Google’s TPU is built around one.',
+        },
+        {
           id: 'cdc-6600',
           name: 'CDC 6600',
           year: 1964,
@@ -1180,6 +1190,26 @@ export const frontier: ComputerDatum = {
           summary:
             'Encoding a specialist’s knowledge as rules. Commercially successful in the 1980s, then buried under maintenance cost.',
           children: [
+            {
+              id: 'dendral',
+              name: 'Dendral',
+              year: 1964,
+              era: 'integrated',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A Stanford program, begun in 1964 and written in Lisp, that inferred the structure of unknown organic molecules from their mass spectra. It is counted as the first expert system, and MYCIN and XCON descend from it.',
+            },
+            {
+              id: 'xcon',
+              name: 'XCON',
+              year: 1978,
+              era: 'micro',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'John McDermott’s rule based program at Carnegie Mellon, written in OPS5, that chose the components for DEC VAX orders. In use at DEC from 1980, it grew from about 2,500 rules to over 10,000 by 1989 and became hard to maintain.',
+            },
             {
               id: 'cyc',
               name: 'Cyc',
