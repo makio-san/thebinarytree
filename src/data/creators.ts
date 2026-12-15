@@ -1075,6 +1075,20 @@ export const CREATORS: Record<string, string[]> = {
   idris: ['Edwin Brady'],
   lustre: ['Peter Braam'],
 
+  // Existing nodes, credited from the papers their Wikipedia articles cite, opened 2026-12-15
+  dremel: [
+    'Sergey Melnik',
+    'Andrey Gubarev',
+    'Jing Jing Long',
+    'Geoffrey Romer',
+    'Shiva Shivakumar',
+    'Matt Tolton',
+    'Theo Vassilakis',
+  ],
+  inferno: ['Sean Dorward', 'Rob Pike', 'Dave Presotto', 'Dennis Ritchie', 'Phil Winterbottom'],
+  'standard-ml': ['Robin Milner', 'Mads Tofte', 'Robert Harper', 'David MacQueen'],
+  'apache-thrift': ['Mark Slee', 'Aditya Agarwal', 'Marc Kwiatkowski'],
+
   // Existing nodes, credited from sources opened 2026-12-13
   mpi: ['Jack Dongarra', 'Tony Hey', 'David W. Walker'],
   'palm-os': ['Jeff Hawkins'],
