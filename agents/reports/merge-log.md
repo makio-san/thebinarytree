@@ -538,3 +538,15 @@ Decisions by the release merger, newest last.
 - Not merged: the reports-only reviewer branches, which carry no approval of their own.
 - Every other agents/* branch is already in main, has no approval for its current tip, or its newest review rejects it.
 - Note: the shared checkout's local main still carries the two unpushed ui-qa commits (c8ddfa9, 8d55b44). This run left them alone, worked in a separate worktree from origin/main, and did not push them.
+
+## 2026-12-15 (release-merger run 2)
+
+- agents/blog-writer-2026-12-15 (469a7782): merged first as a blog branch. Approved for this tip; one post under blog/ and a report; type check, 279 tests and demo build green on the merged result.
+- agents/branch-fixer-2026-12-15-web-reader-2026-12-15 (fcf98637): merged as a blog branch. Approved for this tip; reading list and reports; type check, 284 tests and demo build green on the merged result.
+- agents/branch-fixer-2026-12-15-branch-fixer-2026-12-13-branch-fixer-2026-12-11-lineage-curator-2026-12-10-2 (82e7e42f): merged. Approved for this tip; data (additions only), inbox moves and reports; type check, 284 tests and demo build green on the merged result.
+- agents/lineage-curator-2026-12-15 (7f4811fe): skipped. Approved for this tip, but after the previous merge it conflicts with main in src/data/branches/operating-systems.ts; the merge was aborted, not resolved.
+- agents/fact-checker-2026-12-15 (9eb642e6): merged. Approved for this tip; two data corrections (robotics.ts, creators.ts) and reports; type check, 284 tests and demo build green on the merged result.
+- Skipped (gate 3, diff changes README.md, outside the paths a data branch may touch), both approved for their tips: agents/branch-fixer-2026-12-10-lineage-curator-2026-11-29-2 (95617c33), agents/branch-fixer-2026-12-14-lineage-curator-2026-12-12-2 (10a03790).
+- Not merged: the reports-only reviewer branches, which carry no approval of their own.
+- Every other agents/* branch is already in main, has no approval for its current tip, or its newest review rejects it.
+- Note: the shared checkout's local main still carries the two unpushed ui-qa commits (c8ddfa9, 8d55b44). This run left them alone, worked in a separate worktree from origin/main, and did not push them.
