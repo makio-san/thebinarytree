@@ -1075,6 +1075,17 @@ export const CREATORS: Record<string, string[]> = {
   idris: ['Edwin Brady'],
   lustre: ['Peter Braam'],
 
+  // Inboxes 2026-12-14 (scout, second run), 2026-12-14 (web reader) and 2026-12-15 (scout)
+  dafny: ['K. Rustan M. Leino'],
+  unikernel: ['Anil Madhavapeddy'],
+  bcachefs: ['Kent Overstreet'],
+  'flipper-zero': ['Alex Kulagin', 'Pavel Zhovner'],
+  wine: ['Bob Amstadt', 'Eric Youngdale'],
+  'asahi-linux': ['Hector Martin'],
+  libp2p: ['Juan Benet'],
+  'aurora-supercomputer': ['Olivier Franza'],
+  bevy: ['Carter Anderson'],
+
   // Existing nodes, credited from the papers their Wikipedia articles cite, opened 2026-12-15
   dremel: [
     'Sergey Melnik',

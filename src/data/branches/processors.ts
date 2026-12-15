@@ -158,6 +158,18 @@ export const processors: ComputerDatum = {
               kind: 'concept',
               summary:
                 'Chip patterning with 13.5 nm extreme ultraviolet light, in high volume manufacturing from 2019. As of 2025 ASML is the only company selling the machines, which leading 5 nm and 3 nm chips depend on.',
+              children: [
+                {
+                  id: 'high-na-euv',
+                  name: 'High-NA EUV',
+                  year: 2023,
+                  era: 'modern',
+                  kind: 'concept',
+                  origin: 'Netherlands',
+                  summary:
+                    'EUV lithography with a numerical aperture of 0.55 instead of 0.33, using bigger mirrors so that finer features print in one exposure. After a decade of work ASML shipped the first modules of the first machine, the TWINSCAN EXE:5000, to Intel in December 2023.',
+                },
+              ],
             },
             {
               id: 'tsmc',
@@ -792,6 +804,18 @@ export const processors: ComputerDatum = {
                               kind: 'processor',
                               summary:
                                 'Qualcomm’s systems on chip, produced from November 2007, with an ARM based CPU, an Adreno GPU, signal processors and often a cellular modem in one package. The first ones used Scorpion, a core Qualcomm designed itself, and later ones mix licensed ARM cores with in house ones.',
+                              children: [
+                                {
+                                  id: 'qualcomm-oryon',
+                                  name: 'Qualcomm Oryon',
+                                  year: 2024,
+                                  era: 'modern',
+                                  kind: 'processor',
+                                  origin: 'USA',
+                                  summary:
+                                    'Qualcomm’s own Arm CPU cores, begun in 2021 when it bought the start-up NuVia and first released in June 2024 in the Snapdragon X laptop chips. They are its first custom core design for phone chips since the original Kryo.',
+                                },
+                              ],
                             },
                             {
                               id: 'arm-neoverse',
@@ -901,6 +925,16 @@ export const processors: ComputerDatum = {
                   summary:
                     'AMD’s return to the high end after years of retreat, in Ryzen from March 2017 and Epyc servers from June 2017. From Zen 2 in 2019 the processors were built from chiplets, which made high core counts cheap.',
                   children: [
+                    {
+                      id: 'amd-instinct-mi300a',
+                      name: 'AMD Instinct MI300A',
+                      year: 2023,
+                      era: 'modern',
+                      kind: 'processor',
+                      origin: 'USA',
+                      summary:
+                        'AMD’s first data center APU, announced on 6 December 2023, with 24 Zen 4 CPU cores, CDNA 3 GPU cores and 128 GB of HBM3 in one 3D stacked package. It is the chip El Capitan at Lawrence Livermore is built on.',
+                    },
                     {
                       id: 'amd-zen-6',
                       name: 'AMD Zen 6',

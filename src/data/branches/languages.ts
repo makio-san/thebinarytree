@@ -885,6 +885,16 @@ export const languages: ComputerDatum = {
           summary:
             'Leslie Lamport’s language for specifying concurrent and distributed systems in logic and set theory. Later that year Yuan Yu wrote the TLC model checker, which searches a specification for design errors before any code exists.',
         },
+        {
+          id: 'dafny',
+          name: 'Dafny',
+          year: 2009,
+          era: 'modern',
+          kind: 'language',
+          origin: 'USA',
+          summary:
+            'A verification aware language from Microsoft Research: the programmer writes preconditions, postconditions and loop invariants, and the compiler proves them before it emits C#, Java, JavaScript, Go or Python. Rustan Leino built it after his work on ESC/Java and Spec#.',
+        },
       ],
     },
     {

@@ -251,6 +251,16 @@ export const frontier: ComputerDatum = {
                                   summary:
                                     'An HPE Cray machine at Lawrence Livermore built on AMD processors, verified at 1.742 exaflops in November 2024. It displaced Frontier and stayed the fastest computer in the world until June 2026.',
                                 },
+                                {
+                                  id: 'aurora-supercomputer',
+                                  name: 'Aurora',
+                                  year: 2023,
+                                  era: 'modern',
+                                  kind: 'machine',
+                                  origin: 'USA',
+                                  summary:
+                                    'The exascale machine Intel and Cray designed for Argonne National Laboratory, announced in 2015 and fully installed on 22 June 2023 after years of delays. In May 2024 it became the second system on the Top500 past an exaflop, at 1.012 exaflops.',
+                                },
                               ],
                             },
                             {
@@ -1530,6 +1540,16 @@ export const frontier: ComputerDatum = {
           kind: 'concept',
           summary:
             'Qubits stored in single charged atoms, held in place by electromagnetic fields and coupled with lasers. Ignacio Cirac and Peter Zoller proposed the first scheme for a controlled-NOT gate with trapped ions in 1995, and the basic operations of a quantum computer have been shown with the highest accuracy on this platform.',
+        },
+        {
+          id: 'majorana-1',
+          name: 'Majorana 1',
+          year: 2025,
+          era: 'modern',
+          kind: 'processor',
+          origin: 'USA',
+          summary:
+            'Microsoft’s first quantum chip, an indium arsenide and aluminium device with room for eight qubits, announced in February 2025 as a step toward topological qubits. Whether it really shows Majorana zero modes is disputed, and the Majorana 2 that followed in 2026 drew the same doubts.',
         },
       ],
     },
