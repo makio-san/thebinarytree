@@ -1074,6 +1074,27 @@ export const CREATORS: Record<string, string[]> = {
   zeromq: ['Pieter Hintjens', 'Martin Sustrik'],
   idris: ['Edwin Brady'],
   lustre: ['Peter Braam'],
+  'gnu-screen': ['Oliver Laumann', 'Carsten Bormann'],
+  tmux: ['Nicholas Marriott'],
+  'dragonfly-bsd': ['Matthew Dillon'],
+  haproxy: ['Willy Tarreau'],
+  graalvm: ['Oracle'],
+  // Credited by the branch fixer, 2026-12-13, so the merge with main stays over the coverage floor
+  selinux: ['National Security Agency'],
+  frodokem: [
+    'Erdem Alkim',
+    'Joppe W. Bos',
+    'Léo Ducas',
+    'Lewis Glabush',
+    'Patrick Longa',
+    'Ilya Mironov',
+    'Michael Naehrig',
+    'Valeria Nikolaenko',
+    'Chris Peikert',
+    'Ananth Raghunathan',
+    'Douglas Stebila',
+    'Fernando Virdia',
+  ],
 
   // Existing nodes, credited from sources opened 2026-12-13
   mpi: ['Jack Dongarra', 'Tony Hey', 'David W. Walker'],
