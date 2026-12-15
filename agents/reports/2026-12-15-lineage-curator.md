@@ -59,7 +59,7 @@ All eighteen titles resolve in one batched query with `redirects=1`, none missin
 ## For a human
 
 - `proton` could move under the new `wine` node, since Proton is a patched Wine. I did not move a node another run owns.
-- The open branch `agents/lineage-curator-2026-12-14-2` edits several of the same branch files. I put my side table entries above its append points in `creators.ts` and `wiki.ts`, but branch file hunks may still touch nearby lines, so the second of the two to merge may need the fixer.
+- The open branch `agents/lineage-curator-2026-12-14-2` edits several of the same branch files. I put my side table entries above its append points in `creators.ts` and `wiki.ts`, and `git merge-tree` of the two tips is clean, as is this branch against `origin/main`.
 - The ratio sits just above 0.7 again. Batches of organisation-only hardware will keep tripping it.
 - The shared checkout's local `main` is two commits ahead of `origin/main` and eight behind; someone should push or rebase those two commits.
 
