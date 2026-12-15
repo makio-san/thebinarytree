@@ -1442,6 +1442,11 @@ export const WIKI_TITLES: Record<string, string> = {
   esim: 'ESIM',
   roblox: 'Roblox',
   fortnite: 'Fortnite',
+  cpp20: 'C++20',
+  'intel-18a': '2 nm process',
+  ddr5: 'DDR5 SDRAM',
+  opentofu: 'OpenTofu',
+  spdx: 'Software Package Data Exchange',
   l4: 'L4 microkernel family',
   gentoo: 'Gentoo Linux',
   'language-server-protocol': 'Language Server Protocol',
@@ -1502,6 +1507,20 @@ export const WIKI_TITLES: Record<string, string> = {
   idris: 'Idris (programming language)',
   lustre: 'Lustre (file system)',
   filemaker: 'FileMaker',
+
+  // Inboxes 2026-12-13 (scout) and 2026-12-13 (web reader)
+  'folding-at-home': 'Folding@home',
+  htcondor: 'HTCondor',
+  pvm: 'Parallel Virtual Machine',
+  glove: 'GloVe',
+  milvus: 'Milvus (vector database)',
+  'interface-builder': 'Interface Builder',
+  openwrt: 'OpenWrt',
+  cups: 'CUPS',
+  dvi: 'Digital Visual Interface',
+  mantle: 'Mantle (API)',
+  'spir-v': 'Standard Portable Intermediate Representation',
+  wpa: 'Wi-Fi Protected Access',
 
   // Additions from the web reader inboxes of 3 to 5 December 2026.
   ed25519: 'EdDSA',

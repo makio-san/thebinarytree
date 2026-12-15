@@ -346,6 +346,15 @@ export const operatingSystems: ComputerDatum = {
                           summary:
                             'Apple’s development environment for macOS, iOS and its other platforms, first released in late 2003. It grew out of Project Builder and Interface Builder, tools Apple inherited from NeXT.',
                         },
+                        {
+                          id: 'interface-builder',
+                          name: 'Interface Builder',
+                          year: 1988,
+                          era: 'personal',
+                          kind: 'concept',
+                          summary:
+                            'A tool for laying out an application’s windows, menus and buttons with the mouse and wiring them to code. Jean-Marie Hullot first wrote it at Inria as SOS Interface and showed it at MacWorld Expo in January 1987; by 1988 it was part of NeXTSTEP 0.8, and Xcode 4 absorbed it.',
+                        },
                       ],
                     },
                   ],
@@ -506,6 +515,17 @@ export const operatingSystems: ComputerDatum = {
                           kind: 'concept',
                           summary:
                             'Small programs, checked by a verifier, that run inside the Linux kernel without kernel modules, first exposed through the bpf system call in Linux 3.18. It now underpins networking, tracing and security tools across the cloud.',
+                          children: [
+                            {
+                              id: 'sched-ext',
+                              name: 'sched_ext',
+                              year: 2024,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'A Linux scheduler class whose CPU scheduling policy is written as BPF programs and loaded at run time, so the kernel no longer has one scheduler for everything. Tejun Heo and David Vernet wrote it, and it was merged for Linux 6.12, released in November 2024.',
+                            },
+                          ],
                         },
                         {
                           id: 'wayland',
@@ -644,6 +664,15 @@ export const operatingSystems: ComputerDatum = {
                           kind: 'concept',
                           summary:
                             'The project to let kernel code be written in Rust as well as C. Announced in 2020 and merged by Torvalds in October 2022, it shipped its first Rust drivers in Linux 6.8 and stopped being experimental in December 2025.',
+                        },
+                        {
+                          id: 'openwrt',
+                          name: 'OpenWrt',
+                          year: 2004,
+                          era: 'modern',
+                          kind: 'os',
+                          summary:
+                            'A Linux distribution for home routers and other embedded devices, built from Linux, musl and BusyBox. It began in 2004 from the GPL code Linksys had to publish for its WRT54G routers; core developers forked it as LEDE in May 2016, and the two merged back under the OpenWrt name, announced in January 2018.',
                         },
                       ],
                     },
@@ -784,6 +813,15 @@ export const operatingSystems: ComputerDatum = {
               kind: 'concept',
               summary:
                 'The first Unix text formatter, a descendant of RUNOFF from CTSS and Multics. Ken Thompson brought it to Unix around 1970 and again to the PDP-11 in 1971; it printed the manuals of the first Unix versions and led to nroff and troff.',
+            },
+            {
+              id: 'cups',
+              name: 'CUPS',
+              year: 1999,
+              era: 'modern',
+              kind: 'os',
+              summary:
+                'A printing system for Unix-like operating systems, first called the Common UNIX Printing System and now the default on most Linux distributions. Michael Sweet began it in 1997 and the first public betas came out in 1999, built on the Internet Printing Protocol after LPD proved too limited; Apple made it the printing system of Mac OS X 10.2 in 2002 and bought the code in 2007.',
             },
           ],
         },
