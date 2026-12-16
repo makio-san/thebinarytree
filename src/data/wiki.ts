@@ -1517,6 +1517,26 @@ export const WIKI_TITLES: Record<string, string> = {
   lustre: 'Lustre (file system)',
   filemaker: 'FileMaker',
 
+  // Inboxes 2026-12-14 (scout, second run), 2026-12-14 (web reader) and 2026-12-15 (scout)
+  av2: 'AV2',
+  'qualcomm-oryon': 'Oryon',
+  'intel-tdx': 'Trust Domain Extensions',
+  dafny: 'Dafny',
+  unikernel: 'Unikernel',
+  bcachefs: 'Bcachefs',
+  'flipper-zero': 'Flipper Zero',
+  'majorana-1': 'Majorana 1',
+  wine: 'Wine (software)',
+  'fedora-linux': 'Fedora Linux',
+  'asahi-linux': 'Asahi Linux',
+  'ultra-wideband': 'Ultra-wideband',
+  'z-wave': 'Z-Wave',
+  'wifi-halow': 'IEEE 802.11ah',
+  libp2p: 'Libp2p',
+  'amd-instinct-mi300a': 'AMD Instinct',
+  'aurora-supercomputer': 'Aurora (supercomputer)',
+  bevy: 'Bevy (game engine)',
+
   // Inboxes 2026-12-13 (scout) and 2026-12-13 (web reader)
   'folding-at-home': 'Folding@home',
   htcondor: 'HTCondor',

@@ -564,6 +564,15 @@ export const games: ComputerDatum = {
             'Unreal and its successors separated the engine from the game, so most studios stopped writing renderers. Now used for film and architecture too.',
           children: [
             {
+              id: 'bevy',
+              name: 'Bevy',
+              year: 2020,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A free and open source game engine and application framework written in Rust and built around an entity component system. Carter Anderson announced Bevy 0.1 on 10 August 2020.',
+            },
+            {
               id: 'godot',
               name: 'Godot',
               year: 2014,
