@@ -550,3 +550,11 @@ Decisions by the release merger, newest last.
 - Not merged: the reports-only reviewer branches, which carry no approval of their own.
 - Every other agents/* branch is already in main, has no approval for its current tip, or its newest review rejects it.
 - Note: the shared checkout's local main still carries the two unpushed ui-qa commits (c8ddfa9, 8d55b44). This run left them alone, worked in a separate worktree from origin/main, and did not push them.
+
+## 2026-12-16 (release-merger)
+
+- agents/web-reader-2026-12-16 (642fdd5b): merged first as a web reader branch. Approved for this tip; inbox and report only, nothing outside agents/; type check, 284 tests and demo build green on the merged result.
+- Skipped (gate 3, diff changes README.md, outside the paths a data branch may touch), both approved for their tips: agents/branch-fixer-2026-12-16-branch-fixer-2026-12-15-branch-fixer-2026-12-13-branch-fixer-2026-12-11-lineage-curator-2026-12-05-2 (3eed951d), agents/branch-fixer-2026-12-10-lineage-curator-2026-11-29-2 (95617c33).
+- Not merged: the reports-only reviewer branches, which carry no approval of their own.
+- Every other agents/* branch is already in main, has no approval for its current tip, or its newest review rejects it.
+- Note: the shared checkout's local main still carries the two unpushed ui-qa commits (c8ddfa9, 8d55b44). This run left them alone, worked in a separate worktree from origin/main, and did not push them.
