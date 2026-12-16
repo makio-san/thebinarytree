@@ -12,5 +12,5 @@
 
 ## What a human should look at
 
-- Since the image was last drawn, `src` outside the data has changed only in `0408dbf` (search ranking), so the shift probably comes from the larger data set or from how the page now opens, not from the script's fixed 9 second wait (a warm second run gave the same picture).
+- Nothing in `src` outside the data has changed since the last good image: `git log d3ddaaa..origin/main -- src ':(exclude)src/data'` is empty (`0408dbf`, the search ranking fix, is from 7 December and already in `d3ddaaa`, the 14 December redraw). So the shift must come from the larger data set or from the render environment, not from code, and not from the script's fixed 9 second wait (a warm second run gave the same picture). Corrected on 16 December by the branch fixer after review.
 - In `scripts/og-image.mjs`, the overlay hides the root card only if its first child reads exactly "The Binary Tree" and it is under 500 px wide. That check no longer matches the card, and the camera framing no longer leaves the right half empty for the overlay. Fix the framing (or hide the card some other way), then rerun this agent.
