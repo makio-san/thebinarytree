@@ -116,6 +116,26 @@ export const operatingSystems: ComputerDatum = {
                 "A network transparent windowing system from MIT's Project Athena, grown out of Stanford's W. The protocol has been at version 11 since September 1987, which is why most people call it X11.",
             },
             {
+              id: 'gnu-screen',
+              name: 'GNU Screen',
+              year: 1987,
+              era: 'network',
+              kind: 'component',
+              summary:
+                'A terminal multiplexer by Oliver Laumann and Carsten Bormann, released in 1987. It runs several login sessions inside one terminal window and lets a user detach and reattach them, so a remote process keeps running after the connection drops.',
+              children: [
+                {
+                  id: 'tmux',
+                  name: 'tmux',
+                  year: 2007,
+                  era: 'modern',
+                  kind: 'component',
+                  summary:
+                    'Nicholas Marriott’s terminal multiplexer, first released on 20 November 2007. It covers most of what GNU Screen does with its own keybindings, and it ships in the OpenBSD base system.',
+                },
+              ],
+            },
+            {
               id: 'research-unix-v6',
               name: 'Research Unix V6',
               year: 1975,
@@ -185,6 +205,17 @@ export const operatingSystems: ComputerDatum = {
                           kind: 'os',
                           summary:
                             'The open source BSD known for stability and network throughput. Netflix serves its content from it.',
+                          children: [
+                            {
+                              id: 'dragonfly-bsd',
+                              name: 'DragonFly BSD',
+                              year: 2003,
+                              era: 'modern',
+                              kind: 'os',
+                              summary:
+                                'Matthew Dillon’s fork of FreeBSD 4.8, announced on 16 July 2003 because he expected FreeBSD 5’s approach to threading and multiprocessing to perform poorly. The two projects still share bug fixes and drivers. Version 1.0 came out on 12 July 2004.',
+                            },
+                          ],
                         },
                         {
                           id: 'netbsd',
@@ -224,6 +255,15 @@ export const operatingSystems: ComputerDatum = {
                           summary:
                             'Sun’s move to a System V base. ZFS, DTrace, and container-like zones came from here.',
                           children: [
+                            {
+                              id: 'illumos',
+                              name: 'illumos',
+                              year: 2010,
+                              era: 'modern',
+                              kind: 'os',
+                              summary:
+                                'The open source continuation of OpenSolaris, developed since 2010 after Oracle discontinued it. Its kernel, drivers and libraries are the base for several distributions, much as the Linux kernel is for Linux distributions.',
+                            },
                             {
                               id: 'zfs',
                               name: 'ZFS',
@@ -403,6 +443,16 @@ export const operatingSystems: ComputerDatum = {
                       ],
                       children: [
                         {
+                          id: 'selinux',
+                          name: 'SELinux',
+                          year: 2000,
+                          era: 'modern',
+                          kind: 'component',
+                          origin: 'USA',
+                          summary:
+                            'A Linux kernel security module for mandatory access control, released on 22 December 2000 and credited to the NSA and Red Hat, with roots in earlier NSA research. It keeps the enforcement of security decisions separate from the policy itself, and many distributions include it.',
+                        },
+                        {
                           id: 'uclinux',
                           name: 'μClinux',
                           year: 1998,
@@ -495,6 +545,26 @@ export const operatingSystems: ComputerDatum = {
                             'A mobile system on the Linux kernel, and now the most used operating system in the world.',
                           facts: ['First device: HTC Dream, 2008'],
                           children: [
+                              {
+                                id: 'dalvik',
+                                name: 'Dalvik',
+                                year: 2008,
+                                era: 'mobile',
+                                kind: 'concept',
+                                summary:
+                                  'The process virtual machine that ran Android apps up to Android 4.4, executing Java bytecode translated into compact .dex files. Dan Bornstein wrote it for devices with little memory and named it after a fishing village in Iceland; it was open sourced with Android in 2008.',
+                                children: [
+                                  {
+                                    id: 'android-runtime',
+                                    name: 'Android Runtime',
+                                    year: 2013,
+                                    era: 'mobile',
+                                    kind: 'concept',
+                                    summary:
+                                      'Replaced Dalvik, compiling the performance critical parts of an app to native code ahead of time at install. It arrived as a preview in Android 4.4 KitKat, unveiled in September 2013, and became the only runtime in Android 5.0 Lollipop.',
+                                  },
+                                ],
+                              },
                             {
                               id: 'flutter',
                               name: 'Flutter',

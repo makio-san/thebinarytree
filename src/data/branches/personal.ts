@@ -578,6 +578,16 @@ export const personal: ComputerDatum = {
           facts: ['Intel 8088, 16 KB of memory', 'Technical documentation published'],
           children: [
             {
+              id: 'isa-bus',
+              name: 'Industry Standard Architecture',
+              year: 1981,
+              era: 'personal',
+              kind: 'component',
+              origin: 'USA',
+              summary:
+                'The expansion bus of the IBM PC, widened to 16 bits in the PC/AT and renamed ISA by clone makers when IBM moved to Micro Channel. PCI took over, though boards long kept ISA slots beside it.',
+            },
+            {
               id: 'ibm-pc-xt',
               name: 'IBM PC XT',
               year: 1983,
