@@ -1132,6 +1132,13 @@ export const CREATORS: Record<string, string[]> = {
   websocket: ['Ian Hickson', 'Michael Carter'],
   html5: ['Ian Hickson', 'Dave Hyatt'],
   'atom-feed': ['Sam Ruby'],
+  foundationdb: ['Nick Lavezzo', 'Dave Rosenthal', 'Dave Scherer'],
+  telstar: ['John R. Pierce'],
+  spdy: ['Mike Belshe', 'Roberto Peon'],
+  wais: ['Brewster Kahle', 'Harry Morris'],
+  zcash: ['Zooko Wilcox'],
+  loongson: ['Hu Weiwu'],
+  monero: ['Nicolas van Saberhagen'],
 }
 
 const NONE: readonly string[] = []
