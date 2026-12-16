@@ -16,6 +16,16 @@ export const processors: ComputerDatum = {
     'Tube to transistor, transistor to chip. Descent is literal on this branch: an instruction set really is inherited.',
   children: [
     {
+      id: 'vliw',
+      name: 'Very Long Instruction Word',
+      year: 1987,
+      era: 'micro',
+      kind: 'concept',
+      origin: 'USA',
+      summary:
+        'Let the compiler, not the hardware, pack operations that can run in parallel into one wide instruction. Josh Fisher worked it out at Yale in the early 1980s, and his company Multiflow shipped the first TRACE machines in 1987.',
+    },
+    {
       id: 'components',
       name: 'Basic Components',
       era: 'transistor',
@@ -288,6 +298,16 @@ export const processors: ComputerDatum = {
       kind: 'group',
       summary: 'Four decades of unbroken backwards compatibility.',
       children: [
+        {
+          id: 'transmeta-crusoe',
+          name: 'Transmeta Crusoe',
+          year: 2000,
+          era: 'modern',
+          kind: 'processor',
+          origin: 'USA',
+          summary:
+            'An x86 compatible processor whose hardware was a VLIW core, with Code Morphing Software translating x86 instructions on the fly. The simpler hardware drew less power than other x86 chips at the same clock.',
+        },
         {
           id: 'intel-4004',
           name: 'Intel 4004',
@@ -617,6 +637,16 @@ export const processors: ComputerDatum = {
       summary:
         'Shrink the instruction set and trust the compiler. Simple instructions, fixed length, deep pipelines.',
       children: [
+        {
+          id: 'pa-risc',
+          name: 'PA-RISC',
+          year: 1986,
+          era: 'micro',
+          kind: 'processor',
+          origin: 'USA',
+          summary:
+            'Hewlett-Packard’s RISC architecture, launched on 26 February 1986 in the HP 3000 Series 930 and HP 9000 Model 840. Itanium, designed with Intel, succeeded it.',
+        },
         {
           id: 'ibm-801',
           name: 'IBM 801',
