@@ -558,3 +558,15 @@ Decisions by the release merger, newest last.
 - Not merged: the reports-only reviewer branches, which carry no approval of their own.
 - Every other agents/* branch is already in main, has no approval for its current tip, or its newest review rejects it.
 - Note: the shared checkout's local main still carries the two unpushed ui-qa commits (c8ddfa9, 8d55b44). This run left them alone, worked in a separate worktree from origin/main, and did not push them.
+
+## 2026-12-16 (release-merger run 2)
+
+- agents/blog-writer-2026-12-16 (0999264d): merged first as a blog branch. Approved for this tip; one post under blog/ and a report; type check, 288 tests and demo build green on the merged result.
+- agents/portrait-finder-2026-12-16 (2afcafd7): merged. Approved for this tip; portraits.ts (additions only) and a report; type check, 288 tests and demo build green on the merged result.
+- agents/tech-scout-2026-12-16-2 (41ce383f): merged. Approved for this tip; inbox and report only; type check, 288 tests and demo build green on the merged result.
+- agents/branch-fixer-2026-12-16-lineage-curator-2026-12-15 (d4211682): merged. Approved for this tip; data (240 lines added, 1 removed), inbox moves and a report; type check, 288 tests and demo build green on the merged result.
+- agents/branch-fixer-2026-12-16-preview-refresher-2026-12-15 (72d957b8): merged. Approved for this tip; reports only, nothing outside agents/; type check, 288 tests and demo build green on the merged result.
+- Skipped (gate 3, diff changes README.md, outside the paths a data branch may touch), all approved for their tips: agents/branch-fixer-2026-12-10-lineage-curator-2026-11-29-2 (95617c33), agents/branch-fixer-2026-12-16-branch-fixer-2026-12-15-branch-fixer-2026-12-13-branch-fixer-2026-12-11-lineage-curator-2026-12-05-2 (3eed951d), agents/branch-fixer-2026-12-16-branch-fixer-2026-12-14-lineage-curator-2026-12-12-2 (4f12a945).
+- Not merged: the reports-only reviewer branches, which carry no approval of their own.
+- Every other agents/* branch is already in main, has no approval for its current tip, or its newest review rejects it.
+- Note: the shared checkout's local main still carries the two unpushed ui-qa commits (c8ddfa9, 8d55b44). This run left them alone, worked in a separate worktree from origin/main, and did not push them.
