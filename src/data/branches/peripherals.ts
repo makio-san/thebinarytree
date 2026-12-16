@@ -273,6 +273,17 @@ export const peripherals: ComputerDatum = {
               origin: 'USA',
               summary:
                 "A bus and command set for disks, tapes and scanners, standardised by ANSI as SCSI-1 in 1986 from Shugart's SASI of 1981. It ran servers and workstations for twenty years, and its commands live on in SAS and USB storage.",
+              children: [
+                {
+                  id: 'fibre-channel',
+                  name: 'Fibre Channel',
+                  year: 1994,
+                  era: 'network',
+                  kind: 'network',
+                  summary:
+                    'A switched, lossless link for block storage, begun in 1988 and approved by ANSI in 1994. Its FCP protocol carries SCSI commands between servers and disk arrays, and it became the fabric of storage area networks.',
+                },
+              ],
             },
             {
               id: 'serial-ata',
@@ -324,6 +335,18 @@ export const peripherals: ComputerDatum = {
               origin: 'Japan',
               summary:
                 'A hard shell, holding 720 KB double sided at first and 1.44 MB from 1986. The standard for twenty years.',
+              children: [
+                {
+                  id: 'zip-drive',
+                  name: 'Zip Drive',
+                  year: 1995,
+                  era: 'personal',
+                  kind: 'device',
+                  origin: 'USA',
+                  summary:
+                    'Iomega’s removable cartridge drive, 100 MB at launch and later 250 and 750 MB, sold from 1995 to 2003. The most popular of the superfloppies, it lost out to CD-RW and USB flash drives.',
+                },
+              ],
             },
           ],
         },

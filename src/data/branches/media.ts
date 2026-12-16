@@ -431,7 +431,20 @@ export const media = group(
                 'network',
                 'network',
                 'A peer to peer file sharing network with no central server to shut down, the first of its kind. Justin Frankel and Tom Pepper of Nullsoft released it on 14 March 2000, soon after AOL bought the company.',
-                { origin: 'USA' },
+                {
+                  origin: 'USA',
+                  children: [
+                    item(
+                      'kademlia',
+                      'Kademlia',
+                      2002,
+                      'modern',
+                      'network',
+                      'A distributed hash table by Petar Maymounkov and David Mazières that finds a key by XOR distance between node IDs, contacting only a logarithmic number of peers instead of flooding the network as Gnutella did. BitTorrent’s Mainline DHT, eMule’s Kad and IPFS build on it.',
+                      { origin: 'USA' },
+                    ),
+                  ],
+                },
               ),
               item(
                 'kazaa',

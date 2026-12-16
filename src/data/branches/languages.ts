@@ -326,6 +326,15 @@ export const languages: ComputerDatum = {
                                   facts: ['Write once, run anywhere', 'Garbage collection by default'],
                                   children: [
                                     {
+                                      id: 'graalvm',
+                                      name: 'GraalVM',
+                                      year: 2019,
+                                      era: 'modern',
+                                      kind: 'component',
+                                      summary:
+                                        'A Java development kit whose compiler is written in Java, grown from the Maxine virtual machine at Sun Labs, now Oracle Labs. It can also compile Java ahead of time into native executables that start quickly, and its Truffle framework runs other languages. First production release, 19.0, in May 2019.',
+                                    },
+                                    {
                                       id: 'csharp',
                                       name: 'C#',
                                       year: 2000,
@@ -334,6 +343,15 @@ export const languages: ComputerDatum = {
                                       origin: 'USA',
                                       summary:
                                         'Microsoft’s language for .NET. It started close to Java and then went its own way.',
+                                    },
+                                    {
+                                      id: 'java-applet',
+                                      name: 'Java applet',
+                                      year: 1995,
+                                      era: 'modern',
+                                      kind: 'concept',
+                                      summary:
+                                        'Small Java programs delivered from a web page and run in a Java virtual machine beside the browser, introduced with the first Java release in 1995. Browsers began dropping the NPAPI plug-ins they needed in 2013, and Java 26 removed the applet API in 2026.',
                                     },
                                     {
                                       id: 'kotlin',

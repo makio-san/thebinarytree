@@ -141,6 +141,16 @@ export const security: ComputerDatum = {
         'Two different keys, one publishable. It solved the problem of talking privately to someone you have never met, which is the problem the internet has.',
       children: [
         {
+          id: 'mix-network',
+          name: 'Mix Network',
+          year: 1981,
+          era: 'network',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'Chains of servers that each strip one layer of public key encryption and shuffle the messages before passing them on, so no one can link sender to receiver. David Chaum described it in 1981, and onion routing and Tor grew from it.',
+        },
+        {
           id: 'diffie-hellman',
           name: 'Diffie-Hellman Key Exchange',
           year: 1976,
@@ -253,6 +263,15 @@ export const security: ComputerDatum = {
               summary:
                 'The Digital Signature Algorithm rebuilt on elliptic curves, so a signature needs a much smaller key. Scott Vanstone proposed it in 1992 in answer to NIST’s call for comments on the first Digital Signature Standard, and it became ANSI X9.62 in 1999 and FIPS 186-2 in 2000.',
             },
+            {
+              id: 'dual-ec-drbg',
+              name: 'Dual_EC_DRBG',
+              year: 2006,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A random number generator built on elliptic curves that NIST standardized in SP 800-90A around June 2006, despite public warnings that its design allowed a backdoor for whoever held a secret value. In 2013 The New York Times reported documents that appeared to confirm the NSA had one, and NIST withdrew it in 2014.',
+            },
           ],
         },
         {
@@ -293,6 +312,15 @@ export const security: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A key encapsulation mechanism built on a lattice problem, submitted to NIST as Kyber in 2017. It won the competition for the first post-quantum standard and was published as FIPS 203 in August 2024.',
+            },
+            {
+              id: 'frodokem',
+              name: 'FrodoKEM',
+              year: 2017,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A key encapsulation mechanism built on the plain learning with errors problem over unstructured lattices, chosen to be conservative rather than compact. Submitted to NIST on 30 November 2017, it became a round 3 alternate without being selected; ISO has since standardized it, and Germany’s BSI recommends it for long-term confidentiality.',
             },
             {
               id: 'ml-dsa',
