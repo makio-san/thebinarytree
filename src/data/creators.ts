@@ -1145,6 +1145,19 @@ export const CREATORS: Record<string, string[]> = {
   zcash: ['Zooko Wilcox'],
   loongson: ['Hu Weiwu'],
   monero: ['Nicolas van Saberhagen'],
+  'rendering-equation': ['David Immel', 'James Kajiya'],
+  halide: ['Jonathan Ragan-Kelley', 'Andrew Adams'],
+  jekyll: ['Tom Preston-Werner'],
+  discourse: ['Jeff Atwood', 'Robin Ward', 'Sam Saffron'],
+  meshtastic: ['Kevin Hester'],
+  'lamport-timestamps': ['Leslie Lamport'],
+  'vector-clock': ['Colin Fidge', 'Friedemann Mattern'],
+  'sha-3': ['Guido Bertoni', 'Joan Daemen', 'Michaël Peeters', 'Gilles Van Assche'],
+  'noise-protocol': ['Trevor Perrin'],
+  'zk-snark': ['Nir Bitansky', 'Ran Canetti', 'Alessandro Chiesa', 'Eran Tromer'],
+  'federated-learning': ['H. Brendan McMahan', 'Eider Moore', 'Daniel Ramage', 'Seth Hampson', 'Blaise Agüera y Arcas'],
+  chord: ['Ion Stoica', 'Robert Tappan Morris', 'David Karger', 'Frans Kaashoek', 'Hari Balakrishnan'],
+  'capn-proto': ['Kenton Varda'],
 }
 
 const NONE: readonly string[] = []

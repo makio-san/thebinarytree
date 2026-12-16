@@ -342,6 +342,15 @@ export const tools: ComputerDatum = {
           ],
         },
         {
+          id: 'sublime-text',
+          name: 'Sublime Text',
+          year: 2008,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A cross platform code editor with a minimal interface, extended with plugins written in Python. Version 1.0 came out for Windows on 18 January 2008.',
+        },
+        {
           id: 'vscode',
           name: 'Visual Studio Code',
           year: 2015,
@@ -677,6 +686,15 @@ export const tools: ComputerDatum = {
               kind: 'concept',
               summary:
                 'An interface definition language and binary RPC protocol developed at Facebook, described in an April 2007 paper and an Apache project since 2008. It generates client and server code for dozens of languages from one service definition.',
+            },
+            {
+              id: 'capn-proto',
+              name: 'Cap’n Proto',
+              year: 2013,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A serialization format and RPC system by Kenton Varda, the former maintainer of Protocol Buffers, laid out so data can be used straight from the wire. Announced on 1 April 2013, it reached version 1.0 in July 2023.',
             },
           ],
         },

@@ -1058,6 +1058,15 @@ export const networks: ComputerDatum = {
               summary:
                 'A text chat system built around channels, written at the University of Oulu in August 1988 to replace a chat program on a bulletin board system. It spread to other Finnish and then American universities.',
             },
+            {
+              id: 'discourse',
+              name: 'Discourse',
+              year: 2014,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'Open source forum software founded by Jeff Atwood, Robin Ward and Sam Saffron, released on 26 August 2014. It runs on Ruby on Rails and PostgreSQL under the GPL.',
+            },
           ],
         },
         {

@@ -180,6 +180,15 @@ export const security: ComputerDatum = {
                 },
               ],
             },
+            {
+              id: 'noise-protocol',
+              name: 'Noise Protocol Framework',
+              year: 2014,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'Trevor Perrin’s public domain framework for building secure channel protocols out of Diffie-Hellman handshake patterns, with its first specification commit in August 2014. WireGuard, WhatsApp and Slack have used it.',
+            },
           ],
         },
         {
@@ -388,6 +397,17 @@ export const security: ComputerDatum = {
           origin: 'USA',
           summary:
             'The hash family holding up the current internet: certificates, package managers, Git object names, Bitcoin.',
+          children: [
+            {
+              id: 'sha-3',
+              name: 'SHA-3',
+              year: 2015,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'The hash standard NIST released on 5 August 2015, a subset of the Keccak family designed by Bertoni, Daemen, Peeters and Van Assche. It is built on a sponge construction rather than the structure of SHA-1 and SHA-2.',
+            },
+          ],
         },
         {
           id: 'merkle-tree',

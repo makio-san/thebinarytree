@@ -302,6 +302,18 @@ export const telecom = group(
                       'modern',
                       'network',
                       'A low power, long range network for sensors that send small amounts of data over many kilometres, built on the LoRa chirp spread spectrum radio from Cycleo, which Semtech bought in 2012. The LoRa Alliance has managed the standard since 2015.',
+                      {
+                        children: [
+                          item(
+                            'meshtastic',
+                            'Meshtastic',
+                            2020,
+                            'modern',
+                            'network',
+                            'A mesh network for text messages and data over LoRa radios, where each node rebroadcasts what it hears to extend the range. Kevin Hester started it in early 2020 for hobbies far from any internet connection.',
+                          ),
+                        ],
+                      },
                     ),
                   ],
                 },

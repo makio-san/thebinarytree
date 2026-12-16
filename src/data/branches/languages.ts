@@ -762,6 +762,17 @@ export const languages: ComputerDatum = {
           origin: 'France',
           summary:
             'You write facts and rules, and the system resolves the query. The main language of logic programming.',
+          children: [
+            {
+              id: 'datalog',
+              name: 'Datalog',
+              year: 1977,
+              era: 'micro',
+              kind: 'language',
+              summary:
+                'A declarative logic language that is syntactically a subset of Prolog but usually evaluated bottom up, used as a query language for deductive databases. It became a field of its own around 1977, after a workshop on logic and databases.',
+            },
+          ],
         },
         {
           id: 'ml',

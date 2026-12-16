@@ -1568,6 +1568,23 @@ export const WIKI_TITLES: Record<string, string> = {
   minidisc: 'MiniDisc',
   midjourney: 'Midjourney',
   'wear-os': 'Wear OS',
+  'rendering-equation': 'Rendering equation',
+  openexr: 'OpenEXR',
+  halide: 'Halide (programming language)',
+  'sublime-text': 'Sublime Text',
+  jekyll: 'Jekyll (software)',
+  discourse: 'Discourse (software)',
+  webxr: 'WebXR',
+  meshtastic: 'Meshtastic',
+  'lamport-timestamps': 'Lamport timestamp',
+  'vector-clock': 'Vector clock',
+  datalog: 'Datalog',
+  'sha-3': 'SHA-3',
+  'noise-protocol': 'Noise Protocol Framework',
+  'zk-snark': 'Non-interactive zero-knowledge proof',
+  'federated-learning': 'Federated learning',
+  chord: 'Chord (peer-to-peer)',
+  'capn-proto': "Cap'n Proto",
 }
 
 /**

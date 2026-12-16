@@ -493,6 +493,15 @@ export const games: ComputerDatum = {
                   summary:
                     'A W3C API that reaches the GPU through Vulkan, Metal and Direct3D 12, meant to supersede WebGL. Chrome turned it on by default in version 113 in May 2023, which opened the GPU to machine learning on the web as well as graphics.',
                 },
+                {
+                  id: 'webxr',
+                  name: 'WebXR',
+                  year: 2018,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'A W3C browser interface for virtual and augmented reality devices. In 2018 it superseded WebVR, which Vladimir Vukićević of Mozilla first conceived in 2014, so that one interface covers both.',
+                },
               ],
             },
             {
