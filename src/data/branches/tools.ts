@@ -183,6 +183,15 @@ export const tools: ComputerDatum = {
                 'A portable, sandboxed binary instruction format. Compiled languages in the browser at near-native speed, and increasingly outside it.',
               children: [
                 {
+                  id: 'cranelift',
+                  name: 'Cranelift',
+                  year: 2016,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'A compiler backend written in Rust that turns a target independent representation into machine code, aiming for short compile times. Started in 2016 as Cretonne, it is now developed by the Bytecode Alliance.',
+                },
+                {
                   id: 'wasi',
                   name: 'WASI',
                   year: 2019,

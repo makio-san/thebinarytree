@@ -381,6 +381,15 @@ export const media = group(
           { origin: 'USA' },
         ),
         item(
+          'minidisc',
+          'MiniDisc',
+          1992,
+          'personal',
+          'component',
+          'Sony’s recordable magneto-optical disc of 1992, which used its ATRAC compression to fit up to 80 minutes of audio in a small cartridge. Popular in Japan, it never replaced the cassette elsewhere, and Sony stopped making blank discs in 2025.',
+          { origin: 'Japan' },
+        ),
+        item(
           'flac',
           'FLAC',
           2001,

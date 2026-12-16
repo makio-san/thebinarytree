@@ -839,6 +839,16 @@ export const frontier: ComputerDatum = {
                                   ],
                                 },
                                 {
+                                  id: 'grok',
+                                  name: 'Grok',
+                                  year: 2023,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  origin: 'USA',
+                                  summary:
+                                    'A chatbot and family of large language models first released in November 2023 and built into the X social network. The Grok-1 weights were published openly in 2024.',
+                                },
+                                {
                                   id: 'claude',
                                   name: 'Claude',
                                   year: 2023,
@@ -1262,6 +1272,18 @@ export const frontier: ComputerDatum = {
           origin: 'USA',
           summary:
             'A way to generate data by learning to undo a process that slowly adds noise, set out in a March 2015 paper that borrowed from non-equilibrium thermodynamics. The 2020 denoising diffusion probabilistic model of Jonathan Ho, Ajay Jain and Pieter Abbeel made it practical, and it now sits under most image generators.',
+          children: [
+            {
+              id: 'midjourney',
+              name: 'Midjourney',
+              year: 2022,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A text to image service from a small San Francisco lab led by David Holz, opened as a public beta through a Discord bot on 12 July 2022. Holz said it was already profitable a month later.',
+            },
+          ],
         },
         {
           id: 'alphago',
