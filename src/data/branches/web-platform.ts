@@ -603,7 +603,20 @@ export const webPlatform = group(
           'modern',
           'component',
           'Igor Sysoev wrote it to handle ten thousand connections at once. Now one of the most widely used web servers.',
-          { origin: 'Russia' },
+          {
+            origin: 'Russia',
+            children: [
+              item(
+                'envoy',
+                'Envoy',
+                2016,
+                'modern',
+                'component',
+                'An edge and service proxy that Matt Klein started at Lyft in August 2016 to move the company off a monolith. Lyft gave it to the Cloud Native Computing Foundation in September 2017.',
+                { origin: 'USA' },
+              ),
+            ],
+          },
         ),
         item(
           'haproxy',

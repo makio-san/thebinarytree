@@ -351,6 +351,16 @@ export const peripherals: ComputerDatum = {
           ],
         },
         {
+          id: 'laserdisc',
+          name: 'LaserDisc',
+          year: 1978,
+          era: 'micro',
+          kind: 'component',
+          origin: 'USA',
+          summary:
+            'The first commercial optical disc, developed by Philips, Pioneer and MCA and sold in the United States from 1978 as DiscoVision. Its 30 cm discs held analog video read by a laser; it never caught on in North America or Europe but did well in Japan.',
+        },
+        {
           id: 'cd-rom',
           name: 'CD-ROM',
           year: 1985,
@@ -608,6 +618,28 @@ export const peripherals: ComputerDatum = {
           kind: 'network',
           summary:
             'A simple, openly published protocol that Modicon wrote in 1979 for its programmable logic controllers. Being royalty free made it the common tongue of factory equipment, first on serial lines and later over TCP/IP.',
+          children: [
+            {
+              id: 'profibus',
+              name: 'Profibus',
+              year: 1989,
+              era: 'micro',
+              kind: 'network',
+              origin: 'Germany',
+              summary:
+                'A fieldbus standard first promoted in 1989 by the German research ministry and then taken up by Siemens for wiring controllers to sensors and drives. Published as type 3 of IEC 61158.',
+            },
+            {
+              id: 'ethercat',
+              name: 'EtherCAT',
+              year: 2003,
+              era: 'modern',
+              kind: 'network',
+              origin: 'Germany',
+              summary:
+                'Beckhoff’s Ethernet fieldbus for machine control, built for update cycles of 100 microseconds or less with jitter under a microsecond. Its user group was founded in 2003 and it is standardised in IEC 61158.',
+            },
+          ],
         },
         {
           id: 'can-bus',
