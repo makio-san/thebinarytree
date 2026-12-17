@@ -118,6 +118,18 @@ export const peripherals: ComputerDatum = {
           origin: 'USA',
           summary:
             'A brain implant from Brown University and Cyberkinetics that turns the firing of neurons into computer commands. In a clinical trial that began in 2004, a man with tetraplegia moved a cursor and opened email just by thinking, as reported in Nature in 2006.',
+          children: [
+            {
+              id: 'neuralink',
+              name: 'Neuralink',
+              year: 2024,
+              era: 'modern',
+              kind: 'device',
+              origin: 'USA',
+              summary:
+                'A brain implant whose electrodes sit on threads a few micrometres wide, put in place by a robot. The first person to receive one, Noland Arbaugh, was implanted in January 2024 and moves a computer cursor by thought.',
+            },
+          ],
         },
       ],
     },

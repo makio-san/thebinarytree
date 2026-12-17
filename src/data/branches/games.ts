@@ -313,6 +313,17 @@ export const games: ComputerDatum = {
                       kind: 'machine',
                       summary:
                         'Sony left the Cell behind for an AMD chip with eight x86-64 cores, so the console became close to a PC inside.',
+                      children: [
+                        {
+                          id: 'playstation-5',
+                          name: 'PlayStation 5',
+                          year: 2020,
+                          era: 'modern',
+                          kind: 'machine',
+                          summary:
+                            'Sony kept the AMD recipe, now Zen 2 cores and RDNA 2 graphics, and swapped the hard disk for a fast solid state drive, after developers told Mark Cerny that disk speed was holding games back. It launched on 12 November 2020.',
+                        },
+                      ],
                     },
                   ],
                 },

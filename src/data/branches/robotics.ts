@@ -261,6 +261,15 @@ export const robotics = group(
           { origin: 'USA' },
         ),
         item(
+          'openpilot',
+          'openpilot',
+          2016,
+          'modern',
+          'concept',
+          'Open source driver assistance from comma.ai that runs on a small add-on device and takes over steering and speed on ordinary cars. The code was opened on 30 November 2016, and version 1.0, ten years after the first alpha, drives steering, gas and brakes from one model learned end to end from human driving.',
+          { origin: 'USA' },
+        ),
+        item(
           'roomba',
           'Roomba',
           2002,
