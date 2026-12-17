@@ -282,6 +282,17 @@ export const operatingSystems: ComputerDatum = {
                                   kind: 'concept',
                                   summary:
                                     'A copy-on-write file system and volume manager in one, created by Chris Mason in 2007 to give Linux pooling, snapshots and integrity checking. Its on-disk format was declared stable in Linux 3.13 in November 2013.',
+                                  children: [
+                                    {
+                                      id: 'bcachefs',
+                                      name: 'Bcachefs',
+                                      year: 2015,
+                                      era: 'modern',
+                                      kind: 'concept',
+                                      summary:
+                                        'A copy-on-write Linux file system grown out of the bcache block cache and announced in 2015 to compete with ZFS and Btrfs. It entered the kernel in Linux 6.7 in 2024, was taken out again from 6.18 after repeated breaches of kernel development rules, and now ships as an external module.',
+                                    },
+                                  ],
                                 },
                               ],
                             },
@@ -462,6 +473,24 @@ export const operatingSystems: ComputerDatum = {
                             'Linux for microcontrollers without a memory management unit. D. Jeff Dionne and Kenneth Albanowski first ran it on the DragonBall processors of the PalmPilot, and from kernel 2.5.46 in 2002 its core lives in the mainline kernel as the NOMMU option.',
                         },
                         {
+                          id: 'wine',
+                          name: 'Wine',
+                          year: 1993,
+                          era: 'personal',
+                          kind: 'component',
+                          summary:
+                            'A compatibility layer that runs Windows programs on Linux, macOS and FreeBSD by reimplementing the Windows interfaces rather than emulating a machine. Bob Amstadt and Eric Youngdale started it in 1993, and Alexandre Julliard has led it since 1994.',
+                        },
+                        {
+                          id: 'asahi-linux',
+                          name: 'Asahi Linux',
+                          year: 2021,
+                          era: 'modern',
+                          kind: 'os',
+                          summary:
+                            'A port of Linux to Apple silicon Macs, made by reverse engineering chips Apple does not document. Hector Martin announced it in December 2020 and began work in January 2021, the first alpha installer came in March 2022, and Fedora Asahi Remix became its flagship system in 2023.',
+                        },
+                        {
                           id: 'rpm',
                           name: 'RPM Package Manager',
                           year: 1995,
@@ -534,6 +563,18 @@ export const operatingSystems: ComputerDatum = {
                           kind: 'os',
                           summary:
                             'The company and distribution that established the commercially supported Linux model. RHEL, Fedora, and CentOS are from this line.',
+                          children: [
+                            {
+                              id: 'fedora-linux',
+                              name: 'Fedora Linux',
+                              year: 2003,
+                              era: 'modern',
+                              kind: 'os',
+                              origin: 'USA',
+                              summary:
+                                'The Fedora Project’s distribution, first released as Fedora Core 1 on 4 November 2003 to continue Red Hat Linux. It aims to ship new open source technology early and is now the upstream of CentOS Stream and Red Hat Enterprise Linux.',
+                            },
+                          ],
                         },
                         {
                           id: 'android',

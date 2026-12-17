@@ -462,6 +462,7 @@ export const CREATORS: Record<string, string[]> = {
   playstation: ['Ken Kutaragi'],
   'playstation-2': ['Ken Kutaragi'],
   'playstation-3': ['Ken Kutaragi'],
+  'playstation-5': ['Mark Cerny'],
   xbox: ['Seamus Blackley', 'Kevin Bachus', 'Ted Hase', 'Otto Berkes'],
   switch: ['Yoshiaki Koizumi', 'Shinya Takahashi'],
   'wolfenstein-3d': ['John Carmack'],
@@ -984,6 +985,8 @@ export const CREATORS: Record<string, string[]> = {
   eslint: ['Nicholas C. Zakas'],
   'gnu-guix': ['Ludovic Courtès'],
   'hopfield-network': ['John Hopfield'],
+  'boltzmann-machine': ['David Ackley', 'Geoffrey Hinton', 'Terry Sejnowski'],
+  openpilot: ['George Hotz'],
   'variational-autoencoder': ['Diederik P. Kingma', 'Max Welling'],
   xgboost: ['Tianqi Chen', 'Carlos Guestrin'],
   gnupg: ['Werner Koch'],
@@ -1106,6 +1109,31 @@ export const CREATORS: Record<string, string[]> = {
     'Douglas Stebila',
     'Fernando Virdia',
   ],
+
+  // Inboxes 2026-12-14 (scout, second run), 2026-12-14 (web reader) and 2026-12-15 (scout)
+  dafny: ['K. Rustan M. Leino'],
+  unikernel: ['Anil Madhavapeddy'],
+  bcachefs: ['Kent Overstreet'],
+  'flipper-zero': ['Alex Kulagin', 'Pavel Zhovner'],
+  wine: ['Bob Amstadt', 'Eric Youngdale'],
+  'asahi-linux': ['Hector Martin'],
+  libp2p: ['Juan Benet'],
+  'aurora-supercomputer': ['Olivier Franza'],
+  bevy: ['Carter Anderson'],
+
+  // Existing nodes, credited from the papers their Wikipedia articles cite, opened 2026-12-15
+  dremel: [
+    'Sergey Melnik',
+    'Andrey Gubarev',
+    'Jing Jing Long',
+    'Geoffrey Romer',
+    'Shiva Shivakumar',
+    'Matt Tolton',
+    'Theo Vassilakis',
+  ],
+  inferno: ['Sean Dorward', 'Rob Pike', 'Dave Presotto', 'Dennis Ritchie', 'Phil Winterbottom'],
+  'standard-ml': ['Robin Milner', 'Mads Tofte', 'Robert Harper', 'David MacQueen'],
+  'apache-thrift': ['Mark Slee', 'Aditya Agarwal', 'Marc Kwiatkowski'],
 
   // Existing nodes, credited from sources opened 2026-12-13
   mpi: ['Jack Dongarra', 'Tony Hey', 'David W. Walker'],

@@ -313,6 +313,17 @@ export const games: ComputerDatum = {
                       kind: 'machine',
                       summary:
                         'Sony left the Cell behind for an AMD chip with eight x86-64 cores, so the console became close to a PC inside.',
+                      children: [
+                        {
+                          id: 'playstation-5',
+                          name: 'PlayStation 5',
+                          year: 2020,
+                          era: 'modern',
+                          kind: 'machine',
+                          summary:
+                            'Sony kept the AMD recipe, now Zen 2 cores and RDNA 2 graphics, and swapped the hard disk for a fast solid state drive, after developers told Mark Cerny that disk speed was holding games back. It launched on 12 November 2020.',
+                        },
+                      ],
                     },
                   ],
                 },
@@ -563,6 +574,15 @@ export const games: ComputerDatum = {
           summary:
             'Unreal and its successors separated the engine from the game, so most studios stopped writing renderers. Now used for film and architecture too.',
           children: [
+            {
+              id: 'bevy',
+              name: 'Bevy',
+              year: 2020,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A free and open source game engine and application framework written in Rust and built around an entity component system. Carter Anderson announced Bevy 0.1 on 10 August 2020.',
+            },
             {
               id: 'godot',
               name: 'Godot',
