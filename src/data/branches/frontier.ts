@@ -1177,6 +1177,18 @@ export const frontier: ComputerDatum = {
               origin: 'USA',
               summary:
                 'A recurrent network in which every neuron connects to every other, and stored patterns are recalled by settling into low points of an energy function. John Hopfield’s 1982 paper borrowed the method from the physics of spin glasses.',
+              children: [
+                {
+                  id: 'boltzmann-machine',
+                  name: 'Boltzmann Machine',
+                  year: 1985,
+                  era: 'micro',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'A Hopfield network whose units switch on and off at random, with a learning rule that adjusts the weights until the network, left to run, produces patterns as often as the data does. David Ackley, Geoffrey Hinton and Terry Sejnowski published the algorithm in 1985.',
+                },
+              ],
             },
             {
               id: 'support-vector-machine',
