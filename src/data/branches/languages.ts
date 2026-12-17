@@ -170,6 +170,16 @@ export const languages: ComputerDatum = {
           facts: ['Code and data share one structure', 'The first language with garbage collection'],
           children: [
             {
+              id: 'garbage-collection',
+              name: 'Garbage Collection',
+              year: 1959,
+              era: 'transistor',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'Automatic memory management that finds memory a program can no longer reach and reclaims it. John McCarthy invented it around 1959 to spare Lisp programmers from freeing memory by hand, and most languages since have relied on it.',
+            },
+            {
               id: 'mathematica',
               name: 'Wolfram Mathematica',
               year: 1988,
@@ -762,6 +772,16 @@ export const languages: ComputerDatum = {
           summary:
             'Written for a theorem prover. Type inference and pattern matching spread from here into every modern language.',
           children: [
+            {
+              id: 'isabelle',
+              name: 'Isabelle',
+              year: 1986,
+              era: 'micro',
+              kind: 'language',
+              origin: 'UK',
+              summary:
+                'A generic proof assistant in the LCF tradition, written in Standard ML by Lawrence Paulson at Cambridge, who described it in 1986. Its higher order logic form, Isabelle/HOL, and the Archive of Formal Proofs made it one of the main tools for machine checked mathematics and software.',
+            },
             {
               id: 'ocaml',
               name: 'OCaml',
