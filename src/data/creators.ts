@@ -1144,7 +1144,6 @@ export const CREATORS: Record<string, string[]> = {
   wais: ['Brewster Kahle', 'Harry Morris'],
   zcash: ['Zooko Wilcox'],
   loongson: ['Hu Weiwu'],
-  monero: ['Nicolas van Saberhagen'],
   'rendering-equation': ['David Immel', 'James Kajiya'],
   halide: ['Jonathan Ragan-Kelley', 'Andrew Adams'],
   jekyll: ['Tom Preston-Werner'],
@@ -1158,6 +1157,7 @@ export const CREATORS: Record<string, string[]> = {
   'federated-learning': ['H. Brendan McMahan', 'Eider Moore', 'Daniel Ramage', 'Seth Hampson', 'Blaise Agüera y Arcas'],
   chord: ['Ion Stoica', 'Robert Tappan Morris', 'David Karger', 'Frans Kaashoek', 'Hari Balakrishnan'],
   'capn-proto': ['Kenton Varda'],
+  siri: ['Dag Kittlaus', 'Tom Gruber', 'Adam Cheyer'],
 }
 
 const NONE: readonly string[] = []
