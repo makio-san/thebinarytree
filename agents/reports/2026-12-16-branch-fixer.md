@@ -12,7 +12,7 @@ On `agents/branch-fixer-2026-12-16-branch-fixer-2026-12-15-branch-fixer-2026-12-
 
 ### agents/tech-scout-2026-12-15-2 (`1285bfc`)
 
-The review found one unsourced fact: the PREEMPT_RT entry named Ingo Molnár and Thomas Gleixner as creators, but its only source, the Wikipedia article, names neither. I looked for a source that does: LWN's "A realtime preemption overview" (lwn.net/Articles/146861) thanks Ingo Molnar for a review and quotes code from him but does not call him a creator of the patch set, and the Linux Foundation's real-time pages I opened do not name either person. So I took the review's first option and set the creators to none, with a note pointing here. Nothing else in the inbox changed. Type check clean, 275 tests pass.
+Corrected on 17 December. The 15 December review said the PREEMPT_RT entry's only source, the Wikipedia article, names neither Ingo Molnár nor Thomas Gleixner, and this run took that on trust and set the creators to none. That premise was wrong: the article's History section says early real-time enhancements were proposed by Molnár, Gleixner and others, and the Wikipedia article on Ingo Molnár says he worked on the PREEMPT_RT patch set together with Gleixner. The 16 December review rejected this fix for that reason, and `agents/branch-fixer-2026-12-17-tech-scout-2026-12-15-2` restores `creators: Ingo Molnár, Thomas Gleixner`. Type check clean, 275 tests pass.
 
 ## Left
 
@@ -25,4 +25,3 @@ The review found one unsourced fact: the PREEMPT_RT entry named Ingo Molnár and
 ## For a human
 
 - The local `main` in `/Users/esma/Developer/the-binary-tree` still has two commits that are not on origin (`c8ddfa9` fix(render) and `8d55b44`, the UI QA report of 14 December), so `git pull --ff-only` fails there. I did not touch it and worked from origin in separate worktrees.
-- If someone knows a source that names the authors of the PREEMPT_RT patch set, the creators can be added back.
