@@ -1144,7 +1144,7 @@ export const CREATORS: Record<string, string[]> = {
   wais: ['Brewster Kahle', 'Harry Morris'],
   zcash: ['Zooko Wilcox'],
   loongson: ['Hu Weiwu'],
-  monero: ['Nicolas van Saberhagen'],
+  siri: ['Dag Kittlaus', 'Tom Gruber', 'Adam Cheyer'],
 }
 
 const NONE: readonly string[] = []
