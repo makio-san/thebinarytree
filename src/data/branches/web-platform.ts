@@ -612,7 +612,7 @@ export const webPlatform = group(
                 2016,
                 'modern',
                 'component',
-                'An edge and service proxy that Matt Klein started at Lyft in August 2016 to move the company off a monolith. Lyft gave it to the Cloud Native Computing Foundation in September 2017.',
+                'An edge and service proxy built at Lyft by Matt Klein to move the company off a monolith, and open sourced in 2016. Lyft gave it to the Cloud Native Computing Foundation in September 2017.',
                 { origin: 'USA' },
               ),
             ],
