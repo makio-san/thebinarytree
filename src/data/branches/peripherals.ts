@@ -459,6 +459,17 @@ export const peripherals: ComputerDatum = {
           origin: 'USA',
           summary:
             'Douglas Engelbart’s system: mouse, hypertext, screen sharing, and collaborative editing in one demonstration. A description of forty years later.',
+          children: [
+            {
+              id: 'operational-transformation',
+              name: 'Operational Transformation',
+              year: 1989,
+              era: 'micro',
+              kind: 'concept',
+              summary:
+                'A way to let several people edit one document at once by transforming each edit against the others so every copy converges. Clarence Ellis and Simon Gibbs introduced it in the GROVE outline editor in 1989, and Google Wave and Google Docs adopted it in 2009.',
+            },
+          ],
         },
         {
           id: 'wimp',

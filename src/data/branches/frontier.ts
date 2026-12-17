@@ -20,6 +20,15 @@ export const frontier: ComputerDatum = {
       summary: 'The fastest machine of each era, almost always for scientific work.',
       children: [
         {
+          id: 'top500',
+          name: 'TOP500',
+          year: 1993,
+          era: 'micro',
+          kind: 'concept',
+          summary:
+            'A ranking of the 500 most powerful supercomputers by the LINPACK benchmark, published every June and November since 1993. Its lists are the standard record of how high performance computing has grown.',
+        },
+        {
           id: 'systolic-array',
           name: 'Systolic Array',
           year: 1979,
@@ -658,6 +667,25 @@ export const frontier: ComputerDatum = {
                 'The method that made multilayer networks trainable came into wide use, and put neural networks back on the agenda.',
               children: [
                 {
+                  id: 'mnist',
+                  name: 'MNIST',
+                  year: 1994,
+                  era: 'micro',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'A set of 70,000 handwritten digits remixed from two NIST collections and normalised to 28 by 28 pixels, put together at Bell Labs before the summer of 1994. Yann LeCun, Corinna Cortes and Christopher Burges kept it, and it became the default first benchmark of machine learning.',
+                },
+                {
+                  id: 'adam-optimizer',
+                  name: 'Adam',
+                  year: 2014,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'An optimiser that keeps running averages of each weight’s gradient and squared gradient and sets a step size for every parameter from them. Diederik Kingma and Jimmy Ba published it in December 2014, and Adam and its variants became the usual way to train deep networks.',
+                },
+                {
                   id: 'td-gammon',
                   name: 'TD-Gammon',
                   year: 1991,
@@ -717,6 +745,16 @@ export const frontier: ComputerDatum = {
                         'A deep convolutional network trained on GPUs won the image recognition contest by a wide margin, and started the deep learning wave.',
                       children: [
                         {
+                          id: 'wavenet',
+                          name: 'WaveNet',
+                          year: 2016,
+                          era: 'modern',
+                          kind: 'concept',
+                          origin: 'UK',
+                          summary:
+                            'A DeepMind network that generates raw audio one sample at a time, described in a paper of September 2016. It made synthetic speech sound far more human than earlier text to speech systems and can model music as well.',
+                        },
+                        {
                           id: 'transformer',
                           name: 'Transformer',
                           year: 2017,
@@ -728,6 +766,24 @@ export const frontier: ComputerDatum = {
                           facts: ['The common basis of today’s large language models'],
                           children: [
                             {
+                              id: 'lora',
+                              name: 'LoRA',
+                              year: 2021,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'Low-Rank Adaptation, a Microsoft method from June 2021 that fine-tunes a large model by training small low-rank matrices beside its frozen weights. On GPT-3 it cut the trainable parameters about ten thousand times, which made adapting big models cheap.',
+                            },
+                            {
+                              id: 'speculative-decoding',
+                              name: 'Speculative Decoding',
+                              year: 2022,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'A small draft model guesses several tokens ahead and the large model checks them all in one pass, keeping only what it would have produced itself. Yaniv Leviathan, Matan Kalman and Yossi Matias at Google posted it in November 2022; the output is unchanged and arrives two to three times sooner.',
+                            },
+                            {
                               id: 'vision-transformer',
                               name: 'Vision Transformer',
                               year: 2020,
@@ -735,6 +791,17 @@ export const frontier: ComputerDatum = {
                               kind: 'concept',
                               summary:
                                 'A Transformer that reads an image as a sequence of 16 by 16 pixel patches instead of words, introduced by a Google team in the October 2020 paper An Image is Worth 16x16 Words. It ended the dominance of convolutional networks in image classification.',
+                              children: [
+                                {
+                                  id: 'segment-anything',
+                                  name: 'Segment Anything',
+                                  year: 2023,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  summary:
+                                    'Meta’s promptable segmentation model, released openly in April 2023 with a dataset of over 1.1 billion masks. Given a click or a box it cuts out an object; SAM 2 in 2024 added video and SAM 3 in 2025 text prompts.',
+                                },
+                              ],
                             },
                             {
                               id: 'clip',
@@ -1255,6 +1322,15 @@ export const frontier: ComputerDatum = {
             'The first computer to beat a reigning world chess champion in match conditions, evaluating 200 million positions a second on custom hardware.',
           children: [
             {
+              id: 'stockfish',
+              name: 'Stockfish',
+              year: 2008,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A free and open source chess engine first released in November 2008, derived from Tord Romstad’s Glaurung. It added an efficiently updatable neural network in 2020 and has won every main engine championship since.',
+            },
+            {
               id: 'ibm-watson',
               name: 'IBM Watson',
               year: 2011,
@@ -1474,6 +1550,16 @@ export const frontier: ComputerDatum = {
       kind: 'group',
       summary: 'Replacing the bit with the qubit to get different scaling on certain problems.',
       children: [
+        {
+          id: 'transmon',
+          name: 'Transmon',
+          year: 2007,
+          era: 'modern',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'A superconducting qubit designed at Yale and Sherbrooke in 2007, shunted by a large capacitor so it is far less sensitive to charge noise than the Cooper-pair box before it. Most large superconducting quantum processors are built from transmons.',
+        },
         {
           id: 'feynman-quantum',
           name: 'Quantum Simulation Proposal',

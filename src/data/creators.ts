@@ -1160,6 +1160,27 @@ export const CREATORS: Record<string, string[]> = {
   websocket: ['Ian Hickson', 'Michael Carter'],
   html5: ['Ian Hickson', 'Dave Hyatt'],
   'atom-feed': ['Sam Ruby'],
+  // Scout inboxes 2026-12-17 and 2026-12-17 (second run)
+  'viterbi-algorithm': ['Andrew Viterbi'],
+  'cyclic-redundancy-check': ['W. Wesley Peterson'],
+  'polar-codes': ['Erdal Arıkan'],
+  'petri-net': ['Carl Adam Petri'],
+  'hoare-logic': ['Tony Hoare', 'Robert W. Floyd'],
+  'separation-logic': ['John C. Reynolds', 'Peter O’Hearn', 'Samin Ishtiaq', 'Hongseok Yang'],
+  'abstract-interpretation': ['Patrick Cousot', 'Radhia Cousot'],
+  'model-checking': ['Edmund M. Clarke', 'E. Allen Emerson', 'Jean-Pierre Queille', 'Joseph Sifakis'],
+  mnist: ['Yann LeCun', 'Corinna Cortes', 'Christopher Burges'],
+  'adam-optimizer': ['Diederik P. Kingma', 'Jimmy Ba'],
+  lora: ['Edward J. Hu', 'Yelong Shen', 'Phillip Wallis', 'Zeyuan Allen-Zhu', 'Yuanzhi Li', 'Shean Wang', 'Lu Wang', 'Weizhu Chen'],
+  'speculative-decoding': ['Yaniv Leviathan', 'Matan Kalman', 'Yossi Matias'],
+  'segment-anything': ['Alexander Kirillov', 'Eric Mintun', 'Nikhila Ravi', 'Ross Girshick'],
+  stockfish: ['Tord Romstad', 'Marco Costalba', 'Joona Kiiski'],
+  transmon: ['Jens Koch', 'Terri M. Yu', 'Jay Gambetta', 'Andrew Houck', 'David Schuster', 'Johannes Majer', 'Alexandre Blais', 'Michel Devoret', 'Steven M. Girvin', 'Robert J. Schoelkopf'],
+  'garbage-collection': ['John McCarthy'],
+  isabelle: ['Lawrence Paulson'],
+  fuzzing: ['Barton Miller'],
+  'operational-transformation': ['Clarence Ellis', 'Simon Gibbs'],
+  'byte-pair-encoding': ['Philip Gage', 'Rico Sennrich', 'Barry Haddow', 'Alexandra Birch'],
 }
 
 const NONE: readonly string[] = []
