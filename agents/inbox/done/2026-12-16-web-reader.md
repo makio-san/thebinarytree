@@ -14,3 +14,4 @@ One candidate named in the openpilot 1.0 announcement read this morning (linked 
 - confidence: high
 - found via: https://blog.comma.ai/openpilot1.0/
 - note: it sits next to `tesla-autopilot` under `mobile-robots`, which is also driver assistance with kind concept. Wikipedia says a first version was shown in December 2015 and the code was opened in November 2016; the comma blog counts ten years from openpilot 0.1 alpha, so 2016 is the year it first shipped publicly.
+- added: 2026-12-17 lineage curator, as `openpilot` under `mobile-robots` in robotics.ts, next to `tesla-autopilot`. The open source date and George Hotz checked on Wikipedia (Openpilot), the 1.0 claims on the comma blog. The blog page gives no release date for 1.0, so the summary names none.
