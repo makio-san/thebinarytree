@@ -38,6 +38,14 @@ export const media = group(
             origin: 'Israel',
             children: [
               item(
+                'byte-pair-encoding',
+                'Byte-Pair Encoding',
+                1994,
+                'micro',
+                'concept',
+                'Philip Gage’s 1994 compression scheme that keeps replacing the most frequent pair of bytes with one unused byte and a table entry. In 2015 Rico Sennrich, Barry Haddow and Alexandra Birch used it to split rare words into subword units, and that version became the tokenizer of most large language models.',
+              ),
+              item(
                 'lzw',
                 'LZW',
                 1984,
