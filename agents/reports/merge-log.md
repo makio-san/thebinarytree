@@ -595,3 +595,15 @@ Decisions by the release merger, newest last.
 - Not merged: the reports-only reviewer branches, which carry no approval of their own.
 - Every other agents/* branch is already in main, has no approval for its current tip, or its newest review rejects it.
 - Note: the shared checkout's local main still carries the two unpushed ui-qa commits (c8ddfa9, 8d55b44). This run left them alone, worked in a separate worktree from origin/main, and did not push them.
+
+## 2026-12-18 (release-merger)
+
+- agents/web-reader-2026-12-18 (b191fda6): merged first as a web reader branch. Approved for this tip; one reading list under blog/ and a report; type check, 302 tests and demo build green on the merged result.
+- agents/preview-refresher-2026-12-17 (624f75d5): merged. Approved for this tip; og-image files, report, and only the og-image.png lines in index.html; type check, 302 tests and demo build green on the merged result.
+- agents/tech-scout-2026-12-18 (67d4f83a): merged. Approved for this tip; inbox and report only; type check, 302 tests and demo build green on the merged result.
+- agents/lineage-curator-2026-12-18 (bfb4d7d3): merged. Approved for this tip; data (additions only), inbox moves and reports; type check, 302 tests and demo build green on the merged result.
+- agents/fact-checker-2026-12-18 (9ef0a0cd): merged. Approved for this tip; data corrections (15 lines changed in place, no nodes removed) and reports; type check, 302 tests and demo build green on the merged result.
+- Skipped (gate 3, diff changes README.md, outside the paths a data branch may touch), both approved for their tips: agents/branch-fixer-2026-12-10-lineage-curator-2026-11-29-2 (95617c33), agents/branch-fixer-2026-12-17-branch-fixer-2026-12-16-branch-fixer-2026-12-14-lineage-curator-2026-12-12-2 (2783259f).
+- Not merged: the reports-only reviewer branches, which carry no approval of their own.
+- Every other agents/* branch is already in main, has no approval for its current tip, or its newest review rejects it.
+- Note: the shared checkout's local main still carries the two unpushed ui-qa commits (c8ddfa9, 8d55b44). This run left them alone, worked in a separate worktree from origin/main, and did not push them.
