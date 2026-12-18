@@ -1181,6 +1181,20 @@ export const CREATORS: Record<string, string[]> = {
   fuzzing: ['Barton Miller'],
   'operational-transformation': ['Clarence Ellis', 'Simon Gibbs'],
   'byte-pair-encoding': ['Philip Gage', 'Rico Sennrich', 'Barry Haddow', 'Alexandra Birch'],
+  'genetic-algorithm': ['John Holland'],
+  'k-means': ['Stuart Lloyd', 'James MacQueen'],
+  'id3-algorithm': ['Ross Quinlan'],
+  'random-forest': ['Tin Kam Ho', 'Leo Breiman', 'Adele Cutler'],
+  adaboost: ['Yoav Freund', 'Robert Schapire'],
+  'simulated-annealing': ['Scott Kirkpatrick', 'C. Daniel Gelatt', 'Mario P. Vecchi'],
+  'two-phase-commit': ['Jim Gray'],
+  mvcc: ['David P. Reed'],
+  aries: ['C. Mohan', 'Don Haderle', 'Bruce Lindsay', 'Hamid Pirahesh', 'Peter Schwarz'],
+  'ssa-form': ['Barry Rosen', 'Mark Wegman', 'Kenneth Zadeck', 'Ron Cytron', 'Jeanne Ferrante'],
+  bnf: ['John Backus', 'Peter Naur'],
+  'secure-mpc': ['Andrew Yao'],
+  'knowledge-distillation': ['Geoffrey Hinton', 'Oriol Vinyals', 'Jeff Dean'],
+  'surface-code': ['Alexei Kitaev'],
 }
 
 const NONE: readonly string[] = []
