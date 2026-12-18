@@ -653,6 +653,15 @@ export const languages: ComputerDatum = {
             },
           ],
         },
+        {
+          id: 'bnf',
+          name: 'Backus-Naur Form',
+          year: 1959,
+          era: 'transistor',
+          kind: 'concept',
+          summary:
+            'A notation for writing down the grammar of a programming language. John Backus proposed it in 1959 to define ALGOL 58, and Peter Naur used it for the ALGOL 60 report.',
+        },
       ],
     },
     {
