@@ -236,6 +236,15 @@ export const tools: ComputerDatum = {
             },
           ],
         },
+        {
+          id: 'ssa-form',
+          name: 'Static Single-Assignment Form',
+          year: 1988,
+          era: 'micro',
+          kind: 'concept',
+          summary:
+            'A compiler intermediate representation in which every variable is assigned exactly once, which makes many optimizations simpler. Worked out at IBM in the 1980s and named by Rosen, Wegman and Zadeck in 1988, it is used inside LLVM and GCC.',
+        },
       ],
     },
     {

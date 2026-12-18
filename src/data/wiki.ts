@@ -1597,6 +1597,21 @@ export const WIKI_TITLES: Record<string, string> = {
   fuzzing: 'Fuzzing',
   'operational-transformation': 'Operational transformation',
   'byte-pair-encoding': 'Byte-pair encoding',
+  'genetic-algorithm': 'Genetic algorithm',
+  'k-means': 'K-means clustering',
+  'id3-algorithm': 'ID3 algorithm',
+  'random-forest': 'Random forest',
+  adaboost: 'AdaBoost',
+  'simulated-annealing': 'Simulated annealing',
+  'two-phase-commit': 'Two-phase commit protocol',
+  mvcc: 'Multiversion concurrency control',
+  aries: 'Algorithms for Recovery and Isolation Exploiting Semantics',
+  win32: 'Windows API',
+  'ssa-form': 'Static single-assignment form',
+  bnf: 'Backus-Naur form',
+  'secure-mpc': 'Secure multi-party computation',
+  'knowledge-distillation': 'Knowledge distillation',
+  'surface-code': 'Surface code',
 }
 
 /**

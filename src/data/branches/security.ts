@@ -361,6 +361,15 @@ export const security: ComputerDatum = {
           summary:
             'Encrypted remote login that Tatu Ylönen designed in 1995 to replace Telnet, rsh and rlogin, which sent passwords in the clear. SSH-2 became an IETF standard in 2006, and it is now the default way to reach a remote machine.',
         },
+        {
+          id: 'secure-mpc',
+          name: 'Secure Multi-Party Computation',
+          year: 1982,
+          era: 'micro',
+          kind: 'concept',
+          summary:
+            'Lets several parties compute a function of their private inputs without revealing those inputs to each other. Andrew Yao posed it in 1982 with two millionaires comparing wealth, and Goldreich, Micali and Wigderson extended it to many parties in 1987.',
+        },
       ],
     },
     {

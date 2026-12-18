@@ -1120,6 +1120,16 @@ export const operatingSystems: ComputerDatum = {
                 },
               ],
             },
+            {
+              id: 'win32',
+              name: 'Win32 API',
+              year: 1993,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'The 32 bit Windows API, the interface through which almost every Windows program reaches the operating system. It arrived with Windows NT 3.1, but most software only moved to it with Windows 95.',
+            },
           ],
         },
       ],

@@ -1233,6 +1233,15 @@ export const frontier: ComputerDatum = {
                   summary:
                     'Diederik Kingma and Max Welling’s network that encodes each input as a probability distribution rather than a single point, and decodes samples drawn from it. That turned the autoencoder into a generative model.',
                 },
+                {
+                  id: 'knowledge-distillation',
+                  name: 'Knowledge Distillation',
+                  year: 2015,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'A small model is trained to imitate the soft outputs of a large one, keeping much of its accuracy at a fraction of the cost. Hinton, Vinyals and Dean named and formulated it in 2015.',
+                },
               ],
             },
             {
@@ -1541,6 +1550,54 @@ export const frontier: ComputerDatum = {
             },
           ],
         },
+        {
+          id: 'genetic-algorithm',
+          name: 'Genetic Algorithm',
+          year: 1975,
+          era: 'micro',
+          kind: 'concept',
+          summary:
+            'A search method that evolves a population of candidate solutions through selection, crossover and mutation. Barricelli and Fraser simulated evolution on computers in the 1950s, but the method spread through John Holland’s 1975 book Adaptation in Natural and Artificial Systems.',
+        },
+        {
+          id: 'k-means',
+          name: 'k-means Clustering',
+          year: 1957,
+          era: 'transistor',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'Splits data into k groups, each gathered around its nearest mean. Stuart Lloyd proposed the standard algorithm at Bell Labs in 1957 for pulse code modulation, and James MacQueen named it k-means in 1967.',
+        },
+        {
+          id: 'id3-algorithm',
+          name: 'ID3 Decision Trees',
+          year: 1986,
+          era: 'micro',
+          kind: 'concept',
+          summary:
+            'A greedy algorithm that learns a decision tree from data by splitting first on the attribute that carries the most information. Ross Quinlan published it in Induction of Decision Trees in 1986, and his C4.5 followed.',
+          children: [
+            {
+              id: 'random-forest',
+              name: 'Random Forest',
+              year: 1995,
+              era: 'micro',
+              kind: 'concept',
+              summary:
+                'Many decision trees, each trained on a random slice of the data and features, vote on the answer. Tin Kam Ho built the first random decision forests in 1995, and Leo Breiman’s 2001 paper added bagging and made the method standard.',
+            },
+          ],
+        },
+        {
+          id: 'adaboost',
+          name: 'AdaBoost',
+          year: 1995,
+          era: 'micro',
+          kind: 'concept',
+          summary:
+            'Combines many weak classifiers into a strong one, giving more weight each round to the examples the earlier ones got wrong. Yoav Freund and Robert Schapire formulated it in 1995 and shared the 2003 Gödel Prize for it.',
+        },
       ],
     },
     {
@@ -1659,6 +1716,17 @@ export const frontier: ComputerDatum = {
           kind: 'concept',
           summary:
             'Protecting quantum information from noise by spreading one logical qubit across several physical ones, so errors can be found and undone. Peter Shor’s nine qubit code of 1995 was the first quantum code.',
+          children: [
+            {
+              id: 'surface-code',
+              name: 'Surface Code',
+              year: 1997,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A quantum error correcting code laid out on a flat grid of qubits, where each check touches only neighbours. Alexei Kitaev introduced its first form, the toric code, in 1997, and Google Quantum AI has run a distance 7 version on its Willow chip.',
+            },
+          ],
         },
         {
           id: 'trapped-ion-quantum',
