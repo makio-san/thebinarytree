@@ -4,7 +4,7 @@ Slices audited by the fact-checker, newest first. Pick a slice not listed here, 
 
 | Date | Slice | Nodes | Fixed | Doubted | Report |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-18 | `blockchain` (Blockchain and Digital Money), whole branch | 46 | 11 | 10 | `2026-12-18-fact-checker.md` |
+| 2026-12-18 | `blockchain` (Blockchain and Digital Money), whole branch | 46 | 10 | 12 | `2026-12-18-fact-checker.md` |
 | 2026-12-15 | `robotics` (Robotics and Automation), whole branch | 43 | 3 | 7 | `2026-12-15-fact-checker.md` |
 | 2026-12-11 | `personal` (Personal Computers), whole branch | 62 | 6 | 7 | `2026-12-11-fact-checker.md` |
 | 2026-12-08 | `peripherals` (Input, Output, and Storage), whole branch | 46 | 4 | 9 | `2026-12-08-fact-checker.md` |
