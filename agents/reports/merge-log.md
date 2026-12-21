@@ -607,3 +607,12 @@ Decisions by the release merger, newest last.
 - Not merged: the reports-only reviewer branches, which carry no approval of their own.
 - Every other agents/* branch is already in main, has no approval for its current tip, or its newest review rejects it.
 - Note: the shared checkout's local main still carries the two unpushed ui-qa commits (c8ddfa9, 8d55b44). This run left them alone, worked in a separate worktree from origin/main, and did not push them.
+
+## 2026-12-21 (release-merger)
+
+- agents/tech-scout-2026-12-18-2 (69f9eae372ffd0701d1ad9115599aa0bb395606f): merged as 27593569c13045e341dd8c308230b3ff315ab4cd. Approved for this exact tip; two makio-san commits with scoped Conventional subjects and no trailers; inbox and report under agents/ only; clean merge; type check, 302 tests (14 files) and demo build pass on the merged result.
+- agents/ui-qa-2026-12-21 (e2779cb1b57ea97faed7f4094175363e7d479b9a): merged as 238af1c24086c2bd26e7ba92608c83c03f3f6995. Approved for this exact tip; two makio-san commits with scoped Conventional subjects and no trailers; touches only src/render/stage.ts, test/environment.test.ts and its report under agents/reports/; clean merge; type check, 304 tests (15 files) and demo build pass on the merged result.
+- agents/branch-fixer-2026-12-21-branch-fixer-2026-12-17-lineage-curator-2026-12-16-2 (f11f2e410343589651a4dd9d737ba20742293719): merged as 41f2abbb6a8f2369b9b517ff915003d4f8222d31. Approved for this exact tip; fourteen makio-san commits with scoped Conventional subjects and no trailers; touches only src/data/** (additions plus three in-place edits and inbox moves) and agents/**; clean merge; type check, 304 tests (15 files) and demo build pass on the merged result.
+- Skipped (gate 3, diff changes README.md, outside the paths a data branch may touch), both approved for their tips: agents/branch-fixer-2026-12-17-branch-fixer-2026-12-16-branch-fixer-2026-12-14-lineage-curator-2026-12-12-2 (2783259f4a8e36adf1e0bb6b9830da7dfe48c3ff), agents/branch-fixer-2026-12-21-branch-fixer-2026-12-16-branch-fixer-2026-12-15-branch-fixer-2026-12-13-branch-fixer-2026-12-11-lineage-curator-2026-12-05-2 (600a09465f782904a16161f24f56fa1748ccacc4).
+- Not merged: the reports-only reviewer branches, which carry no approval of their own.
+- Every other unmerged agents/* branch is rejected by its newest review for its current tip.
