@@ -164,6 +164,15 @@ export const dataStores: ComputerDatum = {
                   origin: 'USA',
                   summary: 'System R turned into a product for the mainframe.',
                 },
+                {
+                  id: 'two-phase-commit',
+                  name: 'Two-Phase Commit',
+                  year: 1978,
+                  era: 'micro',
+                  kind: 'concept',
+                  summary:
+                    'A coordinator first asks every participant in a distributed transaction to prepare, then tells them all to commit or all to roll back. Jim Gray described it in his 1978 Notes on Data Base Operating Systems.',
+                },
               ],
             },
             {
@@ -238,6 +247,26 @@ export const dataStores: ComputerDatum = {
               kind: 'concept',
               summary:
                 'Atomicity, consistency, isolation, durability: the guarantee that a half-finished change never becomes visible. What makes a database trustworthy rather than merely fast.',
+              children: [
+                {
+                  id: 'aries',
+                  name: 'ARIES Recovery',
+                  year: 1992,
+                  era: 'micro',
+                  kind: 'concept',
+                  summary:
+                    'A crash recovery algorithm built on write-ahead logging: on restart it repeats history from the log, then undoes the transactions that never finished. C. Mohan and colleagues at IBM published it in 1992, and Db2 and SQL Server use it.',
+                },
+              ],
+            },
+            {
+              id: 'mvcc',
+              name: 'Multiversion Concurrency Control',
+              year: 1978,
+              era: 'micro',
+              kind: 'concept',
+              summary:
+                'Readers and writers share a database without blocking each other because each record keeps several versions. David P. Reed described it in his 1978 doctoral dissertation; PostgreSQL and many other databases work this way.',
             },
           ],
         },

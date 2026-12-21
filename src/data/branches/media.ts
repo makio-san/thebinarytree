@@ -38,6 +38,14 @@ export const media = group(
             origin: 'Israel',
             children: [
               item(
+                'byte-pair-encoding',
+                'Byte-Pair Encoding',
+                1994,
+                'micro',
+                'concept',
+                'Philip Gage’s 1994 compression scheme that keeps replacing the most frequent pair of bytes with one unused byte and a table entry. In 2015 Rico Sennrich, Barry Haddow and Alexandra Birch used it to split rare words into subword units, and that version became the tokenizer of most large language models.',
+              ),
+              item(
                 'lzw',
                 'LZW',
                 1984,
@@ -345,6 +353,14 @@ export const media = group(
                             'concept',
                             'AV1 frames as a still image format, with better compression than WebP.',
                           ),
+                          item(
+                            'av2',
+                            'AV2',
+                            2026,
+                            'modern',
+                            'concept',
+                            'The Alliance for Open Media’s successor to AV1, begun in 2020 and released on 28 May 2026. Prototype encoders showed about 30 percent lower bitrate than AV1 at similar quality, which sets it against VVC.',
+                          ),
                         ],
                       },
                     ),
@@ -467,6 +483,18 @@ export const media = group(
                 'modern',
                 'network',
                 'A peer-to-peer network that finds a file by a hash of its content rather than by the server that holds it, using a distributed hash table. Juan Benet created it, founded Protocol Labs to build it, and an alpha launched in February 2015.',
+                {
+                  children: [
+                    item(
+                      'libp2p',
+                      'libp2p',
+                      2016,
+                      'modern',
+                      'network',
+                      'The modular peer to peer networking stack Protocol Labs built for IPFS and spun out as a project of its own in 2016. It handles peer discovery, routing and secure transport, and Ethereum’s consensus layer and Filecoin run on it.',
+                    ),
+                  ],
+                },
               ),
             ],
           },

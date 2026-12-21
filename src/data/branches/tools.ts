@@ -223,6 +223,27 @@ export const tools: ComputerDatum = {
           origin: 'USA',
           summary:
             'Stephen C. Johnson wrote it at Bell Labs in 1978 to flag suspicious C that the compiler would happily accept, while Unix was being ported to new machines. Every later linter is named after it.',
+          children: [
+            {
+              id: 'fuzzing',
+              name: 'Fuzzing',
+              year: 1988,
+              era: 'micro',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'Testing a program by feeding it random or malformed input and watching for crashes. Barton Miller named it in a 1988 class project at the University of Wisconsin, where it crashed a quarter to a third of the Unix utilities tried, and fuzzers such as AFL later turned up bugs like Shellshock.',
+            },
+          ],
+        },
+        {
+          id: 'ssa-form',
+          name: 'Static Single-Assignment Form',
+          year: 1988,
+          era: 'micro',
+          kind: 'concept',
+          summary:
+            'A compiler intermediate representation in which every variable is assigned exactly once, which makes many optimizations simpler. Worked out at IBM in the 1980s and named by Rosen, Wegman and Zadeck in 1988, it is used inside LLVM and GCC.',
         },
       ],
     },
