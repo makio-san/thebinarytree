@@ -128,6 +128,28 @@ export const processors: ComputerDatum = {
           kind: 'component',
           summary:
             'Bits held in the magnetisation of small ferrite rings. Main memory for twenty years, and it survives a power cut.',
+          children: [
+            {
+              id: 'mram',
+              name: 'Magnetoresistive RAM',
+              year: 2006,
+              era: 'modern',
+              kind: 'component',
+              origin: 'USA',
+              summary:
+                'Memory that keeps bits in magnetic domains, so it holds data without power and still reads and writes like RAM. Freescale began selling the first commercial chip, 4 Mbit at about 25 dollars, in July 2006.',
+            },
+          ],
+        },
+        {
+          id: 'memristor',
+          name: 'Memristor',
+          year: 1971,
+          era: 'theory',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'Leon Chua argued in 1971 that a fourth basic circuit element belonged beside the resistor, capacitor and inductor, one whose resistance depends on the charge that has passed through it. Devices with memristive behaviour have been built since, but an ideal memristor has yet to be shown.',
         },
         {
           id: 'integrated-circuit',
@@ -261,6 +283,16 @@ export const processors: ComputerDatum = {
           summary:
             'Fujio Masuoka invented it at Toshiba in 1980, and he and his colleagues presented NOR flash in 1984 and NAND flash in 1987. The basis of the phone and the SSD.',
           children: [
+            {
+              id: 'compactflash',
+              name: 'CompactFlash',
+              year: 1994,
+              era: 'personal',
+              kind: 'component',
+              origin: 'USA',
+              summary:
+                'SanDisk’s flash memory card of 1994, built on a small version of the 16 bit PCMCIA interface. It became one of the most successful early memory card formats, and CFexpress has since replaced it in high end cameras.',
+            },
             {
               id: 'xpoint-3d',
               name: '3D XPoint',

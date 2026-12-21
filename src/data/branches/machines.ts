@@ -634,6 +634,16 @@ export const machines: ComputerDatum = {
           origin: 'Norway',
           summary: 'One of the more successful examples of the European minicomputer industry.',
         },
+        {
+          id: 'ibm-as400',
+          name: 'IBM AS/400',
+          year: 1988,
+          era: 'micro',
+          kind: 'machine',
+          origin: 'USA',
+          summary:
+            'IBM’s midrange family of 1988, successor to the System/36 and System/38. Programs target a machine independent interface, so IBM moved it from its own CISC processors to PowerPC in 1995 without breaking them; about 500,000 had shipped by 1997.',
+        },
       ],
     },
   ],

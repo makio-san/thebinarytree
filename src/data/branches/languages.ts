@@ -57,6 +57,17 @@ export const languages: ComputerDatum = {
           origin: 'USA',
           summary:
             "Kenneth Iverson's mathematical notation, named after his 1962 book A Programming Language, running as a time-sharing system at IBM by November 1966. The whole array is the basic value, written with a set of special symbols.",
+          children: [
+            {
+              id: 'j-language',
+              name: 'J',
+              year: 1990,
+              era: 'modern',
+              kind: 'language',
+              summary:
+                'Kenneth Iverson and Roger Hui’s array language of the early 1990s, based on APL but written with plain ASCII characters, using dots and colons to make new words. Free software under the GPL since 2011.',
+            },
+          ],
         },
         {
           id: 'forth',
@@ -770,6 +781,17 @@ export const languages: ComputerDatum = {
           origin: 'France',
           summary:
             'You write facts and rules, and the system resolves the query. The main language of logic programming.',
+          children: [
+            {
+              id: 'datalog',
+              name: 'Datalog',
+              year: 1977,
+              era: 'micro',
+              kind: 'language',
+              summary:
+                'A declarative logic language that is syntactically a subset of Prolog but usually evaluated bottom up, used as a query language for deductive databases. It became a field of its own around 1977, after a workshop on logic and databases.',
+            },
+          ],
         },
         {
           id: 'ml',
@@ -922,6 +944,16 @@ export const languages: ComputerDatum = {
               summary: 'Modern syntax and tooling on the Erlang virtual machine.',
             },
           ],
+        },
+        {
+          id: 'alloy',
+          name: 'Alloy',
+          year: 1997,
+          era: 'modern',
+          kind: 'language',
+          origin: 'USA',
+          summary:
+            'A declarative specification language in first order logic from Daniel Jackson’s group at MIT, first released in 1997. Its Alloy Analyzer checks small models of a software design and shows counterexamples.',
         },
         {
           id: 'tla-plus',

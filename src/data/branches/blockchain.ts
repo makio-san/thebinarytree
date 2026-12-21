@@ -354,6 +354,27 @@ export const blockchain = group(
       'How strangers agree on one history, and how to prove a thing without showing it.',
       [
         item(
+          'lamport-timestamps',
+          'Lamport Timestamps',
+          1978,
+          'micro',
+          'concept',
+          'Leslie Lamport’s logical clock, from his 1978 paper on time, clocks and the ordering of events. It orders events across machines by the messages they exchange rather than by wall clocks, and defined the happened-before relation.',
+          {
+            origin: 'USA',
+            children: [
+              item(
+                'vector-clock',
+                'Vector Clock',
+                1988,
+                'micro',
+                'concept',
+                'One logical counter per process, carried on every message, so a system can tell whether two events are causally ordered or concurrent. Colin Fidge and Friedemann Mattern published the papers usually cited for it in 1988.',
+              ),
+            ],
+          },
+        ),
+        item(
           'byzantine-generals',
           'Byzantine Generals Problem',
           1982,
@@ -426,7 +447,19 @@ export const blockchain = group(
           'micro',
           'concept',
           'Shafi Goldwasser, Silvio Micali and Charles Rackoff showed how to prove a statement is true while revealing nothing else.',
-          { origin: 'USA' },
+          {
+            origin: 'USA',
+            children: [
+              item(
+                'zk-snark',
+                'zk-SNARK',
+                2012,
+                'modern',
+                'concept',
+                'Zero knowledge proofs that are short, quick to check and need no back and forth between prover and verifier. Bitansky, Canetti, Chiesa and Tromer introduced the name and the protocol in 2012.',
+              ),
+            ],
+          },
         ),
         item(
           'proof-of-stake',
