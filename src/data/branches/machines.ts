@@ -166,6 +166,17 @@ export const machines: ComputerDatum = {
               origin: 'USA',
               summary:
                 'Answering hard problems by repeated random sampling. Stanislaw Ulam had the idea at Los Alamos in 1946, and von Neumann and Metropolis ran the first fully automated Monte Carlo calculations on ENIAC in 1948.',
+              children: [
+                {
+                  id: 'simulated-annealing',
+                  name: 'Simulated Annealing',
+                  year: 1983,
+                  era: 'micro',
+                  kind: 'concept',
+                  summary:
+                    'An optimization method that runs the Metropolis sampler while slowly lowering a temperature, so the search can climb out of local optima early and settle later. Kirkpatrick, Gelatt and Vecchi published it in Science in 1983; Černý found it independently in 1985.',
+                },
+              ],
             },
             {
               id: 'edvac',

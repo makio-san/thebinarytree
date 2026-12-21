@@ -45,7 +45,7 @@ export const blockchain = group(
           1991,
           'personal',
           'concept',
-          'Stuart Haber and Scott Stornetta’s method of chaining timestamped documents with hashes, so that history cannot be quietly rewritten. The first blockchain idea.',
+          'Stuart Haber and Scott Stornetta’s method of chaining timestamped documents with hashes, so that history cannot be quietly rewritten. Bitcoin’s blockchain was later built on their work.',
           { origin: 'USA' },
         ),
         item(
@@ -63,7 +63,7 @@ export const blockchain = group(
           1998,
           'network',
           'concept',
-          'Confinity’s payment service, started by Max Levchin and Peter Thiel, which merged with X.com in 2000.',
+          'Confinity’s payment service. Max Levchin, Peter Thiel and Luke Nosek started the company in 1998, the payment system launched in 1999, and it merged with X.com in 2000.',
           { origin: 'USA' },
         ),
         item(
@@ -81,7 +81,7 @@ export const blockchain = group(
           1998,
           'network',
           'concept',
-          'Nick Szabo’s design for digital scarcity, also built on proof of work. Described before it was implemented.',
+          'Nick Szabo’s design for digital scarcity, also built on proof of work. It was never implemented.',
           { origin: 'USA' },
         ),
       ],
@@ -153,7 +153,7 @@ export const blockchain = group(
                             2014,
                             'modern',
                             'network',
-                            'A privacy focused coin that hides senders and amounts using ring signatures.',
+                            'A privacy focused coin that hides senders with ring signatures, receivers with stealth addresses and, since 2017, amounts with confidential transactions.',
                           ),
                           item(
                             'lightning-network',
@@ -161,7 +161,7 @@ export const blockchain = group(
                             2015,
                             'modern',
                             'network',
-                            'A layer of payment channels on top of Bitcoin for fast, small payments. Proposed by Joseph Poon and Thaddeus Dryja in 2015.',
+                            'A layer of payment channels on top of Bitcoin for fast, small payments. Proposed by Joseph Poon and Thaddeus Dryja in 2015 and launched in 2018.',
                             { origin: 'USA' },
                           ),
                           item(
@@ -276,7 +276,7 @@ export const blockchain = group(
                       2017,
                       'modern',
                       'network',
-                      'Oracles that feed real world data, such as prices, into smart contracts.',
+                      'Oracles that feed real world data, such as prices, into smart contracts. Described in a 2017 white paper; the network launched in 2019.',
                     ),
                     item(
                       'uniswap',
@@ -313,10 +313,10 @@ export const blockchain = group(
         item(
           'hyperledger',
           'Hyperledger',
-          2016,
+          2015,
           'modern',
           'network',
-          'The Linux Foundation’s project for permissioned blockchains in business, with Fabric contributed by IBM.',
+          'The Linux Foundation’s project for permissioned blockchains in business, announced in December 2015. Its Fabric ledger grew from code by IBM, Digital Asset and Blockstream.',
           { origin: 'USA' },
         ),
         item(
@@ -325,7 +325,7 @@ export const blockchain = group(
           2020,
           'modern',
           'network',
-          'Anatoly Yakovenko’s high throughput chain, which built a clock into the protocol to order transactions quickly.',
+          'Anatoly Yakovenko and Raj Gokal’s high throughput chain, founded in 2018 and launched in March 2020, which built a clock into the protocol to order transactions quickly.',
           { origin: 'USA' },
         ),
         item(
@@ -334,7 +334,7 @@ export const blockchain = group(
           2020,
           'modern',
           'network',
-          'Gavin Wood’s network of linked chains that share security.',
+          'A network of linked chains that share security, created by Gavin Wood, Robert Habermeier and Peter Czaban. Its white paper appeared in 2016 and the network launched in 2020.',
           { origin: 'Switzerland' },
         ),
         item(

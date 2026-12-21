@@ -370,6 +370,15 @@ export const security: ComputerDatum = {
           summary:
             'Encrypted remote login that Tatu Ylönen designed in 1995 to replace Telnet, rsh and rlogin, which sent passwords in the clear. SSH-2 became an IETF standard in 2006, and it is now the default way to reach a remote machine.',
         },
+        {
+          id: 'secure-mpc',
+          name: 'Secure Multi-Party Computation',
+          year: 1982,
+          era: 'micro',
+          kind: 'concept',
+          summary:
+            'Lets several parties compute a function of their private inputs without revealing those inputs to each other. Andrew Yao posed it in 1982 with two millionaires comparing wealth, and Goldreich, Micali and Wigderson extended it to many parties in 1987.',
+        },
       ],
     },
     {
@@ -708,6 +717,18 @@ export const security: ComputerDatum = {
               kind: 'concept',
               summary:
                 'Protecting data while it is being processed, by running code inside a hardware trusted execution environment, to go with encryption at rest and in transit. Microsoft announced Azure confidential computing on Intel SGX in September 2017, and the Confidential Computing Consortium formed under the Linux Foundation in 2019.',
+              children: [
+                {
+                  id: 'intel-tdx',
+                  name: 'Intel Trust Domain Extensions',
+                  year: 2023,
+                  era: 'modern',
+                  kind: 'component',
+                  origin: 'USA',
+                  summary:
+                    'Intel hardware that runs whole virtual machines as isolated trust domains which the host’s hypervisor and administrators cannot read. Intel proposed it in May 2021, Linux 5.19 supported it in 2022, and Azure virtual machines offered it from April 2023.',
+                },
+              ],
             },
           ],
         },

@@ -118,6 +118,18 @@ export const peripherals: ComputerDatum = {
           origin: 'USA',
           summary:
             'A brain implant from Brown University and Cyberkinetics that turns the firing of neurons into computer commands. In a clinical trial that began in 2004, a man with tetraplegia moved a cursor and opened email just by thinking, as reported in Nature in 2006.',
+          children: [
+            {
+              id: 'neuralink',
+              name: 'Neuralink',
+              year: 2024,
+              era: 'modern',
+              kind: 'device',
+              origin: 'USA',
+              summary:
+                'A brain implant whose electrodes sit on threads a few micrometres wide, put in place by a robot. The first person to receive one, Noland Arbaugh, was implanted in January 2024 and moves a computer cursor by thought.',
+            },
+          ],
         },
       ],
     },
@@ -457,6 +469,17 @@ export const peripherals: ComputerDatum = {
           origin: 'USA',
           summary:
             'Douglas Engelbart’s system: mouse, hypertext, screen sharing, and collaborative editing in one demonstration. A description of forty years later.',
+          children: [
+            {
+              id: 'operational-transformation',
+              name: 'Operational Transformation',
+              year: 1989,
+              era: 'micro',
+              kind: 'concept',
+              summary:
+                'A way to let several people edit one document at once by transforming each edit against the others so every copy converges. Clarence Ellis and Simon Gibbs introduced it in the GROVE outline editor in 1989, and Google Wave and Google Docs adopted it in 2009.',
+            },
+          ],
         },
         {
           id: 'wimp',

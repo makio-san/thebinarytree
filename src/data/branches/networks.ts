@@ -484,6 +484,15 @@ export const networks: ComputerDatum = {
             'The 802.11 standard made wireless local networking uniform. Laptops and phones being genuinely portable depends on it.',
           children: [
             {
+              id: 'wifi-halow',
+              name: 'Wi-Fi HaLow',
+              year: 2017,
+              era: 'modern',
+              kind: 'network',
+              summary:
+                'IEEE 802.11ah, published in 2017, which runs Wi-Fi in licence exempt bands below 1 GHz for longer range and lower power. It aims at thousands of sensors and meters per access point, the Internet of things ordinary Wi-Fi reaches poorly.',
+            },
+            {
               id: 'wifi-7',
               name: 'Wi-Fi 7',
               year: 2024,

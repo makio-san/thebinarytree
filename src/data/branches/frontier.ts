@@ -20,6 +20,15 @@ export const frontier: ComputerDatum = {
       summary: 'The fastest machine of each era, almost always for scientific work.',
       children: [
         {
+          id: 'top500',
+          name: 'TOP500',
+          year: 1993,
+          era: 'micro',
+          kind: 'concept',
+          summary:
+            'A ranking of the 500 most powerful supercomputers by the LINPACK benchmark, published every June and November since 1993. Its lists are the standard record of how high performance computing has grown.',
+        },
+        {
           id: 'systolic-array',
           name: 'Systolic Array',
           year: 1979,
@@ -260,6 +269,16 @@ export const frontier: ComputerDatum = {
                                   origin: 'USA',
                                   summary:
                                     'An HPE Cray machine at Lawrence Livermore built on AMD processors, verified at 1.742 exaflops in November 2024. It displaced Frontier and stayed the fastest computer in the world until June 2026.',
+                                },
+                                {
+                                  id: 'aurora-supercomputer',
+                                  name: 'Aurora',
+                                  year: 2023,
+                                  era: 'modern',
+                                  kind: 'machine',
+                                  origin: 'USA',
+                                  summary:
+                                    'The exascale machine Intel and Cray designed for Argonne National Laboratory, announced in 2015 and fully installed on 22 June 2023 after years of delays. In May 2024 it became the second system on the Top500 past an exaflop, at 1.012 exaflops.',
                                 },
                               ],
                             },
@@ -667,6 +686,25 @@ export const frontier: ComputerDatum = {
                 'The method that made multilayer networks trainable came into wide use, and put neural networks back on the agenda.',
               children: [
                 {
+                  id: 'mnist',
+                  name: 'MNIST',
+                  year: 1994,
+                  era: 'micro',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'A set of 70,000 handwritten digits remixed from two NIST collections and normalised to 28 by 28 pixels, put together at Bell Labs before the summer of 1994. Yann LeCun, Corinna Cortes and Christopher Burges kept it, and it became the default first benchmark of machine learning.',
+                },
+                {
+                  id: 'adam-optimizer',
+                  name: 'Adam',
+                  year: 2014,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'An optimiser that keeps running averages of each weight’s gradient and squared gradient and sets a step size for every parameter from them. Diederik Kingma and Jimmy Ba published it in December 2014, and Adam and its variants became the usual way to train deep networks.',
+                },
+                {
                   id: 'td-gammon',
                   name: 'TD-Gammon',
                   year: 1991,
@@ -726,6 +764,16 @@ export const frontier: ComputerDatum = {
                         'A deep convolutional network trained on GPUs won the image recognition contest by a wide margin, and started the deep learning wave.',
                       children: [
                         {
+                          id: 'wavenet',
+                          name: 'WaveNet',
+                          year: 2016,
+                          era: 'modern',
+                          kind: 'concept',
+                          origin: 'UK',
+                          summary:
+                            'A DeepMind network that generates raw audio one sample at a time, described in a paper of September 2016. It made synthetic speech sound far more human than earlier text to speech systems and can model music as well.',
+                        },
+                        {
                           id: 'transformer',
                           name: 'Transformer',
                           year: 2017,
@@ -737,6 +785,24 @@ export const frontier: ComputerDatum = {
                           facts: ['The common basis of today’s large language models'],
                           children: [
                             {
+                              id: 'lora',
+                              name: 'LoRA',
+                              year: 2021,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'Low-Rank Adaptation, a Microsoft method from June 2021 that fine-tunes a large model by training small low-rank matrices beside its frozen weights. On GPT-3 it cut the trainable parameters about ten thousand times, which made adapting big models cheap.',
+                            },
+                            {
+                              id: 'speculative-decoding',
+                              name: 'Speculative Decoding',
+                              year: 2022,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'A small draft model guesses several tokens ahead and the large model checks them all in one pass, keeping only what it would have produced itself. Yaniv Leviathan, Matan Kalman and Yossi Matias at Google posted it in November 2022; the output is unchanged and arrives two to three times sooner.',
+                            },
+                            {
                               id: 'vision-transformer',
                               name: 'Vision Transformer',
                               year: 2020,
@@ -744,6 +810,17 @@ export const frontier: ComputerDatum = {
                               kind: 'concept',
                               summary:
                                 'A Transformer that reads an image as a sequence of 16 by 16 pixel patches instead of words, introduced by a Google team in the October 2020 paper An Image is Worth 16x16 Words. It ended the dominance of convolutional networks in image classification.',
+                              children: [
+                                {
+                                  id: 'segment-anything',
+                                  name: 'Segment Anything',
+                                  year: 2023,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  summary:
+                                    'Meta’s promptable segmentation model, released openly in April 2023 with a dataset of over 1.1 billion masks. Given a click or a box it cuts out an object; SAM 2 in 2024 added video and SAM 3 in 2025 text prompts.',
+                                },
+                              ],
                             },
                             {
                               id: 'clip',
@@ -1186,6 +1263,15 @@ export const frontier: ComputerDatum = {
                     'Diederik Kingma and Max Welling’s network that encodes each input as a probability distribution rather than a single point, and decodes samples drawn from it. That turned the autoencoder into a generative model.',
                 },
                 {
+                  id: 'knowledge-distillation',
+                  name: 'Knowledge Distillation',
+                  year: 2015,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'A small model is trained to imitate the soft outputs of a large one, keeping much of its accuracy at a fraction of the cost. Hinton, Vinyals and Dean named and formulated it in 2015.',
+                },
+                {
                   id: 'federated-learning',
                   name: 'Federated Learning',
                   year: 2016,
@@ -1206,6 +1292,18 @@ export const frontier: ComputerDatum = {
               origin: 'USA',
               summary:
                 'A recurrent network in which every neuron connects to every other, and stored patterns are recalled by settling into low points of an energy function. John Hopfield’s 1982 paper borrowed the method from the physics of spin glasses.',
+              children: [
+                {
+                  id: 'boltzmann-machine',
+                  name: 'Boltzmann Machine',
+                  year: 1985,
+                  era: 'micro',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'A Hopfield network whose units switch on and off at random, with a learning rule that adjusts the weights until the network, left to run, produces patterns as often as the data does. David Ackley, Geoffrey Hinton and Terry Sejnowski published the algorithm in 1985.',
+                },
+              ],
             },
             {
               id: 'support-vector-machine',
@@ -1271,6 +1369,15 @@ export const frontier: ComputerDatum = {
           summary:
             'The first computer to beat a reigning world chess champion in match conditions, evaluating 200 million positions a second on custom hardware.',
           children: [
+            {
+              id: 'stockfish',
+              name: 'Stockfish',
+              year: 2008,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A free and open source chess engine first released in November 2008, derived from Tord Romstad’s Glaurung. It added an efficiently updatable neural network in 2020 and has won every main engine championship since.',
+            },
             {
               id: 'ibm-watson',
               name: 'IBM Watson',
@@ -1494,6 +1601,54 @@ export const frontier: ComputerDatum = {
             },
           ],
         },
+        {
+          id: 'genetic-algorithm',
+          name: 'Genetic Algorithm',
+          year: 1975,
+          era: 'micro',
+          kind: 'concept',
+          summary:
+            'A search method that evolves a population of candidate solutions through selection, crossover and mutation. Barricelli and Fraser simulated evolution on computers in the 1950s, but the method spread through John Holland’s 1975 book Adaptation in Natural and Artificial Systems.',
+        },
+        {
+          id: 'k-means',
+          name: 'k-means Clustering',
+          year: 1957,
+          era: 'transistor',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'Splits data into k groups, each gathered around its nearest mean. Stuart Lloyd proposed the standard algorithm at Bell Labs in 1957 for pulse code modulation, and James MacQueen named it k-means in 1967.',
+        },
+        {
+          id: 'id3-algorithm',
+          name: 'ID3 Decision Trees',
+          year: 1986,
+          era: 'micro',
+          kind: 'concept',
+          summary:
+            'A greedy algorithm that learns a decision tree from data by splitting first on the attribute that carries the most information. Ross Quinlan published it in Induction of Decision Trees in 1986, and his C4.5 followed.',
+          children: [
+            {
+              id: 'random-forest',
+              name: 'Random Forest',
+              year: 1995,
+              era: 'micro',
+              kind: 'concept',
+              summary:
+                'Many decision trees, each trained on a random slice of the data and features, vote on the answer. Tin Kam Ho built the first random decision forests in 1995, and Leo Breiman’s 2001 paper added bagging and made the method standard.',
+            },
+          ],
+        },
+        {
+          id: 'adaboost',
+          name: 'AdaBoost',
+          year: 1995,
+          era: 'micro',
+          kind: 'concept',
+          summary:
+            'Combines many weak classifiers into a strong one, giving more weight each round to the examples the earlier ones got wrong. Yoav Freund and Robert Schapire formulated it in 1995 and shared the 2003 Gödel Prize for it.',
+        },
       ],
     },
     {
@@ -1503,6 +1658,16 @@ export const frontier: ComputerDatum = {
       kind: 'group',
       summary: 'Replacing the bit with the qubit to get different scaling on certain problems.',
       children: [
+        {
+          id: 'transmon',
+          name: 'Transmon',
+          year: 2007,
+          era: 'modern',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'A superconducting qubit designed at Yale and Sherbrooke in 2007, shunted by a large capacitor so it is far less sensitive to charge noise than the Cooper-pair box before it. Most large superconducting quantum processors are built from transmons.',
+        },
         {
           id: 'feynman-quantum',
           name: 'Quantum Simulation Proposal',
@@ -1602,6 +1767,17 @@ export const frontier: ComputerDatum = {
           kind: 'concept',
           summary:
             'Protecting quantum information from noise by spreading one logical qubit across several physical ones, so errors can be found and undone. Peter Shor’s nine qubit code of 1995 was the first quantum code.',
+          children: [
+            {
+              id: 'surface-code',
+              name: 'Surface Code',
+              year: 1997,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A quantum error correcting code laid out on a flat grid of qubits, where each check touches only neighbours. Alexei Kitaev introduced its first form, the toric code, in 1997, and Google Quantum AI has run a distance 7 version on its Willow chip.',
+            },
+          ],
         },
         {
           id: 'trapped-ion-quantum',
@@ -1611,6 +1787,16 @@ export const frontier: ComputerDatum = {
           kind: 'concept',
           summary:
             'Qubits stored in single charged atoms, held in place by electromagnetic fields and coupled with lasers. Ignacio Cirac and Peter Zoller proposed the first scheme for a controlled-NOT gate with trapped ions in 1995, and the basic operations of a quantum computer have been shown with the highest accuracy on this platform.',
+        },
+        {
+          id: 'majorana-1',
+          name: 'Majorana 1',
+          year: 2025,
+          era: 'modern',
+          kind: 'processor',
+          origin: 'USA',
+          summary:
+            'Microsoft’s first quantum chip, an indium arsenide and aluminium device with room for eight qubits, announced in February 2025 as a step toward topological qubits. Whether it really shows Majorana zero modes is disputed, and the Majorana 2 that followed in 2026 drew the same doubts.',
         },
       ],
     },
