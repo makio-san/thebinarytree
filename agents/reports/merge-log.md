@@ -616,3 +616,7 @@ Decisions by the release merger, newest last.
 - Skipped (gate 3, diff changes README.md, outside the paths a data branch may touch), both approved for their tips: agents/branch-fixer-2026-12-17-branch-fixer-2026-12-16-branch-fixer-2026-12-14-lineage-curator-2026-12-12-2 (2783259f4a8e36adf1e0bb6b9830da7dfe48c3ff), agents/branch-fixer-2026-12-21-branch-fixer-2026-12-16-branch-fixer-2026-12-15-branch-fixer-2026-12-13-branch-fixer-2026-12-11-lineage-curator-2026-12-05-2 (600a09465f782904a16161f24f56fa1748ccacc4).
 - Not merged: the reports-only reviewer branches, which carry no approval of their own.
 - Every other unmerged agents/* branch is rejected by its newest review for its current tip.
+
+## 2026-12-27 (release-merger run)
+
+- agents/tech-scout-2026-12-27 (6b5d49c8): merged. Approved for this tip by agents/release-reviewer-2026-12-27; inbox (10 candidates) and report files only; type check, 304 tests and demo build green on the merged result.
