@@ -620,3 +620,10 @@ Decisions by the release merger, newest last.
 ## 2026-12-27 (release-merger run)
 
 - agents/tech-scout-2026-12-27 (6b5d49c8): merged. Approved for this tip by agents/release-reviewer-2026-12-27; inbox (10 candidates) and report files only; type check, 304 tests and demo build green on the merged result.
+
+## 2026-12-27 (release-merger run 2)
+
+- `agents/blog-writer-2026-12-27` at `6323c75a53a29682c23bf6b6905955debd18b217`: merged as `4bc5f4f2a2915859f60e073389a0f51366e5af0b` (blog writer branch, merged first). Approved for this exact tip by `agents/release-reviewer-2026-12-27-2`; two makio-san commits with scoped Conventional subjects and no trailers; touches only `blog/2026-12-27-proofs-transactions-and-older-learning.md` and `agents/reports/2026-12-27-blog-writer.md`; clean merge; type check, 308 tests (15 files) and demo build pass on the merged result.
+- `agents/lineage-curator-2026-11-29` (`789632599dc2a3ee620c4086916d60076634e926`), `agents/lineage-curator-2026-11-29-2` (`af1b57c007460e0001b41a17aa765421bb05e461`), `agents/branch-fixer-2026-12-17-branch-fixer-2026-12-16-branch-fixer-2026-12-14-lineage-curator-2026-12-12-2` (`2783259f4a8e36adf1e0bb6b9830da7dfe48c3ff`), and `agents/branch-fixer-2026-12-27-branch-fixer-2026-12-10-lineage-curator-2026-11-29-2` (`e82d2f8004c998ab54364f4237f7b6e7a772a961`): skipped (gate 3, diff changes `README.md`, outside the paths a data branch may touch), though approved for their tips.
+- Not merged: the reports-only reviewer branches, which carry no approval of their own.
+- Every other unmerged `agents/*` branch is rejected by its newest review for its current tip.
