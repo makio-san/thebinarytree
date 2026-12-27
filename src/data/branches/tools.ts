@@ -124,6 +124,15 @@ export const tools: ComputerDatum = {
               summary:
                 'Begun by David MacKenzie in 1991 for his work at the Free Software Foundation. It writes the configure script that tests the target system and generates the makefile, hence configure, make, make install.',
             },
+            {
+              id: 'ninja',
+              name: 'Ninja',
+              year: 2011,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A small, fast build system Evan Martin wrote at Google for Chrome and released in 2011. Its files are meant to be generated rather than written by hand, and CMake, Meson and GN all emit them.',
+            },
           ],
         },
         {
@@ -172,6 +181,35 @@ export const tools: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A portable, sandboxed binary instruction format. Compiled languages in the browser at near-native speed, and increasingly outside it.',
+              children: [
+                {
+                  id: 'cranelift',
+                  name: 'Cranelift',
+                  year: 2016,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'A compiler backend written in Rust that turns a target independent representation into machine code, aiming for short compile times. Started in 2016 as Cretonne, it is now developed by the Bytecode Alliance.',
+                },
+                {
+                  id: 'wasi',
+                  name: 'WASI',
+                  year: 2019,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'The WebAssembly System Interface, a portable set of system calls that lets WebAssembly run outside the browser. Mozilla announced the standardization effort in March 2019.',
+                },
+                {
+                  id: 'wasm-3',
+                  name: 'WebAssembly 3.0',
+                  year: 2025,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'The third version of the standard, declared complete on 17 September 2025. It added a 64 bit address space, several memories per module, garbage collected types, typed references, tail calls and exception handling, which let languages such as Java, Kotlin and Dart compile to it.',
+                },
+              ],
             },
             {
               id: 'mlir',
@@ -194,6 +232,27 @@ export const tools: ComputerDatum = {
           origin: 'USA',
           summary:
             'Stephen C. Johnson wrote it at Bell Labs in 1978 to flag suspicious C that the compiler would happily accept, while Unix was being ported to new machines. Every later linter is named after it.',
+          children: [
+            {
+              id: 'fuzzing',
+              name: 'Fuzzing',
+              year: 1988,
+              era: 'micro',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'Testing a program by feeding it random or malformed input and watching for crashes. Barton Miller named it in a 1988 class project at the University of Wisconsin, where it crashed a quarter to a third of the Unix utilities tried, and fuzzers such as AFL later turned up bugs like Shellshock.',
+            },
+          ],
+        },
+        {
+          id: 'ssa-form',
+          name: 'Static Single-Assignment Form',
+          year: 1988,
+          era: 'micro',
+          kind: 'concept',
+          summary:
+            'A compiler intermediate representation in which every variable is assigned exactly once, which makes many optimizations simpler. Worked out at IBM in the 1980s and named by Rosen, Wegman and Zadeck in 1988, it is used inside LLVM and GCC.',
         },
       ],
     },
@@ -304,6 +363,15 @@ export const tools: ComputerDatum = {
           ],
         },
         {
+          id: 'sublime-text',
+          name: 'Sublime Text',
+          year: 2008,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A cross platform code editor with a minimal interface, extended with plugins written in Python. Version 1.0 came out for Windows on 18 January 2008.',
+        },
+        {
           id: 'vscode',
           name: 'Visual Studio Code',
           year: 2015,
@@ -403,6 +471,16 @@ export const tools: ComputerDatum = {
             'Distributed version control, used by the Linux kernel until its licence became a problem. That problem produced Git.',
           children: [
             {
+              id: 'fossil-scm',
+              name: 'Fossil',
+              year: 2007,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A distributed version control system with a bug tracker, wiki and web interface built in, all kept in one SQLite database. D. Richard Hipp began it in 2007 to manage SQLite, which moved to it from CVS in August 2009.',
+            },
+            {
               id: 'git',
               name: 'Git',
               year: 2005,
@@ -413,6 +491,15 @@ export const tools: ComputerDatum = {
                 'Written in ten days when the kernel lost BitKeeper. A content-addressed object store with history as a graph, which made branching cheap and therefore normal.',
               facts: ['Every commit is named by the hash of its content', 'Branching costs nothing'],
               children: [
+                {
+                  id: 'jujutsu',
+                  name: 'Jujutsu',
+                  year: 2019,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'A version control system that keeps its commits in Git repositories but treats the working copy as a real commit and records every operation, so any mistake can be undone. Martin von Zweigbergk started it as a hobby project in late 2019, and it grew into a full time project at Google.',
+                },
                 {
                   id: 'github',
                   name: 'GitHub',
@@ -580,6 +667,15 @@ export const tools: ComputerDatum = {
               summary:
                 'Concise Binary Object Representation, a binary format loosely based on JSON and published as RFC 7049 in October 2013. It is a data layer of CoAP for small devices and of the protocol FIDO2 security keys speak.',
             },
+            {
+              id: 'jwt',
+              name: 'JSON Web Token',
+              year: 2010,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A compact, URL safe format for claims carried as JSON and signed or encrypted, so a server can hand a client proof that something is true. First published as a draft in December 2010, it became RFC 7519 in May 2015.',
+            },
           ],
         },
         {
@@ -620,6 +716,15 @@ export const tools: ComputerDatum = {
               kind: 'concept',
               summary:
                 'An interface definition language and binary RPC protocol developed at Facebook, described in an April 2007 paper and an Apache project since 2008. It generates client and server code for dozens of languages from one service definition.',
+            },
+            {
+              id: 'capn-proto',
+              name: 'Cap’n Proto',
+              year: 2013,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A serialization format and RPC system by Kenton Varda, the former maintainer of Protocol Buffers, laid out so data can be used straight from the wire. Announced on 1 April 2013, it reached version 1.0 in July 2023.',
             },
           ],
         },

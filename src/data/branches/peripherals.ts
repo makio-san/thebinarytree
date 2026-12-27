@@ -109,6 +109,28 @@ export const peripherals: ComputerDatum = {
           summary:
             'A pointing device that is a ball turned in a socket, invented by Ralph Benjamin in 1946 for a Royal Navy radar plotting system. Ferranti Canada\'s DATAR system used one in 1952, built around a bowling ball.',
         },
+        {
+          id: 'braingate',
+          name: 'BrainGate',
+          year: 2004,
+          era: 'modern',
+          kind: 'device',
+          origin: 'USA',
+          summary:
+            'A brain implant from Brown University and Cyberkinetics that turns the firing of neurons into computer commands. In a clinical trial that began in 2004, a man with tetraplegia moved a cursor and opened email just by thinking, as reported in Nature in 2006.',
+          children: [
+            {
+              id: 'neuralink',
+              name: 'Neuralink',
+              year: 2024,
+              era: 'modern',
+              kind: 'device',
+              origin: 'USA',
+              summary:
+                'A brain implant whose electrodes sit on threads a few micrometres wide, put in place by a robot. The first person to receive one, Noland Arbaugh, was implanted in January 2024 and moves a computer cursor by thought.',
+            },
+          ],
+        },
       ],
     },
     {
@@ -126,6 +148,16 @@ export const peripherals: ComputerDatum = {
           kind: 'device',
           summary:
             'The display technology that arrived with Whirlwind, and stayed the standard for fifty years.',
+        },
+        {
+          id: 'e-ink',
+          name: 'E Ink',
+          year: 1997,
+          era: 'modern',
+          kind: 'component',
+          origin: 'USA',
+          summary:
+            'Electronic paper made of tiny charged capsules that reflect room light like ink and hold an image without power. It grew out of MIT Media Lab work, the company was founded in 1997, and its screens went into the Sony Reader, the Kindle, the Nook and the Kobo.',
         },
         {
           id: 'bitmap-display',
@@ -178,6 +210,35 @@ export const peripherals: ComputerDatum = {
           summary:
             'A light emitting diode whose emissive layer is an organic film, first made practical at Eastman Kodak in 1987. Each pixel makes its own light, so OLED screens need no backlight, unlike LCDs.',
         },
+        {
+          id: 'hdmi',
+          name: 'HDMI',
+          year: 2003,
+          era: 'modern',
+          kind: 'component',
+          summary:
+            'One digital cable for picture and sound between players, consoles, computers and screens, kept electrically compatible with DVI. Work on 1.0 began in April 2002, and it went on to replace composite, S-Video and VGA.',
+          children: [
+            {
+              id: 'displayport',
+              name: 'DisplayPort',
+              year: 2008,
+              era: 'modern',
+              kind: 'component',
+              summary:
+                'A packet based digital display interface from VESA that can also carry audio and USB data, meant to replace VGA, DVI and FPD-Link. Version 1.0 was approved in May 2006 and products arrived in 2008, the year Apple introduced Mini DisplayPort.',
+            },
+          ],
+        },
+        {
+          id: 'dvi',
+          name: 'Digital Visual Interface',
+          year: 1999,
+          era: 'modern',
+          kind: 'component',
+          summary:
+            'A video interface from the Digital Display Working Group for sending a digital picture from a computer to a monitor. It reached products in 1999, Apple’s original Cinema Display among the first, and its TMDS signalling carried on into HDMI.',
+        },
       ],
     },
     {
@@ -215,6 +276,36 @@ export const peripherals: ComputerDatum = {
             'IBM 350 RAMAC: the size of two refrigerators, holding 3.75 MB. The start of random access persistent storage.',
           facts: ['Fifty 24 inch platters for 5 million characters', 'Leased for thousands of dollars a month'],
           children: [
+            {
+              id: 'scsi',
+              name: 'SCSI',
+              year: 1986,
+              era: 'personal',
+              kind: 'component',
+              origin: 'USA',
+              summary:
+                "A bus and command set for disks, tapes and scanners, standardised by ANSI as SCSI-1 in 1986 from Shugart's SASI of 1981. It ran servers and workstations for twenty years, and its commands live on in SAS and USB storage.",
+              children: [
+                {
+                  id: 'fibre-channel',
+                  name: 'Fibre Channel',
+                  year: 1994,
+                  era: 'network',
+                  kind: 'network',
+                  summary:
+                    'A switched, lossless link for block storage, begun in 1988 and approved by ANSI in 1994. Its FCP protocol carries SCSI commands between servers and disk arrays, and it became the fabric of storage area networks.',
+                },
+              ],
+            },
+            {
+              id: 'serial-ata',
+              name: 'Serial ATA',
+              year: 2003,
+              era: 'modern',
+              kind: 'component',
+              summary:
+                "A thin seven wire serial link that replaced the wide parallel ATA ribbon for disks and optical drives. Announced in 2000; revision 1.0 and the first drive, Seagate's Barracuda SATA V, came in January 2003.",
+            },
             {
               id: 'winchester-drive',
               name: 'Winchester Drive',
@@ -256,8 +347,30 @@ export const peripherals: ComputerDatum = {
               origin: 'Japan',
               summary:
                 'A hard shell, holding 720 KB double sided at first and 1.44 MB from 1986. The standard for twenty years.',
+              children: [
+                {
+                  id: 'zip-drive',
+                  name: 'Zip Drive',
+                  year: 1995,
+                  era: 'personal',
+                  kind: 'device',
+                  origin: 'USA',
+                  summary:
+                    'Iomega’s removable cartridge drive, 100 MB at launch and later 250 and 750 MB, sold from 1995 to 2003. The most popular of the superfloppies, it lost out to CD-RW and USB flash drives.',
+                },
+              ],
             },
           ],
+        },
+        {
+          id: 'laserdisc',
+          name: 'LaserDisc',
+          year: 1978,
+          era: 'micro',
+          kind: 'component',
+          origin: 'USA',
+          summary:
+            'The first commercial optical disc, developed by Philips, Pioneer and MCA and sold in the United States from 1978 as DiscoVision. Its 30 cm discs held analog video read by a laser; it never caught on in North America or Europe but did well in Japan.',
         },
         {
           id: 'cd-rom',
@@ -356,6 +469,17 @@ export const peripherals: ComputerDatum = {
           origin: 'USA',
           summary:
             'Douglas Engelbart’s system: mouse, hypertext, screen sharing, and collaborative editing in one demonstration. A description of forty years later.',
+          children: [
+            {
+              id: 'operational-transformation',
+              name: 'Operational Transformation',
+              year: 1989,
+              era: 'micro',
+              kind: 'concept',
+              summary:
+                'A way to let several people edit one document at once by transforming each edit against the others so every copy converges. Clarence Ellis and Simon Gibbs introduced it in the GROVE outline editor in 1989, and Google Wave and Google Docs adopted it in 2009.',
+            },
+          ],
         },
         {
           id: 'wimp',
@@ -410,6 +534,16 @@ export const peripherals: ComputerDatum = {
           ],
         },
       ],
+    },
+    {
+      id: 'thunderbolt',
+      name: 'Thunderbolt',
+      year: 2011,
+      era: 'modern',
+      kind: 'component',
+      origin: 'USA',
+      summary:
+        'PCI Express and DisplayPort on one cable with power, developed by Intel with Apple as Light Peak and first sold in the MacBook Pro on 24 February 2011. From version 3 it uses the USB-C connector.',
     },
     {
       id: 'buses',
@@ -471,6 +605,15 @@ export const peripherals: ComputerDatum = {
             'One plug and one protocol for keyboards, mice, printers and drives, with power on the same cable. USB 1.0 came out in January 1996 from seven companies including Intel, Compaq and Microsoft, and replaced serial, parallel and game ports.',
           children: [
             {
+              id: 'usb-c',
+              name: 'USB-C',
+              year: 2014,
+              era: 'modern',
+              kind: 'component',
+              summary:
+                'A small reversible 24 pin connector whose specification, revision 1.0, was published in August 2014 to replace the Type-A, Mini and Micro plugs. Besides USB data and power it can carry Thunderbolt, DisplayPort and PCI Express, and it became the usual port on phones and laptops.',
+            },
+            {
               id: 'usb4',
               name: 'USB4',
               year: 2019,
@@ -489,6 +632,47 @@ export const peripherals: ComputerDatum = {
                 'The USB specification that lets a charger and a device agree on a higher voltage and current, finished in July 2012 with up to 100 watts over certified cables. Later revisions raised it to 240 watts.',
             },
           ],
+        },
+        {
+          id: 'modbus',
+          name: 'Modbus',
+          year: 1979,
+          era: 'micro',
+          kind: 'network',
+          summary:
+            'A simple, openly published protocol that Modicon wrote in 1979 for its programmable logic controllers. Being royalty free made it the common tongue of factory equipment, first on serial lines and later over TCP/IP.',
+          children: [
+            {
+              id: 'profibus',
+              name: 'Profibus',
+              year: 1989,
+              era: 'micro',
+              kind: 'network',
+              origin: 'Germany',
+              summary:
+                'A fieldbus standard first promoted in 1989 by the German research ministry and then taken up by Siemens for wiring controllers to sensors and drives. Published as type 3 of IEC 61158.',
+            },
+            {
+              id: 'ethercat',
+              name: 'EtherCAT',
+              year: 2003,
+              era: 'modern',
+              kind: 'network',
+              origin: 'Germany',
+              summary:
+                'Beckhoff’s Ethernet fieldbus for machine control, built for update cycles of 100 microseconds or less with jitter under a microsecond. Its user group was founded in 2003 and it is standardised in IEC 61158.',
+            },
+          ],
+        },
+        {
+          id: 'can-bus',
+          name: 'CAN bus',
+          year: 1986,
+          era: 'micro',
+          kind: 'network',
+          origin: 'Germany',
+          summary:
+            'Bosch’s message based bus for letting the microcontrollers in a car share one pair of wires, begun in 1983 and released at the SAE conference in 1986. When two devices transmit at once the higher priority frame wins, and it spread well beyond cars.',
         },
       ],
     },

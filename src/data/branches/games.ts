@@ -313,6 +313,17 @@ export const games: ComputerDatum = {
                       kind: 'machine',
                       summary:
                         'Sony left the Cell behind for an AMD chip with eight x86-64 cores, so the console became close to a PC inside.',
+                      children: [
+                        {
+                          id: 'playstation-5',
+                          name: 'PlayStation 5',
+                          year: 2020,
+                          era: 'modern',
+                          kind: 'machine',
+                          summary:
+                            'Sony kept the AMD recipe, now Zen 2 cores and RDNA 2 graphics, and swapped the hard disk for a fast solid state drive, after developers told Mark Cerny that disk speed was holding games back. It launched on 12 November 2020.',
+                        },
+                      ],
                     },
                   ],
                 },
@@ -493,6 +504,15 @@ export const games: ComputerDatum = {
                   summary:
                     'A W3C API that reaches the GPU through Vulkan, Metal and Direct3D 12, meant to supersede WebGL. Chrome turned it on by default in version 113 in May 2023, which opened the GPU to machine learning on the web as well as graphics.',
                 },
+                {
+                  id: 'webxr',
+                  name: 'WebXR',
+                  year: 2018,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'A W3C browser interface for virtual and augmented reality devices. In 2018 it superseded WebVR, which Vladimir Vukićević of Mozilla first conceived in 2014, so that one interface covers both.',
+                },
               ],
             },
             {
@@ -503,6 +523,17 @@ export const games: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A deliberately low level replacement: more work for the programmer, in exchange for the driver not guessing.',
+              children: [
+                {
+                  id: 'spir-v',
+                  name: 'SPIR-V',
+                  year: 2015,
+                  era: 'modern',
+                  kind: 'language',
+                  summary:
+                    'The Khronos Group’s intermediate language for shaders and compute kernels, so that drivers no longer need a full compiler. Version 1.0 was released on 16 November 2015, and in September 2024 Microsoft said Direct3D would adopt it in place of DXIL.',
+                },
+              ],
             },
             {
               id: 'directx',
@@ -513,6 +544,24 @@ export const games: ComputerDatum = {
               origin: 'USA',
               summary:
                 'Microsoft\'s set of multimedia and game APIs for Windows, first released in September 1995 as the Windows Game SDK. It gave games direct access to graphics hardware and lent the Xbox its name.',
+            },
+            {
+              id: 'mesa-3d',
+              name: 'Mesa 3D',
+              year: 1993,
+              era: 'network',
+              kind: 'component',
+              summary:
+                'An open source implementation of OpenGL that Brian Paul began in August 1993 and put on the Internet in February 1995. It grew into the home of most GPU drivers on Linux, with Vulkan and OpenCL beside OpenGL, and AMD and Intel ship their official Linux drivers through it.',
+            },
+            {
+              id: 'mantle',
+              name: 'Mantle',
+              year: 2013,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A low overhead rendering API for 3D games that AMD began developing with DICE in 2013, as an alternative to Direct3D and OpenGL. AMD suspended its public development in 2015, and Vulkan was derived from it.',
             },
           ],
         },
@@ -534,6 +583,15 @@ export const games: ComputerDatum = {
           summary:
             'Unreal and its successors separated the engine from the game, so most studios stopped writing renderers. Now used for film and architecture too.',
           children: [
+            {
+              id: 'bevy',
+              name: 'Bevy',
+              year: 2020,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A free and open source game engine and application framework written in Rust and built around an entity component system. Carter Anderson announced Bevy 0.1 on 10 August 2020.',
+            },
             {
               id: 'godot',
               name: 'Godot',
@@ -603,6 +661,16 @@ export const games: ComputerDatum = {
           origin: 'USA',
           summary:
             'Valve’s compatibility layer, built with CodeWeavers on a patched Wine, that runs Windows games on Linux through Steam Play. First released on 21 August 2018, it made Linux gaming and the Steam Deck practical.',
+        },
+        {
+          id: 'steam-deck',
+          name: 'Steam Deck',
+          year: 2022,
+          era: 'modern',
+          kind: 'device',
+          origin: 'USA',
+          summary:
+            'Valve’s handheld gaming computer, released in February 2022, with a custom AMD chip and the Linux based SteamOS. Proton lets it play Windows games from the Steam store.',
         },
       ],
     },

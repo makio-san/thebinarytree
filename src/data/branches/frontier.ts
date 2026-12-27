@@ -20,6 +20,25 @@ export const frontier: ComputerDatum = {
       summary: 'The fastest machine of each era, almost always for scientific work.',
       children: [
         {
+          id: 'top500',
+          name: 'TOP500',
+          year: 1993,
+          era: 'micro',
+          kind: 'concept',
+          summary:
+            'A ranking of the 500 most powerful supercomputers by the LINPACK benchmark, published every June and November since 1993. Its lists are the standard record of how high performance computing has grown.',
+        },
+        {
+          id: 'systolic-array',
+          name: 'Systolic Array',
+          year: 1979,
+          era: 'micro',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'A grid of simple cells that each compute a partial result and pass data to their neighbours in step. H. T. Kung and Charles Leiserson published it in 1979, and Google’s TPU is built around one.',
+        },
+        {
           id: 'cdc-6600',
           name: 'CDC 6600',
           year: 1964,
@@ -117,6 +136,28 @@ export const frontier: ComputerDatum = {
               origin: 'USA',
               summary:
                 'A volunteer computing project that let home computers analyse radio telescope data in the search for extraterrestrial intelligence, released to the public on 17 May 1999. It made volunteer computing widely known and later ran on BOINC.',
+              children: [
+                {
+                  id: 'boinc',
+                  name: 'BOINC',
+                  year: 2002,
+                  era: 'modern',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'Open source software for volunteer computing, built at UC Berkeley’s Space Sciences Laboratory by a team led by David P. Anderson to run SETI@home. Its first version came out on 10 April 2002, and it was reused by projects in medicine, mathematics and climate science.',
+                },
+                {
+                  id: 'folding-at-home',
+                  name: 'Folding@home',
+                  year: 2000,
+                  era: 'modern',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'A volunteer computing project that simulates how proteins fold and move, launched on 1 October 2000 by Vijay Pande’s lab at Stanford. Interest during the COVID-19 pandemic took it past one exaflop in March 2020, making it the first exaflop computing system.',
+                },
+              ],
             },
             {
               id: 'infiniband',
@@ -126,6 +167,36 @@ export const frontier: ComputerDatum = {
               kind: 'network',
               summary:
                 'A switched fabric networking standard with very high throughput and very low latency, used to connect the nodes of supercomputers and their storage. It came from the 1999 merger of two competing designs, Future I/O and Next Generation I/O, and from 2014 to June 2016 it was the most used interconnect on the TOP500 list.',
+              children: [
+                {
+                  id: 'co-packaged-optics',
+                  name: 'Co-Packaged Optics',
+                  year: 2026,
+                  era: 'modern',
+                  kind: 'component',
+                  summary:
+                    'Putting optical engines in the same package as a switch chip, so data leaves as light beside the silicon instead of through pluggable modules at the board edge, for half the energy per bit or less. Intel showed a prototype in 2020 and Broadcom the Bailly switch in 2024; Nvidia announced InfiniBand and Ethernet photonics switches in March 2025, and both companies began shipping in 2026.',
+                },
+              ],
+            },
+            {
+              id: 'lustre',
+              name: 'Lustre',
+              year: 2003,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A parallel distributed file system for Linux clusters, begun by Peter Braam at Carnegie Mellon in 1999 and first used in production in March 2003 at Lawrence Livermore. Since 2005 at least half of the ten fastest supercomputers have run it.',
+            },
+            {
+              id: 'slurm',
+              name: 'Slurm',
+              year: 2002,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A free job scheduler for Linux clusters that hands out nodes, starts parallel jobs and queues the rest, first released in 2002 and developed mainly at Lawrence Livermore National Laboratory. By November 2021 it ran about 60 percent of the TOP500 supercomputers.',
             },
           ],
         },
@@ -199,6 +270,16 @@ export const frontier: ComputerDatum = {
                                   summary:
                                     'An HPE Cray machine at Lawrence Livermore built on AMD processors, verified at 1.742 exaflops in November 2024. It displaced Frontier and stayed the fastest computer in the world until June 2026.',
                                 },
+                                {
+                                  id: 'aurora-supercomputer',
+                                  name: 'Aurora',
+                                  year: 2023,
+                                  era: 'modern',
+                                  kind: 'machine',
+                                  origin: 'USA',
+                                  summary:
+                                    'The exascale machine Intel and Cray designed for Argonne National Laboratory, announced in 2015 and fully installed on 22 June 2023 after years of delays. In May 2024 it became the second system on the Top500 past an exaflop, at 1.012 exaflops.',
+                                },
                               ],
                             },
                             {
@@ -248,6 +329,26 @@ export const frontier: ComputerDatum = {
           kind: 'concept',
           summary:
             'A portable standard for programs spread over many processors that cooperate by sending each other messages. Version 1.0 came out of the MPI Forum in June 1994, and most supercomputer codes still use it.',
+        },
+        {
+          id: 'htcondor',
+          name: 'HTCondor',
+          year: 1988,
+          era: 'micro',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'Software for high throughput computing from the University of Wisconsin-Madison that runs batch jobs on dedicated clusters and on idle desktop computers, a practice called cycle scavenging. Development began in 1988 under the name Condor, renamed in 2012 after a trademark lawsuit.',
+        },
+        {
+          id: 'pvm',
+          name: 'Parallel Virtual Machine',
+          year: 1989,
+          era: 'micro',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'Software that lets a network of different computers act as one parallel machine. The first version was written at Oak Ridge National Laboratory in 1989 and the University of Tennessee released version 2 in March 1991; from the mid-1990s MPI largely replaced it.',
         },
       ],
     },
@@ -416,6 +517,16 @@ export const frontier: ComputerDatum = {
                       summary:
                         'Nvidia’s short range link between GPUs, and between GPUs and CPUs. Unlike PCI Express, one device can use several links and form a mesh instead of going through a hub. Announced in March 2014 and first built into the Pascal P100 in 2016; since 2018 a switch lets many GPUs share it.',
                     },
+                    {
+                      id: 'halide',
+                      name: 'Halide',
+                      year: 2012,
+                      era: 'modern',
+                      kind: 'language',
+                      origin: 'USA',
+                      summary:
+                        'A language embedded in C++ for image processing that keeps what a pipeline computes apart from how it is scheduled across cores, vectors and GPUs. MIT announced it in 2012 and released it in 2013.',
+                    },
                   ],
                 },
               ],
@@ -432,6 +543,26 @@ export const frontier: ComputerDatum = {
           summary:
             'A chip designed for nothing but neural network arithmetic: giving up generality to buy efficiency.',
           children: [
+            {
+              id: 'aws-trainium',
+              name: 'AWS Trainium',
+              year: 2020,
+              era: 'modern',
+              kind: 'processor',
+              origin: 'USA',
+              summary:
+                'Amazon’s own chip for training machine learning models, designed by its Annapurna Labs division and announced in December 2020. EC2 Trn1 instances with up to 16 of the chips followed in October 2022.',
+            },
+            {
+              id: 'groq-lpu',
+              name: 'Groq LPU',
+              year: 2016,
+              era: 'modern',
+              kind: 'processor',
+              origin: 'USA',
+              summary:
+                'An inference chip from Groq, which former Google engineers led by Jonathan Ross, one of the TPU’s designers, founded in 2016. It began as the Tensor Streaming Processor and was renamed the Language Processing Unit; in December 2025 Nvidia agreed to license the technology.',
+            },
             {
               id: 'cerebras-wse',
               name: 'Cerebras Wafer Scale Engine',
@@ -463,6 +594,15 @@ export const frontier: ComputerDatum = {
               summary:
                 'Nvidia renders a game at a lower resolution and lets a neural network on the GPU infer a sharper, larger frame, which bought back the speed that ray tracing costs. It first shipped in early 2019 in Final Fantasy XV, 3DMark Port Royal, Battlefield V and Metro Exodus.',
             },
+            {
+              id: 'rendering-equation',
+              name: 'Rendering Equation',
+              year: 1986,
+              era: 'personal',
+              kind: 'concept',
+              summary:
+                'An integral equation that says the light leaving a point is the light it emits plus the light it reflects. David Immel and colleagues and, independently, James Kajiya brought it into computer graphics in 1986, and physically based rendering rests on it.',
+            },
           ],
         },
       ],
@@ -475,6 +615,28 @@ export const frontier: ComputerDatum = {
       summary: 'Seventy years of moving from writing rules to learning from data.',
       children: [
         {
+          id: 'turing-test',
+          name: 'Turing Test',
+          year: 1950,
+          era: 'theory',
+          kind: 'concept',
+          origin: 'England',
+          summary:
+            'Turing\'s imitation game from "Computing Machinery and Intelligence" in Mind, October 1950. It swapped the question of whether machines can think for whether a judge can tell a machine from a person in conversation.',
+          children: [
+            {
+              id: 'eliza',
+              name: 'ELIZA',
+              year: 1966,
+              era: 'integrated',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                "An early chatbot Joseph Weizenbaum wrote at MIT, best known for its DOCTOR script, a therapist that reflected the user's words back. People who knew it was a program still confided in it, which became known as the ELIZA effect.",
+            },
+          ],
+        },
+        {
           id: 'dartmouth-workshop',
           name: 'Dartmouth Workshop',
           year: 1956,
@@ -483,6 +645,17 @@ export const frontier: ComputerDatum = {
           origin: 'USA',
           summary:
             'The meeting where the term "artificial intelligence" appeared. The field was planned as a summer project.',
+          children: [
+            {
+              id: 'q-learning',
+              name: 'Q-learning',
+              year: 1989,
+              era: 'micro',
+              kind: 'concept',
+              summary:
+                'A reinforcement learning method in which an agent learns the value of each action in each state from trial and reward, with no model of its world. Chris Watkins introduced it in 1989, and in 2014 DeepMind combined it with deep networks to play Atari games.',
+            },
+          ],
         },
         {
           id: 'perceptron',
@@ -495,6 +668,15 @@ export const frontier: ComputerDatum = {
             'Frank Rosenblatt’s single layer network that learned its weights from data. Demonstrating its limits stalled the field for years.',
           children: [
             {
+              id: 'neocognitron',
+              name: 'Neocognitron',
+              year: 1979,
+              era: 'micro',
+              kind: 'concept',
+              summary:
+                'A layered neural network that Kunihiko Fukushima proposed in 1979 as an improvement on his 1975 Cognitron, with alternating layers of simple and complex cells modelled on Hubel and Wiesel’s visual cortex. It learned its filters without a teacher, and its layout prefigured convolutional networks such as LeNet.',
+            },
+            {
               id: 'backpropagation',
               name: 'Backpropagation',
               year: 1986,
@@ -503,6 +685,35 @@ export const frontier: ComputerDatum = {
               summary:
                 'The method that made multilayer networks trainable came into wide use, and put neural networks back on the agenda.',
               children: [
+                {
+                  id: 'mnist',
+                  name: 'MNIST',
+                  year: 1994,
+                  era: 'micro',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'A set of 70,000 handwritten digits remixed from two NIST collections and normalised to 28 by 28 pixels, put together at Bell Labs before the summer of 1994. Yann LeCun, Corinna Cortes and Christopher Burges kept it, and it became the default first benchmark of machine learning.',
+                },
+                {
+                  id: 'adam-optimizer',
+                  name: 'Adam',
+                  year: 2014,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'An optimiser that keeps running averages of each weight’s gradient and squared gradient and sets a step size for every parameter from them. Diederik Kingma and Jimmy Ba published it in December 2014, and Adam and its variants became the usual way to train deep networks.',
+                },
+                {
+                  id: 'td-gammon',
+                  name: 'TD-Gammon',
+                  year: 1991,
+                  era: 'micro',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'A backgammon program by Gerald Tesauro at IBM Research, a neural network trained by temporal difference learning on games against itself. Version 1.0 played experts in late 1991; by 1993 it played just below the best humans, and experts adopted some of its unusual opening moves.',
+                },
                 {
                   id: 'mixture-of-experts',
                   name: 'Mixture of Experts',
@@ -520,6 +731,17 @@ export const frontier: ComputerDatum = {
                   kind: 'concept',
                   summary:
                     'Sepp Hochreiter and Jürgen Schmidhuber’s recurrent network with gated memory cells, published in Neural Computation in 1997. It carries information across thousands of steps, and ran speech recognition and machine translation until transformers took over.',
+                  children: [
+                    {
+                      id: 'seq2seq',
+                      name: 'Seq2seq',
+                      year: 2014,
+                      era: 'modern',
+                      kind: 'concept',
+                      summary:
+                        'An encoder and decoder pair of recurrent networks that turns one sequence into another, posted by Ilya Sutskever, Oriol Vinyals and Quoc Le of Google in September 2014. It let Google rebuild Translate around neural networks in 2016, and the attention added to it led to the Transformer.',
+                    },
+                  ],
                 },
                 {
                   id: 'lenet',
@@ -542,6 +764,16 @@ export const frontier: ComputerDatum = {
                         'A deep convolutional network trained on GPUs won the image recognition contest by a wide margin, and started the deep learning wave.',
                       children: [
                         {
+                          id: 'wavenet',
+                          name: 'WaveNet',
+                          year: 2016,
+                          era: 'modern',
+                          kind: 'concept',
+                          origin: 'UK',
+                          summary:
+                            'A DeepMind network that generates raw audio one sample at a time, described in a paper of September 2016. It made synthetic speech sound far more human than earlier text to speech systems and can model music as well.',
+                        },
+                        {
                           id: 'transformer',
                           name: 'Transformer',
                           year: 2017,
@@ -552,6 +784,54 @@ export const frontier: ComputerDatum = {
                             'An architecture based only on attention. Dropping sequential processing made it parallelisable, which opened the door to scale.',
                           facts: ['The common basis of today’s large language models'],
                           children: [
+                            {
+                              id: 'lora',
+                              name: 'LoRA',
+                              year: 2021,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'Low-Rank Adaptation, a Microsoft method from June 2021 that fine-tunes a large model by training small low-rank matrices beside its frozen weights. On GPT-3 it cut the trainable parameters about ten thousand times, which made adapting big models cheap.',
+                            },
+                            {
+                              id: 'speculative-decoding',
+                              name: 'Speculative Decoding',
+                              year: 2022,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'A small draft model guesses several tokens ahead and the large model checks them all in one pass, keeping only what it would have produced itself. Yaniv Leviathan, Matan Kalman and Yossi Matias at Google posted it in November 2022; the output is unchanged and arrives two to three times sooner.',
+                            },
+                            {
+                              id: 'vision-transformer',
+                              name: 'Vision Transformer',
+                              year: 2020,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'A Transformer that reads an image as a sequence of 16 by 16 pixel patches instead of words, introduced by a Google team in the October 2020 paper An Image is Worth 16x16 Words. It ended the dominance of convolutional networks in image classification.',
+                              children: [
+                                {
+                                  id: 'segment-anything',
+                                  name: 'Segment Anything',
+                                  year: 2023,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  summary:
+                                    'Meta’s promptable segmentation model, released openly in April 2023 with a dataset of over 1.1 billion masks. Given a click or a box it cuts out an object; SAM 2 in 2024 added video and SAM 3 in 2025 text prompts.',
+                                },
+                              ],
+                            },
+                            {
+                              id: 'clip',
+                              name: 'CLIP',
+                              year: 2021,
+                              era: 'modern',
+                              kind: 'concept',
+                              origin: 'USA',
+                              summary:
+                                'OpenAI trained an image encoder and a text encoder together on pictures and their captions, so both land in one shared space. Posted in February 2021, it became the piece that lets text steer image generators and lets search match words to pictures.',
+                            },
                             {
                               id: 'mamba',
                               name: 'Mamba',
@@ -571,6 +851,16 @@ export const frontier: ComputerDatum = {
                               summary:
                                 'Capability rising predictably with model and data size, and text generation becoming an everyday tool.',
                               children: [
+                                {
+                                  id: 'neural-scaling-laws',
+                                  name: 'Neural Scaling Laws',
+                                  year: 2020,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  origin: 'USA',
+                                  summary:
+                                    'The finding, posted in January 2020, that a language model’s loss falls as a smooth power law of its size, its data and its training compute. DeepMind’s 2022 Chinchilla paper revised the recipe toward more data per parameter, and the two shaped how large models since have been budgeted.',
+                                },
                                 {
                                   id: 'chatgpt',
                                   name: 'ChatGPT',
@@ -645,6 +935,16 @@ export const frontier: ComputerDatum = {
                                   ],
                                 },
                                 {
+                                  id: 'grok',
+                                  name: 'Grok',
+                                  year: 2023,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  origin: 'USA',
+                                  summary:
+                                    'A chatbot and family of large language models first released in November 2023 and built into the X social network. The Grok-1 weights were published openly in 2024.',
+                                },
+                                {
                                   id: 'claude',
                                   name: 'Claude',
                                   year: 2023,
@@ -660,6 +960,18 @@ export const frontier: ComputerDatum = {
                                   year: 2023,
                                   era: 'modern',
                                   kind: 'concept',
+                                  children: [
+                                    {
+                                      id: 'alphaevolve',
+                                      name: 'AlphaEvolve',
+                                      year: 2025,
+                                      era: 'modern',
+                                      kind: 'concept',
+                                      origin: 'England',
+                                      summary:
+                                        'A Google DeepMind coding agent, unveiled in May 2025, that pairs Gemini models with an evolutionary search to write and improve algorithms. Among its results was a way to multiply 4 by 4 complex matrices with 48 scalar multiplications, beating Strassen’s 1969 algorithm in that setting.',
+                                    },
+                                  ],
                                   summary:
                                     'Google DeepMind’s multimodal model family, announced on 6 December 2023 as the successor to PaLM 2. It was built to take text, images, audio and video from the start.',
                                 },
@@ -733,6 +1045,16 @@ export const frontier: ComputerDatum = {
                                   kind: 'concept',
                                   summary:
                                     'A framework for Python and JavaScript that wires large language models into applications, for document analysis, chatbots and code analysis. Harrison Chase launched it as an open source project in October 2022, while working at the startup Robust Intelligence.',
+                                },
+                                {
+                                  id: 'gpt-2',
+                                  name: 'GPT-2',
+                                  year: 2019,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  origin: 'USA',
+                                  summary:
+                                    'OpenAI’s second GPT model, a direct scale up of the first with ten times the parameters and data, trained on 8 million web pages. It was released in stages through 2019, ending with the full 1.5 billion parameter model in November.',
                                 },
                                 {
                                   id: 'mistral-ai',
@@ -918,6 +1240,68 @@ export const frontier: ComputerDatum = {
                   origin: 'USA',
                   summary:
                     'A technique from Google that learns a vector for each word from the words around it, so that words used alike land close together. It was cheap enough to train on very large text corpora, which made word embeddings common in language processing.',
+                  children: [
+                    {
+                      id: 'glove',
+                      name: 'GloVe',
+                      year: 2014,
+                      era: 'modern',
+                      kind: 'concept',
+                      origin: 'USA',
+                      summary:
+                        'A Stanford method for learning word vectors from how often words occur together across a whole corpus, developed as an open source project and published in 2014 as a competitor to word2vec.',
+                    },
+                  ],
+                },
+                {
+                  id: 'variational-autoencoder',
+                  name: 'Variational Autoencoder',
+                  year: 2013,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'Diederik Kingma and Max Welling’s network that encodes each input as a probability distribution rather than a single point, and decodes samples drawn from it. That turned the autoencoder into a generative model.',
+                },
+                {
+                  id: 'knowledge-distillation',
+                  name: 'Knowledge Distillation',
+                  year: 2015,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'A small model is trained to imitate the soft outputs of a large one, keeping much of its accuracy at a fraction of the cost. Hinton, Vinyals and Dean named and formulated it in 2015.',
+                },
+                {
+                  id: 'federated-learning',
+                  name: 'Federated Learning',
+                  year: 2016,
+                  era: 'modern',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'Training one shared model across many devices without collecting their data, by aggregating updates computed on each. Google researchers named it in a February 2016 paper.',
+                },
+              ],
+            },
+            {
+              id: 'hopfield-network',
+              name: 'Hopfield Network',
+              year: 1982,
+              era: 'micro',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A recurrent network in which every neuron connects to every other, and stored patterns are recalled by settling into low points of an energy function. John Hopfield’s 1982 paper borrowed the method from the physics of spin glasses.',
+              children: [
+                {
+                  id: 'boltzmann-machine',
+                  name: 'Boltzmann Machine',
+                  year: 1985,
+                  era: 'micro',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'A Hopfield network whose units switch on and off at random, with a learning rule that adjusts the weights until the network, left to run, produces patterns as often as the data does. David Ackley, Geoffrey Hinton and Terry Sejnowski published the algorithm in 1985.',
                 },
               ],
             },
@@ -942,6 +1326,38 @@ export const frontier: ComputerDatum = {
           origin: 'USA',
           summary:
             'Encoding a specialist’s knowledge as rules. Commercially successful in the 1980s, then buried under maintenance cost.',
+          children: [
+            {
+              id: 'dendral',
+              name: 'Dendral',
+              year: 1964,
+              era: 'integrated',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A Stanford program, begun in 1964 and written in Lisp, that inferred the structure of unknown organic molecules from their mass spectra. It is counted as the first expert system, and MYCIN and XCON descend from it.',
+            },
+            {
+              id: 'xcon',
+              name: 'XCON',
+              year: 1978,
+              era: 'micro',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'John McDermott’s rule based program at Carnegie Mellon, written in OPS5, that chose the components for DEC VAX orders. In use at DEC from 1980, it grew from about 2,500 rules to over 10,000 by 1989 and became hard to maintain.',
+            },
+            {
+              id: 'cyc',
+              name: 'Cyc',
+              year: 1984,
+              era: 'personal',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'An attempt to write down common sense as logic, begun by Douglas Lenat in July 1984 at the MCC research consortium and run by Cycorp from 1995. Its hand built ontology grew from about 100,000 terms in 1994 to about 1.5 million in 2017.',
+            },
+          ],
         },
         {
           id: 'deep-blue',
@@ -954,6 +1370,15 @@ export const frontier: ComputerDatum = {
             'The first computer to beat a reigning world chess champion in match conditions, evaluating 200 million positions a second on custom hardware.',
           children: [
             {
+              id: 'stockfish',
+              name: 'Stockfish',
+              year: 2008,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A free and open source chess engine first released in November 2008, derived from Tord Romstad’s Glaurung. It added an efficiently updatable neural network in 2020 and has won every main engine championship since.',
+            },
+            {
               id: 'ibm-watson',
               name: 'IBM Watson',
               year: 2011,
@@ -962,6 +1387,37 @@ export const frontier: ComputerDatum = {
               origin: 'USA',
               summary:
                 'A question answering system from IBM\'s DeepQA project that beat Jeopardy! champions Ken Jennings and Brad Rutter in 2011. It answered questions posed in natural language.',
+            },
+            {
+              id: 'monte-carlo-tree-search',
+              name: 'Monte Carlo Tree Search',
+              year: 2006,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A way to search game trees by playing many random games to the end and growing the tree toward the moves that win most. Rémi Coulom named it in 2006, Levente Kocsis and Csaba Szepesvári added the UCT rule for choosing moves, and combined with neural networks it became the search inside AlphaGo.',
+            },
+          ],
+        },
+        {
+          id: 'diffusion-model',
+          name: 'Diffusion Model',
+          year: 2015,
+          era: 'modern',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'A way to generate data by learning to undo a process that slowly adds noise, set out in a March 2015 paper that borrowed from non-equilibrium thermodynamics. The 2020 denoising diffusion probabilistic model of Jonathan Ho, Ajay Jain and Pieter Abbeel made it practical, and it now sits under most image generators.',
+          children: [
+            {
+              id: 'midjourney',
+              name: 'Midjourney',
+              year: 2022,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A text to image service from a small San Francisco lab led by David Holz, opened as a public beta through a Discord bot on 12 July 2022. Holz said it was already profitable a month later.',
             },
           ],
         },
@@ -998,6 +1454,15 @@ export const frontier: ComputerDatum = {
               ],
             },
             {
+              id: 'graphcast',
+              name: 'GraphCast',
+              year: 2023,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A graph neural network from Google DeepMind that makes a ten day global weather forecast in under a minute. Published in November 2023 after a 2022 preprint, it beat the most accurate operational deterministic forecast on 90 percent of 1,380 verification targets.',
+            },
+            {
               id: 'alphazero',
               name: 'AlphaZero',
               year: 2017,
@@ -1029,6 +1494,17 @@ export const frontier: ComputerDatum = {
           kind: 'concept',
           summary:
             'A latent diffusion model that draws images from text, released in 2022 with its weights. Because it ran on an ordinary consumer GPU, image generation stopped being something only a few labs could do.',
+          children: [
+            {
+              id: 'sora',
+              name: 'Sora',
+              year: 2024,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'OpenAI’s text to video model, a diffusion transformer working on patches of video in space and time that could make up to a minute of footage. Shown in February 2024 and opened to paying users in December 2024, it was shut down in 2026, the app in April and the API in September.',
+            },
+          ],
         },
         {
           id: 'shrdlu',
@@ -1059,6 +1535,15 @@ export const frontier: ComputerDatum = {
           origin: 'Canada',
           summary:
             'A Python library and optimizing compiler for array math that runs on CPU or GPU, developed from 2007 at the Montreal Institute for Learning Algorithms. In September 2017 the lab said major development would end with version 1.0, and the code lives on in the Aesara and PyTensor forks.',
+        },
+        {
+          id: 'xgboost',
+          name: 'XGBoost',
+          year: 2014,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'An open source gradient boosting library that began as a research project by Tianqi Chen. In the mid 2010s it was the method behind many winning entries in machine learning competitions.',
         },
         {
           id: 'dropout',
@@ -1104,6 +1589,65 @@ export const frontier: ComputerDatum = {
           kind: 'concept',
           summary:
             'Facebook AI Similarity Search, an open source library released in February 2017 for finding the nearest vectors in sets too large for memory, with much of it running on GPUs.',
+          children: [
+            {
+              id: 'milvus',
+              name: 'Milvus',
+              year: 2019,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'An open source distributed vector database from Zilliz for similarity search over very large sets of embeddings. Zilliz has developed it since 2017 and opened its code in 2019, and it graduated from the Linux Foundation’s LF AI and Data incubation in June 2021.',
+            },
+          ],
+        },
+        {
+          id: 'genetic-algorithm',
+          name: 'Genetic Algorithm',
+          year: 1975,
+          era: 'micro',
+          kind: 'concept',
+          summary:
+            'A search method that evolves a population of candidate solutions through selection, crossover and mutation. Barricelli and Fraser simulated evolution on computers in the 1950s, but the method spread through John Holland’s 1975 book Adaptation in Natural and Artificial Systems.',
+        },
+        {
+          id: 'k-means',
+          name: 'k-means Clustering',
+          year: 1957,
+          era: 'transistor',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'Splits data into k groups, each gathered around its nearest mean. Stuart Lloyd proposed the standard algorithm at Bell Labs in 1957 for pulse code modulation, and James MacQueen named it k-means in 1967.',
+        },
+        {
+          id: 'id3-algorithm',
+          name: 'ID3 Decision Trees',
+          year: 1986,
+          era: 'micro',
+          kind: 'concept',
+          summary:
+            'A greedy algorithm that learns a decision tree from data by splitting first on the attribute that carries the most information. Ross Quinlan published it in Induction of Decision Trees in 1986, and his C4.5 followed.',
+          children: [
+            {
+              id: 'random-forest',
+              name: 'Random Forest',
+              year: 1995,
+              era: 'micro',
+              kind: 'concept',
+              summary:
+                'Many decision trees, each trained on a random slice of the data and features, vote on the answer. Tin Kam Ho built the first random decision forests in 1995, and Leo Breiman’s 2001 paper added bagging and made the method standard.',
+            },
+          ],
+        },
+        {
+          id: 'adaboost',
+          name: 'AdaBoost',
+          year: 1995,
+          era: 'micro',
+          kind: 'concept',
+          summary:
+            'Combines many weak classifiers into a strong one, giving more weight each round to the examples the earlier ones got wrong. Yoav Freund and Robert Schapire formulated it in 1995 and shared the 2003 Gödel Prize for it.',
         },
       ],
     },
@@ -1114,6 +1658,16 @@ export const frontier: ComputerDatum = {
       kind: 'group',
       summary: 'Replacing the bit with the qubit to get different scaling on certain problems.',
       children: [
+        {
+          id: 'transmon',
+          name: 'Transmon',
+          year: 2007,
+          era: 'modern',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'A superconducting qubit designed at Yale and Sherbrooke in 2007, shunted by a large capacitor so it is far less sensitive to charge noise than the Cooper-pair box before it. Most large superconducting quantum processors are built from transmons.',
+        },
         {
           id: 'feynman-quantum',
           name: 'Quantum Simulation Proposal',
@@ -1213,6 +1767,17 @@ export const frontier: ComputerDatum = {
           kind: 'concept',
           summary:
             'Protecting quantum information from noise by spreading one logical qubit across several physical ones, so errors can be found and undone. Peter Shor’s nine qubit code of 1995 was the first quantum code.',
+          children: [
+            {
+              id: 'surface-code',
+              name: 'Surface Code',
+              year: 1997,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A quantum error correcting code laid out on a flat grid of qubits, where each check touches only neighbours. Alexei Kitaev introduced its first form, the toric code, in 1997, and Google Quantum AI has run a distance 7 version on its Willow chip.',
+            },
+          ],
         },
         {
           id: 'trapped-ion-quantum',
@@ -1222,6 +1787,16 @@ export const frontier: ComputerDatum = {
           kind: 'concept',
           summary:
             'Qubits stored in single charged atoms, held in place by electromagnetic fields and coupled with lasers. Ignacio Cirac and Peter Zoller proposed the first scheme for a controlled-NOT gate with trapped ions in 1995, and the basic operations of a quantum computer have been shown with the highest accuracy on this platform.',
+        },
+        {
+          id: 'majorana-1',
+          name: 'Majorana 1',
+          year: 2025,
+          era: 'modern',
+          kind: 'processor',
+          origin: 'USA',
+          summary:
+            'Microsoft’s first quantum chip, an indium arsenide and aluminium device with room for eight qubits, announced in February 2025 as a step toward topological qubits. Whether it really shows Majorana zero modes is disputed, and the Majorana 2 that followed in 2026 drew the same doubts.',
         },
       ],
     },

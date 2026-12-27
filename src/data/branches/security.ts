@@ -120,6 +120,16 @@ export const security: ComputerDatum = {
             },
           ],
         },
+        {
+          id: 'kerberos',
+          name: 'Kerberos',
+          year: 1989,
+          era: 'network',
+          kind: 'network',
+          origin: 'USA',
+          summary:
+            'Ticket based network login built at MIT for Project Athena on the Needham and Schroeder protocol. Version 4, the first public one, came out in January 1989; version 5 is the default sign in for Windows domains.',
+        },
       ],
     },
     {
@@ -130,6 +140,16 @@ export const security: ComputerDatum = {
       summary:
         'Two different keys, one publishable. It solved the problem of talking privately to someone you have never met, which is the problem the internet has.',
       children: [
+        {
+          id: 'mix-network',
+          name: 'Mix Network',
+          year: 1981,
+          era: 'network',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'Chains of servers that each strip one layer of public key encryption and shuffle the messages before passing them on, so no one can link sender to receiver. David Chaum described it in 1981, and onion routing and Tor grew from it.',
+        },
         {
           id: 'diffie-hellman',
           name: 'Diffie-Hellman Key Exchange',
@@ -148,6 +168,26 @@ export const security: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A cryptographic protocol for end to end encrypted messaging and calls. Trevor Perrin and Moxie Marlinspike started it at Open Whisper Systems in 2013 for the TextSecure app, which became Signal, and WhatsApp later adopted it. Its handshake is built on elliptic curve Diffie-Hellman.',
+              children: [
+                {
+                  id: 'messaging-layer-security',
+                  name: 'Messaging Layer Security',
+                  year: 2023,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'An IETF standard for end to end encrypted group messaging, published as RFC 9420 in July 2023. It is built for groups of tens of thousands of members using many devices each, where pairwise Signal style sessions stop scaling.',
+                },
+              ],
+            },
+            {
+              id: 'noise-protocol',
+              name: 'Noise Protocol Framework',
+              year: 2014,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'Trevor Perrin’s public domain framework for building secure channel protocols out of Diffie-Hellman handshake patterns, with its first specification commit in August 2014. WireGuard, WhatsApp and Slack have used it.',
             },
           ],
         },
@@ -179,6 +219,26 @@ export const security: ComputerDatum = {
                   kind: 'concept',
                   summary:
                     'Public append only logs of every certificate a trusted authority issues, so a wrongly issued one can be spotted. Ben Laurie, Adam Langley and Emilia Kasper began the work at Google in 2011 after the DigiNotar compromise, and it was published as RFC 6962 in 2013.',
+                  children: [
+                    {
+                      id: 'sigstore',
+                      name: 'Sigstore',
+                      year: 2021,
+                      era: 'modern',
+                      kind: 'concept',
+                      summary:
+                        'A free signing service for open source software, announced by the Linux Foundation in March 2021 with Red Hat, Google and Purdue University as founding members. It swaps long lived signing keys for short lived certificates tied to an identity and records every signature in a public transparency log.',
+                    },
+                  ],
+                },
+                {
+                  id: 'c2pa',
+                  name: 'C2PA (Content Credentials)',
+                  year: 2022,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'An open standard for attaching signed records to images, video and audio that say who made them and how they were edited. The Coalition for Content Provenance and Authenticity released version 1.0 of the specification on 26 January 2022.',
                 },
               ],
             },
@@ -212,6 +272,15 @@ export const security: ComputerDatum = {
               summary:
                 'The Digital Signature Algorithm rebuilt on elliptic curves, so a signature needs a much smaller key. Scott Vanstone proposed it in 1992 in answer to NIST’s call for comments on the first Digital Signature Standard, and it became ANSI X9.62 in 1999 and FIPS 186-2 in 2000.',
             },
+            {
+              id: 'dual-ec-drbg',
+              name: 'Dual_EC_DRBG',
+              year: 2006,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A random number generator built on elliptic curves that NIST standardized in SP 800-90A around June 2006, despite public warnings that its design allowed a backdoor for whoever held a secret value. In 2013 The New York Times reported documents that appeared to confirm the NSA had one, and NIST withdrew it in 2014.',
+            },
           ],
         },
         {
@@ -223,6 +292,17 @@ export const security: ComputerDatum = {
           origin: 'USA',
           summary:
             'Strong encryption as a program anyone could download, which led to a criminal investigation of its author for arms export. Publishing the source as a book made the point.',
+          children: [
+            {
+              id: 'gnupg',
+              name: 'GNU Privacy Guard',
+              year: 1999,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A free replacement for PGP that follows the OpenPGP standard, written by Werner Koch and first released on 7 September 1999 as part of the GNU Project. Modern PGP versions interoperate with it.',
+            },
+          ],
         },
         {
           id: 'post-quantum',
@@ -241,6 +321,15 @@ export const security: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A key encapsulation mechanism built on a lattice problem, submitted to NIST as Kyber in 2017. It won the competition for the first post-quantum standard and was published as FIPS 203 in August 2024.',
+            },
+            {
+              id: 'frodokem',
+              name: 'FrodoKEM',
+              year: 2017,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A key encapsulation mechanism built on the plain learning with errors problem over unstructured lattices, chosen to be conservative rather than compact. Submitted to NIST on 30 November 2017, it became a round 3 alternate without being selected; ISO has since standardized it, and Germany’s BSI recommends it for long-term confidentiality.',
             },
             {
               id: 'ml-dsa',
@@ -271,6 +360,25 @@ export const security: ComputerDatum = {
           summary:
             'A W3C Recommendation since March 2019 for signing in to websites with a public key credential held by the device instead of a password. The credentials came to be called passkeys.',
         },
+        {
+          id: 'ssh',
+          name: 'Secure Shell (SSH)',
+          year: 1995,
+          era: 'network',
+          kind: 'network',
+          origin: 'Finland',
+          summary:
+            'Encrypted remote login that Tatu Ylönen designed in 1995 to replace Telnet, rsh and rlogin, which sent passwords in the clear. SSH-2 became an IETF standard in 2006, and it is now the default way to reach a remote machine.',
+        },
+        {
+          id: 'secure-mpc',
+          name: 'Secure Multi-Party Computation',
+          year: 1982,
+          era: 'micro',
+          kind: 'concept',
+          summary:
+            'Lets several parties compute a function of their private inputs without revealing those inputs to each other. Andrew Yao posed it in 1982 with two millionaires comparing wealth, and Goldreich, Micali and Wigderson extended it to many parties in 1987.',
+        },
       ],
     },
     {
@@ -298,6 +406,17 @@ export const security: ComputerDatum = {
           origin: 'USA',
           summary:
             'The hash family holding up the current internet: certificates, package managers, Git object names, Bitcoin.',
+          children: [
+            {
+              id: 'sha-3',
+              name: 'SHA-3',
+              year: 2015,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'The hash standard NIST released on 5 August 2015, a subset of the Keccak family designed by Bertoni, Daemen, Peeters and Van Assche. It is built on a sponge construction rather than the structure of SHA-1 and SHA-2.',
+            },
+          ],
         },
         {
           id: 'merkle-tree',
@@ -378,6 +497,18 @@ export const security: ComputerDatum = {
           origin: 'USA',
           summary:
             'One of the first worms spread over the internet and the first to draw wide media attention, exploiting a buffer overflow and weak passwords. It led DARPA to fund the CERT Coordination Center at Carnegie Mellon, the first team to use the name computer emergency response team.',
+          children: [
+            {
+              id: 'iloveyou',
+              name: 'ILOVEYOU',
+              year: 2000,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'Philippines',
+              summary:
+                'An email worm released on 4 May 2000 that infected tens of millions of Windows computers by getting people to open an attachment from someone in their address book. Charges against its author were dropped because the Philippines had no law against hacking.',
+            },
+          ],
         },
         {
           id: 'stuxnet',
@@ -442,6 +573,27 @@ export const security: ComputerDatum = {
           kind: 'concept',
           summary:
             'Write past the end of an array and you can overwrite the return address. Described in 1972, exploited ever since, and the reason memory safe languages are now a security argument.',
+          children: [
+            {
+              id: 'metasploit',
+              name: 'Metasploit',
+              year: 2003,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A framework for developing and running exploit code against a remote machine, started by H. D. Moore in 2003 as a portable network tool in Perl and later rewritten in Ruby. Now owned by Rapid7, it is used for penetration testing and for writing intrusion detection signatures.',
+            },
+            {
+              id: 'cheri',
+              name: 'CHERI',
+              year: 2010,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'England',
+              summary:
+                'Capability hardware from the University of Cambridge and SRI International that gives every pointer its own bounds and permissions, so the processor itself stops the memory errors behind most C and C++ vulnerabilities. DARPA has funded it since 2010, and it has been added to MIPS, Arm and RISC-V.',
+            },
+          ],
         },
         {
           id: 'firewall',
@@ -453,6 +605,15 @@ export const security: ComputerDatum = {
             'Filter traffic at the boundary. The first assumption of a hard perimeter, which later turned out to be the wrong shape.',
           children: [
             {
+              id: 'nmap',
+              name: 'Nmap',
+              year: 1997,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A network scanner Gordon Lyon first published in Phrack magazine in September 1997. It finds hosts, services and operating systems on a network by sending packets and reading the replies.',
+            },
+            {
               id: 'netfilter',
               name: 'Netfilter',
               year: 1998,
@@ -460,6 +621,16 @@ export const security: ComputerDatum = {
               kind: 'concept',
               summary:
                 'The packet filtering hooks inside the Linux kernel, driven from user space by iptables. Rusty Russell started it in 1998 to replace his own ipchains, and it was merged into Linux 2.3.15 in August 1999.',
+            },
+            {
+              id: 'snort',
+              name: 'Snort',
+              year: 1998,
+              era: 'network',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A free network intrusion detection and prevention system that Martin Roesch created in 1998, matching traffic against a library of rules. Roesch founded Sourcefire on it, and Cisco has developed it since buying Sourcefire in 2013.',
             },
           ],
         },
@@ -537,6 +708,29 @@ export const security: ComputerDatum = {
           kind: 'component',
           summary:
             'A secure cryptoprocessor that checks a computer boots from trusted hardware and software and that stores disk encryption keys. The Trusted Computing Group conceived it, version 1.1b was the first deployed in 2003, and it became ISO/IEC 11889 in 2009.',
+          children: [
+            {
+              id: 'confidential-computing',
+              name: 'Confidential Computing',
+              year: 2017,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'Protecting data while it is being processed, by running code inside a hardware trusted execution environment, to go with encryption at rest and in transit. Microsoft announced Azure confidential computing on Intel SGX in September 2017, and the Confidential Computing Consortium formed under the Linux Foundation in 2019.',
+              children: [
+                {
+                  id: 'intel-tdx',
+                  name: 'Intel Trust Domain Extensions',
+                  year: 2023,
+                  era: 'modern',
+                  kind: 'component',
+                  origin: 'USA',
+                  summary:
+                    'Intel hardware that runs whole virtual machines as isolated trust domains which the host’s hypervisor and administrators cannot read. Intel proposed it in May 2021, Linux 5.19 supported it in 2022, and Azure virtual machines offered it from April 2023.',
+                },
+              ],
+            },
+          ],
         },
         {
           id: 'crowdstrike-outage',
@@ -564,6 +758,15 @@ export const security: ComputerDatum = {
           kind: 'concept',
           summary:
             'A test a computer can mark but only a human should pass, used to keep bots out of forms. Distorted text tests appeared in 1997, and Luis von Ahn, Manuel Blum, Nicholas Hopper and John Langford named it in 2003.',
+        },
+        {
+          id: 'differential-privacy',
+          name: 'Differential Privacy',
+          year: 2006,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A mathematical definition of privacy for published statistics: noise sized so the result barely changes whether or not any one person is in the data. Cynthia Dwork, Frank McSherry, Kobbi Nissim and Adam Smith set it out in 2006; Apple used it from iOS 10, and the US Census Bureau for its 2020 census data.',
         },
       ],
     },

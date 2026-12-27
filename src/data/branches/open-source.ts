@@ -254,6 +254,14 @@ export const openSource = group(
             origin: 'USA',
             children: [
               item(
+                'spdx',
+                'SPDX',
+                2011,
+                'modern',
+                'concept',
+                'An open format for listing the components, licenses and copyrights inside a piece of software, a common basis for the software bill of materials. Version 1.0 came out of a Linux Foundation workgroup in August 2011, and version 2.2.1 became the international standard ISO/IEC 5962:2021 in August 2021.',
+              ),
+              item(
                 'zephyr',
                 'Zephyr',
                 2016,
@@ -387,7 +395,19 @@ export const openSource = group(
                 'modern',
                 'component',
                 'HashiCorp’s declarative tool for cloud infrastructure: write down what you want and it works out the changes.',
-                { origin: 'USA' },
+                {
+                  origin: 'USA',
+                  children: [
+                    item(
+                      'opentofu',
+                      'OpenTofu',
+                      2024,
+                      'modern',
+                      'component',
+                      'The open source fork of Terraform, begun as OpenTF in August 2023 after HashiCorp moved Terraform from the MPL to the Business Source License, and renamed OpenTofu that September. The Linux Foundation hosts it, and its first stable release came out on 10 January 2024.',
+                    ),
+                  ],
+                },
               ),
             ],
           },
@@ -482,7 +502,29 @@ export const openSource = group(
                       'modern',
                       'component',
                       'Ian Pratt’s hypervisor from Cambridge, which ran the first Amazon EC2 servers.',
-                      { origin: 'England' },
+                      {
+                        origin: 'England',
+                        children: [
+                          item(
+                            'unikernel',
+                            'Unikernel',
+                            2013,
+                            'modern',
+                            'concept',
+                            'A program linked with only the library operating system code it uses, so that it runs straight on a hypervisor with no separate operating system. MirageOS, written in OCaml with Xen as its first target, released version 1.0 in December 2013.',
+                            { origin: 'England' },
+                          ),
+                        ],
+                      },
+                    ),
+                    item(
+                      'hyper-v',
+                      'Hyper-V',
+                      2008,
+                      'modern',
+                      'component',
+                      'Microsoft’s native hypervisor, codenamed Viridian, which shipped as a beta inside Windows Server 2008 and in final form on 26 June 2008. From Windows 8 on it is an optional part of the Pro and Enterprise editions.',
+                      { origin: 'USA' },
                     ),
                     item(
                       'qemu',

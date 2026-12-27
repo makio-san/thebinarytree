@@ -71,6 +71,16 @@ export const networks: ComputerDatum = {
       facts: ['First four nodes: UCLA, SRI, UCSB, Utah', 'Interface Message Processors as the network layer'],
       children: [
         {
+          id: 'ftp',
+          name: 'File Transfer Protocol',
+          year: 1971,
+          era: 'network',
+          kind: 'network',
+          origin: 'USA',
+          summary:
+            'Abhay Bhushan specified it in RFC 114 in April 1971, which makes it one of the oldest application protocols still in use. It moved to TCP/IP in 1980, and its current form, RFC 959, dates from 1985.',
+        },
+        {
           id: 'project-gutenberg',
           name: 'Project Gutenberg',
           year: 1971,
@@ -251,6 +261,17 @@ export const networks: ComputerDatum = {
               origin: 'USA',
               summary:
                 'A standard way to ask routers, switches and printers how they are doing and to change their settings remotely. Published as RFC 1067 in August 1988, it became the base of network monitoring.',
+              children: [
+                {
+                  id: 'nagios',
+                  name: 'Nagios',
+                  year: 1999,
+                  era: 'network',
+                  kind: 'concept',
+                  summary:
+                    'An open source monitoring system that Ethan Galstad released as NetSaint in March 1999 and renamed in 2002 after a trademark dispute. It checks hosts and services through small plugins and raises an alert when one fails and again when it recovers.',
+                },
+              ],
             },
             {
               id: 'ldap',
@@ -278,6 +299,16 @@ export const networks: ComputerDatum = {
                   kind: 'network',
                   summary:
                     'The Security Assertion Markup Language, an XML standard for an identity provider to tell a service who a user is. SAML 1.0 became an OASIS Standard in November 2002, and version 2.0 in 2005 made it the usual way to sign in to business software in the cloud.',
+                },
+                {
+                  id: 'active-directory',
+                  name: 'Active Directory',
+                  year: 2000,
+                  era: 'modern',
+                  kind: 'network',
+                  origin: 'USA',
+                  summary:
+                    'Microsoft’s directory service for Windows networks, which signs in users and computers and applies policy across a domain. Previewed in 1999 and first shipped with Windows 2000 Server, it is built on LDAP, Kerberos and DNS.',
                 },
               ],
             },
@@ -308,6 +339,17 @@ export const networks: ComputerDatum = {
                   kind: 'component',
                   summary:
                     'An open source message broker written in Erlang that originally implemented AMQP, begun in 2007 by Rabbit Technologies, a joint venture of LShift and CohesiveFT. It later added MQTT and STOMP, and passed through SpringSource, VMware and Pivotal.',
+                  children: [
+                    {
+                      id: 'zeromq',
+                      name: 'ZeroMQ',
+                      year: 2007,
+                      era: 'modern',
+                      kind: 'network',
+                      summary:
+                        'A messaging library with an interface like Berkeley sockets that needs no central broker, the zero in its name. Pieter Hintjens of iMatix started it with Martin Sustrik in 2007, and in 2010 iMatix, the original designer of AMQP, left the AMQP workgroup in its favour.',
+                    },
+                  ],
                 },
               ],
             },
@@ -347,6 +389,25 @@ export const networks: ComputerDatum = {
               kind: 'concept',
               summary:
                 'Rewriting the addresses in packets as they pass a router, so a whole private network can share one public IPv4 address. RFC 1631 called it a short-term solution to address depletion in 1994, and by 2004 it was widespread.',
+            },
+            {
+              id: 'tcpdump',
+              name: 'tcpdump',
+              year: 1988,
+              era: 'network',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A command line packet analyzer written in 1988 at the Lawrence Berkeley Laboratory Network Research Group that prints the packets crossing a network interface. It captures through the libpcap library, filters with BPF expressions and runs on nearly every Unix-like system.',
+            },
+            {
+              id: 'wireshark',
+              name: 'Wireshark',
+              year: 1998,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A free packet analyzer that Gerald Combs announced as Ethereal in July 1998, renamed Wireshark in 2006 over a trademark. It captures traffic and decodes each protocol layer, for troubleshooting and for teaching.',
             },
           ],
         },
@@ -391,6 +452,17 @@ export const networks: ComputerDatum = {
           summary:
             'Robert Metcalfe and David Boggs developed it at Xerox PARC. Rather than preventing collisions it detects them and retries, which turned out to be the practical answer.',
           facts: ['First rate 2.94 Mbit/s', '400 Gbit/s versions exist today'],
+          children: [
+            {
+              id: 'ultra-ethernet',
+              name: 'Ultra Ethernet',
+              year: 2025,
+              era: 'modern',
+              kind: 'network',
+              summary:
+                'An Ethernet based communication stack for AI and supercomputer clusters, bringing modern RDMA to Ethernet and IP as an open, multi vendor specification. The Ultra Ethernet Consortium released version 1.0 on 11 June 2025.',
+            },
+          ],
         },
         {
           id: 'token-ring',
@@ -412,6 +484,15 @@ export const networks: ComputerDatum = {
             'The 802.11 standard made wireless local networking uniform. Laptops and phones being genuinely portable depends on it.',
           children: [
             {
+              id: 'wifi-halow',
+              name: 'Wi-Fi HaLow',
+              year: 2017,
+              era: 'modern',
+              kind: 'network',
+              summary:
+                'IEEE 802.11ah, published in 2017, which runs Wi-Fi in licence exempt bands below 1 GHz for longer range and lower power. It aims at thousands of sensors and meters per access point, the Internet of things ordinary Wi-Fi reaches poorly.',
+            },
+            {
               id: 'wifi-7',
               name: 'Wi-Fi 7',
               year: 2024,
@@ -419,6 +500,15 @@ export const networks: ComputerDatum = {
               kind: 'network',
               summary:
                 'IEEE 802.11be, built upon Wi-Fi 6 and working in the 2.4, 5 and 6 GHz bands. The Wi-Fi Alliance opened its Wi-Fi Certified 7 program on 8 January 2024, after draft based products had reached shops in early 2023.',
+            },
+            {
+              id: 'wpa',
+              name: 'Wi-Fi Protected Access',
+              year: 2003,
+              era: 'modern',
+              kind: 'network',
+              summary:
+                'The Wi-Fi Alliance’s security programs, written after researchers found serious weaknesses in WEP. WPA arrived in 2003 as a stopgap, WPA2 in 2004 as the full IEEE 802.11i standard, and WPA3 was announced in January 2018.',
             },
           ],
         },
@@ -454,6 +544,24 @@ export const networks: ComputerDatum = {
         'Tim Berners-Lee designed HTTP, HTML, and the URL at CERN to link documents. Releasing it royalty free in 1993 is the real reason it spread.',
       facts: ['The first server ran on a NeXT machine', 'Placed in the public domain in 1993'],
       children: [
+        {
+          id: 'shockwave',
+          name: 'Shockwave',
+          year: 1995,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'Multimedia platform that played content made in Director inside a browser plug-in. MacroMind originated it and Macromedia released Shockwave Player around 1995 with Director 4.0; Adobe discontinued it in April 2019.',
+        },
+        {
+          id: 'server-sent-events',
+          name: 'Server-Sent Events',
+          year: 2006,
+          era: 'modern',
+          kind: 'network',
+          summary:
+            'A server keeps one HTTP connection open and pushes a stream of events to the page, which reads them through the EventSource API. Ian Hickson specified it in WHATWG Web Applications 1.0 from 2004, and Opera shipped it first in September 2006.',
+        },
         {
           id: 'wikiwikiweb',
           name: 'WikiWikiWeb',
@@ -596,6 +704,26 @@ export const networks: ComputerDatum = {
               origin: 'USA',
               summary:
                 'Bundling it with Windows took nearly the whole market, and led to a major antitrust case.',
+              children: [
+                  {
+                    id: 'activex',
+                    name: 'ActiveX',
+                    year: 1996,
+                    era: 'modern',
+                    kind: 'concept',
+                    summary:
+                      'Microsoft adapted its COM and OLE component technology in 1996 so compiled controls could be downloaded from the web, and Internet Explorer 3.0 hosted them inside pages. Most controls ran only on x86 Windows, and Edge keeps them only in its Internet Explorer mode.',
+                  },
+                  {
+                    id: 'silverlight',
+                    name: 'Microsoft Silverlight',
+                    year: 2007,
+                    era: 'modern',
+                    kind: 'concept',
+                    summary:
+                      'Microsoft framework for rich internet applications, launched in 2007 and compared with Adobe Flash from the start. It streamed NBC coverage of the 2008 Beijing Olympics, and support on Internet Explorer 11, its last browser, ended on 12 October 2021.',
+                  },
+              ],
             },
           ],
         },
@@ -725,6 +853,26 @@ export const networks: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A way to let one site act on your account at another without handing over your password. It began at Twitter in November 2006, OAuth Core 1.0 came out in October 2007, and OAuth 2.0 became RFC 6749 in 2012.',
+            },
+            {
+              id: 'spdy',
+              name: 'SPDY',
+              year: 2009,
+              era: 'modern',
+              kind: 'network',
+              origin: 'USA',
+              summary:
+                'Google’s experimental web protocol, announced in November 2009 and shipped in Chrome 6 in 2010, which cut page load times with compression, multiplexing and prioritization. It became the starting point for HTTP/2 and was retired once that was standardized.',
+            },
+            {
+              id: 'varnish-cache',
+              name: 'Varnish Cache',
+              year: 2006,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'Norway',
+              summary:
+                'A reverse caching proxy built only to speed up HTTP, started for the website of the Norwegian newspaper Verdens Gang with Poul-Henning Kamp as architect, and released as 1.0 in 2006. It has since been renamed Vinyl Cache.',
             },
           ],
         },
@@ -870,6 +1018,16 @@ export const networks: ComputerDatum = {
       summary: 'Computation moving off your own machine and onto rented ones.',
       children: [
         {
+          id: 'bitnet',
+          name: 'BITNET',
+          year: 1981,
+          era: 'network',
+          kind: 'network',
+          origin: 'USA',
+          summary:
+            'A cooperative university network founded in 1981 by Ira Fuchs at CUNY and Greydon Freeman at Yale, whose first link joined the two. It brought email and file transfer to thousands of academics outside the ARPANET.',
+        },
+        {
           id: 'usenet',
           name: 'Usenet',
           year: 1980,
@@ -890,6 +1048,16 @@ export const networks: ComputerDatum = {
             'Bulletin boards running on a single machine, reached by dialling in. Online life before the internet.',
           children: [
             {
+              id: 'fidonet',
+              name: 'FidoNet',
+              year: 1984,
+              era: 'network',
+              kind: 'network',
+              origin: 'USA',
+              summary:
+                'A store and forward network that passed mail and forum messages between bulletin board systems over phone lines. Tom Jennings released the first FidoNet software in June 1984, and almost every BBS package came to support it.',
+            },
+            {
               id: 'irc',
               name: 'Internet Relay Chat (IRC)',
               year: 1988,
@@ -898,6 +1066,15 @@ export const networks: ComputerDatum = {
               origin: 'Finland',
               summary:
                 'A text chat system built around channels, written at the University of Oulu in August 1988 to replace a chat program on a bulletin board system. It spread to other Finnish and then American universities.',
+            },
+            {
+              id: 'discourse',
+              name: 'Discourse',
+              year: 2014,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'Open source forum software founded by Jeff Atwood, Robin Ward and Sam Saffron, released on 26 August 2014. It runs on Ruby on Rails and PostgreSQL under the GPL.',
             },
           ],
         },

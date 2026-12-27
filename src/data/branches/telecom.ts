@@ -124,6 +124,15 @@ export const telecom = group(
                   origin: 'USA',
                   children: [
                     item(
+                      'radius',
+                      'RADIUS',
+                      1991,
+                      'network',
+                      'network',
+                      'A protocol for central authentication and accounting of users who dial in to a network, built by Livingston Enterprises in 1991 and later standardised by the IETF. It is still the usual back end for 802.1X.',
+                      { origin: 'USA' },
+                    ),
+                    item(
                       'docsis',
                       'DOCSIS',
                       1997,
@@ -283,7 +292,31 @@ export const telecom = group(
                 'tube',
                 'concept',
                 'Hedy Lamarr and George Antheil patented a way to switch frequencies to resist jamming. Spread spectrum later sits underneath Wi-Fi, Bluetooth and CDMA.',
-                { origin: 'USA' },
+                {
+                  origin: 'USA',
+                  children: [
+                    item(
+                      'lorawan',
+                      'LoRaWAN',
+                      2015,
+                      'modern',
+                      'network',
+                      'A low power, long range network for sensors that send small amounts of data over many kilometres, built on the LoRa chirp spread spectrum radio from Cycleo, which Semtech bought in 2012. The LoRa Alliance has managed the standard since 2015.',
+                      {
+                        children: [
+                          item(
+                            'meshtastic',
+                            'Meshtastic',
+                            2020,
+                            'modern',
+                            'network',
+                            'A mesh network for text messages and data over LoRa radios, where each node rebroadcasts what it hears to extend the range. Kevin Hester started it in early 2020 for hobbies far from any internet connection.',
+                          ),
+                        ],
+                      },
+                    ),
+                  ],
+                },
               ),
             ],
           },
@@ -494,7 +527,27 @@ export const telecom = group(
                                         'modern',
                                         'network',
                                         'The fifth generation, with commercial launches in 2019, adds high bandwidth bands and much lower latency.',
-                                        { origin: 'South Korea / USA' },
+                                        {
+                                          origin: 'South Korea / USA',
+                                          children: [
+                                            item(
+                                              'open-ran',
+                                              'Open RAN',
+                                              2018,
+                                              'modern',
+                                              'concept',
+                                              'Splits the mobile radio network into parts with open interfaces, so operators can mix vendors and run the software on ordinary servers. The O-RAN Alliance that leads it was founded in 2018 by AT&T, China Mobile, Deutsche Telekom, NTT Docomo and Orange.',
+                                            ),
+                                          ],
+                                        },
+                                      ),
+                                      item(
+                                        'nb-iot',
+                                        'Narrowband IoT',
+                                        2016,
+                                        'modern',
+                                        'network',
+                                        'A 3GPP standard for low power devices that uses a single 200 kHz slice of LTE, aimed at meters and sensors deep indoors that must run for years on a battery. The specification was frozen in Release 13 in June 2016.',
                                       ),
                                     ],
                                   },
@@ -655,6 +708,14 @@ export const telecom = group(
             origin: 'USA',
             children: [
               item(
+                'flipper-zero',
+                'Flipper Zero',
+                2020,
+                'modern',
+                'device',
+                'A pocket tool that reads, copies and emulates RFID and NFC tags, radio remotes and infrared, launched on Kickstarter in August 2020 where it raised $4.8 million. Its uses for car theft and card skimming led Amazon to stop selling it and Canada to propose a ban it later narrowed.',
+              ),
+              item(
                 'nfc',
                 'NFC',
                 2002,
@@ -688,12 +749,33 @@ export const telecom = group(
           'A low power mesh network for sensors and switches, built on IEEE 802.15.4.',
         ),
         item(
+          'thread-protocol',
+          'Thread',
+          2014,
+          'modern',
+          'network',
+          'A low power mesh network that carries IPv6 over IEEE 802.15.4 radios, so every sensor or bulb has its own address. Nest Labs began it around 2011 for its own products and opened it in July 2014 through the Thread Group with ARM, Samsung and others; it is now the usual transport for Matter.',
+          { origin: 'USA' },
+        ),
+        item(
           'bluetooth-le',
           'Bluetooth Low Energy',
           2010,
           'modern',
           'network',
           'Bluetooth 4.0 added a low energy mode that lets a sensor run for months on a coin cell.',
+          {
+            children: [
+              item(
+                'le-audio',
+                'LE Audio',
+                2022,
+                'modern',
+                'network',
+                'The second generation of Bluetooth audio, carried over Bluetooth Low Energy with the LC3 codec, hearing aid support and Auracast broadcast, which lets one source send sound to any number of listeners. The Bluetooth SIG completed the specifications on 12 July 2022.',
+              ),
+            ],
+          },
         ),
         item(
           'matter',
@@ -702,6 +784,24 @@ export const telecom = group(
           'modern',
           'network',
           'A common smart home standard from Apple, Google, Amazon and others, aimed at ending the era of incompatible hubs.',
+        ),
+        item(
+          'z-wave',
+          'Z-Wave',
+          1999,
+          'modern',
+          'network',
+          'A low energy mesh radio for home automation, developed by the Copenhagen company Zensys in 1999 and run below 1 GHz. Its alliance counted over 4,500 interoperable products by 2026, and it had become a fully open standard by 2025.',
+          { origin: 'Denmark' },
+        ),
+        item(
+          'ultra-wideband',
+          'Ultra-wideband',
+          2002,
+          'modern',
+          'network',
+          'Radio that spreads very short pulses over at least 500 MHz of spectrum at very low power. The FCC allowed unlicensed use from 3.1 to 10.6 GHz on 14 February 2002, and it reached phones with the iPhone 11 in September 2019 for precise locating, item trackers and car keys.',
+          { origin: 'USA' },
         ),
       ],
     ),

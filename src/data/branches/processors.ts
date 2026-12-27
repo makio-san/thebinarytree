@@ -16,6 +16,16 @@ export const processors: ComputerDatum = {
     'Tube to transistor, transistor to chip. Descent is literal on this branch: an instruction set really is inherited.',
   children: [
     {
+      id: 'vliw',
+      name: 'Very Long Instruction Word',
+      year: 1987,
+      era: 'micro',
+      kind: 'concept',
+      origin: 'USA',
+      summary:
+        'Let the compiler, not the hardware, pack operations that can run in parallel into one wide instruction. Josh Fisher worked it out at Yale in the early 1980s, and his company Multiflow shipped the first TRACE machines in 1987.',
+    },
+    {
       id: 'components',
       name: 'Basic Components',
       era: 'transistor',
@@ -81,6 +91,28 @@ export const processors: ComputerDatum = {
                       origin: 'South Korea',
                       summary:
                         'The gate wraps the channel on every side, using stacked nanosheets instead of a single fin. Samsung started initial production of its 3 nm node with it, under the name MBCFET, in June 2022.',
+                      children: [
+                        {
+                          id: 'intel-18a',
+                          name: 'Intel 18A',
+                          year: 2025,
+                          era: 'modern',
+                          kind: 'component',
+                          origin: 'USA',
+                          summary:
+                            'Intel’s 1.8 nm class process, which pairs its RibbonFET gate all around transistors with PowerVia, power delivered from the back of the wafer so the front is left for signals. It entered high volume manufacturing in late 2025, and Panther Lake laptop chips, launched in January 2026, were its first product.',
+                        },
+                        {
+                          id: 'backside-power-delivery',
+                          name: 'Backside Power Delivery',
+                          year: 2026,
+                          era: 'modern',
+                          kind: 'component',
+                          origin: 'USA',
+                          summary:
+                            'Moving a chip’s power wiring to the back of the wafer so the front carries only signals, which cuts power loss and leaves room for denser, faster logic. Intel shipped it first as PowerVia on its 18A process, in the Panther Lake laptop chips launched in January 2026; TSMC and Samsung plan their own later.',
+                        },
+                      ],
                     },
                   ],
                 },
@@ -96,6 +128,28 @@ export const processors: ComputerDatum = {
           kind: 'component',
           summary:
             'Bits held in the magnetisation of small ferrite rings. Main memory for twenty years, and it survives a power cut.',
+          children: [
+            {
+              id: 'mram',
+              name: 'Magnetoresistive RAM',
+              year: 2006,
+              era: 'modern',
+              kind: 'component',
+              origin: 'USA',
+              summary:
+                'Memory that keeps bits in magnetic domains, so it holds data without power and still reads and writes like RAM. Freescale began selling the first commercial chip, 4 Mbit at about 25 dollars, in July 2006.',
+            },
+          ],
+        },
+        {
+          id: 'memristor',
+          name: 'Memristor',
+          year: 1971,
+          era: 'theory',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'Leon Chua argued in 1971 that a fourth basic circuit element belonged beside the resistor, capacitor and inductor, one whose resistance depends on the charge that has passed through it. Devices with memristive behaviour have been built since, but an ideal memristor has yet to be shown.',
         },
         {
           id: 'integrated-circuit',
@@ -136,6 +190,18 @@ export const processors: ComputerDatum = {
               kind: 'concept',
               summary:
                 'Chip patterning with 13.5 nm extreme ultraviolet light, in high volume manufacturing from 2019. As of 2025 ASML is the only company selling the machines, which leading 5 nm and 3 nm chips depend on.',
+              children: [
+                {
+                  id: 'high-na-euv',
+                  name: 'High-NA EUV',
+                  year: 2023,
+                  era: 'modern',
+                  kind: 'concept',
+                  origin: 'Netherlands',
+                  summary:
+                    'EUV lithography with a numerical aperture of 0.55 instead of 0.33, using bigger mirrors so that finer features print in one exposure. After a decade of work ASML shipped the first modules of the first machine, the TWINSCAN EXE:5000, to Intel in December 2023.',
+                },
+              ],
             },
             {
               id: 'tsmc',
@@ -159,6 +225,34 @@ export const processors: ComputerDatum = {
           summary:
             'Memory that keeps each bit as a charge on a capacitor and must refresh it. Robert Dennard invented the one transistor cell at IBM in 1966; the first commercial DRAM, Intel’s 1103 of October 1970, still used a three transistor cell from Honeywell. It replaced core memory in many machines and is still main memory today.',
           children: [
+            {
+              id: 'lpddr',
+              name: 'LPDDR',
+              year: 2006,
+              era: 'mobile',
+              kind: 'component',
+              summary:
+                'Low power DDR memory for phones, tablets and thin laptops, usually soldered beside the processor rather than fitted in modules. The first version came in 2006 and went into the iPhone 3GS and the first iPad; JEDEC published LPDDR2 in 2009.',
+            },
+            {
+              id: 'gddr-sdram',
+              name: 'GDDR SDRAM',
+              year: 1998,
+              era: 'micro',
+              kind: 'component',
+              origin: 'South Korea',
+              summary:
+                'Double data rate memory built for graphics chips, where bandwidth matters more than anything else. Samsung introduced it as a 16 Mbit DDR SGRAM chip in 1998, and generations up to GDDR7 have sat beside graphics processors since.',
+            },
+            {
+              id: 'ddr5',
+              name: 'DDR5 SDRAM',
+              year: 2020,
+              era: 'modern',
+              kind: 'component',
+              summary:
+                'The fifth generation of double data rate memory, meant to double the bandwidth of DDR4 at lower power, with modules of up to 512 GB. JEDEC released the standard on 14 July 2020.',
+            },
             {
               id: 'high-bandwidth-memory',
               name: 'High Bandwidth Memory',
@@ -189,6 +283,16 @@ export const processors: ComputerDatum = {
           summary:
             'Fujio Masuoka invented it at Toshiba in 1980, and he and his colleagues presented NOR flash in 1984 and NAND flash in 1987. The basis of the phone and the SSD.',
           children: [
+            {
+              id: 'compactflash',
+              name: 'CompactFlash',
+              year: 1994,
+              era: 'personal',
+              kind: 'component',
+              origin: 'USA',
+              summary:
+                'SanDisk’s flash memory card of 1994, built on a small version of the 16 bit PCMCIA interface. It became one of the most successful early memory card formats, and CFexpress has since replaced it in high end cameras.',
+            },
             {
               id: 'xpoint-3d',
               name: '3D XPoint',
@@ -238,6 +342,16 @@ export const processors: ComputerDatum = {
       kind: 'group',
       summary: 'Four decades of unbroken backwards compatibility.',
       children: [
+        {
+          id: 'transmeta-crusoe',
+          name: 'Transmeta Crusoe',
+          year: 2000,
+          era: 'modern',
+          kind: 'processor',
+          origin: 'USA',
+          summary:
+            'An x86 compatible processor whose hardware was a VLIW core, with Code Morphing Software translating x86 instructions on the fly. The simpler hardware drew less power than other x86 chips at the same clock.',
+        },
         {
           id: 'intel-4004',
           name: 'Intel 4004',
@@ -568,6 +682,16 @@ export const processors: ComputerDatum = {
         'Shrink the instruction set and trust the compiler. Simple instructions, fixed length, deep pipelines.',
       children: [
         {
+          id: 'pa-risc',
+          name: 'PA-RISC',
+          year: 1986,
+          era: 'micro',
+          kind: 'processor',
+          origin: 'USA',
+          summary:
+            'Hewlett-Packard’s RISC architecture, launched on 26 February 1986 in the HP 3000 Series 930 and HP 9000 Model 840. Itanium, designed with Intel, succeeded it.',
+        },
+        {
           id: 'ibm-801',
           name: 'IBM 801',
           year: 1980,
@@ -742,6 +866,18 @@ export const processors: ComputerDatum = {
                               kind: 'processor',
                               summary:
                                 'Qualcomm’s systems on chip, produced from November 2007, with an ARM based CPU, an Adreno GPU, signal processors and often a cellular modem in one package. The first ones used Scorpion, a core Qualcomm designed itself, and later ones mix licensed ARM cores with in house ones.',
+                              children: [
+                                {
+                                  id: 'qualcomm-oryon',
+                                  name: 'Qualcomm Oryon',
+                                  year: 2024,
+                                  era: 'modern',
+                                  kind: 'processor',
+                                  origin: 'USA',
+                                  summary:
+                                    'Qualcomm’s own Arm CPU cores, begun in 2021 when it bought the start-up NuVia and first released in June 2024 in the Snapdragon X laptop chips. They are its first custom core design for phone chips since the original Kryo.',
+                                },
+                              ],
                             },
                             {
                               id: 'arm-neoverse',
@@ -783,6 +919,15 @@ export const processors: ComputerDatum = {
           summary:
             'A royalty free, open instruction set that started at Berkeley. Spreading fast because you can design a processor without paying for a licence.',
           children: [
+            {
+              id: 'rva23',
+              name: 'RVA23 Profile',
+              year: 2024,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'The RISC-V profile that fixes which extensions a general purpose application processor must have, with the vector and hypervisor extensions mandatory so operating systems have one target. RISC-V International ratified it on 21 October 2024, and Google made it the baseline for Android on RISC-V.',
+            },
             {
               id: 'risc-v-vector',
               name: 'RISC-V Vector Extension',
@@ -842,6 +987,16 @@ export const processors: ComputerDatum = {
                   summary:
                     'AMD’s return to the high end after years of retreat, in Ryzen from March 2017 and Epyc servers from June 2017. From Zen 2 in 2019 the processors were built from chiplets, which made high core counts cheap.',
                   children: [
+                    {
+                      id: 'amd-instinct-mi300a',
+                      name: 'AMD Instinct MI300A',
+                      year: 2023,
+                      era: 'modern',
+                      kind: 'processor',
+                      origin: 'USA',
+                      summary:
+                        'AMD’s first data center APU, announced on 6 December 2023, with 24 Zen 4 CPU cores, CDNA 3 GPU cores and 128 GB of HBM3 in one 3D stacked package. It is the chip El Capitan at Lawrence Livermore is built on.',
+                    },
                     {
                       id: 'amd-zen-6',
                       name: 'AMD Zen 6',

@@ -207,7 +207,7 @@ export const robotics = group(
                       2000,
                       'modern',
                       'machine',
-                      'Honda’s humanoid walked, ran and climbed stairs. It was the public face of robotics until it retired in 2018.',
+                      'Honda’s humanoid walked, ran and climbed stairs. It was the public face of robotics for two decades; Honda stopped developing it in 2018 and retired it in 2022.',
                       { origin: 'Japan' },
                     ),
                   ],
@@ -261,6 +261,15 @@ export const robotics = group(
           { origin: 'USA' },
         ),
         item(
+          'openpilot',
+          'openpilot',
+          2016,
+          'modern',
+          'concept',
+          'Open source driver assistance from comma.ai that runs on a small add-on device and takes over steering and speed on ordinary cars. The code was opened on 30 November 2016, and version 1.0, ten years after the first alpha, drives steering, gas and brakes from one model learned end to end from human driving.',
+          { origin: 'USA' },
+        ),
+        item(
           'roomba',
           'Roomba',
           2002,
@@ -294,7 +303,7 @@ export const robotics = group(
                 2004,
                 'modern',
                 'machine',
-                'Two rovers designed to last ninety days. Opportunity worked until 2018.',
+                'Two rovers designed to last ninety Martian days. Spirit worked until 2010 and Opportunity until 2018.',
                 {
                   origin: 'USA',
                   children: [

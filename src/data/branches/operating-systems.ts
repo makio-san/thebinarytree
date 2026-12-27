@@ -106,6 +106,36 @@ export const operatingSystems: ComputerDatum = {
           facts: ['Rewritten in C in 1973, making it portable', 'Pipes, a shell, a hierarchical file system'],
           children: [
             {
+              id: 'x-window-system',
+              name: 'X Window System',
+              year: 1984,
+              era: 'personal',
+              kind: 'os',
+              origin: 'USA',
+              summary:
+                "A network transparent windowing system from MIT's Project Athena, grown out of Stanford's W. The protocol has been at version 11 since September 1987, which is why most people call it X11.",
+            },
+            {
+              id: 'gnu-screen',
+              name: 'GNU Screen',
+              year: 1987,
+              era: 'network',
+              kind: 'component',
+              summary:
+                'A terminal multiplexer by Oliver Laumann and Carsten Bormann, released in 1987. It runs several login sessions inside one terminal window and lets a user detach and reattach them, so a remote process keeps running after the connection drops.',
+              children: [
+                {
+                  id: 'tmux',
+                  name: 'tmux',
+                  year: 2007,
+                  era: 'modern',
+                  kind: 'component',
+                  summary:
+                    'Nicholas Marriott’s terminal multiplexer, first released on 20 November 2007. It covers most of what GNU Screen does with its own keybindings, and it ships in the OpenBSD base system.',
+                },
+              ],
+            },
+            {
               id: 'research-unix-v6',
               name: 'Research Unix V6',
               year: 1975,
@@ -175,6 +205,17 @@ export const operatingSystems: ComputerDatum = {
                           kind: 'os',
                           summary:
                             'The open source BSD known for stability and network throughput. Netflix serves its content from it.',
+                          children: [
+                            {
+                              id: 'dragonfly-bsd',
+                              name: 'DragonFly BSD',
+                              year: 2003,
+                              era: 'modern',
+                              kind: 'os',
+                              summary:
+                                'Matthew Dillon’s fork of FreeBSD 4.8, announced on 16 July 2003 because he expected FreeBSD 5’s approach to threading and multiprocessing to perform poorly. The two projects still share bug fixes and drivers. Version 1.0 came out on 12 July 2004.',
+                            },
+                          ],
                         },
                         {
                           id: 'netbsd',
@@ -215,6 +256,15 @@ export const operatingSystems: ComputerDatum = {
                             'Sun’s move to a System V base. ZFS, DTrace, and container-like zones came from here.',
                           children: [
                             {
+                              id: 'illumos',
+                              name: 'illumos',
+                              year: 2010,
+                              era: 'modern',
+                              kind: 'os',
+                              summary:
+                                'The open source continuation of OpenSolaris, developed since 2010 after Oracle discontinued it. Its kernel, drivers and libraries are the base for several distributions, much as the Linux kernel is for Linux distributions.',
+                            },
+                            {
                               id: 'zfs',
                               name: 'ZFS',
                               year: 2005,
@@ -232,10 +282,30 @@ export const operatingSystems: ComputerDatum = {
                                   kind: 'concept',
                                   summary:
                                     'A copy-on-write file system and volume manager in one, created by Chris Mason in 2007 to give Linux pooling, snapshots and integrity checking. Its on-disk format was declared stable in Linux 3.13 in November 2013.',
+                                  children: [
+                                    {
+                                      id: 'bcachefs',
+                                      name: 'Bcachefs',
+                                      year: 2015,
+                                      era: 'modern',
+                                      kind: 'concept',
+                                      summary:
+                                        'A copy-on-write Linux file system grown out of the bcache block cache and announced in 2015 to compete with ZFS and Btrfs. It entered the kernel in Linux 6.7 in 2024, was taken out again from 6.18 after repeated breaches of kernel development rules, and now ships as an external module.',
+                                    },
+                                  ],
                                 },
                               ],
                             },
                           ],
+                        },
+                        {
+                          id: 'strace',
+                          name: 'strace',
+                          year: 1991,
+                          era: 'network',
+                          kind: 'concept',
+                          summary:
+                            'A utility that shows every system call and signal a running program makes, written for SunOS by Paul Kranenburg in 1991 and published early in 1992. It now lives on Linux, built on the kernel’s ptrace facility.',
                         },
                       ],
                     },
@@ -317,6 +387,25 @@ export const operatingSystems: ComputerDatum = {
                             },
                           ],
                         },
+                        {
+                          id: 'xcode',
+                          name: 'Xcode',
+                          year: 2003,
+                          era: 'modern',
+                          kind: 'concept',
+                          origin: 'USA',
+                          summary:
+                            'Apple’s development environment for macOS, iOS and its other platforms, first released in late 2003. It grew out of Project Builder and Interface Builder, tools Apple inherited from NeXT.',
+                        },
+                        {
+                          id: 'interface-builder',
+                          name: 'Interface Builder',
+                          year: 1988,
+                          era: 'personal',
+                          kind: 'concept',
+                          summary:
+                            'A tool for laying out an application’s windows, menus and buttons with the mouse and wiring them to code. Jean-Marie Hullot first wrote it at Inria as SOS Interface and showed it at MacWorld Expo in January 1987; by 1988 it was part of NeXTSTEP 0.8, and Xcode 4 absorbed it.',
+                        },
                       ],
                     },
                   ],
@@ -342,6 +431,15 @@ export const operatingSystems: ComputerDatum = {
                     'Andrew Tanenbaum’s small Unix-like system, shipped with his textbook. Because the source was readable, it inspired a student.',
                   children: [
                     {
+                      id: 'redox-os',
+                      name: 'Redox',
+                      year: 2015,
+                      era: 'modern',
+                      kind: 'os',
+                      summary:
+                        'A Unix-like microkernel operating system written in Rust, first published on GitHub by Jeremy Soller on 20 April 2015. It draws on seL4, MINIX, Plan 9, BSD and Linux, and is still pre-stable.',
+                    },
+                    {
                       id: 'linux',
                       name: 'Linux',
                       year: 1991,
@@ -355,6 +453,53 @@ export const operatingSystems: ComputerDatum = {
                         'Most internet servers run Linux today',
                       ],
                       children: [
+                        {
+                          id: 'preempt-rt',
+                          name: 'PREEMPT_RT',
+                          year: 2005,
+                          era: 'modern',
+                          kind: 'component',
+                          summary:
+                            'Patches that make almost all of the Linux kernel preemptible, so it can meet hard real-time deadlines in machines and robots. Developed out of tree since 2005, they were fully merged in September 2024, and Linux 6.12 was the first release with real-time support built in.',
+                        },
+                        {
+                          id: 'sailfish-os',
+                          name: 'Sailfish OS',
+                          year: 2013,
+                          era: 'mobile',
+                          kind: 'os',
+                          origin: 'Finland',
+                          summary:
+                            'Jolla’s Linux based phone system, first shipped on the Jolla Phone in 2013, with a proprietary layer that runs Android apps. Jolla kept updating that phone until 2020 and put the system on a new Jolla Phone in 2026.',
+                        },
+                        {
+                          id: 'selinux',
+                          name: 'SELinux',
+                          year: 2000,
+                          era: 'modern',
+                          kind: 'component',
+                          origin: 'USA',
+                          summary:
+                            'A Linux kernel security module for mandatory access control, released on 22 December 2000 and credited to the NSA and Red Hat, with roots in earlier NSA research. It keeps the enforcement of security decisions separate from the policy itself, and many distributions include it.',
+                        },
+                        {
+                          id: 'wine',
+                          name: 'Wine',
+                          year: 1993,
+                          era: 'personal',
+                          kind: 'component',
+                          summary:
+                            'A compatibility layer that runs Windows programs on Linux, macOS and FreeBSD by reimplementing the Windows interfaces rather than emulating a machine. Bob Amstadt and Eric Youngdale started it in 1993, and Alexandre Julliard has led it since 1994.',
+                        },
+                        {
+                          id: 'asahi-linux',
+                          name: 'Asahi Linux',
+                          year: 2021,
+                          era: 'modern',
+                          kind: 'os',
+                          summary:
+                            'A port of Linux to Apple silicon Macs, made by reverse engineering chips Apple does not document. Hector Martin announced it in December 2020 and began work in January 2021, the first alpha installer came in March 2022, and Fedora Asahi Remix became its flagship system in 2023.',
+                        },
                         {
                           id: 'rpm',
                           name: 'RPM Package Manager',
@@ -392,6 +537,15 @@ export const operatingSystems: ComputerDatum = {
                             'Community governed and known for its package manager. The ancestor of hundreds of distributions.',
                           children: [
                             {
+                              id: 'reproducible-builds',
+                              name: 'Reproducible Builds',
+                              year: 2013,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'Building software so that the same source always gives bit for bit identical binaries, which lets anyone check a binary against its published source. GNU tried it in the early 1990s; Tor adopted it in 2013, Debian began across its whole archive that July, and by July 2017 over 90 percent of its packages built reproducibly.',
+                            },
+                            {
                               id: 'ubuntu',
                               name: 'Ubuntu',
                               year: 2004,
@@ -419,6 +573,18 @@ export const operatingSystems: ComputerDatum = {
                           kind: 'os',
                           summary:
                             'The company and distribution that established the commercially supported Linux model. RHEL, Fedora, and CentOS are from this line.',
+                          children: [
+                            {
+                              id: 'fedora-linux',
+                              name: 'Fedora Linux',
+                              year: 2003,
+                              era: 'modern',
+                              kind: 'os',
+                              origin: 'USA',
+                              summary:
+                                'The Fedora Project’s distribution, first released as Fedora Core 1 on 4 November 2003 to continue Red Hat Linux. It aims to ship new open source technology early and is now the upstream of CentOS Stream and Red Hat Enterprise Linux.',
+                            },
+                          ],
                         },
                         {
                           id: 'android',
@@ -430,6 +596,36 @@ export const operatingSystems: ComputerDatum = {
                             'A mobile system on the Linux kernel, and now the most used operating system in the world.',
                           facts: ['First device: HTC Dream, 2008'],
                           children: [
+                              {
+                                id: 'wear-os',
+                                name: 'Wear OS',
+                                year: 2014,
+                                era: 'mobile',
+                                kind: 'os',
+                                origin: 'USA',
+                                summary:
+                                  'Google’s Android for smartwatches, announced as Android Wear in March 2014 and renamed in 2018. Samsung’s switch back to it from Tizen in 2021 made Samsung its largest seller.',
+                              },
+                              {
+                                id: 'dalvik',
+                                name: 'Dalvik',
+                                year: 2008,
+                                era: 'mobile',
+                                kind: 'concept',
+                                summary:
+                                  'The process virtual machine that ran Android apps up to Android 4.4, executing Java bytecode translated into compact .dex files. Dan Bornstein wrote it for devices with little memory and named it after a fishing village in Iceland; it was open sourced with Android in 2008.',
+                                children: [
+                                  {
+                                    id: 'android-runtime',
+                                    name: 'Android Runtime',
+                                    year: 2013,
+                                    era: 'mobile',
+                                    kind: 'concept',
+                                    summary:
+                                      'Replaced Dalvik, compiling the performance critical parts of an app to native code ahead of time at install. It arrived as a preview in Android 4.4 KitKat, unveiled in September 2013, and became the only runtime in Android 5.0 Lollipop.',
+                                  },
+                                ],
+                              },
                             {
                               id: 'flutter',
                               name: 'Flutter',
@@ -459,6 +655,17 @@ export const operatingSystems: ComputerDatum = {
                           kind: 'concept',
                           summary:
                             'Small programs, checked by a verifier, that run inside the Linux kernel without kernel modules, first exposed through the bpf system call in Linux 3.18. It now underpins networking, tracing and security tools across the cloud.',
+                          children: [
+                            {
+                              id: 'sched-ext',
+                              name: 'sched_ext',
+                              year: 2024,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'A Linux scheduler class whose CPU scheduling policy is written as BPF programs and loaded at run time, so the kernel no longer has one scheduler for everything. Tejun Heo and David Vernet wrote it, and it was merged for Linux 6.12, released in November 2024.',
+                            },
+                          ],
                         },
                         {
                           id: 'wayland',
@@ -526,6 +733,24 @@ export const operatingSystems: ComputerDatum = {
                             'Google’s operating system with the Chrome browser as its main interface, derived from ChromiumOS and through it from Gentoo Linux. Announced in July 2009, it first shipped on Chromebooks on 15 June 2011.',
                         },
                         {
+                          id: 'tizen',
+                          name: 'Tizen',
+                          year: 2012,
+                          era: 'modern',
+                          kind: 'os',
+                          summary:
+                            'A Linux based operating system from Samsung and the Linux Foundation, conceived as the successor to MeeGo and first released in April 2012. Samsung used it mainly on smart TVs and, until 2021, on its watches.',
+                        },
+                        {
+                          id: 'nix',
+                          name: 'Nix',
+                          year: 2003,
+                          era: 'modern',
+                          kind: 'concept',
+                          summary:
+                            'Eelco Dolstra’s package manager from 2003, with its own functional programming language for configuring Unix and Unix-like systems.',
+                        },
+                        {
                           id: 'webos',
                           name: 'webOS',
                           year: 2009,
@@ -579,6 +804,15 @@ export const operatingSystems: ComputerDatum = {
                           kind: 'concept',
                           summary:
                             'The project to let kernel code be written in Rust as well as C. Announced in 2020 and merged by Torvalds in October 2022, it shipped its first Rust drivers in Linux 6.8 and stopped being experimental in December 2025.',
+                        },
+                        {
+                          id: 'openwrt',
+                          name: 'OpenWrt',
+                          year: 2004,
+                          era: 'modern',
+                          kind: 'os',
+                          summary:
+                            'A Linux distribution for home routers and other embedded devices, built from Linux, musl and BusyBox. It began in 2004 from the GPL code Linksys had to publish for its WRT54G routers; core developers forked it as LEDE in May 2016, and the two merged back under the OpenWrt name, announced in January 2018.',
                         },
                       ],
                     },
@@ -719,6 +953,15 @@ export const operatingSystems: ComputerDatum = {
               kind: 'concept',
               summary:
                 'The first Unix text formatter, a descendant of RUNOFF from CTSS and Multics. Ken Thompson brought it to Unix around 1970 and again to the PDP-11 in 1971; it printed the manuals of the first Unix versions and led to nroff and troff.',
+            },
+            {
+              id: 'cups',
+              name: 'CUPS',
+              year: 1999,
+              era: 'modern',
+              kind: 'os',
+              summary:
+                'A printing system for Unix-like operating systems, first called the Common UNIX Printing System and now the default on most Linux distributions. Michael Sweet began it in 1997 and the first public betas came out in 1999, built on the Internet Printing Protocol after LPD proved too limited; Apple made it the printing system of Mac OS X 10.2 in 2002 and bought the code in 2007.',
             },
           ],
         },
@@ -905,6 +1148,16 @@ export const operatingSystems: ComputerDatum = {
                   ],
                 },
               ],
+            },
+            {
+              id: 'win32',
+              name: 'Win32 API',
+              year: 1993,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'The 32 bit Windows API, the interface through which almost every Windows program reaches the operating system. It arrived with Windows NT 3.1, but most software only moved to it with Windows 95.',
             },
             {
               id: 'reactos',

@@ -420,6 +420,18 @@ export const foundations: ComputerDatum = {
                   origin: 'USA',
                   summary:
                     'Low-density parity-check codes, which Robert Gallager devised in his 1960 doctoral dissertation at MIT. They were ignored for decades because decoding was too costly, came back in the mid 1990s, and are now used from wireless links to flash storage.',
+                  children: [
+                    {
+                      id: 'polar-codes',
+                      name: 'Polar Codes',
+                      year: 2008,
+                      era: 'modern',
+                      kind: 'concept',
+                      origin: 'Turkey',
+                      summary:
+                        'Erdal Arıkan’s codes, posted in July 2008, were the first with an explicit construction proven to reach channel capacity. Copies of a channel are combined until each virtual channel is either very reliable or very noisy, and data goes on the reliable ones. In November 2016 3GPP chose them for the 5G control channels, next to LDPC for data.',
+                    },
+                  ],
                 },
                 {
                   id: 'turbo-code',
@@ -431,6 +443,16 @@ export const foundations: ComputerDatum = {
                   summary:
                     'Error correcting codes that were the first practical ones to come close to the Shannon limit. The patent was filed in 1991 with Claude Berrou as sole inventor, the paper by Berrou, Alain Glavieux and Punya Thitimajshima followed in 1993, and 3G and 4G mobile networks use them.',
                 },
+                {
+                  id: 'cyclic-redundancy-check',
+                  name: 'Cyclic Redundancy Check',
+                  year: 1961,
+                  era: 'theory',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'An error detecting code that attaches the remainder of a polynomial division to a block of data, so the receiver can tell when bits were changed. W. Wesley Peterson published it in January 1961. CRCs guard Ethernet frames, disks and network links, and Intel added a CRC32 instruction to x86 with SSE4.2 in 2008.',
+                },
               ],
             },
             {
@@ -441,6 +463,16 @@ export const foundations: ComputerDatum = {
               kind: 'concept',
               summary:
                 'The information in a string measured as the length of the shortest program that prints it. Andrey Kolmogorov first published on it in 1963, it also carries the names of Ray Solomonoff and Gregory Chaitin, and no single program can compute it exactly for infinitely many strings.',
+            },
+            {
+              id: 'viterbi-algorithm',
+              name: 'Viterbi Algorithm',
+              year: 1967,
+              era: 'theory',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A dynamic programming method that finds the most likely sequence of hidden states behind a series of observations. Andrew Viterbi proposed it in 1967 to decode convolutional codes, and it went on to run inside GSM and CDMA phones, modems, deep space links and speech recognisers.',
             },
           ],
         },
@@ -486,6 +518,16 @@ export const foundations: ComputerDatum = {
             'George Dantzig’s method for linear programming: walk the corners of the feasible region until none is better. It grew out of his planning work for the US Army Air Force and took shape in mid-1947, once he added an objective function to the problem.',
         },
         {
+          id: 'regular-expression',
+          name: 'Regular Expression',
+          year: 1951,
+          era: 'theory',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'A notation for patterns in text. Stephen Cole Kleene introduced it in 1951 to describe regular languages, and it came into everyday use from 1968, when Ken Thompson built it into the QED editor.',
+        },
+        {
           id: 'hash-table',
           name: 'Hash Table',
           year: 1953,
@@ -512,6 +554,18 @@ export const foundations: ComputerDatum = {
               origin: 'USA',
               summary:
                 'A way of hashing in which resizing the table moves only a small share of the keys, so cache servers can come and go. David Karger and colleagues at MIT named it in a 1997 paper on web caching, and two of the authors, Daniel Lewin and Tom Leighton, founded Akamai on it in 1998.',
+              children: [
+                {
+                  id: 'chord',
+                  name: 'Chord',
+                  year: 2001,
+                  era: 'modern',
+                  kind: 'network',
+                  origin: 'USA',
+                  summary:
+                    'A distributed hash table from MIT that places keys and machines on one ring and finds any key in a logarithmic number of hops. One of the four original DHT protocols, its 2001 paper won the SIGCOMM Test of Time award in 2011.',
+                },
+              ],
             },
             {
               id: 'universal-hashing',
@@ -621,6 +675,18 @@ export const foundations: ComputerDatum = {
           kind: 'concept',
           summary:
             'A formal language for describing how concurrent processes interact by passing messages over channels, first described by Tony Hoare in a 1978 article. It shaped occam and influenced Erlang and Go.',
+          children: [
+            {
+              id: 'transputer',
+              name: 'Transputer',
+              year: 1984,
+              era: 'micro',
+              kind: 'processor',
+              origin: 'England',
+              summary:
+                'A family of microprocessors from Inmos in Bristol built for parallel computing, each with its own memory and serial links to other transputers. Announced in 1983 and first released in 1984, they were meant to be programmed in occam, which is based on CSP. The 32 bit T414 followed in October 1985.',
+            },
+          ],
         },
         {
           id: 'euclidean-algorithm',
@@ -630,6 +696,56 @@ export const foundations: ComputerDatum = {
           kind: 'concept',
           summary:
             'A method for the greatest common divisor of two whole numbers, described by Euclid in his Elements around 300 BC and one of the oldest algorithms still in common use. Gabriel Lamé’s 1844 analysis of its steps is counted as the start of computational complexity theory, and its extended form finds the inverses that RSA needs.',
+        },
+        {
+          id: 'petri-net',
+          name: 'Petri Net',
+          year: 1962,
+          era: 'theory',
+          kind: 'concept',
+          origin: 'Germany',
+          summary:
+            'A graph of places, transitions and tokens with exact rules for how tokens move, used to model and analyse concurrent and distributed systems. Carl Adam Petri set it out in his 1962 dissertation, though he may have drawn the first ones in 1939 to describe chemical processes.',
+        },
+        {
+          id: 'hoare-logic',
+          name: 'Hoare Logic',
+          year: 1969,
+          era: 'theory',
+          kind: 'concept',
+          origin: 'UK',
+          summary:
+            'Logical rules for proving a program correct, built on triples of precondition, command and postcondition. Tony Hoare proposed it in 1969, building on Robert Floyd’s similar system for flowcharts.',
+          children: [
+            {
+              id: 'separation-logic',
+              name: 'Separation Logic',
+              year: 2001,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'An extension of Hoare logic for programs that share and change memory through pointers, worked out by John Reynolds, Peter O’Hearn, Samin Ishtiaq and Hongseok Yang between 1999 and 2002. Facebook’s Infer analyser is built on it and by 2015 was finding hundreds of bugs a month before they shipped.',
+            },
+          ],
+        },
+        {
+          id: 'abstract-interpretation',
+          name: 'Abstract Interpretation',
+          year: 1977,
+          era: 'micro',
+          kind: 'concept',
+          origin: 'France',
+          summary:
+            'A theory of sound approximation of what a program can do, computed without running it in full. Patrick and Radhia Cousot set it out at POPL in 1977, and it underpins static analysers that prove programs free of whole classes of bugs.',
+        },
+        {
+          id: 'model-checking',
+          name: 'Model Checking',
+          year: 1981,
+          era: 'micro',
+          kind: 'concept',
+          summary:
+            'Checking every state of a finite model of a system against a specification in temporal logic, automatically. Edmund Clarke and Allen Emerson published it in 1981 and Jean-Pierre Queille and Joseph Sifakis independently in 1982. Clarke, Emerson and Sifakis shared the 2007 Turing Award for it, and it is used most on hardware designs.',
         },
       ],
     },

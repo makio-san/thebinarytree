@@ -164,6 +164,15 @@ export const dataStores: ComputerDatum = {
                   origin: 'USA',
                   summary: 'System R turned into a product for the mainframe.',
                 },
+                {
+                  id: 'two-phase-commit',
+                  name: 'Two-Phase Commit',
+                  year: 1978,
+                  era: 'micro',
+                  kind: 'concept',
+                  summary:
+                    'A coordinator first asks every participant in a distributed transaction to prepare, then tells them all to commit or all to roll back. Jim Gray described it in his 1978 Notes on Data Base Operating Systems.',
+                },
               ],
             },
             {
@@ -238,6 +247,26 @@ export const dataStores: ComputerDatum = {
               kind: 'concept',
               summary:
                 'Atomicity, consistency, isolation, durability: the guarantee that a half-finished change never becomes visible. What makes a database trustworthy rather than merely fast.',
+              children: [
+                {
+                  id: 'aries',
+                  name: 'ARIES Recovery',
+                  year: 1992,
+                  era: 'micro',
+                  kind: 'concept',
+                  summary:
+                    'A crash recovery algorithm built on write-ahead logging: on restart it repeats history from the log, then undoes the transactions that never finished. C. Mohan and colleagues at IBM published it in 1992, and Db2 and SQL Server use it.',
+                },
+              ],
+            },
+            {
+              id: 'mvcc',
+              name: 'Multiversion Concurrency Control',
+              year: 1978,
+              era: 'micro',
+              kind: 'concept',
+              summary:
+                'Readers and writers share a database without blocking each other because each record keeps several versions. David P. Reed described it in his 1978 doctoral dissertation; PostgreSQL and many other databases work this way.',
             },
           ],
         },
@@ -250,6 +279,17 @@ export const dataStores: ComputerDatum = {
           origin: 'Sweden',
           summary:
             'Fast, simple and free. It carried the first generation of database-backed websites.',
+          children: [
+            {
+              id: 'mariadb',
+              name: 'MariaDB',
+              year: 2009,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A fork of MySQL started in 2009 by original MySQL developers after Oracle bought Sun Microsystems, to keep the database under the GPL. It began as a drop in replacement and has since diverged.',
+            },
+          ],
         },
         {
           id: 'sqlite',
@@ -270,6 +310,16 @@ export const dataStores: ComputerDatum = {
           kind: 'concept',
           summary:
             'One of the first database management systems for microcomputers and the most successful of its day. Wayne Ratliff released it as Vulcan in 1978, and Ashton-Tate licensed it in 1980 and sold it as dBASE II.',
+        },
+        {
+          id: 'filemaker',
+          name: 'FileMaker',
+          year: 1985,
+          era: 'personal',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'A desktop database that grew out of Nutshell, a DOS program by Nashoba Systems, and was released for the Macintosh in April 1985 with a forms based interface. It reached Windows in 1992 and is still sold by Claris, a subsidiary of Apple.',
         },
       ],
     },
