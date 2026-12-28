@@ -1647,6 +1647,21 @@ export const WIKI_TITLES: Record<string, string> = {
   'federated-learning': 'Federated learning',
   chord: 'Chord (peer-to-peer)',
   'capn-proto': "Cap'n Proto",
+  'bresenham-line-algorithm': "Bresenham's line algorithm",
+  'gouraud-shading': 'Gouraud shading',
+  'phong-shading': 'Phong shading',
+  'z-buffering': 'Z-buffering',
+  'texture-mapping': 'Texture mapping',
+  'model-view-controller': 'Model-view-controller',
+  'design-patterns': 'Design Patterns',
+  uml: 'Unified Modeling Language',
+  'tcp-congestion-control': 'TCP congestion control',
+  'amdahls-law': "Amdahl's law",
+  'knuth-morris-pratt': 'Knuth-Morris-Pratt algorithm',
+  'boyer-moore': 'Boyer-Moore string-search algorithm',
+  'levenshtein-distance': 'Levenshtein distance',
+  'disjoint-set': 'Disjoint-set data structure',
+  rsync: 'Rsync',
 }
 
 /**
