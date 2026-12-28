@@ -711,6 +711,17 @@ export const languages: ComputerDatum = {
           summary:
             'Developed at IBM on top of Codd’s relational model. You state what you want and the system decides how to find it.',
           facts: ['Declarative: what, not how', 'The common language of data access for fifty years'],
+          children: [
+            {
+              id: 'gql',
+              name: 'Graph Query Language (GQL)',
+              year: 2024,
+              era: 'modern',
+              kind: 'language',
+              summary:
+                'An international standard declarative query language for property graph databases, published in April 2024 as ISO/IEC 39075. Developed by the ISO working group behind SQL, it is the first new ISO database query language standard since SQL in 1987.',
+            },
+          ],
         },
       ],
     },
@@ -1143,6 +1154,15 @@ export const languages: ComputerDatum = {
                 'A Python linter and code formatter written in Rust, which its README puts at 10 to 100 times faster than Flake8 and Black. First published on PyPI in August 2022, it is now released by Astral, the company of its author Charlie Marsh.',
             },
             {
+              id: 'uv',
+              name: 'uv',
+              year: 2024,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A Python package, environment and project manager written in Rust by Astral and first released on 15 February 2024. It began as a fast replacement for pip and pip-tools and grew into a single tool covering virtual environments, Python versions and project workflows.',
+            },
+            {
               id: 'mypy',
               name: 'mypy',
               year: 2012,
@@ -1231,6 +1251,17 @@ export const languages: ComputerDatum = {
               origin: 'USA',
               summary:
                 'Adds a compile time type system to JavaScript, and became the default for large front end projects.',
+              children: [
+                {
+                  id: 'typescript-7',
+                  name: 'TypeScript 7',
+                  year: 2026,
+                  era: 'modern',
+                  kind: 'language',
+                  summary:
+                    "Microsoft's native Go port of the TypeScript compiler and language service, released on 8 July 2026. Parallel execution in Go cut full build times roughly tenfold compared with the previous JavaScript implementation.",
+                },
+              ],
             },
             {
               id: 'eslint',

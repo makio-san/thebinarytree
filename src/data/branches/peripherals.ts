@@ -228,6 +228,15 @@ export const peripherals: ComputerDatum = {
               summary:
                 'A packet based digital display interface from VESA that can also carry audio and USB data, meant to replace VGA, DVI and FPD-Link. Version 1.0 was approved in May 2006 and products arrived in 2008, the year Apple introduced Mini DisplayPort.',
             },
+            {
+              id: 'hdmi-2-2',
+              name: 'HDMI 2.2',
+              year: 2025,
+              era: 'modern',
+              kind: 'component',
+              summary:
+                'Version 2.2 of the HDMI display interface specification, released by the HDMI Forum on 25 June 2025. It doubles maximum bandwidth to 96 Gbps with Ultra96 cables and adds the Latency Indication Protocol for audio and video synchronization.',
+            },
           ],
         },
         {

@@ -38,7 +38,7 @@ describe('the creators table', () => {
 
   it('finds everything a person is credited on', () => {
     expect(creditsOf('Anders Hejlsberg').sort()).toEqual(
-      ['csharp', 'delphi', 'turbo-pascal', 'typescript'].sort(),
+      ['csharp', 'delphi', 'turbo-pascal', 'typescript', 'typescript-7'].sort(),
     )
     expect(creditsOf('Nobody At All')).toEqual([])
   })

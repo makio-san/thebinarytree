@@ -1221,6 +1221,22 @@ export const CREATORS: Record<string, string[]> = {
   chord: ['Ion Stoica', 'Robert Tappan Morris', 'David Karger', 'Frans Kaashoek', 'Hari Balakrishnan'],
   'capn-proto': ['Kenton Varda'],
   siri: ['Dag Kittlaus', 'Tom Gruber', 'Adam Cheyer'],
+  'typescript-7': ['Anders Hejlsberg'],
+  uv: ['Charlie Marsh'],
+  sglang: [
+    'Lianmin Zheng',
+    'Liangsheng Yin',
+    'Zhiqiang Xie',
+    'Chuyue Sun',
+    'Jeff Huang',
+    'Cody Hao Yu',
+    'Shiyi Cao',
+    'Christos Kozyrakis',
+    'Ion Stoica',
+    'Joseph E. Gonzalez',
+    'Clark Barrett',
+    'Ying Sheng',
+  ],
 }
 
 const NONE: readonly string[] = []

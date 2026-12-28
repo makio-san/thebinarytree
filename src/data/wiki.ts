@@ -1647,6 +1647,12 @@ export const WIKI_TITLES: Record<string, string> = {
   'federated-learning': 'Federated learning',
   chord: 'Chord (peer-to-peer)',
   'capn-proto': "Cap'n Proto",
+  'typescript-7': 'TypeScript',
+  gql: 'Graph Query Language',
+  'nvidia-rubin': 'Rubin (microarchitecture)',
+  'google-ironwood': 'Tensor Processing Unit',
+  'bluetooth-6': 'Bluetooth',
+  'hdmi-2-2': 'HDMI',
 }
 
 /**

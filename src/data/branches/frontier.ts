@@ -481,6 +481,17 @@ export const frontier: ComputerDatum = {
                                   origin: 'USA',
                                   summary:
                                     'The architecture after Hopper, announced at GTC in March 2024 and named after the statistician David Blackwell. The next generation of hardware for training large models.',
+                                  children: [
+                                    {
+                                      id: 'nvidia-rubin',
+                                      name: 'NVIDIA Rubin',
+                                      year: 2026,
+                                      era: 'modern',
+                                      kind: 'component',
+                                      summary:
+                                        "NVIDIA's data center GPU and CPU platform succeeding Blackwell, pairing HBM4 Rubin GPUs with the Vera CPU for rack scale AI systems. Unveiled at Computex in 2024 and named after astronomer Vera Rubin, it entered volume production and customer shipments in 2026.",
+                                    },
+                                  ],
                                 },
                               ],
                             },
@@ -552,6 +563,24 @@ export const frontier: ComputerDatum = {
               origin: 'USA',
               summary:
                 'Amazon’s own chip for training machine learning models, designed by its Annapurna Labs division and announced in December 2020. EC2 Trn1 instances with up to 16 of the chips followed in October 2022.',
+            },
+            {
+              id: 'google-ironwood',
+              name: 'Google Ironwood',
+              year: 2025,
+              era: 'modern',
+              kind: 'component',
+              summary:
+                "Google's seventh generation Tensor Processing Unit, unveiled in April 2025 as its first TPU built specifically for large scale AI inference. Ironwood pods link up to 9,216 liquid cooled chips delivering 42.5 exaflops of FP8 compute.",
+            },
+            {
+              id: 'azure-maia',
+              name: 'Microsoft Azure Maia',
+              year: 2024,
+              era: 'modern',
+              kind: 'processor',
+              summary:
+                "Microsoft's custom AI accelerator silicon for Azure data centers, beginning with the Maia 100 unveiled in November 2023 and deployed in 2024. The follow up Maia 200 inference accelerator launched in January 2026 on a 3 nm process with HBM3e memory.",
             },
             {
               id: 'groq-lpu',
@@ -1092,6 +1121,17 @@ export const frontier: ComputerDatum = {
                                   kind: 'concept',
                                   summary:
                                     'A serving engine that stores a model’s attention cache in fixed size pages, an idea borrowed from virtual memory in operating systems, so far more requests fit on one GPU. The paper from Berkeley appeared in September 2023.',
+                                  children: [
+                                    {
+                                      id: 'sglang',
+                                      name: 'SGLang',
+                                      year: 2024,
+                                      era: 'modern',
+                                      kind: 'concept',
+                                      summary:
+                                        'A serving runtime and structured generation language for large language models from LMSYS, described in a December 2023 paper and released on GitHub in January 2024. Its RadixAttention scheduler reuses prefix key-value caches across requests in a radix tree.',
+                                    },
+                                  ],
                                 },
                                 {
                                   id: 'agent2agent',

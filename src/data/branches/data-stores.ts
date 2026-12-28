@@ -457,6 +457,17 @@ export const dataStores: ComputerDatum = {
                   origin: 'USA',
                   summary:
                     'An open format for large analytic tables, begun at Netflix in 2017 to get past the scaling and consistency limits of Apache Hive tables. Spark, Trino, Flink and other engines can work on the same tables safely at the same time. It became a top level Apache project in 2020.',
+                  children: [
+                    {
+                      id: 'apache-polaris',
+                      name: 'Apache Polaris',
+                      year: 2024,
+                      era: 'modern',
+                      kind: 'concept',
+                      summary:
+                        'An open source, vendor neutral catalog implementing the Apache Iceberg REST protocol for multi engine data lakes, open sourced by Snowflake in 2024. It graduated to an Apache Software Foundation Top Level Project in February 2026.',
+                    },
+                  ],
                 },
                 {
                   id: 'apache-avro',
