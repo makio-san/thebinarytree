@@ -1221,6 +1221,21 @@ export const CREATORS: Record<string, string[]> = {
   chord: ['Ion Stoica', 'Robert Tappan Morris', 'David Karger', 'Frans Kaashoek', 'Hari Balakrishnan'],
   'capn-proto': ['Kenton Varda'],
   siri: ['Dag Kittlaus', 'Tom Gruber', 'Adam Cheyer'],
+  'bresenham-line-algorithm': ['Jack Elton Bresenham'],
+  'gouraud-shading': ['Henri Gouraud'],
+  'phong-shading': ['Bui Tuong Phong'],
+  'z-buffering': ['Wolfgang Straßer', 'Ed Catmull'],
+  'texture-mapping': ['Ed Catmull'],
+  'model-view-controller': ['Trygve Reenskaug'],
+  'design-patterns': ['Erich Gamma', 'Richard Helm', 'Ralph Johnson', 'John Vlissides'],
+  uml: ['Grady Booch', 'James Rumbaugh', 'Ivar Jacobson'],
+  'tcp-congestion-control': ['Van Jacobson'],
+  'amdahls-law': ['Gene Amdahl'],
+  'knuth-morris-pratt': ['James H. Morris', 'Donald Knuth', 'Vaughan Pratt'],
+  'boyer-moore': ['Robert S. Boyer', 'J Strother Moore'],
+  'levenshtein-distance': ['Vladimir Levenshtein'],
+  'disjoint-set': ['Bernard A. Galler', 'Michael J. Fischer'],
+  rsync: ['Andrew Tridgell', 'Paul Mackerras'],
 }
 
 const NONE: readonly string[] = []

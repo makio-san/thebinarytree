@@ -453,6 +453,16 @@ export const foundations: ComputerDatum = {
                   summary:
                     'An error detecting code that attaches the remainder of a polynomial division to a block of data, so the receiver can tell when bits were changed. W. Wesley Peterson published it in January 1961. CRCs guard Ethernet frames, disks and network links, and Intel added a CRC32 instruction to x86 with SSE4.2 in 2008.',
                 },
+                {
+                  id: 'levenshtein-distance',
+                  name: 'Levenshtein Distance',
+                  year: 1965,
+                  era: 'theory',
+                  kind: 'concept',
+                  origin: 'USSR',
+                  summary:
+                    'The minimum number of single character insertions, deletions or substitutions needed to turn one string into another. Vladimir Levenshtein introduced it in 1965 for error correcting codes, and it is closely tied to edit distance and sequence alignment.',
+                },
               ],
             },
             {
@@ -526,6 +536,28 @@ export const foundations: ComputerDatum = {
           origin: 'USA',
           summary:
             'A notation for patterns in text. Stephen Cole Kleene introduced it in 1951 to describe regular languages, and it came into everyday use from 1968, when Ken Thompson built it into the QED editor.',
+          children: [
+            {
+              id: 'knuth-morris-pratt',
+              name: 'Knuth-Morris-Pratt Algorithm',
+              year: 1970,
+              era: 'theory',
+              kind: 'concept',
+              summary:
+                'The first linear time algorithm for finding a pattern inside a text, using the pattern’s own structure to skip re-examining matched characters after a mismatch. James Morris and Vaughan Pratt published a technical report in 1970 and published it jointly with Donald Knuth in 1977.',
+              children: [
+                {
+                  id: 'boyer-moore',
+                  name: 'Boyer-Moore String-Search Algorithm',
+                  year: 1977,
+                  era: 'micro',
+                  kind: 'concept',
+                  summary:
+                    'A string search that preprocesses the pattern, matches from its tail and jumps ahead multiple characters at a time, running faster as the pattern grows longer. Robert Boyer and J Strother Moore published it in 1977 and it remains the standard benchmark for practical string search.',
+                },
+              ],
+            },
+          ],
         },
         {
           id: 'hash-table',
@@ -587,6 +619,15 @@ export const foundations: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A sorted linked list with extra layers of shortcut links chosen at random, which gives logarithmic search and insertion on average with no rebalancing. William Pugh invented it in 1989 and published it in 1990 as a probabilistic alternative to balanced trees.',
+            },
+            {
+              id: 'disjoint-set',
+              name: 'Disjoint-Set Data Structure',
+              year: 1964,
+              era: 'theory',
+              kind: 'concept',
+              summary:
+                'Also known as union-find, a data structure that tracks disjoint sets and merges them in near constant amortised time. Bernard Galler and Michael Fischer described the forest representation in 1964, and Robert Tarjan proved its inverse Ackermann bound in 1975.',
             },
           ],
         },

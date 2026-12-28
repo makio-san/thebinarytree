@@ -20,6 +20,16 @@ export const frontier: ComputerDatum = {
       summary: 'The fastest machine of each era, almost always for scientific work.',
       children: [
         {
+          id: 'amdahls-law',
+          name: "Amdahl's Law",
+          year: 1967,
+          era: 'integrated',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'The rule that speeding up part of a task can only help as much as that part is used, so the serial portion of a program caps what more processors can achieve. Gene Amdahl presented it at the AFIPS Spring Joint Computer Conference in 1967.',
+        },
+        {
           id: 'top500',
           name: 'TOP500',
           year: 1993,
@@ -360,6 +370,16 @@ export const frontier: ComputerDatum = {
       summary: 'Hardware built to draw triangles turning into general purpose compute.',
       children: [
         {
+          id: 'bresenham-line-algorithm',
+          name: "Bresenham's Line Algorithm",
+          year: 1962,
+          era: 'integrated',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'A way to draw a straight line on a grid of pixels using only integer addition, subtraction and bit shifts. Jack Bresenham developed it at IBM in San Jose in 1962 for a Calcomp plotter, and it still runs in plotters and graphics chips.',
+        },
+        {
           id: 'sketchpad',
           name: 'Sketchpad',
           year: 1963,
@@ -400,6 +420,47 @@ export const frontier: ComputerDatum = {
                   ],
                 },
               ],
+            },
+            {
+              id: 'gouraud-shading',
+              name: 'Gouraud Shading',
+              year: 1971,
+              era: 'micro',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'Smooth shading for polygon meshes that computes lighting at each corner of a triangle and linearly blends the colours across its pixels. Henri Gouraud published it in 1971 at the University of Utah.',
+              children: [
+                {
+                  id: 'phong-shading',
+                  name: 'Phong Shading',
+                  year: 1973,
+                  era: 'micro',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'Shading that linearly interpolates surface normals across a polygon and computes lighting at each pixel, capturing small specular highlights that Gouraud shading misses. Bui Tuong Phong developed it with his reflection model at the University of Utah in his 1973 PhD dissertation.',
+                },
+              ],
+            },
+            {
+              id: 'z-buffering',
+              name: 'Z-buffering',
+              year: 1974,
+              era: 'micro',
+              kind: 'concept',
+              summary:
+                'A depth buffer that stores the distance of the nearest surface at every pixel so hidden fragments are discarded. Wolfgang Straßer described it in his 1974 PhD thesis months before Edwin Catmull, to whom it is most often credited, and nearly every 3D renderer uses it.',
+            },
+            {
+              id: 'texture-mapping',
+              name: 'Texture Mapping',
+              year: 1974,
+              era: 'micro',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'Projecting a 2D image onto the surface of a 3D model to add visual detail without extra polygons. Edwin Catmull pioneered the technique in his 1974 doctoral thesis at the University of Utah.',
             },
           ],
         },
