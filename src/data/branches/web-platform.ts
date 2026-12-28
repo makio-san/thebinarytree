@@ -56,6 +56,14 @@ export const webPlatform = group(
                             'John MacFarlane’s free document converter, first released on 10 August 2006. It turns Markdown into almost any other format and became a standard tool for scholars and publishing workflows.',
                             { origin: 'USA' },
                           ),
+                          item(
+                            'jekyll',
+                            'Jekyll',
+                            2008,
+                            'modern',
+                            'concept',
+                            'A static site generator written in Ruby that turns Markdown and templates into plain HTML files. Tom Preston-Werner released it in November 2008, and GitHub Pages builds sites with it by default.',
+                          ),
                         ],
                       },
                     ),
@@ -603,7 +611,20 @@ export const webPlatform = group(
           'modern',
           'component',
           'Igor Sysoev wrote it to handle ten thousand connections at once. Now one of the most widely used web servers.',
-          { origin: 'Russia' },
+          {
+            origin: 'Russia',
+            children: [
+              item(
+                'envoy',
+                'Envoy',
+                2016,
+                'modern',
+                'component',
+                'An edge and service proxy built at Lyft by Matt Klein to move the company off a monolith, and open sourced in 2016. Lyft gave it to the Cloud Native Computing Foundation in September 2017.',
+                { origin: 'USA' },
+              ),
+            ],
+          },
         ),
         item(
           'haproxy',

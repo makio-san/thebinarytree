@@ -517,6 +517,16 @@ export const frontier: ComputerDatum = {
                       summary:
                         'Nvidia’s short range link between GPUs, and between GPUs and CPUs. Unlike PCI Express, one device can use several links and form a mesh instead of going through a hub. Announced in March 2014 and first built into the Pascal P100 in 2016; since 2018 a switch lets many GPUs share it.',
                     },
+                    {
+                      id: 'halide',
+                      name: 'Halide',
+                      year: 2012,
+                      era: 'modern',
+                      kind: 'language',
+                      origin: 'USA',
+                      summary:
+                        'A language embedded in C++ for image processing that keeps what a pipeline computes apart from how it is scheduled across cores, vectors and GPUs. MIT announced it in 2012 and released it in 2013.',
+                    },
                   ],
                 },
               ],
@@ -583,6 +593,15 @@ export const frontier: ComputerDatum = {
               origin: 'USA',
               summary:
                 'Nvidia renders a game at a lower resolution and lets a neural network on the GPU infer a sharper, larger frame, which bought back the speed that ray tracing costs. It first shipped in early 2019 in Final Fantasy XV, 3DMark Port Royal, Battlefield V and Metro Exodus.',
+            },
+            {
+              id: 'rendering-equation',
+              name: 'Rendering Equation',
+              year: 1986,
+              era: 'personal',
+              kind: 'concept',
+              summary:
+                'An integral equation that says the light leaving a point is the light it emits plus the light it reflects. David Immel and colleagues and, independently, James Kajiya brought it into computer graphics in 1986, and physically based rendering rests on it.',
             },
           ],
         },
@@ -916,6 +935,16 @@ export const frontier: ComputerDatum = {
                                   ],
                                 },
                                 {
+                                  id: 'grok',
+                                  name: 'Grok',
+                                  year: 2023,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  origin: 'USA',
+                                  summary:
+                                    'A chatbot and family of large language models first released in November 2023 and built into the X social network. The Grok-1 weights were published openly in 2024.',
+                                },
+                                {
                                   id: 'claude',
                                   name: 'Claude',
                                   year: 2023,
@@ -1242,6 +1271,16 @@ export const frontier: ComputerDatum = {
                   summary:
                     'A small model is trained to imitate the soft outputs of a large one, keeping much of its accuracy at a fraction of the cost. Hinton, Vinyals and Dean named and formulated it in 2015.',
                 },
+                {
+                  id: 'federated-learning',
+                  name: 'Federated Learning',
+                  year: 2016,
+                  era: 'modern',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'Training one shared model across many devices without collecting their data, by aggregating updates computed on each. Google researchers named it in a February 2016 paper.',
+                },
               ],
             },
             {
@@ -1369,6 +1408,18 @@ export const frontier: ComputerDatum = {
           origin: 'USA',
           summary:
             'A way to generate data by learning to undo a process that slowly adds noise, set out in a March 2015 paper that borrowed from non-equilibrium thermodynamics. The 2020 denoising diffusion probabilistic model of Jonathan Ho, Ajay Jain and Pieter Abbeel made it practical, and it now sits under most image generators.',
+          children: [
+            {
+              id: 'midjourney',
+              name: 'Midjourney',
+              year: 2022,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'A text to image service from a small San Francisco lab led by David Holz, opened as a public beta through a Discord bot on 12 July 2022. Holz said it was already profitable a month later.',
+            },
+          ],
         },
         {
           id: 'alphago',

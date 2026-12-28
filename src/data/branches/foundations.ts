@@ -554,6 +554,18 @@ export const foundations: ComputerDatum = {
               origin: 'USA',
               summary:
                 'A way of hashing in which resizing the table moves only a small share of the keys, so cache servers can come and go. David Karger and colleagues at MIT named it in a 1997 paper on web caching, and two of the authors, Daniel Lewin and Tom Leighton, founded Akamai on it in 1998.',
+              children: [
+                {
+                  id: 'chord',
+                  name: 'Chord',
+                  year: 2001,
+                  era: 'modern',
+                  kind: 'network',
+                  origin: 'USA',
+                  summary:
+                    'A distributed hash table from MIT that places keys and machines on one ring and finds any key in a logarithmic number of hops. One of the four original DHT protocols, its 2001 paper won the SIGCOMM Test of Time award in 2011.',
+                },
+              ],
             },
           ],
         },

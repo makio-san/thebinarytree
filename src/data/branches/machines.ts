@@ -644,6 +644,16 @@ export const machines: ComputerDatum = {
           summary:
             'A fault tolerant computer built from independent processors with no shared memory, which cooperate by passing messages so a failed part can be taken over by its backup. Tandem Computers, founded in Cupertino in 1974, brought it to market in 1976, and banks, stock exchanges and card networks ran on it.',
         },
+        {
+          id: 'ibm-as400',
+          name: 'IBM AS/400',
+          year: 1988,
+          era: 'micro',
+          kind: 'machine',
+          origin: 'USA',
+          summary:
+            'IBM’s midrange family of 1988, successor to the System/36 and System/38. Programs target a machine independent interface, so IBM moved it from its own CISC processors to PowerPC in 1995 without breaking them; about 500,000 had shipped by 1997.',
+        },
       ],
     },
   ],

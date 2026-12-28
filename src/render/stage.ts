@@ -36,6 +36,16 @@ import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js'
 import { Starfield, type StarfieldOptions } from './starfield'
 import type { Theme } from './theme'
 
+/**
+ * Blur of the studio environment, in radians, and the cube size it is
+ * rendered at. three.js blurs with at most 20 samples of three standard
+ * deviations each side; at its default 256 cube this blur would ask for 30,
+ * clip, and log a warning on every load. A 128 cube keeps the same blur
+ * within 15 samples, and the blurred reflections lose nothing at that size.
+ */
+export const ENVIRONMENT_BLUR = 0.06
+export const ENVIRONMENT_SIZE = 128
+
 const RIM_SEGMENTS = 128
 
 export interface StageOptions {
@@ -190,7 +200,9 @@ export class Stage {
     // visible background.
     const pmrem = new PMREMGenerator(this.renderer)
     const room = new RoomEnvironment()
-    this.environmentTarget = pmrem.fromScene(room, 0.06)
+    this.environmentTarget = pmrem.fromScene(room, ENVIRONMENT_BLUR, 0.1, 100, {
+      size: ENVIRONMENT_SIZE,
+    })
     this.scene.environment = this.environmentTarget.texture
     this.scene.environmentIntensity = 0.12
     room.dispose()

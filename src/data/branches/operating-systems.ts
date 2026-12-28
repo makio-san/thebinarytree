@@ -454,6 +454,25 @@ export const operatingSystems: ComputerDatum = {
                       ],
                       children: [
                         {
+                          id: 'preempt-rt',
+                          name: 'PREEMPT_RT',
+                          year: 2005,
+                          era: 'modern',
+                          kind: 'component',
+                          summary:
+                            'Patches that make almost all of the Linux kernel preemptible, so it can meet hard real-time deadlines in machines and robots. Developed out of tree since 2005, they were fully merged in September 2024, and Linux 6.12 was the first release with real-time support built in.',
+                        },
+                        {
+                          id: 'sailfish-os',
+                          name: 'Sailfish OS',
+                          year: 2013,
+                          era: 'mobile',
+                          kind: 'os',
+                          origin: 'Finland',
+                          summary:
+                            'Jolla’s Linux based phone system, first shipped on the Jolla Phone in 2013, with a proprietary layer that runs Android apps. Jolla kept updating that phone until 2020 and put the system on a new Jolla Phone in 2026.',
+                        },
+                        {
                           id: 'selinux',
                           name: 'SELinux',
                           year: 2000,
@@ -577,6 +596,16 @@ export const operatingSystems: ComputerDatum = {
                             'A mobile system on the Linux kernel, and now the most used operating system in the world.',
                           facts: ['First device: HTC Dream, 2008'],
                           children: [
+                              {
+                                id: 'wear-os',
+                                name: 'Wear OS',
+                                year: 2014,
+                                era: 'mobile',
+                                kind: 'os',
+                                origin: 'USA',
+                                summary:
+                                  'Google’s Android for smartwatches, announced as Android Wear in March 2014 and renamed in 2018. Samsung’s switch back to it from Tizen in 2021 made Samsung its largest seller.',
+                              },
                               {
                                 id: 'dalvik',
                                 name: 'Dalvik',
