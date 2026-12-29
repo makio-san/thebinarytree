@@ -327,6 +327,15 @@ export const languages: ComputerDatum = {
                                     'The revision of C++ that added concepts, modules, coroutines and ranges. ISO approved it on 4 September 2020 and published it as ISO/IEC 14882:2020 that December.',
                                 },
                                 {
+                                  id: 'cpp26',
+                                  name: 'C++26',
+                                  year: 2026,
+                                  era: 'modern',
+                                  kind: 'language',
+                                  summary:
+                                    'The ISO C++ revision whose technical work WG21 completed in March 2026 and revised in November 2026 after the October draft ballot. It adds compile-time reflection through std::meta, language contracts and the std::execution framework for asynchronous work.',
+                                },
+                                {
                                   id: 'qt',
                                   name: 'Qt',
                                   year: 1995,

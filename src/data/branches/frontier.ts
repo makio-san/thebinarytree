@@ -577,6 +577,17 @@ export const frontier: ComputerDatum = {
                       kind: 'component',
                       summary:
                         'Nvidia’s short range link between GPUs, and between GPUs and CPUs. Unlike PCI Express, one device can use several links and form a mesh instead of going through a hub. Announced in March 2014 and first built into the Pascal P100 in 2016; since 2018 a switch lets many GPUs share it.',
+                      children: [
+                        {
+                          id: 'ualink',
+                          name: 'UALink',
+                          year: 2025,
+                          era: 'modern',
+                          kind: 'component',
+                          summary:
+                            'An open scale-up interconnect specification for linking up to 1,024 AI accelerators and switches in a pod, released as UALink 200G 1.0 on 8 April 2025. Backed by AMD, Intel, Google, Microsoft, Meta, AWS and Apple, it offers a vendor-neutral alternative to proprietary links such as NVLink.',
+                        },
+                      ],
                     },
                     {
                       id: 'halide',

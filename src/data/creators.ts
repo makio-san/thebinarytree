@@ -1236,6 +1236,20 @@ export const CREATORS: Record<string, string[]> = {
   'levenshtein-distance': ['Vladimir Levenshtein'],
   'disjoint-set': ['Bernard A. Galler', 'Michael J. Fischer'],
   rsync: ['Andrew Tridgell', 'Paul Mackerras'],
+  // Scout inbox 2026-12-28
+  hqc: [
+    'Carlos Aguilar Melchor',
+    'Nicolas Aragon',
+    'Slim Bettaieb',
+    'Loïc Bidoux',
+    'Olivier Blazy',
+    'Jean-Christophe Deneuville',
+    'Philippe Gaborit',
+    'Edoardo Persichetti',
+    'Gilles Zémor',
+  ],
+  cpp26: ['ISO/IEC JTC 1/SC 22/WG 21'],
+  ghostty: ['Mitchell Hashimoto'],
 }
 
 const NONE: readonly string[] = []
