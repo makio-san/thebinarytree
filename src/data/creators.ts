@@ -1236,6 +1236,13 @@ export const CREATORS: Record<string, string[]> = {
   'levenshtein-distance': ['Vladimir Levenshtein'],
   'disjoint-set': ['Bernard A. Galler', 'Michael J. Fischer'],
   rsync: ['Andrew Tridgell', 'Paul Mackerras'],
+  ducklake: ['Mark Raasveldt', 'Hannes Mühleisen'],
+  rolldown: ['Evan You'],
+  oxc: ['Boshen Chen'],
+  garnet: ['Badrish Chandramouli'],
+  tigerbeetle: ['Joran Dirk Greef'],
+  'at-protocol': ['Jay Graber', 'Daniel Holmgren', 'Bryan Newbold'],
+  slang: ['Yong He', 'Kayvon Fatahalian', 'Theresa Foley'],
 }
 
 const NONE: readonly string[] = []

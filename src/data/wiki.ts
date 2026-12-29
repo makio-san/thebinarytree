@@ -1662,6 +1662,7 @@ export const WIKI_TITLES: Record<string, string> = {
   'levenshtein-distance': 'Levenshtein distance',
   'disjoint-set': 'Disjoint-set data structure',
   rsync: 'Rsync',
+  'at-protocol': 'AT Protocol',
 }
 
 /**
