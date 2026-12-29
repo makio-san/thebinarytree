@@ -544,6 +544,18 @@ export const peripherals: ComputerDatum = {
       origin: 'USA',
       summary:
         'PCI Express and DisplayPort on one cable with power, developed by Intel with Apple as Light Peak and first sold in the MacBook Pro on 24 February 2011. From version 3 it uses the USB-C connector.',
+      children: [
+        {
+          id: 'thunderbolt-5',
+          name: 'Thunderbolt 5',
+          year: 2024,
+          era: 'modern',
+          kind: 'component',
+          origin: 'USA',
+          summary:
+            'Intel’s peripheral interface over USB-C using PAM-3 signalling for 80 Gbps of bidirectional bandwidth, up to 120 Gbps for displays through Bandwidth Boost and up to 240 watts of power delivery. Announced in September 2023, it began shipping in laptops and docks in 2024.',
+        },
+      ],
     },
     {
       id: 'buses',
