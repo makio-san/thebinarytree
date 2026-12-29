@@ -416,7 +416,19 @@ export const webPlatform = group(
                 'modern',
                 'component',
                 'Evan You’s dev server and bundler, built on the browser’s native modules, which made start up nearly instant.',
-                { origin: 'China / USA' },
+                {
+                  origin: 'China / USA',
+                  children: [
+                    item(
+                      'rolldown',
+                      'Rolldown',
+                      2026,
+                      'modern',
+                      'component',
+                      'A JavaScript and TypeScript bundler written in Rust by VoidZero with a Rollup-compatible plugin API, built on the Oxc compiler toolchain. It became Vite 8’s default bundler on 12 March 2026, replacing the split between esbuild and Rollup, and reached version 1.0 on 7 May 2026.',
+                    ),
+                  ],
+                },
               ),
               item(
                 'esbuild',
@@ -894,6 +906,15 @@ export const webPlatform = group(
               ),
             ],
           },
+        ),
+        item(
+          'at-protocol',
+          'AT Protocol',
+          2022,
+          'modern',
+          'network',
+          'The Authenticated Transfer Protocol, an open decentralized social networking protocol introduced by Bluesky Social in October 2022 after its earlier ADX prototype. It stores posts in signed personal data repositories with portable identities so users can move between servers, and serves as the foundation for Bluesky.',
+          { origin: 'USA' },
         ),
         item(
           'hacker-news',

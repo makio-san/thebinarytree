@@ -398,6 +398,18 @@ export const dataStores: ComputerDatum = {
               origin: 'Netherlands',
               summary:
                 'An embedded column store for analytical queries, built at CWI in Amsterdam and presented in 2019. It does for analysis what SQLite did for small transactional databases: a whole database in one library, no server.',
+              children: [
+                {
+                  id: 'ducklake',
+                  name: 'DuckLake',
+                  year: 2025,
+                  era: 'modern',
+                  kind: 'concept',
+                  origin: 'Netherlands',
+                  summary:
+                    'An open lakehouse table and catalog format introduced by DuckDB Labs on 27 May 2025, with version 1.0 released in April 2026. Instead of tracking metadata across trees of JSON and Avro files, it stores all table metadata in a standard SQL database while keeping table data in Parquet files.',
+                },
+              ],
             },
             {
               id: 'clickhouse',
@@ -628,6 +640,16 @@ export const dataStores: ComputerDatum = {
                   summary:
                     'A fork of Redis kept under the BSD licence and hosted by the Linux Foundation. Its first release came on 28 March 2024.',
                 },
+                {
+                  id: 'garnet',
+                  name: 'Microsoft Garnet',
+                  year: 2024,
+                  era: 'modern',
+                  kind: 'concept',
+                  origin: 'USA',
+                  summary:
+                    'An open source remote cache store developed at Microsoft Research under Badrish Chandramouli and released on 18 March 2024. Written in C# on .NET over the Tsavorite storage engine, it speaks the Redis RESP wire protocol while adding multi-threaded scaling and tiered storage across memory and disk.',
+                },
               ],
             },
           ],
@@ -659,6 +681,17 @@ export const dataStores: ComputerDatum = {
           kind: 'concept',
           summary:
             'A distributed ordered key value store with ACID transactions across the whole cluster, on which other data models are built as layers. Version 1.0 shipped on 20 August 2013, Apple bought the company in 2015, and the core was released as open source on 19 April 2018.',
+          children: [
+            {
+              id: 'tigerbeetle',
+              name: 'TigerBeetle',
+              year: 2024,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A distributed financial accounting database written in Zig by Joran Dirk Greef, begun in 2020 and reaching its first production release in March 2024. It pairs Viewstamped Replication with deterministic simulation testing inspired by FoundationDB for strictly serializable double-entry bookkeeping.',
+            },
+          ],
         },
         {
           id: 'newsql',

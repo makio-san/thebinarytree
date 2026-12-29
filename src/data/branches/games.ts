@@ -573,6 +573,18 @@ export const games: ComputerDatum = {
           kind: 'concept',
           summary:
             'Replace the fixed pipeline with small programs run per vertex and per pixel. The step that turned a graphics card into a general parallel processor.',
+          children: [
+            {
+              id: 'slang',
+              name: 'Slang',
+              year: 2018,
+              era: 'modern',
+              kind: 'language',
+              origin: 'USA',
+              summary:
+                'A modular shading language and compiler introduced at SIGGRAPH 2018 by Yong He, Kayvon Fatahalian and Theresa Foley, extending HLSL with generics, interfaces and automatic differentiation. Developed at Carnegie Mellon University and NVIDIA, it compiles to SPIR-V, HLSL, GLSL and CUDA, and moved to open governance under The Khronos Group on 21 November 2024.',
+            },
+          ],
         },
         {
           id: 'game-engine',

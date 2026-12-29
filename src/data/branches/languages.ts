@@ -1268,6 +1268,17 @@ export const languages: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A static analysis tool that flags problem patterns and style issues in JavaScript code, created by Nicholas C. Zakas and first released on 30 June 2013. Its rules can be configured and custom ones loaded, and with a plugin it also reads JSX and TypeScript.',
+              children: [
+                {
+                  id: 'oxc',
+                  name: 'Oxc',
+                  year: 2025,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'The JavaScript Oxidation Compiler, a Rust toolchain of parser, linter, transformer, resolver and minifier started by Boshen Chen and backed by VoidZero. Its linter Oxlint was previewed in December 2023 and reached version 1.0 on 10 June 2025 as a faster replacement for ESLint, and the parser underpins Rolldown.',
+                },
+              ],
             },
             {
               id: 'coffeescript',
