@@ -1662,6 +1662,13 @@ export const WIKI_TITLES: Record<string, string> = {
   'levenshtein-distance': 'Levenshtein distance',
   'disjoint-set': 'Disjoint-set data structure',
   rsync: 'Rsync',
+  // Scout inbox 2026-12-28
+  ualink: 'UALink',
+  cpp26: 'C++26',
+  cosmic: 'COSMIC desktop',
+  'apple-m5': 'Apple M5',
+  'thunderbolt-5': 'Thunderbolt (interface)',
+  'amd-instinct-mi350': 'AMD Instinct',
   'at-protocol': 'AT Protocol',
 }
 

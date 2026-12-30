@@ -132,6 +132,17 @@ export const operatingSystems: ComputerDatum = {
                   kind: 'component',
                   summary:
                     'Nicholas Marriott’s terminal multiplexer, first released on 20 November 2007. It covers most of what GNU Screen does with its own keybindings, and it ships in the OpenBSD base system.',
+                  children: [
+                    {
+                      id: 'ghostty',
+                      name: 'Ghostty',
+                      year: 2024,
+                      era: 'modern',
+                      kind: 'concept',
+                      summary:
+                        'A GPU-accelerated, cross-platform terminal emulator written in Zig by Mitchell Hashimoto, with version 1.0 released on 26 December 2024. It pairs a shared libghostty core with native interfaces in Swift on macOS and GTK4 on Linux.',
+                    },
+                  ],
                 },
               ],
             },
@@ -675,6 +686,17 @@ export const operatingSystems: ComputerDatum = {
                           kind: 'os',
                           summary:
                             'A display protocol in which the compositor is the display server, started in 2008 as a simpler and more secure replacement for the X Window System. Fedora and other major distributions now use it by default.',
+                          children: [
+                            {
+                              id: 'cosmic',
+                              name: 'COSMIC',
+                              year: 2025,
+                              era: 'modern',
+                              kind: 'os',
+                              summary:
+                                'A Wayland-native desktop environment written from scratch in Rust by System76, with Epoch 1 released on 11 December 2025 alongside Pop!_OS 24.04 LTS. Built on the Iced toolkit, it pairs its own compositor with window stacking, tiling and native Rust applications.',
+                            },
+                          ],
                         },
                         {
                           id: 'systemd',

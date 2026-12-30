@@ -845,6 +845,18 @@ export const processors: ComputerDatum = {
                                   summary:
                                     'The chip that moved the Mac from x86 to ARM. Unified memory and low power draw made ARM credible on the desktop.',
                                   facts: ['Memory in the same package as the processor', '5 nanometre process'],
+                                  children: [
+                                    {
+                                      id: 'apple-m5',
+                                      name: 'Apple M5',
+                                      year: 2025,
+                                      era: 'modern',
+                                      kind: 'processor',
+                                      origin: 'USA',
+                                      summary:
+                                        'Apple’s fifth generation Apple silicon processor family, announced on 15 October 2025 on TSMC’s third-generation 3-nanometre process. It puts a dedicated Neural Accelerator inside each GPU core alongside an updated Neural Engine for local AI workloads.',
+                                    },
+                                  ],
                                 },
                                 {
                                   id: 'apple-neural-engine',
@@ -996,6 +1008,18 @@ export const processors: ComputerDatum = {
                       origin: 'USA',
                       summary:
                         'AMD’s first data center APU, announced on 6 December 2023, with 24 Zen 4 CPU cores, CDNA 3 GPU cores and 128 GB of HBM3 in one 3D stacked package. It is the chip El Capitan at Lawrence Livermore is built on.',
+                      children: [
+                        {
+                          id: 'amd-instinct-mi350',
+                          name: 'AMD Instinct MI350',
+                          year: 2025,
+                          era: 'modern',
+                          kind: 'processor',
+                          origin: 'USA',
+                          summary:
+                            'AMD’s CDNA 4 data center GPU accelerator series, launched on 12 June 2025 on TSMC’s 3-nanometre process with 288 GB of HBM3E memory and 8 TB/s of bandwidth. Built for AI training and inference, it adds native FP4 and FP6 support in the Instinct line.',
+                        },
+                      ],
                     },
                     {
                       id: 'amd-zen-6',
