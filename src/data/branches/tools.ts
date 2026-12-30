@@ -599,6 +599,17 @@ export const tools: ComputerDatum = {
           origin: 'USA',
           summary:
             'Seven bits, 128 characters, and enough agreement that two machines could exchange text at all. Its lack of anything but English shaped computing for forty years.',
+          children: [
+            {
+              id: 'cangjie',
+              name: 'Cangjie Input Method',
+              year: 1976,
+              era: 'personal',
+              kind: 'concept',
+              summary:
+                'A structural input method invented by Chu Bong-Foo in 1976 to enter Chinese characters on a standard QWERTY keyboard by breaking them into 24 graphical radicals. He released the patent in 1982 into the public domain, helping bring Chinese text into personal computing.',
+            },
+          ],
         },
         {
           id: 'ebcdic',

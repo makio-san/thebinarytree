@@ -1677,6 +1677,10 @@ export const WIKI_TITLES: Record<string, string> = {
   'claude-code': 'Claude (AI)',
   cursor: 'Cursor (company)',
   playwright: 'Playwright (software)',
+  // Web reader inbox 2026-12-29 and scout inbox 2026-12-30-2
+  cangjie: 'Cangjie input method',
+  hbm4: 'High Bandwidth Memory',
+  'v-jepa': 'Self-supervised learning',
 }
 
 /**

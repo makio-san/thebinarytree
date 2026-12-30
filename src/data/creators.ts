@@ -1262,6 +1262,21 @@ export const CREATORS: Record<string, string[]> = {
   zed: ['Nathan Sobo', 'Antonio Scandurra', 'Max Brunsfeld'],
   'verifiable-credentials-2': ['Manu Sporny', 'Dave Longley', 'David Chadwick', 'Ivan Herman'],
   cursor: ['Michael Truell', 'Sualeh Asif', 'Aman Sanger', 'Arvid Lunnemark'],
+  // Web reader inbox 2026-12-29 and scout inbox 2026-12-30-2
+  cangjie: ['Chu Bong-Foo'],
+  'v-jepa': [
+    'Adrien Bardes',
+    'Quentin Garrido',
+    'Jean Ponce',
+    'Xinlei Chen',
+    'Michael Rabbat',
+    'Yann LeCun',
+    'Mahmoud Assran',
+    'Nicolas Ballas',
+  ],
+  'apple-mlx': ['Awni Hannun', 'Jagrit Digani', 'Angelos Katharopoulos', 'Ronan Collobert'],
+  safetensors: ['Nicolas Patry'],
+  biome: ['Emanuele Stoppa'],
 }
 
 const NONE: readonly string[] = []
