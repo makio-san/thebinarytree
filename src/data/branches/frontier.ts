@@ -1025,6 +1025,18 @@ export const frontier: ComputerDatum = {
                                   origin: 'USA',
                                   summary:
                                     'Anthropic’s family of large language models, first released on 14 March 2023 and trained against a written constitution. It is also used heavily for writing software, through agentic coding tools.',
+                                  children: [
+                                    {
+                                      id: 'claude-code',
+                                      name: 'Claude Code',
+                                      year: 2025,
+                                      era: 'modern',
+                                      kind: 'concept',
+                                      origin: 'USA',
+                                      summary:
+                                        'Anthropic’s terminal-based agentic coding tool, introduced as a research preview on 24 February 2025 alongside Claude 3.7 Sonnet and made generally available on 22 May 2025 with Claude 4. It inspects repositories, edits files and runs shell commands directly from the command line.',
+                                    },
+                                  ],
                                 },
                                 {
                                   id: 'gemini',
@@ -1848,6 +1860,16 @@ export const frontier: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A quantum error correcting code laid out on a flat grid of qubits, where each check touches only neighbours. Alexei Kitaev introduced its first form, the toric code, in 1997, and Google Quantum AI has run a distance 7 version on its Willow chip.',
+            },
+            {
+              id: 'amazon-ocelot',
+              name: 'Amazon Ocelot',
+              year: 2025,
+              era: 'modern',
+              kind: 'machine',
+              origin: 'USA',
+              summary:
+                'A prototype superconducting quantum chip announced by AWS and Caltech on 27 February 2025 and published in Nature, using bosonic cat qubits to suppress bit flip errors in hardware. Its concatenated architecture aims to cut the hardware overhead of quantum error correction by up to ninety percent compared with standard approaches.',
             },
           ],
         },

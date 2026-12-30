@@ -391,6 +391,16 @@ export const tools: ComputerDatum = {
               summary:
                 'A JSON-RPC protocol between an editor and a language server that supplies completion, errors and refactoring, so one server can serve every editor. It began in Visual Studio Code, and in 2016 Microsoft, Red Hat and Codenvy agreed to standardise it.',
             },
+            {
+              id: 'cursor',
+              name: 'Cursor',
+              year: 2023,
+              era: 'modern',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'An AI-first code editor forked from Visual Studio Code by Anysphere and launched in 2023. It embeds large language models directly into the editor for codebase-wide chat and multi-file edits; SpaceX acquired Anysphere in August 2026 and renamed the app Grok Build on 30 November 2026.',
+            },
           ],
         },
         {
@@ -411,6 +421,16 @@ export const tools: ComputerDatum = {
           kind: 'concept',
           summary:
             'A Java IDE from JetBrains whose first version came out in January 2001, one of the first with deep code navigation and refactoring built in. It is also offered as an Apache licensed community edition.',
+        },
+        {
+          id: 'zed',
+          name: 'Zed',
+          year: 2023,
+          era: 'modern',
+          kind: 'concept',
+          origin: 'USA',
+          summary:
+            'A GPU accelerated, multiplayer code editor written in Rust by Nathan Sobo, Antonio Scandurra and Max Brunsfeld after their work on Atom and Tree-sitter. Released in public beta in March 2023 and open sourced on 24 January 2024, it renders its interface with the custom GPUI framework.',
         },
       ],
     },
@@ -686,6 +706,16 @@ export const tools: ComputerDatum = {
               kind: 'concept',
               summary:
                 "A minimal configuration file format that Tom Preston-Werner started in February 2013 to pin down the loose INI style. Rust's Cargo.toml and Python's pyproject.toml are written in it.",
+            },
+            {
+              id: 'pkl',
+              name: 'Pkl',
+              year: 2024,
+              era: 'modern',
+              kind: 'language',
+              origin: 'USA',
+              summary:
+                'A programmable configuration language created by Apple and released as open source at version 0.25 on 1 February 2024. It combines static type checking and validation rules with output generation to formats such as JSON, YAML and property lists.',
             },
           ],
         },
