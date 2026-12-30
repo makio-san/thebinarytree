@@ -6,11 +6,11 @@ Two candidates named in pieces read this morning that the tree lacks. Both GNU C
 - year: 1987
 - kind: component
 - era: personal
-- parent: linux
+- parent: gnu-project
 - creators: Roland McGrath
 - wikipedia: Glibc
 - summary: The GNU Project implementation of the C standard library, started in 1987 by Roland McGrath for the GNU operating system and later widely maintained by Ulrich Drepper. Released under the LGPL, it provides core POSIX and system-call wrappers for GNU and most Linux systems.
-- sources: https://en.wikipedia.org/wiki/Glibc
+- sources: https://www.gnu.org/software/libc/, https://en.wikipedia.org/wiki/Glibc
 - found via: https://wakefield.co/research/glibc-local-privilege-escalation
 - confidence: high
 

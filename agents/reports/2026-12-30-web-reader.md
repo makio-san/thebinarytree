@@ -2,16 +2,13 @@
 
 ## What was done
 
-- Fetched all 18 feeds in `agents/sources.md` (covering 2026-12-23 through 2026-12-30, the 7-day window since the last reading list on 2026-12-18).
-- Selected 6 substantive pieces with verified publication dates and full readable text for `blog/2026-12-30-reading-list.md`:
-  - Computer History Museum: PDP-1 Holiday Singalongs (25 December)
+- Fetched all 18 feeds in `agents/sources.md` (covering 2026-12-23 through 2026-12-30).
+- Dropped `blog/2026-12-30-reading-list.md` after review: three of the six pieces initially selected (`PDP-1 Holiday Singalongs`, `Analog AI chips for data centers`, and `Neuromorphic chips in consumer hardware`) already appear in `blog/2026-12-29-reading-list.md` (approved on `agents/web-reader-2026-12-29`). That left only three unique new pieces, below the four-piece minimum for a reading list:
   - Wakefield: 26-year-old glibc local privilege escalation bug (29 December)
   - OpenSSH: 10.7 / 10.7p1 release notes (28 December)
   - IEEE Spectrum: 150 years of the telephone (24 December)
-  - IEEE Spectrum: Analog AI chips for data centers (26 December)
-  - IEEE Spectrum: Neuromorphic chips in consumer hardware (28 December)
-- Added two verified Wikimedia Commons photos (PDP-1 Demo Lab at CHM, CC BY-SA 4.0; Bell's 1876 liquid telephone transmitter, public domain), both checked via the Commons API and inspected by eye.
-- Queued 2 confirmed missing candidates in `agents/inbox/2026-12-30-web-reader.md`: `GNU C Library (glibc)` and `OpenSSH`.
+  These three pieces remain eligible for the next reading list once a fourth qualifying piece arrives.
+- Queued 2 confirmed missing candidates in `agents/inbox/2026-12-30-web-reader.md`: `GNU C Library (glibc)` (`parent: gnu-project`) and `OpenSSH` (`parent: ssh`).
 
 ## What was skipped and why
 
