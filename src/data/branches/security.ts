@@ -358,6 +358,15 @@ export const security: ComputerDatum = {
               summary:
                 'A post-quantum signature scheme whose security rests only on hash functions. NIST standardised it from the SPHINCS+ submission as FIPS 205 on 13 August 2024.',
             },
+            {
+              id: 'hqc',
+              name: 'HQC (Hamming Quasi-Cyclic)',
+              year: 2025,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A code based key encapsulation mechanism selected by NIST on 11 March 2025 as its fifth post-quantum algorithm for standardization. Because its security rests on quasi-cyclic syndrome decoding rather than lattices, it serves as an independent backup to ML-KEM.',
+            },
           ],
         },
         {

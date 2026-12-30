@@ -79,6 +79,17 @@ export const networks: ComputerDatum = {
           origin: 'USA',
           summary:
             'Abhay Bhushan specified it in RFC 114 in April 1971, which makes it one of the oldest application protocols still in use. It moved to TCP/IP in 1980, and its current form, RFC 959, dates from 1985.',
+          children: [
+            {
+              id: 'rsync',
+              name: 'rsync',
+              year: 1996,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A utility that synchronises files across machines using delta encoding so only changed parts cross the network. Andrew Tridgell and Paul Mackerras announced it on 19 June 1996, and software package mirrors still depend on it.',
+            },
+          ],
         },
         {
           id: 'project-gutenberg',
@@ -183,6 +194,16 @@ export const networks: ComputerDatum = {
             'Vint Cerf and Bob Kahn’s protocol family for joining dissimilar networks. The network is dumb and the intelligence sits at the edges: that is how the internet works.',
           facts: ['ARPANET moved fully to TCP/IP in 1983', 'The end to end principle'],
           children: [
+            {
+              id: 'tcp-congestion-control',
+              name: 'TCP Congestion Control',
+              year: 1988,
+              era: 'network',
+              kind: 'concept',
+              origin: 'USA',
+              summary:
+                'Slow start and additive increase, multiplicative decrease of the sending window so internet hosts back off before overloading links. Van Jacobson’s 1988 SIGCOMM paper "Congestion Avoidance and Control" is credited with saving the Internet from congestive collapse in the late 1980s.',
+            },
             {
               id: 'mpls',
               name: 'MPLS',
