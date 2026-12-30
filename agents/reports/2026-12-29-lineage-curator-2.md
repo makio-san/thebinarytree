@@ -15,7 +15,7 @@ Processed `agents/inbox/2026-12-29-2.md` from the newest unmerged tech scout bra
 | `tigerbeetle` | 2024 | `foundationdb` | data-stores.ts | TigerBeetle documentation and release history (begun 2020 by Joran Dirk Greef, first production release March 2024, Viewstamped Replication and deterministic simulation testing) |
 | `rolldown` | 2026 | `vite` | web-platform.ts | VoidZero and Vite announcements (Vite 8 default bundler on 12 March 2026, Rolldown 1.0 on 7 May 2026) |
 | `at-protocol` | 2022 | `social` | web-platform.ts | Wikipedia, AT Protocol (rebranded from ADX in October 2022 by Bluesky Social; Jay Graber, Daniel Holmgren, Bryan Newbold) |
-| `oxc` | 2025 | `eslint` | languages.ts | Oxc and VoidZero announcements (Oxlint preview December 2023, Oxlint 1.0 on 10 June 2025, created by Boshen Chen) |
+| `oxc` | 2023 | `eslint` | languages.ts | Oxc and VoidZero announcements (repo created 9 February 2023, Oxlint initial general availability 12 December 2023, Oxlint 1.0 on 10 June 2025, created by Boshen Chen) |
 | `slang` | 2018 | `shader` | games.ts | ACM SIGGRAPH 2018 paper by Yong He, Kayvon Fatahalian and Theresa Foley; Khronos Group Slang Initiative announcement (21 November 2024) |
 
 ## Wikipedia verification
@@ -30,7 +30,7 @@ Checked all seven candidates in one batched MediaWiki API request (`redirects=1`
 - `garnet`: named `Microsoft Garnet` to avoid ambiguity with Palm's Garnet OS, and corrected the open-source release date from April 2024 to 18 March 2024 per the Microsoft Research announcement.
 - `tigerbeetle`: moved from `sqlite` to `foundationdb`, matching its distributed consensus design and FoundationDB-inspired deterministic simulation testing.
 - `at-protocol`: placed directly under the `social` group beside `activitypub` rather than beneath `activitypub`, since it is a peer protocol rather than a descendant, and credited Daniel Holmgren and Bryan Newbold alongside Jay Graber.
-- `oxc`: verified creator's full name as Boshen Chen.
+- `oxc`: verified creator's full name as Boshen Chen and corrected the year from 2025 to 2023 (repo created 9 February 2023; Oxlint initial general availability 12 December 2023; Oxlint 1.0 on 10 June 2025).
 - `slang`: corrected the year from 2024 (Khronos governance move on 21 November 2024) to 2018 (SIGGRAPH 2018 publication), added co-creators Kayvon Fatahalian and Theresa Foley alongside Yong He, and placed it under `shader` (`Programmable Shaders`) rather than `vulkan`.
 
 ## Skipped

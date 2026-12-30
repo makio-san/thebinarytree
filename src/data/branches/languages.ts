@@ -1281,11 +1281,11 @@ export const languages: ComputerDatum = {
                 {
                   id: 'oxc',
                   name: 'Oxc',
-                  year: 2025,
+                  year: 2023,
                   era: 'modern',
                   kind: 'concept',
                   summary:
-                    'The JavaScript Oxidation Compiler, a Rust toolchain of parser, linter, transformer, resolver and minifier started by Boshen Chen and backed by VoidZero. Its linter Oxlint was previewed in December 2023 and reached version 1.0 on 10 June 2025 as a faster replacement for ESLint, and the parser underpins Rolldown.',
+                    'The JavaScript Oxidation Compiler, a Rust toolchain of parser, linter, transformer, resolver and minifier started in February 2023 by Boshen Chen and backed by VoidZero. Its linter Oxlint had its initial general availability release on 12 December 2023 and reached version 1.0 on 10 June 2025 as a faster replacement for ESLint, and the parser underpins Rolldown.',
                 },
               ],
             },
