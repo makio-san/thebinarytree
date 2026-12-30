@@ -327,6 +327,15 @@ export const languages: ComputerDatum = {
                                     'The revision of C++ that added concepts, modules, coroutines and ranges. ISO approved it on 4 September 2020 and published it as ISO/IEC 14882:2020 that December.',
                                 },
                                 {
+                                  id: 'cpp26',
+                                  name: 'C++26',
+                                  year: 2026,
+                                  era: 'modern',
+                                  kind: 'language',
+                                  summary:
+                                    'The ISO C++ revision whose technical work WG21 completed in March 2026 and revised in November 2026 after the October draft ballot. It adds compile-time reflection through std::meta, language contracts and the std::execution framework for asynchronous work.',
+                                },
+                                {
                                   id: 'qt',
                                   name: 'Qt',
                                   year: 1995,
@@ -567,6 +576,25 @@ export const languages: ComputerDatum = {
                       summary:
                         'A portable Smalltalk derived from Smalltalk-80 by a group that included Alan Kay, Dan Ingalls and Adele Goldberg, first at Apple and then at Walt Disney Imagineering, released in 1996. Its virtual machine is generated from code written in Squeak itself.',
                     },
+                    {
+                      id: 'model-view-controller',
+                      name: 'Model-View-Controller',
+                      year: 1979,
+                      era: 'micro',
+                      kind: 'concept',
+                      origin: 'USA',
+                      summary:
+                        'An architectural pattern that splits interactive software into the data (model), the display (view) and the code handling user input (controller). Trygve Reenskaug formulated it in 1979 while working on Smalltalk-79 at Xerox PARC, and web frameworks later carried it into server and browser apps.',
+                    },
+                    {
+                      id: 'design-patterns',
+                      name: 'Design Patterns',
+                      year: 1994,
+                      era: 'modern',
+                      kind: 'concept',
+                      summary:
+                        'The "Gang of Four" book that catalogued 23 classic solutions to recurring problems in object oriented design, with examples in C++ and Smalltalk. It has sold more than 500,000 copies and gave software engineers a shared vocabulary.',
+                    },
                   ],
                 },
                 {
@@ -577,6 +605,15 @@ export const languages: ComputerDatum = {
                   kind: 'language',
                   summary:
                     'An object oriented language Bertrand Meyer conceived in 1985 and released in 1986, built around design by contract. Many of its ideas were later taken up by Java and C#.',
+                },
+                {
+                  id: 'uml',
+                  name: 'Unified Modeling Language',
+                  year: 1997,
+                  era: 'modern',
+                  kind: 'language',
+                  summary:
+                    'A standard visual notation for drawing the structure, behaviour and interactions of object oriented software. Grady Booch, James Rumbaugh and Ivar Jacobson merged their methods at Rational Software, and the Object Management Group adopted UML 1.1 in November 1997.',
                 },
               ],
             },
