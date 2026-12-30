@@ -1250,6 +1250,18 @@ export const CREATORS: Record<string, string[]> = {
   ],
   cpp26: ['ISO/IEC JTC 1/SC 22/WG 21'],
   ghostty: ['Mitchell Hashimoto'],
+  // Scout inboxes 2026-12-28-2 and 2026-12-29
+  'http-query': ['Julian Reschke', 'James Snell', 'Mike Bishop'],
+  'amazon-ocelot': [
+    'Harald Putterman',
+    'Kyungjoo Noh',
+    'Connor T. Hann',
+    'Oskar Painter',
+    'Fernando Brandão',
+  ],
+  zed: ['Nathan Sobo', 'Antonio Scandurra', 'Max Brunsfeld'],
+  'verifiable-credentials-2': ['Manu Sporny', 'Dave Longley', 'David Chadwick', 'Ivan Herman'],
+  cursor: ['Michael Truell', 'Sualeh Asif', 'Aman Sanger', 'Arvid Lunnemark'],
 }
 
 const NONE: readonly string[] = []
