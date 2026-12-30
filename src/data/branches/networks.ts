@@ -895,6 +895,15 @@ export const networks: ComputerDatum = {
               summary:
                 'A reverse caching proxy built only to speed up HTTP, started for the website of the Norwegian newspaper Verdens Gang with Poul-Henning Kamp as architect, and released as 1.0 in 2006. It has since been renamed Vinyl Cache.',
             },
+            {
+              id: 'http-query',
+              name: 'HTTP QUERY Method',
+              year: 2026,
+              era: 'modern',
+              kind: 'network',
+              summary:
+                'Standardized by the IETF in June 2026 as RFC 10008, adding a safe, idempotent and cacheable HTTP request method that carries query input in a request body. It fills the gap between GET, which cannot carry a body, and POST, which is neither safe nor cacheable by default.',
+            },
           ],
         },
         {
@@ -946,6 +955,17 @@ export const networks: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A browser running each tab in its own process, with the fast V8 JavaScript engine. It made web applications competitive with desktop software.',
+              children: [
+                {
+                  id: 'playwright',
+                  name: 'Playwright',
+                  year: 2020,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'An open source browser automation and end-to-end testing library developed at Microsoft by former members of Google’s Puppeteer team and launched on 31 January 2020. It drives Chromium, Firefox and WebKit through a single API with automatic waiting and multi-language bindings.',
+                },
+              ],
             },
             {
               id: 'apache-lucene',

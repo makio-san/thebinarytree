@@ -394,6 +394,17 @@ export const mobile: ComputerDatum = {
               kind: 'processor',
               summary:
                 'The first chip designed by Raspberry Pi, a dual core Arm Cortex-M0+ microcontroller launched on 21 January 2021 on the 4 dollar Raspberry Pi Pico board. Its successor is the RP2350.',
+              children: [
+                {
+                  id: 'rp2350',
+                  name: 'RP2350',
+                  year: 2024,
+                  era: 'modern',
+                  kind: 'processor',
+                  summary:
+                    'Raspberry Pi’s second generation 32-bit microcontroller, launched in August 2024 on the 5 dollar Raspberry Pi Pico 2 board. It pairs dual Arm Cortex-M33 cores with dual open source Hazard3 RISC-V cores designed by Luke Wren on the same silicon, letting firmware choose either architecture at boot.',
+                },
+              ],
             },
           ],
         },
