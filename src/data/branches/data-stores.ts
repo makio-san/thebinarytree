@@ -386,6 +386,17 @@ export const dataStores: ComputerDatum = {
                   kind: 'concept',
                   summary:
                     'A standard column-oriented layout for data held in memory, so analytic tools in different languages can hand each other tables without converting them. Parquet is how such tables rest on disk; Arrow is how they sit in memory. It was first released on 10 October 2016.',
+                  children: [
+                    {
+                      id: 'apache-datafusion',
+                      name: 'Apache DataFusion',
+                      year: 2017,
+                      era: 'modern',
+                      kind: 'concept',
+                      summary:
+                        'An extensible analytical query engine written in Rust on top of Apache Arrow’s columnar memory format, begun by Andy Grove in 2017 and donated to Apache Arrow in February 2019. It became an Apache Software Foundation top-level project in April 2024 and serves as an embedded SQL and DataFrame engine for Rust databases and lakehouse tools.',
+                    },
+                  ],
                 },
                 {
                   id: 'lance',

@@ -1294,6 +1294,13 @@ export const CREATORS: Record<string, string[]> = {
     'Y. Wu',
     'Daya Guo',
   ],
+  // Scout inbox 2026-12-31 (second run)
+  ascon: ['Christoph Dobraunig', 'Maria Eichlseder', 'Florian Mendel', 'Martin Schläffer'],
+  'apache-datafusion': ['Andy Grove'],
+  spiffe: ['Joe Beda', 'Evan Gilman', 'Andrew Harding'],
+  cilium: ['Thomas Graf', 'Daniel Borkmann', 'André Martins', 'Madhusudan Challa'],
+  qdrant: ['Andrey Vasnetsov', 'André Zayarni'],
+  cue: ['Marcel van Lohuizen'],
 }
 
 const NONE: readonly string[] = []

@@ -668,6 +668,15 @@ export const operatingSystems: ComputerDatum = {
                             'Small programs, checked by a verifier, that run inside the Linux kernel without kernel modules, first exposed through the bpf system call in Linux 3.18. It now underpins networking, tracing and security tools across the cloud.',
                           children: [
                             {
+                              id: 'cilium',
+                              name: 'Cilium',
+                              year: 2015,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'An open-source cloud-native networking, observability and security platform built on Linux eBPF, first released on 16 December 2015. It graduated from the Cloud Native Computing Foundation on 11 October 2023 as a Kubernetes Container Networking Interface and sidecarless service mesh.',
+                            },
+                            {
                               id: 'sched-ext',
                               name: 'sched_ext',
                               year: 2024,
