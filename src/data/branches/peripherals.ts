@@ -611,6 +611,15 @@ export const peripherals: ComputerDatum = {
                   summary:
                     'An open standard for connecting chiplets from different makers inside one package, with a protocol layer that carries PCI Express and CXL. Version 1.0 came out on 2 March 2022 from a group that includes AMD, Arm, Intel, Qualcomm, Samsung and TSMC; version 4.0 followed on 12 November 2026.',
                 },
+                {
+                  id: 'pcie-7',
+                  name: 'PCIe 7.0',
+                  year: 2025,
+                  era: 'modern',
+                  kind: 'component',
+                  summary:
+                    'The seventh generation of the PCI Express peripheral bus standard, released by PCI-SIG on 11 June 2025. It doubles the raw transfer rate to 128 GT/s for up to 512 GB/s of bidirectional bandwidth across 16 lanes using PAM4 signaling and Flit encoding.',
+                },
               ],
             },
           ],

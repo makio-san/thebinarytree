@@ -1669,6 +1669,18 @@ export const WIKI_TITLES: Record<string, string> = {
   'apple-m5': 'Apple M5',
   'thunderbolt-5': 'Thunderbolt (interface)',
   'amd-instinct-mi350': 'AMD Instinct',
+  // Scout inboxes 2026-12-28-2 and 2026-12-29
+  rp2350: 'RP2350',
+  zed: 'Zed (text editor)',
+  'pcie-7': 'PCI Express',
+  'verifiable-credentials-2': 'Verifiable credentials',
+  'claude-code': 'Claude (AI)',
+  cursor: 'Cursor (company)',
+  playwright: 'Playwright (software)',
+  // Web reader inbox 2026-12-29 and scout inbox 2026-12-30-2
+  cangjie: 'Cangjie input method',
+  hbm4: 'High Bandwidth Memory',
+  'v-jepa': 'Self-supervised learning',
   'typescript-7': 'TypeScript',
   gql: 'Graph Query Language',
   'nvidia-rubin': 'Rubin (microarchitecture)',

@@ -261,6 +261,17 @@ export const processors: ComputerDatum = {
               kind: 'component',
               summary:
                 'DRAM dies stacked on top of each other and set beside the processor, for far more bandwidth than memory on a board. JEDEC adopted it in October 2013, AMD’s Fiji GPUs shipped it first in 2015, and it now feeds the large AI accelerators.',
+              children: [
+                {
+                  id: 'hbm4',
+                  name: 'HBM4',
+                  year: 2025,
+                  era: 'modern',
+                  kind: 'component',
+                  summary:
+                    'The fourth generation High Bandwidth Memory standard (JESD270-4), published by JEDEC in April 2025. It doubles the stack interface width to 2048 bits and independent channels to 32 per stack, pushing bandwidth to 2 TB/s and above for AI accelerators.',
+                },
+              ],
             },
             {
               id: 'rowhammer',
