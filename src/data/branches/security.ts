@@ -99,6 +99,17 @@ export const security: ComputerDatum = {
           summary:
             'Chosen by open competition over five years, which is now how ciphers get standardised. Implemented in hardware on essentially every processor.',
           facts: ['Selected from fifteen public candidates', 'Instructions for it are built into modern CPUs'],
+          children: [
+            {
+              id: 'ascon',
+              name: 'Ascon',
+              year: 2014,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A family of lightweight authenticated encryption and hash algorithms designed in 2014 for resource-constrained devices such as sensors and microcontrollers. NIST selected it in 2023 and published it as the federal standard NIST SP 800-232 in August 2025.',
+            },
+          ],
         },
         {
           id: 'chacha20',
@@ -721,6 +732,17 @@ export const security: ComputerDatum = {
           kind: 'concept',
           summary:
             'Stop treating the internal network as safe and authenticate every request. The term first appeared in a 1994 thesis; John Kindervag of Forrester Research gave it this meaning in 2010. An admission that the perimeter model had failed.',
+          children: [
+            {
+              id: 'spiffe',
+              name: 'SPIFFE',
+              year: 2017,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'The Secure Production Identity Framework for Everyone, an open standard begun in 2017 for giving software workloads cryptographically verifiable identity across cloud and hybrid environments. Graduated by the Cloud Native Computing Foundation in September 2022 alongside its reference implementation SPIRE, it issues short-lived X.509 and JWT identity documents without static secrets.',
+            },
+          ],
         },
         {
           id: 'spectre',
