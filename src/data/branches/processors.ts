@@ -879,6 +879,16 @@ export const processors: ComputerDatum = {
                                   summary:
                                     'Apple’s machine learning accelerator, first built into the A11 Bionic chip of the iPhone 8 and iPhone X in 2017. Every A series and M series chip since has one.',
                                 },
+                                {
+                                  id: 'apple-c1',
+                                  name: 'Apple C1',
+                                  year: 2025,
+                                  era: 'modern',
+                                  kind: 'component',
+                                  origin: 'USA',
+                                  summary:
+                                    'Apple’s first custom in-house cellular modem, announced on 19 February 2025 inside the iPhone 16e. Designed as part of Apple silicon for low power draw, it delivers 5G connectivity alongside Apple’s own application processors.',
+                                },
                               ],
                             },
                             {

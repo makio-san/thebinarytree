@@ -1277,6 +1277,23 @@ export const CREATORS: Record<string, string[]> = {
   'apple-mlx': ['Awni Hannun', 'Jagrit Digani', 'Angelos Katharopoulos', 'Ronan Collobert'],
   safetensors: ['Nicolas Patry'],
   biome: ['Emanuele Stoppa'],
+  // Web reader inbox 2026-12-30 and scout inbox 2026-12-31
+  glibc: ['Roland McGrath'],
+  openssh: ['Theo de Raadt', 'Niels Provos', 'Markus Friedl', 'Bob Beck', 'Aaron Campbell', 'Dug Song'],
+  incus: ['Aleksa Sarai', 'Stéphane Graber', 'Christian Brauner', 'Serge Hallyn', 'Tycho Andersen'],
+  grpo: [
+    'Zhihong Shao',
+    'Peiyi Wang',
+    'Qihao Zhu',
+    'Runxin Xu',
+    'Junxiao Song',
+    'Xiao Bi',
+    'Haowei Zhang',
+    'Mingchuan Zhang',
+    'Y.K. Li',
+    'Y. Wu',
+    'Daya Guo',
+  ],
 }
 
 const NONE: readonly string[] = []

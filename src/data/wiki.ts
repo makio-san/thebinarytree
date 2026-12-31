@@ -1681,6 +1681,12 @@ export const WIKI_TITLES: Record<string, string> = {
   cangjie: 'Cangjie input method',
   hbm4: 'High Bandwidth Memory',
   'v-jepa': 'Self-supervised learning',
+  // Web reader inbox 2026-12-30 and scout inbox 2026-12-31
+  glibc: 'Glibc',
+  openssh: 'OpenSSH',
+  opentitan: 'LowRISC',
+  'apple-c1': 'Apple silicon',
+  grpo: 'Policy gradient method',
 }
 
 /**

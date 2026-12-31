@@ -1086,6 +1086,18 @@ export const frontier: ComputerDatum = {
                                   kind: 'concept',
                                   summary:
                                     'Train a reward model on what people prefer, then optimise an agent against it. A 2017 paper from OpenAI and DeepMind trained Atari agents from human preferences this way, and the same idea was later used to teach language models to follow instructions.',
+                                  children: [
+                                    {
+                                      id: 'grpo',
+                                      name: 'Group Relative Policy Optimization (GRPO)',
+                                      year: 2024,
+                                      era: 'modern',
+                                      kind: 'concept',
+                                      origin: 'China',
+                                      summary:
+                                        'A reinforcement learning algorithm introduced by Zhihong Shao and DeepSeek-AI researchers in February 2024 in the DeepSeekMath paper as a memory-saving variant of Proximal Policy Optimization. Instead of training a separate value model as a critic, it estimates the baseline from the average reward of a group of sampled outputs, and was later used to train DeepSeek-R1.',
+                                    },
+                                  ],
                                 },
                                 {
                                   id: 'gpt-3',

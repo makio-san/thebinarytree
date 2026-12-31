@@ -725,6 +725,17 @@ export const operatingSystems: ComputerDatum = {
                           origin: 'USA',
                           summary:
                             'The Linux kernel feature that limits, accounts for and isolates the CPU, memory and disk I/O of a group of processes. Engineers at Google began it in 2006 as process containers; it was renamed control groups in late 2007 and merged into kernel 2.6.24, released in January 2008.',
+                          children: [
+                            {
+                              id: 'incus',
+                              name: 'Incus',
+                              year: 2023,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'A community-led system container and virtual machine manager announced under the Linux Containers project on 7 August 2023. Forked from Canonical’s LXD by Aleksa Sarai and maintained with LXD’s original creators, it manages both containers and virtual machines through a single REST API.',
+                            },
+                          ],
                         },
                         {
                           id: 'io-uring',

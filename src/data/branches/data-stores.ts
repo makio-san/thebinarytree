@@ -387,6 +387,15 @@ export const dataStores: ComputerDatum = {
                   summary:
                     'A standard column-oriented layout for data held in memory, so analytic tools in different languages can hand each other tables without converting them. Parquet is how such tables rest on disk; Arrow is how they sit in memory. It was first released on 10 October 2016.',
                 },
+                {
+                  id: 'lance',
+                  name: 'Lance',
+                  year: 2022,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'An open columnar file and lakehouse table format begun in July 2022 for multimodal AI workloads, storing images, video, audio, text and vector embeddings on object storage. Built in Rust with Apache Arrow compatibility, it pairs fast random access with vector indexing, full-text search and zero-copy dataset versioning.',
+                },
               ],
             },
             {
