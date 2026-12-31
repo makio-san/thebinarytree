@@ -675,3 +675,10 @@ Decisions by the release merger, newest last.
 - `agents/lineage-curator-2026-11-29` (`789632599dc2a3ee620c4086916d60076634e926`), `agents/lineage-curator-2026-11-29-2` (`af1b57c007460e0001b41a17aa765421bb05e461`), `agents/branch-fixer-2026-12-17-branch-fixer-2026-12-16-branch-fixer-2026-12-14-lineage-curator-2026-12-12-2` (`2783259f4a8e36adf1e0bb6b9830da7dfe48c3ff`), `agents/branch-fixer-2026-12-27-branch-fixer-2026-12-10-lineage-curator-2026-11-29-2` (`e82d2f8004c998ab54364f4237f7b6e7a772a961`), and `agents/branch-fixer-2026-12-31-lineage-curator-2026-12-05-2` (`446949ffdb7513caced3a3205d70b0bca25f4149`): skipped (gate 3, diff changes `README.md`, outside the paths a data branch may touch), though approved for their tips.
 - Not merged: the reports-only reviewer branches, which carry no approval of their own.
 - Every other unmerged `agents/*` branch has no approval for its current tip or is rejected by its newest review.
+
+## 2026-12-31 (release-merger run 2)
+
+- `agents/lineage-curator-2026-12-31-2` (`1cca4909e18a6146ae47a8f4d701495d794e05bd`): merged as `c44a1660b3eec18425fe7c6cd9f76e469c290a05`. Approved for this exact tip by `agents/release-reviewer-2026-12-31-2`; three makio-san commits with scoped Conventional subjects and no trailers; touches only `src/data/**` (additions only) and `agents/**`; clean merge; type check, 318 tests (15 files) and demo build pass on the merged result.
+- `agents/branch-fixer-2026-12-17-branch-fixer-2026-12-16-branch-fixer-2026-12-14-lineage-curator-2026-12-12-2` (`2783259f4a8e36adf1e0bb6b9830da7dfe48c3ff`) and `agents/branch-fixer-2026-12-27-branch-fixer-2026-12-10-lineage-curator-2026-11-29-2` (`e82d2f8004c998ab54364f4237f7b6e7a772a961`): skipped (gate 3, diff changes `README.md`, outside the paths a data branch may touch), though approved for their tips.
+- Not merged: the reports-only reviewer branches, which carry no approval of their own.
+- Every other unmerged `agents/*` branch has no approval for its current tip or is rejected by its newest review.
