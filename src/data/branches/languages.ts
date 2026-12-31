@@ -1299,6 +1299,17 @@ export const languages: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A static analysis tool that flags problem patterns and style issues in JavaScript code, created by Nicholas C. Zakas and first released on 30 June 2013. Its rules can be configured and custom ones loaded, and with a plugin it also reads JSX and TypeScript.',
+              children: [
+                {
+                  id: 'biome',
+                  name: 'Biome',
+                  year: 2023,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'A Rust-based formatter and linter for web projects, announced on 29 August 2023 as the community fork of Rome. It combines formatting and linting in a single binary with CLI and language server support, replacing separate JavaScript tools.',
+                },
+              ],
             },
             {
               id: 'coffeescript',

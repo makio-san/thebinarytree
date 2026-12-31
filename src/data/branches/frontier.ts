@@ -892,6 +892,15 @@ export const frontier: ComputerDatum = {
                                   summary:
                                     'Meta’s promptable segmentation model, released openly in April 2023 with a dataset of over 1.1 billion masks. Given a click or a box it cuts out an object; SAM 2 in 2024 added video and SAM 3 in 2025 text prompts.',
                                 },
+                                {
+                                  id: 'v-jepa',
+                                  name: 'V-JEPA',
+                                  year: 2024,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  summary:
+                                    'Meta AI’s Video Joint-Embedding Predictive Architecture, introduced in February 2024 as a self-supervised video model that predicts masked regions in abstract feature space rather than pixel space. V-JEPA 2 followed in June 2025, scaling to over a million hours of video for physical reasoning and robot planning.',
+                                },
                               ],
                             },
                             {
@@ -1025,6 +1034,18 @@ export const frontier: ComputerDatum = {
                                   origin: 'USA',
                                   summary:
                                     'Anthropic’s family of large language models, first released on 14 March 2023 and trained against a written constitution. It is also used heavily for writing software, through agentic coding tools.',
+                                  children: [
+                                    {
+                                      id: 'claude-code',
+                                      name: 'Claude Code',
+                                      year: 2025,
+                                      era: 'modern',
+                                      kind: 'concept',
+                                      origin: 'USA',
+                                      summary:
+                                        'Anthropic’s terminal-based agentic coding tool, introduced as a research preview on 24 February 2025 alongside Claude 3.7 Sonnet and made generally available on 22 May 2025 with Claude 4. It inspects repositories, edits files and runs shell commands directly from the command line.',
+                                    },
+                                  ],
                                 },
                                 {
                                   id: 'gemini',
@@ -1256,6 +1277,24 @@ export const frontier: ComputerDatum = {
                               kind: 'concept',
                               summary:
                                 'An open format for machine learning models, so a model trained in one framework such as PyTorch or TensorFlow can be exported and run elsewhere. The PyTorch team at Facebook built it as Toffee; it was renamed and announced with Microsoft in September 2017, and joined Linux Foundation AI in November 2019.',
+                            },
+                            {
+                              id: 'safetensors',
+                              name: 'Safetensors',
+                              year: 2022,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'A tensor serialization format created by Nicolas Patry at Hugging Face in September 2022 to replace Python pickle files for storing model weights. It avoids arbitrary code execution on load and supports fast zero-copy reads across frameworks.',
+                            },
+                            {
+                              id: 'apple-mlx',
+                              name: 'Apple MLX',
+                              year: 2023,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'An open-source array framework for machine learning on Apple silicon, released by Apple Machine Learning Research in December 2023. Its unified memory model lets operations run on CPU and GPU without copying arrays, with Python, C++, C and Swift interfaces.',
                             },
                           ],
                         },
@@ -1490,6 +1529,15 @@ export const frontier: ComputerDatum = {
               origin: 'USA',
               summary:
                 'A text to image service from a small San Francisco lab led by David Holz, opened as a public beta through a Discord bot on 12 July 2022. Holz said it was already profitable a month later.',
+            },
+            {
+              id: 'nvidia-cosmos',
+              name: 'NVIDIA Cosmos',
+              year: 2025,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'An open platform of world foundation models, video tokenizers and curation pipelines for physical AI, announced by NVIDIA at CES in January 2025. Its diffusion and autoregressive models generate physics-aware synthetic video for training robots and autonomous vehicles.',
             },
           ],
         },
@@ -1848,6 +1896,16 @@ export const frontier: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A quantum error correcting code laid out on a flat grid of qubits, where each check touches only neighbours. Alexei Kitaev introduced its first form, the toric code, in 1997, and Google Quantum AI has run a distance 7 version on its Willow chip.',
+            },
+            {
+              id: 'amazon-ocelot',
+              name: 'Amazon Ocelot',
+              year: 2025,
+              era: 'modern',
+              kind: 'machine',
+              origin: 'USA',
+              summary:
+                'A prototype superconducting quantum chip announced by AWS and Caltech on 27 February 2025 and published in Nature, using bosonic cat qubits to suppress bit flip errors in hardware. Its concatenated architecture aims to cut the hardware overhead of quantum error correction by up to ninety percent compared with standard approaches.',
             },
           ],
         },
