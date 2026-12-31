@@ -370,6 +370,15 @@ export const security: ComputerDatum = {
             'A W3C Recommendation since March 2019 for signing in to websites with a public key credential held by the device instead of a password. The credentials came to be called passkeys.',
         },
         {
+          id: 'verifiable-credentials-2',
+          name: 'Verifiable Credentials 2.0',
+          year: 2025,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A W3C Recommendation published on 15 May 2025 for expressing and cryptographically verifying digital credentials such as licences, degrees and identity claims without contacting the issuer. Version 2.0 adds selective disclosure, credential status and revocation checks, and JOSE and COSE securing mechanisms.',
+        },
+        {
           id: 'ssh',
           name: 'Secure Shell (SSH)',
           year: 1995,
