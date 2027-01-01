@@ -1301,6 +1301,15 @@ export const CREATORS: Record<string, string[]> = {
   cilium: ['Thomas Graf', 'Daniel Borkmann', 'André Martins', 'Madhusudan Challa'],
   qdrant: ['Andrey Vasnetsov', 'André Zayarni'],
   cue: ['Marcel van Lohuizen'],
+  // Scout inbox 2027-01-01
+  'open-policy-agent': ['Tim Hinrichs', 'Torin Sandall'],
+  crossplane: ['Bassam Tabbara', 'Jared Watts'],
+  linkerd: ['William Morgan', 'Oliver Gould'],
+  vitess: ['Sugu Sougoumarane', 'Jiten Vaidya'],
+  scylladb: ['Avi Kivity', 'Dor Laor'],
+  qlora: ['Tim Dettmers', 'Artidoro Pagnoni', 'Ari Holtzman', 'Luke Zettlemoyer'],
+  dspy: ['Omar Khattab', 'Matei Zaharia', 'Christopher Potts'],
+  pydantic: ['Samuel Colvin'],
 }
 
 const NONE: readonly string[] = []

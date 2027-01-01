@@ -853,6 +853,17 @@ export const networks: ComputerDatum = {
                   kind: 'network',
                   summary:
                     'HTTP carried over QUIC, a transport built on UDP instead of TCP. QUIC became RFC 9000 in May 2021 and HTTP/3 became RFC 9114 in June 2022, the first time the web moved off TCP.',
+                  children: [
+                    {
+                      id: 'webtransport',
+                      name: 'WebTransport',
+                      year: 2022,
+                      era: 'modern',
+                      kind: 'network',
+                      summary:
+                        'A W3C and IETF web API built over HTTP/3 and QUIC that provides multiplexed bidirectional and unidirectional streams alongside unreliable UDP-like datagrams between browsers and servers. First shipped in Chrome 97 in 2022 and reaching cross-browser Baseline status in 2026 with Safari 26.4, it avoids the TCP head-of-line blocking of WebSockets.',
+                    },
+                  ],
                 },
                 {
                   id: 'grpc',
@@ -1166,7 +1177,52 @@ export const networks: ComputerDatum = {
                       summary:
                         'An open-source serverless and event-driven application layer for Kubernetes launched by Google and partners in 2018 and graduated by the Cloud Native Computing Foundation in October 2025. It adds scale-to-zero request autoscaling and CloudEvents-based event routing on top of Kubernetes clusters.',
                     },
+                    {
+                      id: 'open-policy-agent',
+                      name: 'Open Policy Agent',
+                      year: 2016,
+                      era: 'modern',
+                      kind: 'concept',
+                      summary:
+                        'An open-source, general-purpose policy engine created in 2016 by Tim Hinrichs and Torin Sandall at Styra and graduated by the Cloud Native Computing Foundation in February 2021. It decouples policy decisions from application code through the declarative Rego language across Kubernetes, microservices and CI/CD pipelines.',
+                    },
+                    {
+                      id: 'kubevirt',
+                      name: 'KubeVirt',
+                      year: 2016,
+                      era: 'modern',
+                      kind: 'concept',
+                      summary:
+                        'An open-source virtualization extension for Kubernetes begun at Red Hat in 2016 and graduated by the Cloud Native Computing Foundation in November 2026. Using Kubernetes Custom Resource Definitions, it lets operators schedule and manage virtual machines alongside containers through standard Kubernetes APIs.',
+                    },
+                    {
+                      id: 'linkerd',
+                      name: 'Linkerd',
+                      year: 2016,
+                      era: 'modern',
+                      kind: 'concept',
+                      summary:
+                        'The service mesh project created in 2016 by Buoyant founders William Morgan and Oliver Gould, donated to the Cloud Native Computing Foundation in 2017 and graduated in July 2021. Rebuilt in version 2 around a Rust data-plane micro-proxy, it adds mutual TLS, observability and traffic routing to Kubernetes services without application changes.',
+                    },
+                    {
+                      id: 'crossplane',
+                      name: 'Crossplane',
+                      year: 2018,
+                      era: 'modern',
+                      kind: 'concept',
+                      summary:
+                        'An open-source control plane framework created by Bassam Tabbara and Jared Watts at Upbound in 2018 and graduated by the Cloud Native Computing Foundation in November 2025. Built on Kubernetes, it lets platform teams provision and compose cloud infrastructure and managed services through declarative APIs.',
+                    },
                   ],
+                },
+                {
+                  id: 'containerd',
+                  name: 'containerd',
+                  year: 2015,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'An industry-standard container runtime begun inside Docker in 2015, donated to the Cloud Native Computing Foundation in March 2017 and graduated in February 2019. It manages the container lifecycle from image transfer and storage to execution and supervision beneath Docker and Kubernetes.',
                 },
                 {
                   id: 'gvisor',

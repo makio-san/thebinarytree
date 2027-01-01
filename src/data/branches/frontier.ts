@@ -864,6 +864,17 @@ export const frontier: ComputerDatum = {
                               kind: 'concept',
                               summary:
                                 'Low-Rank Adaptation, a Microsoft method from June 2021 that fine-tunes a large model by training small low-rank matrices beside its frozen weights. On GPT-3 it cut the trainable parameters about ten thousand times, which made adapting big models cheap.',
+                              children: [
+                                {
+                                  id: 'qlora',
+                                  name: 'QLoRA',
+                                  year: 2023,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  summary:
+                                    'Quantized Low-Rank Adaptation, introduced in May 2023 by Tim Dettmers, Artidoro Pagnoni, Ari Holtzman and Luke Zettlemoyer at the University of Washington. By backpropagating gradients through a frozen 4-bit NormalFloat quantized base model into LoRA adapters, it made fine-tuning a 65-billion-parameter language model fit on a single 48 GB GPU.',
+                                },
+                              ],
                             },
                             {
                               id: 'speculative-decoding',
@@ -1161,6 +1172,17 @@ export const frontier: ComputerDatum = {
                                   kind: 'concept',
                                   summary:
                                     'A framework for Python and JavaScript that wires large language models into applications, for document analysis, chatbots and code analysis. Harrison Chase launched it as an open source project in October 2022, while working at the startup Robust Intelligence.',
+                                  children: [
+                                    {
+                                      id: 'dspy',
+                                      name: 'DSPy',
+                                      year: 2023,
+                                      era: 'modern',
+                                      kind: 'concept',
+                                      summary:
+                                        'A framework from the Stanford NLP Group led by Omar Khattab, Matei Zaharia and Christopher Potts, introduced in October 2023 for programming language models rather than hand-crafting prompts. It separates program structure from prompt templates and compiles declarative pipelines by optimizing prompts and weights against evaluation metrics.',
+                                    },
+                                  ],
                                 },
                                 {
                                   id: 'gpt-2',

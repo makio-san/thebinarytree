@@ -1694,6 +1694,9 @@ export const WIKI_TITLES: Record<string, string> = {
   'apache-datafusion': 'Apache DataFusion',
   cilium: 'Cilium (computing)',
   kubeflow: 'Kubeflow',
+  // Scout inbox 2027-01-01
+  scylladb: 'ScyllaDB',
+  buck2: 'Buck (software)',
 }
 
 /**

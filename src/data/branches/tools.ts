@@ -94,6 +94,17 @@ export const tools: ComputerDatum = {
               kind: 'concept',
               summary:
                 'An open source port of Blaze, the build tool Google began in 2006 for speed and correctness in one very large monorepo. First released in March 2015, with rules written in Starlark, a dialect of Python.',
+              children: [
+                {
+                  id: 'buck2',
+                  name: 'Buck2',
+                  year: 2023,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'Meta’s open-source, multi-language build system, released in April 2023 as a ground-up Rust rewrite of the original Buck build tool. Using Starlark for build rules, a language-agnostic core engine and Bazel’s Remote Execution API, it delivers fast incremental builds for large monorepos.',
+                },
+              ],
             },
             {
               id: 'apache-maven',
