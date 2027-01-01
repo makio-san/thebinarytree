@@ -289,6 +289,15 @@ export const dataStores: ComputerDatum = {
               summary:
                 'A fork of MySQL started in 2009 by original MySQL developers after Oracle bought Sun Microsystems, to keep the database under the GPL. It began as a drop in replacement and has since diverged.',
             },
+            {
+              id: 'vitess',
+              name: 'Vitess',
+              year: 2010,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A database clustering system created at YouTube in 2010 by Sugu Sougoumarane and Jiten Vaidya to scale MySQL horizontally, open-sourced in 2012 and graduated by the Cloud Native Computing Foundation in November 2019. It provides transparent sharding, connection pooling and query routing across large MySQL fleets.',
+            },
           ],
         },
         {
@@ -600,6 +609,17 @@ export const dataStores: ComputerDatum = {
               era: 'modern',
               kind: 'concept',
               summary: 'Dynamo’s replication with Bigtable’s data model.',
+              children: [
+                {
+                  id: 'scylladb',
+                  name: 'ScyllaDB',
+                  year: 2015,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'A distributed wide-column NoSQL database created by Avi Kivity and Dor Laor and first released in September 2015 as a C++ replacement compatible with Apache Cassandra. Built on the Seastar shared-nothing shard-per-core framework, it avoids Java garbage-collection pauses for lower tail latency and higher throughput.',
+                },
+              ],
             },
             {
               id: 'dynamodb',

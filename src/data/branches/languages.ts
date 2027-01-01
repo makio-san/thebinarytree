@@ -1199,6 +1199,15 @@ export const languages: ComputerDatum = {
                 },
               ],
             },
+            {
+              id: 'pydantic',
+              name: 'Pydantic',
+              year: 2017,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A Python data validation and settings management library created by Samuel Colvin in 2017 that enforces schemas at runtime from standard Python type annotations. Rewritten around a Rust core (pydantic-core) for version 2 in June 2023, it powers FastAPI and is widely used to validate structured outputs in Python AI applications.',
+            },
           ],
         },
         {
