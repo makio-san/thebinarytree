@@ -1310,6 +1310,15 @@ export const CREATORS: Record<string, string[]> = {
   qlora: ['Tim Dettmers', 'Artidoro Pagnoni', 'Ari Holtzman', 'Luke Zettlemoyer'],
   dspy: ['Omar Khattab', 'Matei Zaharia', 'Christopher Potts'],
   pydantic: ['Samuel Colvin'],
+  // Scout inbox 2027-01-01 (second run)
+  nats: ['Derek Collison'],
+  flatbuffers: ['Wouter van Oortmerssen'],
+  'json-schema': ['Kris Zyp', 'Austin Wright', 'Henry Andrews', 'Ben Hutton', 'Greg Dennis'],
+  mujoco: ['Emanuel Todorov', 'Tom Erez', 'Yuval Tassa'],
+  zanzibar: ['Ruoming Pang', 'Ramón Cáceres', 'Mike Burrows'],
+  dbt: ['Tristan Handy', 'Drew Banin', 'Connor McArthur'],
+  pulumi: ['Joe Duffy', 'Luke Hoban', 'Eric Rudder'],
+  libsql: ['Glauber Costa', 'Pekka Enberg'],
 }
 
 const NONE: readonly string[] = []

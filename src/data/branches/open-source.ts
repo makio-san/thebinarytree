@@ -408,6 +408,14 @@ export const openSource = group(
                   origin: 'USA',
                   children: [
                     item(
+                      'pulumi',
+                      'Pulumi',
+                      2018,
+                      'modern',
+                      'component',
+                      'An open source infrastructure-as-code platform launched in June 2018 by Joe Duffy, Luke Hoban and Eric Rudder. Instead of a custom configuration language, it lets engineers provision cloud resources using general-purpose languages such as TypeScript, Python and Go.',
+                    ),
+                    item(
                       'opentofu',
                       'OpenTofu',
                       2024,

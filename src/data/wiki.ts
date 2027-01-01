@@ -1697,6 +1697,12 @@ export const WIKI_TITLES: Record<string, string> = {
   // Scout inbox 2027-01-01
   scylladb: 'ScyllaDB',
   buck2: 'Buck (software)',
+  // Scout inbox 2027-01-01 (second run)
+  nats: 'NATS Messaging',
+  flatbuffers: 'FlatBuffers',
+  mujoco: 'MuJoCo',
+  zanzibar: 'Google Zanzibar',
+  pulumi: 'Pulumi',
 }
 
 /**

@@ -310,6 +310,17 @@ export const dataStores: ComputerDatum = {
           summary:
             'A relational database as a library writing to one file, with no server. Probably the most widely deployed database engine in existence: it ships inside phones, browsers and aircraft.',
           facts: ['Public domain', 'Tested to a level closer to avionics than to typical software'],
+          children: [
+            {
+              id: 'libsql',
+              name: 'libSQL',
+              year: 2022,
+              era: 'modern',
+              kind: 'component',
+              summary:
+                'An open-contribution fork of SQLite started in 2022 by Glauber Costa and Pekka Enberg at ChiselStrike, later Turso. It preserves SQLite file compatibility while adding HTTP access, embedded replicas and native replication for edge and serverless applications.',
+            },
+          ],
         },
         {
           id: 'dbase',
@@ -357,6 +368,17 @@ export const dataStores: ComputerDatum = {
               origin: 'USA',
               summary:
                 'A data warehouse sold as a cloud service, running on Amazon Web Services, Microsoft Azure and Google Cloud, with compute kept separate from storage. Two former Oracle data architects and a Vectorwise co-founder started the company in San Mateo on 23 July 2012, and it came out of stealth in October 2014.',
+              children: [
+                {
+                  id: 'dbt',
+                  name: 'dbt',
+                  year: 2016,
+                  era: 'modern',
+                  kind: 'component',
+                  summary:
+                    'An open source data transformation tool created at Fishtown Analytics in 2016 by Tristan Handy, Drew Banin and Connor McArthur. It brought software engineering practices such as version control, testing and modular SQL templates directly inside cloud data warehouses.',
+                },
+              ],
             },
           ],
         },

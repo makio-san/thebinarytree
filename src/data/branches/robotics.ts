@@ -429,7 +429,19 @@ export const robotics = group(
           'modern',
           'component',
           'Willow Garage’s middleware, which gave robotics a shared toolbox instead of every lab writing its own.',
-          { origin: 'USA' },
+          {
+            origin: 'USA',
+            children: [
+              item(
+                'ros-2',
+                'ROS 2',
+                2017,
+                'modern',
+                'component',
+                'The second generation of the Robot Operating System from Open Robotics, first shipped in its Ardent Apalone release in December 2017. Built atop the Data Distribution Service protocol, it replaced the single-master architecture of ROS 1 to support multi-robot systems, real-time control and industrial production.',
+              ),
+            ],
+          },
         ),
         item(
           'velodyne-lidar',
@@ -439,6 +451,14 @@ export const robotics = group(
           'component',
           'David Hall’s spinning laser scanner, born of the driverless car races, gave a vehicle a three dimensional picture of the road.',
           { origin: 'USA' },
+        ),
+        item(
+          'mujoco',
+          'MuJoCo',
+          2012,
+          'modern',
+          'component',
+          'A physics engine for model-based control introduced by Emanuel Todorov, Tom Erez and Yuval Tassa at the University of Washington in 2012. Acquired by DeepMind in October 2021 and open sourced under the Apache 2.0 license in May 2022, it is a standard simulator for robotics and reinforcement learning research.',
         ),
       ],
     ),

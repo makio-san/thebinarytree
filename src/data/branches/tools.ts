@@ -709,6 +709,15 @@ export const tools: ComputerDatum = {
               summary:
                 'A compact, URL safe format for claims carried as JSON and signed or encrypted, so a server can hand a client proof that something is true. First published as a draft in December 2010, it became RFC 7519 in May 2015.',
             },
+            {
+              id: 'json-schema',
+              name: 'JSON Schema',
+              year: 2009,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A declarative vocabulary and specification for annotating and validating JSON documents, first submitted as an IETF draft by Kris Zyp in December 2009. It underpins OpenAPI definitions, configuration validation and structured tool schemas across web APIs and AI agents.',
+            },
           ],
         },
         {
@@ -777,6 +786,15 @@ export const tools: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A serialization format and RPC system by Kenton Varda, the former maintainer of Protocol Buffers, laid out so data can be used straight from the wire. Announced on 1 April 2013, it reached version 1.0 in July 2023.',
+            },
+            {
+              id: 'flatbuffers',
+              name: 'FlatBuffers',
+              year: 2014,
+              era: 'modern',
+              kind: 'component',
+              summary:
+                'A cross-platform serialization library created by Wouter van Oortmerssen at Google and open sourced in June 2014. It lets applications read structured binary data directly from buffers without an unpacking or parsing step, making it standard in games and TensorFlow Lite models.',
             },
           ],
         },

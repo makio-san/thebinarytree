@@ -370,6 +370,15 @@ export const networks: ComputerDatum = {
                       summary:
                         'A messaging library with an interface like Berkeley sockets that needs no central broker, the zero in its name. Pieter Hintjens of iMatix started it with Martin Sustrik in 2007, and in 2010 iMatix, the original designer of AMQP, left the AMQP workgroup in its favour.',
                     },
+                    {
+                      id: 'nats',
+                      name: 'NATS',
+                      year: 2010,
+                      era: 'modern',
+                      kind: 'network',
+                      summary:
+                        'An open source messaging and streaming system created by Derek Collison in 2010 for Cloud Foundry in Ruby and later rewritten in Go. It graduated from the Cloud Native Computing Foundation in November 2026 and is widely used across microservices, edge computing and distributed systems.',
+                    },
                   ],
                 },
               ],
@@ -885,6 +894,17 @@ export const networks: ComputerDatum = {
               kind: 'concept',
               summary:
                 'A way to let one site act on your account at another without handing over your password. It began at Twitter in November 2006, OAuth Core 1.0 came out in October 2007, and OAuth 2.0 became RFC 6749 in 2012.',
+              children: [
+                {
+                  id: 'zanzibar',
+                  name: 'Zanzibar',
+                  year: 2019,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    "Google's globally distributed authorization system, described in a 2019 USENIX ATC paper by Ruoming Pang and colleagues. Built on Spanner with relationship tuples and consistency tokens called zookies, it established the relationship-based access control model adopted by systems such as SpiceDB and OpenFGA.",
+                },
+              ],
             },
             {
               id: 'spdy',

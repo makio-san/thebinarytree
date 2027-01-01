@@ -521,6 +521,18 @@ export const webPlatform = group(
                 'modern',
                 'network',
                 'An open source project that gives browsers real time audio, video and data directly between peers, with no plugin. Google released the source code in 2011, built on technology from Global IP Solutions, which it had bought in 2010, and WebRTC 1.0 became a W3C Recommendation in January 2021.',
+                {
+                  children: [
+                    item(
+                      'webcodecs',
+                      'WebCodecs',
+                      2021,
+                      'modern',
+                      'component',
+                      'A W3C specification that gives web applications low-level JavaScript access to the audio and video encoders and decoders built into browsers. Shipped in Chrome 94 in September 2021, it enables browser-based video editors, cloud gaming and custom real-time media pipelines without WebAssembly codec overhead.',
+                    ),
+                  ],
+                },
               ),
             ],
           },
