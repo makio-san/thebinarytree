@@ -11,3 +11,4 @@
 - sources: https://www.brendangregg.com/flamegraphs.html, https://en.wikipedia.org/wiki/Flame_graph
 - found via: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html
 - confidence: high
+- skipped: 2027-01-01 lineage-curator (second run). Year (2011), creator (Brendan Gregg) and Wikipedia article (`Flame graph`) are confirmed, but the lineage is not: `ebpf` arrived in Linux 3.18 in 2014, three years after Gregg invented Flame Graphs in 2011 to visualize DTrace stack traces while debugging MySQL CPU usage at Joyent. DTrace is not in the tree yet, so there is no honest parent.
