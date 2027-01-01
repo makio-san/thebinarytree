@@ -99,6 +99,17 @@ export const security: ComputerDatum = {
           summary:
             'Chosen by open competition over five years, which is now how ciphers get standardised. Implemented in hardware on essentially every processor.',
           facts: ['Selected from fifteen public candidates', 'Instructions for it are built into modern CPUs'],
+          children: [
+            {
+              id: 'ascon',
+              name: 'Ascon',
+              year: 2014,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'A family of lightweight authenticated encryption and hash algorithms designed in 2014 for resource-constrained devices such as sensors and microcontrollers. NIST selected it in 2023 and published it as the federal standard NIST SP 800-232 in August 2025.',
+            },
+          ],
         },
         {
           id: 'chacha20',
@@ -228,6 +239,17 @@ export const security: ComputerDatum = {
                       kind: 'concept',
                       summary:
                         'A free signing service for open source software, announced by the Linux Foundation in March 2021 with Red Hat, Google and Purdue University as founding members. It swaps long lived signing keys for short lived certificates tied to an identity and records every signature in a public transparency log.',
+                      children: [
+                        {
+                          id: 'slsa',
+                          name: 'SLSA',
+                          year: 2021,
+                          era: 'modern',
+                          kind: 'concept',
+                          summary:
+                            'Supply-chain Levels for Software Artifacts, a security framework started in 2021 and hosted by the Open Source Security Foundation to protect software builds from tampering. Reaching version 1.0 in April 2023 and 1.2 in November 2025, it defines incremental build levels and signed provenance attestations so consumers can verify how an artifact was produced.',
+                        },
+                      ],
                     },
                   ],
                 },
@@ -396,6 +418,17 @@ export const security: ComputerDatum = {
           origin: 'Finland',
           summary:
             'Encrypted remote login that Tatu Ylönen designed in 1995 to replace Telnet, rsh and rlogin, which sent passwords in the clear. SSH-2 became an IETF standard in 2006, and it is now the default way to reach a remote machine.',
+          children: [
+            {
+              id: 'openssh',
+              name: 'OpenSSH',
+              year: 1999,
+              era: 'network',
+              kind: 'network',
+              summary:
+                'A free implementation of the Secure Shell protocol started by OpenBSD developers in September 1999 from Björn Grönvall’s OSSH, itself derived from Tatu Ylönen’s last freely reusable SSH 1.2.12 release. Developed as part of OpenBSD and stripped of restrictive licences, it became the default remote-login suite on Unix-like systems.',
+            },
+          ],
         },
         {
           id: 'secure-mpc',
@@ -708,6 +741,17 @@ export const security: ComputerDatum = {
           kind: 'concept',
           summary:
             'Stop treating the internal network as safe and authenticate every request. The term first appeared in a 1994 thesis; John Kindervag of Forrester Research gave it this meaning in 2010. An admission that the perimeter model had failed.',
+          children: [
+            {
+              id: 'spiffe',
+              name: 'SPIFFE',
+              year: 2017,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'The Secure Production Identity Framework for Everyone, an open standard begun in 2017 for giving software workloads cryptographically verifiable identity across cloud and hybrid environments. Graduated by the Cloud Native Computing Foundation in September 2022 alongside its reference implementation SPIRE, it issues short-lived X.509 and JWT identity documents without static secrets.',
+            },
+          ],
         },
         {
           id: 'spectre',
@@ -756,6 +800,24 @@ export const security: ComputerDatum = {
                     'Intel hardware that runs whole virtual machines as isolated trust domains which the host’s hypervisor and administrators cannot read. Intel proposed it in May 2021, Linux 5.19 supported it in 2022, and Azure virtual machines offered it from April 2023.',
                 },
               ],
+            },
+            {
+              id: 'opentitan',
+              name: 'OpenTitan',
+              year: 2019,
+              era: 'modern',
+              kind: 'component',
+              summary:
+                'An open source silicon Root of Trust project started in 2019 by Google and lowRISC around an Ibex RISC-V core. Its Earl Grey discrete security chip, fabricated by Nuvoton, entered commercial Chromebooks in March 2026.',
+            },
+            {
+              id: 'caliptra',
+              name: 'Caliptra',
+              year: 2022,
+              era: 'modern',
+              kind: 'component',
+              summary:
+                'An open source silicon Root of Trust IP block and firmware specification for data centre processors and accelerators, launched in October 2022 by AMD, Google, Microsoft and NVIDIA. Governed through the Open Compute Project with its RTL and firmware hosted at CHIPS Alliance, it provides hardware identity, measured boot and attestation inside a system on chip.',
             },
           ],
         },

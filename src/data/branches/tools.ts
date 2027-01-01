@@ -728,6 +728,15 @@ export const tools: ComputerDatum = {
               summary:
                 'A programmable configuration language created by Apple and released as open source at version 0.25 on 1 February 2024. It combines static type checking and validation rules with output generation to formats such as JSON, YAML and property lists.',
             },
+            {
+              id: 'cue',
+              name: 'CUE',
+              year: 2019,
+              era: 'modern',
+              kind: 'language',
+              summary:
+                'An open-source data validation and configuration language created by Marcel van Lohuizen and introduced in 2019, drawing on Google’s GCL configuration language for Borg. Merging types and values into a single lattice via graph unification, it replaces inheritance for schema validation, templating and large-scale configuration.',
+            },
           ],
         },
         {

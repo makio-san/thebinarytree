@@ -1147,6 +1147,26 @@ export const networks: ComputerDatum = {
                   origin: 'USA',
                   summary:
                     'A container orchestrator derived from Google’s internal systems, and now the standard way to run distributed applications.',
+                  children: [
+                    {
+                      id: 'kubeflow',
+                      name: 'Kubeflow',
+                      year: 2017,
+                      era: 'modern',
+                      kind: 'concept',
+                      summary:
+                        'An open-source machine learning platform for Kubernetes introduced by Google in late 2017 and grown into a modular MLOps suite covering notebooks, pipelines, distributed training and model serving. It graduated from the Cloud Native Computing Foundation in August 2026.',
+                    },
+                    {
+                      id: 'knative',
+                      name: 'Knative',
+                      year: 2018,
+                      era: 'modern',
+                      kind: 'concept',
+                      summary:
+                        'An open-source serverless and event-driven application layer for Kubernetes launched by Google and partners in 2018 and graduated by the Cloud Native Computing Foundation in October 2025. It adds scale-to-zero request autoscaling and CloudEvents-based event routing on top of Kubernetes clusters.',
+                    },
+                  ],
                 },
                 {
                   id: 'gvisor',

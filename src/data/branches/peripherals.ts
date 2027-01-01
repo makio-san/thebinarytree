@@ -227,6 +227,17 @@ export const peripherals: ComputerDatum = {
               kind: 'component',
               summary:
                 'A packet based digital display interface from VESA that can also carry audio and USB data, meant to replace VGA, DVI and FPD-Link. Version 1.0 was approved in May 2006 and products arrived in 2008, the year Apple introduced Mini DisplayPort.',
+              children: [
+                {
+                  id: 'displayport-2-1',
+                  name: 'DisplayPort 2.1',
+                  year: 2022,
+                  era: 'modern',
+                  kind: 'component',
+                  summary:
+                    'Version 2.1 of the DisplayPort digital display interface specification, released by VESA on 17 October 2022 to supersede DisplayPort 2.0. It aligns the physical layer with USB4 and USB Type-C tunnelling, mandates Display Stream Compression and Panel Replay, and supports UHBR20 signalling up to 80 Gbps across four lanes.',
+                },
+              ],
             },
           ],
         },
