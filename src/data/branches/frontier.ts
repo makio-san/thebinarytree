@@ -951,6 +951,17 @@ export const frontier: ComputerDatum = {
                               origin: 'USA',
                               summary:
                                 'A sequence model built on selective state spaces by Albert Gu and Tri Dao, posted in December 2023. It drops attention, scales linearly with sequence length, and its 3 billion parameter version matched Transformers twice its size.',
+                              children: [
+                                {
+                                  id: 'evo-2',
+                                  name: 'Evo 2',
+                                  year: 2025,
+                                  era: 'modern',
+                                  kind: 'concept',
+                                  summary:
+                                    'An open-source genomic foundation model released on 19 February 2025 by the Arc Institute and NVIDIA with collaborators from Stanford, UC Berkeley and UCSF, trained on more than 9.3 trillion nucleotides across all domains of life. Built on the StripedHyena 2 architecture, it models DNA sequences up to one million base pairs at single-nucleotide resolution for mutation prediction and sequence design.',
+                                },
+                              ],
                             },
                             {
                               id: 'llm',
@@ -1115,6 +1126,18 @@ export const frontier: ComputerDatum = {
                                   kind: 'concept',
                                   summary:
                                     'Train a reward model on what people prefer, then optimise an agent against it. A 2017 paper from OpenAI and DeepMind trained Atari agents from human preferences this way, and the same idea was later used to teach language models to follow instructions.',
+                                  children: [
+                                    {
+                                      id: 'grpo',
+                                      name: 'Group Relative Policy Optimization (GRPO)',
+                                      year: 2024,
+                                      era: 'modern',
+                                      kind: 'concept',
+                                      origin: 'China',
+                                      summary:
+                                        'A reinforcement learning algorithm introduced by Zhihong Shao and DeepSeek-AI researchers in February 2024 in the DeepSeekMath paper as a memory-saving variant of Proximal Policy Optimization. Instead of training a separate value model as a critic, it estimates the baseline from the average reward of a group of sampled outputs, and was later used to train DeepSeek-R1.',
+                                    },
+                                  ],
                                 },
                                 {
                                   id: 'gpt-3',
@@ -1758,6 +1781,15 @@ export const frontier: ComputerDatum = {
               kind: 'concept',
               summary:
                 'An open source distributed vector database from Zilliz for similarity search over very large sets of embeddings. Zilliz has developed it since 2017 and opened its code in 2019, and it graduated from the Linux Foundation’s LF AI and Data incubation in June 2021.',
+            },
+            {
+              id: 'qdrant',
+              name: 'Qdrant',
+              year: 2021,
+              era: 'modern',
+              kind: 'concept',
+              summary:
+                'An open-source vector similarity search engine and database written in Rust, begun by Andrey Vasnetsov on GitHub in 2020 and formally established with André Zayarni in 2021. It pairs HNSW approximate nearest neighbour indexing with payload filtering for semantic search and retrieval-augmented generation workloads.',
             },
           ],
         },

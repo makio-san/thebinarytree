@@ -668,6 +668,15 @@ export const operatingSystems: ComputerDatum = {
                             'Small programs, checked by a verifier, that run inside the Linux kernel without kernel modules, first exposed through the bpf system call in Linux 3.18. It now underpins networking, tracing and security tools across the cloud.',
                           children: [
                             {
+                              id: 'cilium',
+                              name: 'Cilium',
+                              year: 2015,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'An open-source cloud-native networking, observability and security platform built on Linux eBPF, first released on 16 December 2015. It graduated from the Cloud Native Computing Foundation on 11 October 2023 as a Kubernetes Container Networking Interface and sidecarless service mesh.',
+                            },
+                            {
                               id: 'sched-ext',
                               name: 'sched_ext',
                               year: 2024,
@@ -725,6 +734,17 @@ export const operatingSystems: ComputerDatum = {
                           origin: 'USA',
                           summary:
                             'The Linux kernel feature that limits, accounts for and isolates the CPU, memory and disk I/O of a group of processes. Engineers at Google began it in 2006 as process containers; it was renamed control groups in late 2007 and merged into kernel 2.6.24, released in January 2008.',
+                          children: [
+                            {
+                              id: 'incus',
+                              name: 'Incus',
+                              year: 2023,
+                              era: 'modern',
+                              kind: 'concept',
+                              summary:
+                                'A community-led system container and virtual machine manager announced under the Linux Containers project on 7 August 2023. Forked from Canonical’s LXD by Aleksa Sarai and maintained with LXD’s original creators, it manages both containers and virtual machines through a single REST API.',
+                            },
+                          ],
                         },
                         {
                           id: 'io-uring',
