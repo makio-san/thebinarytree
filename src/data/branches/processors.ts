@@ -879,6 +879,16 @@ export const processors: ComputerDatum = {
                                   summary:
                                     'Apple’s machine learning accelerator, first built into the A11 Bionic chip of the iPhone 8 and iPhone X in 2017. Every A series and M series chip since has one.',
                                 },
+                                {
+                                  id: 'apple-c1',
+                                  name: 'Apple C1',
+                                  year: 2025,
+                                  era: 'modern',
+                                  kind: 'component',
+                                  origin: 'USA',
+                                  summary:
+                                    'Apple’s first custom in-house cellular modem, announced on 19 February 2025 inside the iPhone 16e. Designed as part of Apple silicon for low power draw, it delivers 5G connectivity alongside Apple’s own application processors.',
+                                },
                               ],
                             },
                             {
@@ -911,6 +921,18 @@ export const processors: ComputerDatum = {
                               origin: 'England',
                               summary:
                                 'Arm’s cores for servers and data centres. The first, Neoverse N1, announced on 20 February 2019, was derived from the Cortex-A76 and became the core of the 64 core AWS Graviton2 and the Ampere Altra.',
+                              children: [
+                                {
+                                  id: 'google-axion',
+                                  name: 'Google Axion',
+                                  year: 2024,
+                                  era: 'modern',
+                                  kind: 'processor',
+                                  origin: 'USA',
+                                  summary:
+                                    'Google’s first custom general-purpose Arm data centre CPU, built on Arm Neoverse V2 cores and unveiled on 9 April 2024. Paired with Google’s Titanium offload silicon, it powers C4A cloud instances for general compute, databases and machine learning inference.',
+                                },
+                              ],
                             },
                           ],
                         },
