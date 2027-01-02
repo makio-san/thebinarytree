@@ -1,0 +1,25 @@
+branch: agents/lineage-curator-2027-01-01-2
+reviewed-head: c50633d4de65a3f423d03fced2247435fa2a8dff
+verdict: approve
+
+## Reasons
+
+Curates all ten verified technology nodes from `agents/inbox/2027-01-01-2.md` (`nats`, `flatbuffers`, `json-schema`, `webcodecs`, `ros-2`, `mujoco`, `zanzibar`, `dbt`, `pulumi`, and `libsql`), adds five verified English Wikipedia titles and eight verified creator lists, fixes `zanzibar` from the underlying scout inbox by adding Wikipedia title `Google Zanzibar` and second paper author `Ramón Cáceres`, skips `Flame Graphs` in `agents/inbox/2027-01-01-web-reader.md` with a reasoned `skipped:` note (`ebpf` arrived in 2014, three years after 2011 DTrace-era Flame Graphs), and archives `agents/inbox/2027-01-01-2.md` to `agents/inbox/done/2027-01-01-2.md`.
+
+## Checked
+
+- All four commits ahead of `origin/main` (`4b84f8c411739547c454ddee820b2953164a3525`, `98d0a969053f963945d6830af97b1acb9ace3d67`, `8648ab51685e3ddd91d3ecf22bf10e4573832500`, and `c50633d4de65a3f423d03fced2247435fa2a8dff`) are authored and committed by `makio-san <killbillbeatrixx@gmail.com>`, use scoped Conventional Commit sentences ending in a period, and have no co-author or attribution trailers, no em or en dashes, no secrets, and no stray files.
+- Changed paths against `origin/main` (`201a4fbf19124e68040cc78c9ede2801c2a20f57`): only `src/data/**` and `agents/**`, with zero duplicate node IDs on `origin/main` or across unmerged `origin/agents/*` branches and zero duplicate keys in `CREATORS` or `WIKI_TITLES`.
+- Batched English Wikipedia API check (`redirects=1`, HTTP 200): all five added titles (`NATS Messaging`, page 50447273; `FlatBuffers`, page 54306496; `MuJoCo`, page 75505285; `Google Zanzibar`, page 80500167; `Pulumi`, page 74821952) resolve directly to live main-namespace articles (`JSON Schema` redirects only to `JSON#Metadata and schema`, and `WebCodecs`, `ROS 2`, and `LibSQL` are missing; note for a future `fact-checker` pass that `dbt` has a live English Wikipedia article under `Data build tool`, page 68112151, whereas `Dbt (software)` checked by the curator is missing).
+- Primary-source and Wikipedia verification across all ten added nodes and their parent placements:
+  - `nats` (2010, under `rabbitmq` 2007, creator `Derek Collison`): verified against `nats-io/nats.rb` (`created_at` 30 October 2010 in Ruby for Cloud Foundry), `nats-io/nats-server` (Go rewrite), Wikipedia `NATS Messaging` (page 50447273), and CNCF's November 2026 graduation announcement (graduated 2 November 2026, announced 10 November 2026).
+  - `flatbuffers` (2014, under `protocol-buffers` 2001, creator `Wouter van Oortmerssen`): verified against `google/flatbuffers` (`created_at` 19 May 2014) and Wikipedia `FlatBuffers` (page 54306496, open-sourced by Google on 17 June 2014, zero-copy buffer access).
+  - `json-schema` (2009, under `json` 2001, creators `Kris Zyp`, `Austin Wright`, `Henry Andrews`, `Ben Hutton`, and `Greg Dennis`): verified against IETF Datatracker `draft-zyp-json-schema-00` / `-01` (December 2009 by Kris Zyp) and specification editor history.
+  - `webcodecs` (2021, under `webrtc` 2011): verified against `https://www.w3.org/TR/webcodecs/` and Chrome 94 release notes (September 2021).
+  - `ros-2` (2017, under `ros` 2007): verified against `https://docs.ros.org/en/rolling/Releases.html` (Ardent Apalone initial release in December 2017 by Open Robotics atop DDS).
+  - `mujoco` (2012, under `control-perception`, creators `Emanuel Todorov`, `Tom Erez`, and `Yuval Tassa`): verified against Wikipedia `MuJoCo` (page 75505285, IROS 2012 paper at the University of Washington, acquired by DeepMind in October 2021, open-sourced under Apache 2.0 in May 2022).
+  - `zanzibar` (2019, under `oauth` 2006, creators `Ruoming Pang`, `Ramón Cáceres`, and `Mike Burrows`): verified against `https://www.usenix.org/conference/atc19/presentation/pang` (2019 USENIX ATC paper led by Pang, Caceres, Burrows, and co-authors, Spanner-backed relationship tuples and zookies) and Wikipedia `Google Zanzibar` (page 80500167).
+  - `dbt` (2016, under `snowflake` 2012, creators `Tristan Handy`, `Drew Banin`, and `Connor McArthur`): verified against `dbt-labs/dbt-core` (`created_at` 10 March 2016) and Wikipedia `Data build tool` (page 68112151, begun in 2016 and spun out at Fishtown Analytics).
+  - `pulumi` (2018, under `terraform` 2014, creators `Joe Duffy`, `Luke Hoban`, and `Eric Rudder`): verified against Wikipedia `Pulumi` (page 74821952) and Pulumi's 18 June 2018 public launch announcement naming co-founders Joe Duffy, Eric Rudder, and Luke Hoban.
+  - `libsql` (2022, under `sqlite` 2000, creators `Glauber Costa` and `Pekka Enberg`): verified against `tursodatabase/libsql` (`created_at` 29 September 2022, open-contribution fork of SQLite at ChiselStrike, later Turso).
+- Throwaway worktree verification at `c50633d`: `./node_modules/.bin/tsc --noEmit` clean, `./node_modules/.bin/vitest run` 15 of 15 test files (323 tests) passed, `npm run build:demo` passed, and `git merge-tree --write-tree origin/main origin/agents/lineage-curator-2027-01-01-2` exits 0 (`5a3daab1619f350c2ef7981e33d050ea8b70b94a`).
