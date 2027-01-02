@@ -415,6 +415,26 @@ export const dataStores: ComputerDatum = {
                   kind: 'concept',
                   summary:
                     'An open columnar file and lakehouse table format begun in July 2022 for multimodal AI workloads, storing images, video, audio, text and vector embeddings on object storage. Built in Rust with Apache Arrow compatibility, it pairs fast random access with vector indexing, full-text search and zero-copy dataset versioning.',
+                  children: [
+                    {
+                      id: 'lancedb',
+                      name: 'LanceDB',
+                      year: 2023,
+                      era: 'modern',
+                      kind: 'concept',
+                      summary:
+                        'An open-source embedded and serverless multimodal vector database built on the Lance columnar format by Chang She and Lei Xu and launched in May 2023. Written in Rust with Apache Arrow interoperability, it pairs disk-based vector indexing and full-text search with multimodal AI dataset storage.',
+                    },
+                  ],
+                },
+                {
+                  id: 'apache-hudi',
+                  name: 'Apache Hudi',
+                  year: 2016,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'An open-source transactional data lakehouse platform created by Vinoth Chandar at Uber in 2016, open-sourced in 2017 and promoted to an Apache top-level project in May 2020. Originally named Hoodie for Hadoop Upserts and Incrementals, it brings ACID transactions, record-level upserts and incremental stream processing to cloud storage over Parquet files.',
                 },
               ],
             },
@@ -637,6 +657,17 @@ export const dataStores: ComputerDatum = {
               kind: 'concept',
               summary:
                 'Data structures that every replica can update on its own and that merge without coordination, so all copies end up the same. Formally defined in 2011 by Marc Shapiro, Nuno Preguiça, Carlos Baquero and Marek Zawirski, with collaborative text editing as an early motive.',
+              children: [
+                {
+                  id: 'automerge',
+                  name: 'Automerge',
+                  year: 2017,
+                  era: 'modern',
+                  kind: 'concept',
+                  summary:
+                    'An open-source Conflict-free Replicated Data Type library started by Martin Kleppmann in April 2017 and later rewritten in Rust for local-first collaborative software. It models application state as a JSON-like document that devices can edit offline and merge automatically without a central server.',
+                },
+              ],
             },
           ],
         },
@@ -728,6 +759,15 @@ export const dataStores: ComputerDatum = {
           kind: 'concept',
           summary:
             'A time series database begun by the start up Errplane and first released on 24 September 2013, now developed by InfluxData. It stores metrics and sensor readings; versions 1 and 2 are written in Go and version 3 in Rust.',
+        },
+        {
+          id: 'surrealdb',
+          name: 'SurrealDB',
+          year: 2022,
+          era: 'modern',
+          kind: 'concept',
+          summary:
+            'A multi-model database written in Rust by Tobie Morgan Hitchcock and Jaime Morgan Hitchcock and released publicly in 2022. It combines relational tables, document models, graph edges and vector search behind a unified SurrealQL query language.',
         },
       ],
     },

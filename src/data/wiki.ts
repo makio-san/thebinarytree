@@ -1697,6 +1697,8 @@ export const WIKI_TITLES: Record<string, string> = {
   // Scout inbox 2027-01-01
   scylladb: 'ScyllaDB',
   buck2: 'Buck (software)',
+  // Scout inbox 2027-01-02
+  'oblivious-http': 'Oblivious HTTP',
 }
 
 /**

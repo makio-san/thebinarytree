@@ -429,7 +429,19 @@ export const robotics = group(
           'modern',
           'component',
           'Willow Garage’s middleware, which gave robotics a shared toolbox instead of every lab writing its own.',
-          { origin: 'USA' },
+          {
+            origin: 'USA',
+            children: [
+              item(
+                'lerobot',
+                'LeRobot',
+                2024,
+                'modern',
+                'concept',
+                'An open-source robotics library launched by Hugging Face under Remi Cadene in 2024 to bring PyTorch-based imitation and reinforcement learning to real-world robots. It provides standardized datasets, pretrained policies and low-cost hardware integrations.',
+              ),
+            ],
+          },
         ),
         item(
           'velodyne-lidar',

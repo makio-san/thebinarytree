@@ -1073,6 +1073,16 @@ export const processors: ComputerDatum = {
                       summary:
                         'A 64 MB slab of cache bonded copper to copper on top of a Zen 3 compute die. The Ryzen 7 5800X3D of 20 April 2022 was the first PC processor with stacked L3 cache.',
                     },
+                    {
+                      id: 'amd-sev-snp',
+                      name: 'AMD SEV-SNP',
+                      year: 2021,
+                      era: 'modern',
+                      kind: 'component',
+                      origin: 'USA',
+                      summary:
+                        'AMD Secure Encrypted Virtualization with Secure Nested Paging, introduced with third generation EPYC Milan processors in March 2021. Building on earlier SEV memory encryption, it adds a hardware-managed Reverse Map Table for memory integrity protection so a compromised hypervisor cannot tamper with or replay guest virtual machine pages.',
+                    },
                   ],
                 },
               ],

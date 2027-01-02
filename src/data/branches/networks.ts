@@ -863,6 +863,15 @@ export const networks: ComputerDatum = {
                       summary:
                         'A W3C and IETF web API built over HTTP/3 and QUIC that provides multiplexed bidirectional and unidirectional streams alongside unreliable UDP-like datagrams between browsers and servers. First shipped in Chrome 97 in 2022 and reaching cross-browser Baseline status in 2026 with Safari 26.4, it avoids the TCP head-of-line blocking of WebSockets.',
                     },
+                    {
+                      id: 'oblivious-http',
+                      name: 'Oblivious HTTP',
+                      year: 2024,
+                      era: 'modern',
+                      kind: 'network',
+                      summary:
+                        'An IETF privacy standard published as RFC 9458 in January 2024 by Martin Thomson and Christopher A. Wood. Using a relay proxy and Hybrid Public Key Encryption over Binary HTTP, it lets a client send requests without exposing its IP address to the target server or its request content to the relay.',
+                    },
                   ],
                 },
                 {
@@ -1213,6 +1222,15 @@ export const networks: ComputerDatum = {
                       summary:
                         'An open-source control plane framework created by Bassam Tabbara and Jared Watts at Upbound in 2018 and graduated by the Cloud Native Computing Foundation in November 2025. Built on Kubernetes, it lets platform teams provision and compose cloud infrastructure and managed services through declarative APIs.',
                     },
+                    {
+                      id: 'talos-linux',
+                      name: 'Talos Linux',
+                      year: 2019,
+                      era: 'modern',
+                      kind: 'os',
+                      summary:
+                        'An immutable, minimal Linux distribution created by Andrew Rynhard and unveiled in 2019 at Talos Systems, later Sidero Labs, specifically for running Kubernetes clusters. It omits SSH, shells and package managers so all host configuration and upgrades happen through a declarative gRPC API.',
+                    },
                   ],
                 },
                 {
@@ -1223,6 +1241,17 @@ export const networks: ComputerDatum = {
                   kind: 'concept',
                   summary:
                     'An industry-standard container runtime begun inside Docker in 2015, donated to the Cloud Native Computing Foundation in March 2017 and graduated in February 2019. It manages the container lifecycle from image transfer and storage to execution and supervision beneath Docker and Kubernetes.',
+                  children: [
+                    {
+                      id: 'kata-containers',
+                      name: 'Kata Containers',
+                      year: 2017,
+                      era: 'modern',
+                      kind: 'concept',
+                      summary:
+                        'An open-source container runtime launched in December 2017 by the OpenStack Foundation, merging Intel Clear Containers and Hyper.sh runV. It runs each container or pod inside a lightweight hardware-virtualized virtual machine with its own kernel while staying compatible with OCI and Kubernetes interfaces.',
+                    },
+                  ],
                 },
                 {
                   id: 'gvisor',

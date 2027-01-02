@@ -1310,6 +1310,15 @@ export const CREATORS: Record<string, string[]> = {
   qlora: ['Tim Dettmers', 'Artidoro Pagnoni', 'Ari Holtzman', 'Luke Zettlemoyer'],
   dspy: ['Omar Khattab', 'Matei Zaharia', 'Christopher Potts'],
   pydantic: ['Samuel Colvin'],
+  // Scout inbox 2027-01-02
+  lancedb: ['Chang She', 'Lei Xu'],
+  'apache-hudi': ['Vinoth Chandar'],
+  surrealdb: ['Tobie Morgan Hitchcock', 'Jaime Morgan Hitchcock'],
+  automerge: ['Martin Kleppmann'],
+  'talos-linux': ['Andrew Rynhard'],
+  lerobot: ['Remi Cadene'],
+  'oblivious-http': ['Martin Thomson', 'Christopher A. Wood'],
+  'view-transitions-api': ['Jake Archibald', 'Tab Atkins-Bittner', 'Khushal Sagar'],
 }
 
 const NONE: readonly string[] = []
